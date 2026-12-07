@@ -692,6 +692,32 @@ def render(inter, diagram_type):
     return Renderer(inter, diagram_type).xml()
 
 
+_DROP = {"whiteSpace", "html", "aspect", "collapsible", "recursiveResize", "labelPosition", "verticalAlign",
+         "verticalLabelPosition", "arcSize", "perimeter", "exitDx", "exitDy", "entryDx", "entryDy",
+         "startSize", "endSize", "spacingLeft", "fontStyle", "align", "size", "width", "height"}
+
+
+def compact(xml):
+    """Shorter draw.io (fewer tokens) for few-shot examples of the direct-XML pipelines:
+    keeps shapes, containment, geometry, dgType/dgOrder; drops cosmetic style keys and waypoints."""
+    import re
+
+    def style(m):
+        keep = []
+        for part in m.group(1).split(";"):
+            k = part.split("=", 1)[0]
+            if part and k not in _DROP:
+                keep.append(part)
+        return 'style="' + ";".join(keep) + ';"'
+    xml = re.sub(r'style="([^"]*)"', style, xml)
+    xml = re.sub(r'<mxGeometry relative="1" as="geometry"><Array as="points">.*?</Array></mxGeometry>',
+                 '<mxGeometry relative="1" as="geometry"/>', xml)
+    xml = re.sub(r'<mxfile [^>]*>', '<mxfile>', xml)
+    xml = re.sub(r'<mxGraphModel [^>]*>', '<mxGraphModel>', xml)
+    xml = re.sub(r'<diagram [^>]*>', '<diagram id="d1">', xml)
+    return re.sub(r"\n\s+", "\n", xml)
+
+
 if __name__ == "__main__":
     import sys
     from pathlib import Path
