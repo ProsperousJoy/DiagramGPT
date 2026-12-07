@@ -5,108 +5,126 @@
    "id": "n1",
    "type": "BusinessActor",
    "label": "Applicant",
+   "label_id": "Pemohon",
    "parent": null
   },
   {
    "id": "n2",
    "type": "BusinessRole",
    "label": "Front-desk officer",
+   "label_id": "Petugas loket",
    "parent": null
   },
   {
    "id": "n3",
    "type": "BusinessRole",
    "label": "Technical verifier",
+   "label_id": "Verifikator teknis",
    "parent": null
   },
   {
    "id": "n4",
    "type": "BusinessRole",
    "label": "Head of office",
+   "label_id": "Kepala kantor",
    "parent": null
   },
   {
    "id": "n5",
    "type": "BusinessService",
    "label": "Building permit service",
+   "label_id": "Layanan izin bangunan",
    "parent": null
   },
   {
    "id": "n6",
    "type": "BusinessProcess",
    "label": "Process permit application",
+   "label_id": "Proses permohonan izin",
    "parent": null
   },
   {
    "id": "n7",
    "type": "BusinessObject",
    "label": "Permit application",
+   "label_id": "Permohonan izin",
    "parent": null
   },
   {
    "id": "n8",
    "type": "BusinessObject",
    "label": "Permit",
+   "label_id": "Izin",
    "parent": null
   },
   {
    "id": "n9",
    "type": "ApplicationComponent",
    "label": "Permit Portal",
+   "label_id": "Permit Portal",
    "parent": null
   },
   {
    "id": "n10",
    "type": "ApplicationComponent",
    "label": "Document Management System",
+   "label_id": "Document Management System",
    "parent": null
   },
   {
    "id": "n11",
    "type": "ApplicationComponent",
    "label": "E-Signature Service",
+   "label_id": "E-Signature Service",
    "parent": null
   },
   {
    "id": "n12",
    "type": "ApplicationInterface",
    "label": "Online application form",
+   "label_id": "Formulir permohonan daring",
    "parent": null
   },
   {
    "id": "n13",
    "type": "ApplicationService",
    "label": "Application processing service",
+   "label_id": "Layanan pemrosesan permohonan",
    "parent": null
   },
   {
    "id": "n14",
    "type": "DataObject",
    "label": "Application record",
+   "label_id": "Rekam permohonan",
    "parent": null
   },
   {
    "id": "n15",
    "type": "Node",
    "label": "Government Data Centre",
+   "label_id": "Pusat data pemerintah",
    "parent": null
   },
   {
    "id": "n16",
    "type": "SystemSoftware",
    "label": "Application server",
+   "label_id": "Server aplikasi",
    "parent": null
   },
   {
    "id": "n17",
    "type": "SystemSoftware",
    "label": "Database server",
+   "label_id": "Server basis data",
    "parent": null
   },
   {
    "id": "n18",
    "type": "TechnologyService",
    "label": "Database service",
+   "label_id": "Layanan basis data",
    "parent": null
   }
  ],
@@ -117,6 +135,7 @@
    "source": "n5",
    "target": "n1",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -125,6 +144,7 @@
    "source": "n6",
    "target": "n5",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -133,6 +153,7 @@
    "source": "n6",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -141,6 +162,7 @@
    "source": "n6",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -149,6 +171,7 @@
    "source": "n2",
    "target": "n6",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -157,6 +180,7 @@
    "source": "n3",
    "target": "n6",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -165,6 +189,7 @@
    "source": "n4",
    "target": "n6",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -173,6 +198,7 @@
    "source": "n13",
    "target": "n6",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -181,6 +207,7 @@
    "source": "n9",
    "target": "n13",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -189,6 +216,7 @@
    "source": "n9",
    "target": "n12",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -197,6 +225,7 @@
    "source": "n12",
    "target": "n1",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -205,6 +234,7 @@
    "source": "n10",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -213,6 +243,7 @@
    "source": "n11",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -221,6 +252,7 @@
    "source": "n9",
    "target": "n14",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -229,6 +261,7 @@
    "source": "n14",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -237,6 +270,7 @@
    "source": "n15",
    "target": "n16",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -245,6 +279,7 @@
    "source": "n15",
    "target": "n17",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -253,6 +288,7 @@
    "source": "n17",
    "target": "n18",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -261,6 +297,7 @@
    "source": "n18",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -269,6 +306,7 @@
    "source": "n16",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

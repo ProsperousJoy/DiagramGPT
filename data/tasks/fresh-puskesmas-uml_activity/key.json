@@ -5,60 +5,70 @@
    "id": "n1",
    "type": "initialNode",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n2",
    "type": "action",
    "label": "Register patient",
+   "label_id": "Daftarkan pasien",
    "parent": null
   },
   {
    "id": "n3",
    "type": "action",
    "label": "Verify BPJS card",
+   "label_id": "Verifikasi kartu BPJS",
    "parent": null
   },
   {
    "id": "n4",
    "type": "decision",
    "label": "BPJS valid?",
+   "label_id": "BPJS valid?",
    "parent": null
   },
   {
    "id": "n5",
    "type": "action",
    "label": "Pay at cashier",
+   "label_id": "Bayar di kasir",
    "parent": null
   },
   {
    "id": "n6",
    "type": "merge",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n7",
    "type": "action",
    "label": "Examine patient",
+   "label_id": "Periksa pasien",
    "parent": null
   },
   {
    "id": "n8",
    "type": "action",
    "label": "Write prescription",
+   "label_id": "Tulis resep",
    "parent": null
   },
   {
    "id": "n9",
    "type": "action",
    "label": "Dispense medicine",
+   "label_id": "Serahkan obat",
    "parent": null
   },
   {
    "id": "n10",
    "type": "activityFinal",
    "label": "",
+   "label_id": "",
    "parent": null
   }
  ],
@@ -69,6 +79,7 @@
    "source": "n1",
    "target": "n2",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -77,6 +88,7 @@
    "source": "n2",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -85,6 +97,7 @@
    "source": "n3",
    "target": "n4",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -93,6 +106,7 @@
    "source": "n4",
    "target": "n6",
    "label": "yes",
+   "label_id": "ya",
    "order": null
   },
   {
@@ -101,6 +115,7 @@
    "source": "n4",
    "target": "n5",
    "label": "no",
+   "label_id": "tidak",
    "order": null
   },
   {
@@ -109,6 +124,7 @@
    "source": "n5",
    "target": "n6",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -117,6 +133,7 @@
    "source": "n6",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -125,6 +142,7 @@
    "source": "n7",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -133,6 +151,7 @@
    "source": "n8",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -141,6 +160,7 @@
    "source": "n9",
    "target": "n10",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

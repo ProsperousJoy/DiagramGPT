@@ -5,60 +5,70 @@
    "id": "n1",
    "type": "systemBoundary",
    "label": "SIMPUS",
+   "label_id": "SIMPUS",
    "parent": null
   },
   {
    "id": "n2",
    "type": "useCase",
    "label": "Register patient",
+   "label_id": "Daftarkan pasien",
    "parent": "n1"
   },
   {
    "id": "n3",
    "type": "useCase",
    "label": "Verify BPJS card",
+   "label_id": "Verifikasi kartu BPJS",
    "parent": "n1"
   },
   {
    "id": "n4",
    "type": "useCase",
    "label": "Record examination",
+   "label_id": "Catat pemeriksaan",
    "parent": "n1"
   },
   {
    "id": "n5",
    "type": "useCase",
    "label": "Issue prescription",
+   "label_id": "Terbitkan resep",
    "parent": "n1"
   },
   {
    "id": "n6",
    "type": "useCase",
    "label": "Dispense medicine",
+   "label_id": "Serahkan obat",
    "parent": "n1"
   },
   {
    "id": "n7",
    "type": "actor",
    "label": "Registration Officer",
+   "label_id": "Petugas pendaftaran",
    "parent": null
   },
   {
    "id": "n8",
    "type": "actor",
    "label": "Doctor",
+   "label_id": "Dokter",
    "parent": null
   },
   {
    "id": "n9",
    "type": "actor",
    "label": "Pharmacist",
+   "label_id": "Apoteker",
    "parent": null
   },
   {
    "id": "n10",
    "type": "actor",
    "label": "BPJS Kesehatan",
+   "label_id": "BPJS Kesehatan",
    "parent": null
   }
  ],
@@ -69,6 +79,7 @@
    "source": "n7",
    "target": "n2",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -77,6 +88,7 @@
    "source": "n8",
    "target": "n4",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -85,6 +97,7 @@
    "source": "n8",
    "target": "n5",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -93,6 +106,7 @@
    "source": "n9",
    "target": "n6",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -101,6 +115,7 @@
    "source": "n10",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -109,6 +124,7 @@
    "source": "n2",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

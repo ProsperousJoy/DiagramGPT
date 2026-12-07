@@ -5,60 +5,70 @@
    "id": "n1",
    "type": "startEvent",
    "label": "Order received",
+   "label_id": "Pesanan diterima",
    "parent": null
   },
   {
    "id": "n2",
    "type": "task",
    "label": "Check stock",
+   "label_id": "Periksa stok",
    "parent": null
   },
   {
    "id": "n3",
    "type": "exclusiveGateway",
    "label": "Stock available?",
+   "label_id": "Stok tersedia?",
    "parent": null
   },
   {
    "id": "n4",
    "type": "task",
    "label": "Reserve stock",
+   "label_id": "Cadangkan stok",
    "parent": null
   },
   {
    "id": "n5",
    "type": "task",
    "label": "Restock item",
+   "label_id": "Isi ulang barang",
    "parent": null
   },
   {
    "id": "n6",
    "type": "exclusiveGateway",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n7",
    "type": "task",
    "label": "Verify payment",
+   "label_id": "Verifikasi pembayaran",
    "parent": null
   },
   {
    "id": "n8",
    "type": "task",
    "label": "Pack order",
+   "label_id": "Kemas pesanan",
    "parent": null
   },
   {
    "id": "n9",
    "type": "task",
    "label": "Ship order",
+   "label_id": "Kirim pesanan",
    "parent": null
   },
   {
    "id": "n10",
    "type": "endEvent",
    "label": "Order shipped",
+   "label_id": "Pesanan dikirim",
    "parent": null
   }
  ],
@@ -69,6 +79,7 @@
    "source": "n1",
    "target": "n2",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -77,6 +88,7 @@
    "source": "n2",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -85,6 +97,7 @@
    "source": "n3",
    "target": "n4",
    "label": "yes",
+   "label_id": "ya",
    "order": null
   },
   {
@@ -93,6 +106,7 @@
    "source": "n3",
    "target": "n5",
    "label": "no",
+   "label_id": "tidak",
    "order": null
   },
   {
@@ -101,6 +115,7 @@
    "source": "n4",
    "target": "n6",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -109,6 +124,7 @@
    "source": "n5",
    "target": "n6",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -117,6 +133,7 @@
    "source": "n6",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -125,6 +142,7 @@
    "source": "n7",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -133,6 +151,7 @@
    "source": "n8",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -141,6 +160,7 @@
    "source": "n9",
    "target": "n10",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

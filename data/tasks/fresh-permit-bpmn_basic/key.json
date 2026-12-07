@@ -5,102 +5,119 @@
    "id": "n1",
    "type": "startEvent",
    "label": "Application submitted",
+   "label_id": "Permohonan diajukan",
    "parent": null
   },
   {
    "id": "n2",
    "type": "exclusiveGateway",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n3",
    "type": "task",
    "label": "Check documents",
+   "label_id": "Periksa dokumen",
    "parent": null
   },
   {
    "id": "n4",
    "type": "exclusiveGateway",
    "label": "Documents complete?",
+   "label_id": "Dokumen lengkap?",
    "parent": null
   },
   {
    "id": "n5",
    "type": "task",
    "label": "Request revision",
+   "label_id": "Minta revisi",
    "parent": null
   },
   {
    "id": "n6",
    "type": "task",
    "label": "Verify technical plan",
+   "label_id": "Verifikasi rencana teknis",
    "parent": null
   },
   {
    "id": "n7",
    "type": "exclusiveGateway",
    "label": "Site visit needed?",
+   "label_id": "Perlu peninjauan lokasi?",
    "parent": null
   },
   {
    "id": "n8",
    "type": "task",
    "label": "Inspect site",
+   "label_id": "Periksa lokasi",
    "parent": null
   },
   {
    "id": "n9",
    "type": "exclusiveGateway",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n10",
    "type": "exclusiveGateway",
    "label": "Technically compliant?",
+   "label_id": "Memenuhi teknis?",
    "parent": null
   },
   {
    "id": "n11",
    "type": "task",
    "label": "Send rejection notice",
+   "label_id": "Kirim surat penolakan",
    "parent": null
   },
   {
    "id": "n12",
    "type": "task",
    "label": "Issue payment bill",
+   "label_id": "Terbitkan tagihan pembayaran",
    "parent": null
   },
   {
    "id": "n13",
    "type": "task",
    "label": "Confirm payment",
+   "label_id": "Konfirmasi pembayaran",
    "parent": null
   },
   {
    "id": "n14",
    "type": "task",
    "label": "Sign permit",
+   "label_id": "Tanda tangani izin",
    "parent": null
   },
   {
    "id": "n15",
    "type": "task",
    "label": "Issue permit",
+   "label_id": "Terbitkan izin",
    "parent": null
   },
   {
    "id": "n16",
    "type": "endEvent",
    "label": "Permit issued",
+   "label_id": "Izin terbit",
    "parent": null
   },
   {
    "id": "n17",
    "type": "endEvent",
    "label": "Application rejected",
+   "label_id": "Permohonan ditolak",
    "parent": null
   }
  ],
@@ -111,6 +128,7 @@
    "source": "n1",
    "target": "n2",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -119,6 +137,7 @@
    "source": "n2",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -127,6 +146,7 @@
    "source": "n3",
    "target": "n4",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -135,6 +155,7 @@
    "source": "n4",
    "target": "n6",
    "label": "yes",
+   "label_id": "ya",
    "order": null
   },
   {
@@ -143,6 +164,7 @@
    "source": "n4",
    "target": "n5",
    "label": "no",
+   "label_id": "tidak",
    "order": null
   },
   {
@@ -151,6 +173,7 @@
    "source": "n5",
    "target": "n2",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -159,6 +182,7 @@
    "source": "n6",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -167,6 +191,7 @@
    "source": "n7",
    "target": "n8",
    "label": "yes",
+   "label_id": "ya",
    "order": null
   },
   {
@@ -175,6 +200,7 @@
    "source": "n7",
    "target": "n9",
    "label": "no",
+   "label_id": "tidak",
    "order": null
   },
   {
@@ -183,6 +209,7 @@
    "source": "n8",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -191,6 +218,7 @@
    "source": "n9",
    "target": "n10",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -199,6 +227,7 @@
    "source": "n10",
    "target": "n12",
    "label": "yes",
+   "label_id": "ya",
    "order": null
   },
   {
@@ -207,6 +236,7 @@
    "source": "n10",
    "target": "n11",
    "label": "no",
+   "label_id": "tidak",
    "order": null
   },
   {
@@ -215,6 +245,7 @@
    "source": "n11",
    "target": "n17",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -223,6 +254,7 @@
    "source": "n12",
    "target": "n13",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -231,6 +263,7 @@
    "source": "n13",
    "target": "n14",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -239,6 +272,7 @@
    "source": "n14",
    "target": "n15",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -247,6 +281,7 @@
    "source": "n15",
    "target": "n16",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

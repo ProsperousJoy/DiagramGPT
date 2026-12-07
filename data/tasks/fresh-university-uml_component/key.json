@@ -5,114 +5,133 @@
    "id": "n1",
    "type": "component",
    "label": "PMB Portal",
+   "label_id": "PMB Portal",
    "parent": null
   },
   {
    "id": "n2",
    "type": "component",
    "label": "SIAKAD",
+   "label_id": "SIAKAD",
    "parent": null
   },
   {
    "id": "n3",
    "type": "component",
    "label": "Payment Gateway",
+   "label_id": "Gerbang pembayaran",
    "parent": null
   },
   {
    "id": "n4",
    "type": "component",
    "label": "Document Storage",
+   "label_id": "Penyimpanan dokumen",
    "parent": null
   },
   {
    "id": "n5",
    "type": "component",
    "label": "Notification Service",
+   "label_id": "Layanan notifikasi",
    "parent": null
   },
   {
    "id": "n6",
    "type": "component",
    "label": "PDDikti Connector",
+   "label_id": "Konektor PDDikti",
    "parent": null
   },
   {
    "id": "n7",
    "type": "component",
    "label": "Applicant Database",
+   "label_id": "Basis data calon mahasiswa",
    "parent": null
   },
   {
    "id": "n8",
    "type": "providedInterface",
    "label": "Payment API",
+   "label_id": "API pembayaran",
    "parent": null
   },
   {
    "id": "n9",
    "type": "providedInterface",
    "label": "Storage API",
+   "label_id": "API penyimpanan",
    "parent": null
   },
   {
    "id": "n10",
    "type": "providedInterface",
    "label": "Notification API",
+   "label_id": "API notifikasi",
    "parent": null
   },
   {
    "id": "n11",
    "type": "providedInterface",
    "label": "Student API",
+   "label_id": "API mahasiswa",
    "parent": null
   },
   {
    "id": "n12",
    "type": "providedInterface",
    "label": "Reporting API",
+   "label_id": "API pelaporan",
    "parent": null
   },
   {
    "id": "n13",
    "type": "providedInterface",
    "label": "Applicant Data",
+   "label_id": "Data calon mahasiswa",
    "parent": null
   },
   {
    "id": "n14",
    "type": "requiredInterface",
    "label": "Payment API",
+   "label_id": "API pembayaran",
    "parent": null
   },
   {
    "id": "n15",
    "type": "requiredInterface",
    "label": "Storage API",
+   "label_id": "API penyimpanan",
    "parent": null
   },
   {
    "id": "n16",
    "type": "requiredInterface",
    "label": "Notification API",
+   "label_id": "API notifikasi",
    "parent": null
   },
   {
    "id": "n17",
    "type": "requiredInterface",
    "label": "Student API",
+   "label_id": "API mahasiswa",
    "parent": null
   },
   {
    "id": "n18",
    "type": "requiredInterface",
    "label": "Reporting API",
+   "label_id": "API pelaporan",
    "parent": null
   },
   {
    "id": "n19",
    "type": "requiredInterface",
    "label": "Applicant Data",
+   "label_id": "Data calon mahasiswa",
    "parent": null
   }
  ],
@@ -123,6 +142,7 @@
    "source": "n3",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -131,6 +151,7 @@
    "source": "n1",
    "target": "n14",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -139,6 +160,7 @@
    "source": "n1",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -147,6 +169,7 @@
    "source": "n4",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -155,6 +178,7 @@
    "source": "n1",
    "target": "n15",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -163,6 +187,7 @@
    "source": "n1",
    "target": "n4",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -171,6 +196,7 @@
    "source": "n5",
    "target": "n10",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -179,6 +205,7 @@
    "source": "n1",
    "target": "n16",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -187,6 +214,7 @@
    "source": "n1",
    "target": "n5",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -195,6 +223,7 @@
    "source": "n2",
    "target": "n11",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -203,6 +232,7 @@
    "source": "n1",
    "target": "n17",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -211,6 +241,7 @@
    "source": "n1",
    "target": "n2",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -219,6 +250,7 @@
    "source": "n6",
    "target": "n12",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -227,6 +259,7 @@
    "source": "n2",
    "target": "n18",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -235,6 +268,7 @@
    "source": "n2",
    "target": "n6",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -243,6 +277,7 @@
    "source": "n7",
    "target": "n13",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -251,6 +286,7 @@
    "source": "n1",
    "target": "n19",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -259,6 +295,7 @@
    "source": "n1",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

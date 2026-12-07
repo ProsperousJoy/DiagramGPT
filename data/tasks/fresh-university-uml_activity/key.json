@@ -5,126 +5,147 @@
    "id": "n1",
    "type": "partition",
    "label": "Applicant",
+   "label_id": "Calon mahasiswa",
    "parent": null
   },
   {
    "id": "n2",
    "type": "partition",
    "label": "Admissions Staff",
+   "label_id": "Staf PMB",
    "parent": null
   },
   {
    "id": "n3",
    "type": "partition",
    "label": "Finance Officer",
+   "label_id": "Petugas keuangan",
    "parent": null
   },
   {
    "id": "n4",
    "type": "partition",
    "label": "Faculty Reviewer",
+   "label_id": "Dosen penilai",
    "parent": null
   },
   {
    "id": "n5",
    "type": "partition",
    "label": "Registry Officer",
+   "label_id": "Petugas BAAK",
    "parent": null
   },
   {
    "id": "n6",
    "type": "initialNode",
    "label": "",
+   "label_id": "",
    "parent": "n1"
   },
   {
    "id": "n7",
    "type": "action",
    "label": "Register online",
+   "label_id": "Daftar secara daring",
    "parent": "n1"
   },
   {
    "id": "n8",
    "type": "merge",
    "label": "",
+   "label_id": "",
    "parent": "n1"
   },
   {
    "id": "n9",
    "type": "action",
    "label": "Upload documents",
+   "label_id": "Unggah dokumen",
    "parent": "n1"
   },
   {
    "id": "n10",
    "type": "action",
    "label": "Verify documents",
+   "label_id": "Verifikasi dokumen",
    "parent": "n2"
   },
   {
    "id": "n11",
    "type": "decision",
    "label": "",
+   "label_id": "",
    "parent": "n2"
   },
   {
    "id": "n12",
    "type": "action",
    "label": "Request correction",
+   "label_id": "Minta perbaikan",
    "parent": "n2"
   },
   {
    "id": "n13",
    "type": "fork",
    "label": "",
+   "label_id": "",
    "parent": "n2"
   },
   {
    "id": "n14",
    "type": "action",
    "label": "Pay registration fee",
+   "label_id": "Bayar biaya pendaftaran",
    "parent": "n1"
   },
   {
    "id": "n15",
    "type": "action",
    "label": "Confirm payment",
+   "label_id": "Konfirmasi pembayaran",
    "parent": "n3"
   },
   {
    "id": "n16",
    "type": "action",
    "label": "Score applicant",
+   "label_id": "Nilai calon mahasiswa",
    "parent": "n4"
   },
   {
    "id": "n17",
    "type": "join",
    "label": "",
+   "label_id": "",
    "parent": "n2"
   },
   {
    "id": "n18",
    "type": "action",
    "label": "Announce result",
+   "label_id": "Umumkan hasil",
    "parent": "n2"
   },
   {
    "id": "n19",
    "type": "action",
    "label": "Re-register",
+   "label_id": "Daftar ulang",
    "parent": "n1"
   },
   {
    "id": "n20",
    "type": "action",
    "label": "Issue NIM",
+   "label_id": "Terbitkan NIM",
    "parent": "n5"
   },
   {
    "id": "n21",
    "type": "activityFinal",
    "label": "",
+   "label_id": "",
    "parent": "n5"
   }
  ],
@@ -135,6 +156,7 @@
    "source": "n6",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -143,6 +165,7 @@
    "source": "n7",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -151,6 +174,7 @@
    "source": "n8",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -159,6 +183,7 @@
    "source": "n9",
    "target": "n10",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -167,6 +192,7 @@
    "source": "n10",
    "target": "n11",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -175,6 +201,7 @@
    "source": "n11",
    "target": "n12",
    "label": "documents incomplete",
+   "label_id": "dokumen belum lengkap",
    "order": null
   },
   {
@@ -183,6 +210,7 @@
    "source": "n12",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -191,6 +219,7 @@
    "source": "n11",
    "target": "n13",
    "label": "documents valid",
+   "label_id": "dokumen valid",
    "order": null
   },
   {
@@ -199,6 +228,7 @@
    "source": "n13",
    "target": "n14",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -207,6 +237,7 @@
    "source": "n14",
    "target": "n15",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -215,6 +246,7 @@
    "source": "n13",
    "target": "n16",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -223,6 +255,7 @@
    "source": "n15",
    "target": "n17",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -231,6 +264,7 @@
    "source": "n16",
    "target": "n17",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -239,6 +273,7 @@
    "source": "n17",
    "target": "n18",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -247,6 +282,7 @@
    "source": "n18",
    "target": "n19",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -255,6 +291,7 @@
    "source": "n19",
    "target": "n20",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -263,6 +300,7 @@
    "source": "n20",
    "target": "n21",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

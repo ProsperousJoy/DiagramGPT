@@ -5,6 +5,7 @@
    "id": "n1",
    "type": "class",
    "label": "Customer",
+   "label_id": "Pelanggan",
    "parent": null,
    "attributes": [
     "name: String",
@@ -17,6 +18,7 @@
    "id": "n2",
    "type": "class",
    "label": "Order",
+   "label_id": "Pesanan",
    "parent": null,
    "attributes": [
     "orderId: String",
@@ -29,6 +31,7 @@
    "id": "n3",
    "type": "class",
    "label": "Order Item",
+   "label_id": "Item pesanan",
    "parent": null,
    "attributes": [
     "quantity: int",
@@ -40,6 +43,7 @@
    "id": "n4",
    "type": "class",
    "label": "Product",
+   "label_id": "Produk",
    "parent": null,
    "attributes": [
     "sku: String",
@@ -52,6 +56,7 @@
    "id": "n5",
    "type": "class",
    "label": "Payment",
+   "label_id": "Pembayaran",
    "parent": null,
    "attributes": [
     "amount: Decimal",
@@ -63,6 +68,7 @@
    "id": "n6",
    "type": "class",
    "label": "Bank Transfer Payment",
+   "label_id": "Pembayaran transfer bank",
    "parent": null,
    "attributes": [
     "bankName: String"
@@ -73,6 +79,7 @@
    "id": "n7",
    "type": "class",
    "label": "QRIS Payment",
+   "label_id": "Pembayaran QRIS",
    "parent": null,
    "attributes": [
     "qrisCode: String"
@@ -83,6 +90,7 @@
    "id": "n8",
    "type": "class",
    "label": "Shipment",
+   "label_id": "Pengiriman",
    "parent": null,
    "attributes": [
     "trackingNo: String",
@@ -98,6 +106,7 @@
    "source": "n1",
    "target": "n2",
    "label": "places",
+   "label_id": "membuat",
    "order": null
   },
   {
@@ -106,6 +115,7 @@
    "source": "n2",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -114,6 +124,7 @@
    "source": "n3",
    "target": "n4",
    "label": "refers to",
+   "label_id": "merujuk ke",
    "order": null
   },
   {
@@ -122,6 +133,7 @@
    "source": "n2",
    "target": "n5",
    "label": "paid by",
+   "label_id": "dibayar dengan",
    "order": null
   },
   {
@@ -130,6 +142,7 @@
    "source": "n2",
    "target": "n8",
    "label": "shipped as",
+   "label_id": "dikirim sebagai",
    "order": null
   },
   {
@@ -138,6 +151,7 @@
    "source": "n6",
    "target": "n5",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -146,6 +160,7 @@
    "source": "n7",
    "target": "n5",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

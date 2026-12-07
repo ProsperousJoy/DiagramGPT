@@ -5,72 +5,84 @@
    "id": "n1",
    "type": "initialState",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n2",
    "type": "state",
    "label": "Draft",
+   "label_id": "Draf",
    "parent": null
   },
   {
    "id": "n3",
    "type": "state",
    "label": "Submitted",
+   "label_id": "Diajukan",
    "parent": null
   },
   {
    "id": "n4",
    "type": "state",
    "label": "Awaiting Payment",
+   "label_id": "Menunggu pembayaran",
    "parent": null
   },
   {
    "id": "n5",
    "type": "state",
    "label": "Paid",
+   "label_id": "Dibayar",
    "parent": null
   },
   {
    "id": "n6",
    "type": "state",
    "label": "Under Assessment",
+   "label_id": "Sedang dinilai",
    "parent": null
   },
   {
    "id": "n7",
    "type": "choice",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n8",
    "type": "state",
    "label": "Accepted",
+   "label_id": "Diterima",
    "parent": null
   },
   {
    "id": "n9",
    "type": "state",
    "label": "Rejected",
+   "label_id": "Ditolak",
    "parent": null
   },
   {
    "id": "n10",
    "type": "state",
    "label": "Enrolled",
+   "label_id": "Terdaftar",
    "parent": null
   },
   {
    "id": "n11",
    "type": "state",
    "label": "Expired",
+   "label_id": "Kedaluwarsa",
    "parent": null
   },
   {
    "id": "n12",
    "type": "finalState",
    "label": "",
+   "label_id": "",
    "parent": null
   }
  ],
@@ -81,6 +93,7 @@
    "source": "n1",
    "target": "n2",
    "label": "register",
+   "label_id": "daftar",
    "order": null
   },
   {
@@ -89,6 +102,7 @@
    "source": "n2",
    "target": "n3",
    "label": "submit form",
+   "label_id": "kirim formulir",
    "order": null
   },
   {
@@ -97,6 +111,7 @@
    "source": "n3",
    "target": "n4",
    "label": "verify documents [documents valid]",
+   "label_id": "verifikasi dokumen [dokumen valid]",
    "order": null
   },
   {
@@ -105,6 +120,7 @@
    "source": "n3",
    "target": "n2",
    "label": "request correction [documents incomplete]",
+   "label_id": "minta perbaikan [dokumen belum lengkap]",
    "order": null
   },
   {
@@ -113,6 +129,7 @@
    "source": "n4",
    "target": "n5",
    "label": "payment received / issue receipt",
+   "label_id": "pembayaran diterima / terbitkan kuitansi",
    "order": null
   },
   {
@@ -121,6 +138,7 @@
    "source": "n4",
    "target": "n11",
    "label": "deadline passed",
+   "label_id": "batas waktu terlewati",
    "order": null
   },
   {
@@ -129,6 +147,7 @@
    "source": "n5",
    "target": "n6",
    "label": "assessment done",
+   "label_id": "penilaian selesai",
    "order": null
   },
   {
@@ -137,6 +156,7 @@
    "source": "n6",
    "target": "n7",
    "label": "announce result",
+   "label_id": "umumkan hasil",
    "order": null
   },
   {
@@ -145,6 +165,7 @@
    "source": "n7",
    "target": "n8",
    "label": "[score passes]",
+   "label_id": "[nilai lulus]",
    "order": null
   },
   {
@@ -153,6 +174,7 @@
    "source": "n7",
    "target": "n9",
    "label": "[score fails]",
+   "label_id": "[nilai tidak lulus]",
    "order": null
   },
   {
@@ -161,6 +183,7 @@
    "source": "n8",
    "target": "n10",
    "label": "re-register / issue NIM",
+   "label_id": "daftar ulang / terbitkan NIM",
    "order": null
   },
   {
@@ -169,6 +192,7 @@
    "source": "n8",
    "target": "n11",
    "label": "deadline passed",
+   "label_id": "batas waktu terlewati",
    "order": null
   },
   {
@@ -177,6 +201,7 @@
    "source": "n10",
    "target": "n12",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -185,6 +210,7 @@
    "source": "n9",
    "target": "n12",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -193,6 +219,7 @@
    "source": "n11",
    "target": "n12",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

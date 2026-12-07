@@ -5,60 +5,70 @@
    "id": "n1",
    "type": "actor",
    "label": "Applicant",
+   "label_id": "Pemohon",
    "parent": null
   },
   {
    "id": "n2",
    "type": "actor",
    "label": "Technical verifier",
+   "label_id": "Verifikator teknis",
    "parent": null
   },
   {
    "id": "n3",
    "type": "actor",
    "label": "Field inspector",
+   "label_id": "Pemeriksa lapangan",
    "parent": null
   },
   {
    "id": "n4",
    "type": "lifeline",
    "label": "Permit Portal",
+   "label_id": "Permit Portal",
    "parent": null
   },
   {
    "id": "n5",
    "type": "lifeline",
    "label": "Document Management System",
+   "label_id": "Document Management System",
    "parent": null
   },
   {
    "id": "n6",
    "type": "lifeline",
    "label": "Regional Bank",
+   "label_id": "Bank Pembangunan Daerah",
    "parent": null
   },
   {
    "id": "n7",
    "type": "lifeline",
    "label": "E-Signature Service",
+   "label_id": "E-Signature Service",
    "parent": null
   },
   {
    "id": "n8",
    "type": "lifeline",
    "label": "OSS System",
+   "label_id": "OSS System",
    "parent": null
   },
   {
    "id": "n9",
    "type": "fragmentLoop",
    "label": "[until documents complete]",
+   "label_id": "[sampai dokumen lengkap]",
    "parent": null
   },
   {
    "id": "n10",
    "type": "fragmentAlt",
    "label": "[payment confirmed]",
+   "label_id": "[pembayaran dikonfirmasi]",
    "parent": null
   }
  ],
@@ -69,6 +79,7 @@
    "source": "n1",
    "target": "n4",
    "label": "Submit application",
+   "label_id": "Ajukan permohonan",
    "order": 1
   },
   {
@@ -77,6 +88,7 @@
    "source": "n4",
    "target": "n5",
    "label": "Store documents",
+   "label_id": "Simpan dokumen",
    "order": 2
   },
   {
@@ -85,6 +97,7 @@
    "source": "n5",
    "target": "n4",
    "label": "Document ID",
+   "label_id": "ID dokumen",
    "order": 3
   },
   {
@@ -93,6 +106,7 @@
    "source": "n4",
    "target": "n2",
    "label": "Notify verification task",
+   "label_id": "Beri tahu tugas verifikasi",
    "order": 4
   },
   {
@@ -101,6 +115,7 @@
    "source": "n2",
    "target": "n4",
    "label": "Record verification result",
+   "label_id": "Catat hasil verifikasi",
    "order": 5
   },
   {
@@ -109,6 +124,7 @@
    "source": "n4",
    "target": "n3",
    "label": "Assign inspection",
+   "label_id": "Tugaskan pemeriksaan",
    "order": 6
   },
   {
@@ -117,6 +133,7 @@
    "source": "n3",
    "target": "n4",
    "label": "Upload inspection report",
+   "label_id": "Unggah laporan pemeriksaan",
    "order": 7
   },
   {
@@ -125,6 +142,7 @@
    "source": "n4",
    "target": "n1",
    "label": "Send payment bill",
+   "label_id": "Kirim tagihan pembayaran",
    "order": 8
   },
   {
@@ -133,6 +151,7 @@
    "source": "n1",
    "target": "n6",
    "label": "Pay retribution",
+   "label_id": "Bayar retribusi",
    "order": 9
   },
   {
@@ -141,6 +160,7 @@
    "source": "n6",
    "target": "n4",
    "label": "Confirm payment",
+   "label_id": "Konfirmasi pembayaran",
    "order": 10
   },
   {
@@ -149,6 +169,7 @@
    "source": "n4",
    "target": "n7",
    "label": "Request signature",
+   "label_id": "Minta tanda tangan",
    "order": 11
   },
   {
@@ -157,6 +178,7 @@
    "source": "n7",
    "target": "n4",
    "label": "Signed permit",
+   "label_id": "Izin yang ditandatangani",
    "order": 12
   },
   {
@@ -165,6 +187,7 @@
    "source": "n4",
    "target": "n5",
    "label": "Archive permit",
+   "label_id": "Arsipkan izin",
    "order": 13
   },
   {
@@ -173,6 +196,7 @@
    "source": "n4",
    "target": "n8",
    "label": "Update permit status",
+   "label_id": "Perbarui status izin",
    "order": 14
   },
   {
@@ -181,6 +205,7 @@
    "source": "n4",
    "target": "n1",
    "label": "Notify permit issued",
+   "label_id": "Beri tahu izin terbit",
    "order": 15
   }
  ]

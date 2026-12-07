@@ -5,66 +5,77 @@
    "id": "n1",
    "type": "BusinessActor",
    "label": "Patient",
+   "label_id": "Pasien",
    "parent": null
   },
   {
    "id": "n2",
    "type": "BusinessRole",
    "label": "Registration Officer",
+   "label_id": "Petugas pendaftaran",
    "parent": null
   },
   {
    "id": "n3",
    "type": "BusinessProcess",
    "label": "Register patient",
+   "label_id": "Daftarkan pasien",
    "parent": null
   },
   {
    "id": "n4",
    "type": "BusinessService",
    "label": "Outpatient registration",
+   "label_id": "Pendaftaran rawat jalan",
    "parent": null
   },
   {
    "id": "n5",
    "type": "BusinessObject",
    "label": "Visit record",
+   "label_id": "Rekam kunjungan",
    "parent": null
   },
   {
    "id": "n6",
    "type": "ApplicationComponent",
    "label": "SIMPUS App",
+   "label_id": "Aplikasi SIMPUS",
    "parent": null
   },
   {
    "id": "n7",
    "type": "ApplicationService",
    "label": "Registration service",
+   "label_id": "Layanan pendaftaran",
    "parent": null
   },
   {
    "id": "n8",
    "type": "DataObject",
    "label": "Patient record",
+   "label_id": "Rekam pasien",
    "parent": null
   },
   {
    "id": "n9",
    "type": "Node",
    "label": "Local Server",
+   "label_id": "Server lokal",
    "parent": null
   },
   {
    "id": "n10",
    "type": "SystemSoftware",
    "label": "Database Server",
+   "label_id": "Server basis data",
    "parent": null
   },
   {
    "id": "n11",
    "type": "TechnologyService",
    "label": "Database service",
+   "label_id": "Layanan basis data",
    "parent": null
   }
  ],
@@ -75,6 +86,7 @@
    "source": "n2",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -83,6 +95,7 @@
    "source": "n3",
    "target": "n4",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -91,6 +104,7 @@
    "source": "n4",
    "target": "n1",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -99,6 +113,7 @@
    "source": "n3",
    "target": "n5",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -107,6 +122,7 @@
    "source": "n7",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -115,6 +131,7 @@
    "source": "n6",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -123,6 +140,7 @@
    "source": "n7",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -131,6 +149,7 @@
    "source": "n9",
    "target": "n10",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -139,6 +158,7 @@
    "source": "n10",
    "target": "n11",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -147,6 +167,7 @@
    "source": "n11",
    "target": "n6",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

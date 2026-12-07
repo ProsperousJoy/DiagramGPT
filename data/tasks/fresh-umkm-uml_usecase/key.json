@@ -5,54 +5,63 @@
    "id": "n1",
    "type": "systemBoundary",
    "label": "Online Shop System",
+   "label_id": "Sistem Toko Daring",
    "parent": null
   },
   {
    "id": "n2",
    "type": "actor",
    "label": "Customer",
+   "label_id": "Pelanggan",
    "parent": null
   },
   {
    "id": "n3",
    "type": "actor",
    "label": "Admin",
+   "label_id": "Admin",
    "parent": null
   },
   {
    "id": "n4",
    "type": "useCase",
    "label": "Place order",
+   "label_id": "Buat pesanan",
    "parent": "n1"
   },
   {
    "id": "n5",
    "type": "useCase",
    "label": "Pay order",
+   "label_id": "Bayar pesanan",
    "parent": "n1"
   },
   {
    "id": "n6",
    "type": "useCase",
    "label": "Track shipment",
+   "label_id": "Lacak pengiriman",
    "parent": "n1"
   },
   {
    "id": "n7",
    "type": "useCase",
    "label": "Confirm payment",
+   "label_id": "Konfirmasi pembayaran",
    "parent": "n1"
   },
   {
    "id": "n8",
    "type": "useCase",
    "label": "Print shipping label",
+   "label_id": "Cetak label pengiriman",
    "parent": "n1"
   },
   {
    "id": "n9",
    "type": "useCase",
    "label": "Manage stock",
+   "label_id": "Kelola stok",
    "parent": "n1"
   }
  ],
@@ -63,6 +72,7 @@
    "source": "n2",
    "target": "n4",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -71,6 +81,7 @@
    "source": "n2",
    "target": "n6",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -79,6 +90,7 @@
    "source": "n3",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -87,6 +99,7 @@
    "source": "n3",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -95,6 +108,7 @@
    "source": "n3",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -103,6 +117,7 @@
    "source": "n4",
    "target": "n5",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

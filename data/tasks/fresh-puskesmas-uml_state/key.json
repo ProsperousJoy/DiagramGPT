@@ -5,42 +5,49 @@
    "id": "n1",
    "type": "initialState",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n2",
    "type": "state",
    "label": "Issued",
+   "label_id": "Diterbitkan",
    "parent": null
   },
   {
    "id": "n3",
    "type": "state",
    "label": "In preparation",
+   "label_id": "Sedang disiapkan",
    "parent": null
   },
   {
    "id": "n4",
    "type": "state",
    "label": "Dispensed",
+   "label_id": "Sudah diserahkan",
    "parent": null
   },
   {
    "id": "n5",
    "type": "state",
    "label": "Cancelled",
+   "label_id": "Dibatalkan",
    "parent": null
   },
   {
    "id": "n6",
    "type": "state",
    "label": "Referred out",
+   "label_id": "Dirujuk keluar",
    "parent": null
   },
   {
    "id": "n7",
    "type": "finalState",
    "label": "",
+   "label_id": "",
    "parent": null
   }
  ],
@@ -51,6 +58,7 @@
    "source": "n1",
    "target": "n2",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -59,6 +67,7 @@
    "source": "n2",
    "target": "n3",
    "label": "open prescription",
+   "label_id": "mulai siapkan resep",
    "order": null
   },
   {
@@ -67,6 +76,7 @@
    "source": "n2",
    "target": "n5",
    "label": "cancel / notify pharmacist",
+   "label_id": "batalkan / beri tahu apoteker",
    "order": null
   },
   {
@@ -75,6 +85,7 @@
    "source": "n3",
    "target": "n4",
    "label": "hand over medicine [stock available] / reduce stock",
+   "label_id": "serahkan obat [stok tersedia] / kurangi stok",
    "order": null
   },
   {
@@ -83,6 +94,7 @@
    "source": "n3",
    "target": "n6",
    "label": "check stock [stock empty] / refer to outside pharmacy",
+   "label_id": "periksa stok [stok kosong] / rujuk ke apotek luar",
    "order": null
   },
   {
@@ -91,6 +103,7 @@
    "source": "n4",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -99,6 +112,7 @@
    "source": "n5",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -107,6 +121,7 @@
    "source": "n6",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

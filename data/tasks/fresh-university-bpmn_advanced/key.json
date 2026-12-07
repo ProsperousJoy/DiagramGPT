@@ -5,144 +5,168 @@
    "id": "n1",
    "type": "pool",
    "label": "Applicant",
+   "label_id": "Calon mahasiswa",
    "parent": null
   },
   {
    "id": "n2",
    "type": "pool",
    "label": "University",
+   "label_id": "Universitas",
    "parent": null
   },
   {
    "id": "n3",
    "type": "pool",
    "label": "Bank",
+   "label_id": "Bank",
    "parent": null
   },
   {
    "id": "n4",
    "type": "lane",
    "label": "Admissions Staff",
+   "label_id": "Staf PMB",
    "parent": "n2"
   },
   {
    "id": "n5",
    "type": "lane",
    "label": "Finance Officer",
+   "label_id": "Petugas keuangan",
    "parent": "n2"
   },
   {
    "id": "n6",
    "type": "lane",
    "label": "Faculty Reviewer",
+   "label_id": "Dosen penilai",
    "parent": "n2"
   },
   {
    "id": "n7",
    "type": "startEvent",
    "label": "Decides to apply",
+   "label_id": "Memutuskan mendaftar",
    "parent": "n1"
   },
   {
    "id": "n8",
    "type": "task",
    "label": "Submit application",
+   "label_id": "Kirim pendaftaran",
    "parent": "n1"
   },
   {
    "id": "n9",
    "type": "task",
    "label": "Pay registration fee",
+   "label_id": "Bayar biaya pendaftaran",
    "parent": "n1"
   },
   {
    "id": "n10",
    "type": "receiveTask",
    "label": "Receive result",
+   "label_id": "Terima hasil",
    "parent": "n1"
   },
   {
    "id": "n11",
    "type": "endEvent",
    "label": "Result received",
+   "label_id": "Hasil diterima",
    "parent": "n1"
   },
   {
    "id": "n12",
    "type": "messageStartEvent",
    "label": "Application received",
+   "label_id": "Pendaftaran diterima",
    "parent": "n4"
   },
   {
    "id": "n13",
    "type": "task",
    "label": "Verify documents",
+   "label_id": "Verifikasi dokumen",
    "parent": "n4"
   },
   {
    "id": "n14",
    "type": "parallelGateway",
    "label": "",
+   "label_id": "",
    "parent": "n4"
   },
   {
    "id": "n15",
    "type": "task",
    "label": "Confirm payment",
+   "label_id": "Konfirmasi pembayaran",
    "parent": "n5"
   },
   {
    "id": "n16",
    "type": "boundaryEvent",
    "label": "Payment deadline",
+   "label_id": "Batas waktu pembayaran",
    "parent": "n15"
   },
   {
    "id": "n17",
    "type": "task",
    "label": "Score applicant",
+   "label_id": "Nilai calon mahasiswa",
    "parent": "n6"
   },
   {
    "id": "n18",
    "type": "parallelGateway",
    "label": "",
+   "label_id": "",
    "parent": "n4"
   },
   {
    "id": "n19",
    "type": "sendTask",
    "label": "Announce result",
+   "label_id": "Umumkan hasil",
    "parent": "n4"
   },
   {
    "id": "n20",
    "type": "endEvent",
    "label": "Admission closed",
+   "label_id": "Penerimaan ditutup",
    "parent": "n4"
   },
   {
    "id": "n21",
    "type": "endEvent",
    "label": "Application expired",
+   "label_id": "Pendaftaran kedaluwarsa",
    "parent": "n5"
   },
   {
    "id": "n22",
    "type": "messageStartEvent",
    "label": "Transfer received",
+   "label_id": "Transfer diterima",
    "parent": "n3"
   },
   {
    "id": "n23",
    "type": "serviceTask",
    "label": "Post payment",
+   "label_id": "Catat pembayaran",
    "parent": "n3"
   },
   {
    "id": "n24",
    "type": "messageEndEvent",
    "label": "Payment notified",
+   "label_id": "Pembayaran diberitahukan",
    "parent": "n3"
   }
  ],
@@ -153,6 +177,7 @@
    "source": "n7",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -161,6 +186,7 @@
    "source": "n8",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -169,6 +195,7 @@
    "source": "n9",
    "target": "n10",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -177,6 +204,7 @@
    "source": "n10",
    "target": "n11",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -185,6 +213,7 @@
    "source": "n12",
    "target": "n13",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -193,6 +222,7 @@
    "source": "n13",
    "target": "n14",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -201,6 +231,7 @@
    "source": "n14",
    "target": "n15",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -209,6 +240,7 @@
    "source": "n14",
    "target": "n17",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -217,6 +249,7 @@
    "source": "n15",
    "target": "n18",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -225,6 +258,7 @@
    "source": "n17",
    "target": "n18",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -233,6 +267,7 @@
    "source": "n18",
    "target": "n19",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -241,6 +276,7 @@
    "source": "n19",
    "target": "n20",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -249,6 +285,7 @@
    "source": "n16",
    "target": "n21",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -257,6 +294,7 @@
    "source": "n22",
    "target": "n23",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -265,6 +303,7 @@
    "source": "n23",
    "target": "n24",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -273,6 +312,7 @@
    "source": "n8",
    "target": "n12",
    "label": "application",
+   "label_id": "pendaftaran",
    "order": null
   },
   {
@@ -281,6 +321,7 @@
    "source": "n9",
    "target": "n22",
    "label": "transfer",
+   "label_id": "transfer",
    "order": null
   },
   {
@@ -289,6 +330,7 @@
    "source": "n24",
    "target": "n15",
    "label": "payment notification",
+   "label_id": "notifikasi pembayaran",
    "order": null
   },
   {
@@ -297,6 +339,7 @@
    "source": "n19",
    "target": "n10",
    "label": "result",
+   "label_id": "hasil",
    "order": null
   }
  ]

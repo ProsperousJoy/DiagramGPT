@@ -5,6 +5,7 @@
    "id": "n1",
    "type": "abstractClass",
    "label": "Person",
+   "label_id": "Orang",
    "parent": null,
    "attributes": [
     "name: String",
@@ -16,6 +17,7 @@
    "id": "n2",
    "type": "class",
    "label": "Applicant",
+   "label_id": "Calon mahasiswa",
    "parent": null,
    "attributes": [
     "nik: String",
@@ -27,6 +29,7 @@
    "id": "n3",
    "type": "class",
    "label": "Student",
+   "label_id": "Mahasiswa",
    "parent": null,
    "attributes": [
     "nim: String",
@@ -38,6 +41,7 @@
    "id": "n4",
    "type": "class",
    "label": "Admissions Staff",
+   "label_id": "Staf PMB",
    "parent": null,
    "attributes": [
     "staffId: String"
@@ -50,6 +54,7 @@
    "id": "n5",
    "type": "class",
    "label": "Faculty Reviewer",
+   "label_id": "Dosen penilai",
    "parent": null,
    "attributes": [
     "lecturerId: String"
@@ -62,6 +67,7 @@
    "id": "n6",
    "type": "class",
    "label": "Application",
+   "label_id": "Pendaftaran",
    "parent": null,
    "attributes": [
     "number: String",
@@ -75,6 +81,7 @@
    "id": "n7",
    "type": "enumeration",
    "label": "Application Status",
+   "label_id": "Status pendaftaran",
    "parent": null,
    "attributes": [
     "Draft",
@@ -91,6 +98,7 @@
    "id": "n8",
    "type": "class",
    "label": "Program",
+   "label_id": "Program studi",
    "parent": null,
    "attributes": [
     "code: String",
@@ -103,6 +111,7 @@
    "id": "n9",
    "type": "class",
    "label": "Faculty",
+   "label_id": "Fakultas",
    "parent": null,
    "attributes": [
     "name: String"
@@ -113,6 +122,7 @@
    "id": "n10",
    "type": "class",
    "label": "Document",
+   "label_id": "Dokumen",
    "parent": null,
    "attributes": [
     "type: String",
@@ -124,6 +134,7 @@
    "id": "n11",
    "type": "class",
    "label": "Test Score",
+   "label_id": "Nilai tes",
    "parent": null,
    "attributes": [
     "value: float",
@@ -135,6 +146,7 @@
    "id": "n12",
    "type": "class",
    "label": "Payment",
+   "label_id": "Pembayaran",
    "parent": null,
    "attributes": [
     "vaNumber: String",
@@ -151,6 +163,7 @@
    "source": "n2",
    "target": "n1",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -159,6 +172,7 @@
    "source": "n3",
    "target": "n1",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -167,6 +181,7 @@
    "source": "n4",
    "target": "n1",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -175,6 +190,7 @@
    "source": "n5",
    "target": "n1",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -183,6 +199,7 @@
    "source": "n6",
    "target": "n10",
    "label": "contains",
+   "label_id": "berisi",
    "order": null
   },
   {
@@ -191,6 +208,7 @@
    "source": "n9",
    "target": "n8",
    "label": "offers",
+   "label_id": "menawarkan",
    "order": null
   },
   {
@@ -199,6 +217,7 @@
    "source": "n2",
    "target": "n6",
    "label": "submits",
+   "label_id": "mengirimkan",
    "order": null
   },
   {
@@ -207,6 +226,7 @@
    "source": "n6",
    "target": "n8",
    "label": "applies to",
+   "label_id": "mendaftar ke",
    "order": null
   },
   {
@@ -215,6 +235,7 @@
    "source": "n6",
    "target": "n12",
    "label": "paid by",
+   "label_id": "dibayar oleh",
    "order": null
   },
   {
@@ -223,6 +244,7 @@
    "source": "n6",
    "target": "n11",
    "label": "has",
+   "label_id": "memiliki",
    "order": null
   },
   {
@@ -231,6 +253,7 @@
    "source": "n6",
    "target": "n3",
    "label": "becomes",
+   "label_id": "menjadi",
    "order": null
   },
   {
@@ -239,6 +262,7 @@
    "source": "n4",
    "target": "n6",
    "label": "verifies",
+   "label_id": "memverifikasi",
    "order": null
   },
   {
@@ -247,6 +271,7 @@
    "source": "n5",
    "target": "n11",
    "label": "records",
+   "label_id": "mencatat",
    "order": null
   },
   {
@@ -255,6 +280,7 @@
    "source": "n6",
    "target": "n7",
    "label": "has state",
+   "label_id": "memiliki status",
    "order": null
   }
  ]

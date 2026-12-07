@@ -5,108 +5,126 @@
    "id": "n1",
    "type": "startEvent",
    "label": "Application received",
+   "label_id": "Pendaftaran diterima",
    "parent": null
   },
   {
    "id": "n2",
    "type": "task",
    "label": "Register online",
+   "label_id": "Daftar secara daring",
    "parent": null
   },
   {
    "id": "n3",
    "type": "task",
    "label": "Upload documents",
+   "label_id": "Unggah dokumen",
    "parent": null
   },
   {
    "id": "n4",
    "type": "task",
    "label": "Verify documents",
+   "label_id": "Verifikasi dokumen",
    "parent": null
   },
   {
    "id": "n5",
    "type": "exclusiveGateway",
    "label": "Documents valid?",
+   "label_id": "Dokumen valid?",
    "parent": null
   },
   {
    "id": "n6",
    "type": "endEvent",
    "label": "Application rejected",
+   "label_id": "Pendaftaran ditolak",
    "parent": null
   },
   {
    "id": "n7",
    "type": "task",
    "label": "Pay registration fee",
+   "label_id": "Bayar biaya pendaftaran",
    "parent": null
   },
   {
    "id": "n8",
    "type": "task",
    "label": "Confirm payment",
+   "label_id": "Konfirmasi pembayaran",
    "parent": null
   },
   {
    "id": "n9",
    "type": "exclusiveGateway",
    "label": "Program type?",
+   "label_id": "Jenis program?",
    "parent": null
   },
   {
    "id": "n10",
    "type": "task",
    "label": "Take entrance test",
+   "label_id": "Ikuti tes masuk",
    "parent": null
   },
   {
    "id": "n11",
    "type": "task",
    "label": "Review portfolio",
+   "label_id": "Tinjau portofolio",
    "parent": null
   },
   {
    "id": "n12",
    "type": "exclusiveGateway",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n13",
    "type": "task",
    "label": "Announce result",
+   "label_id": "Umumkan hasil",
    "parent": null
   },
   {
    "id": "n14",
    "type": "exclusiveGateway",
    "label": "Accepted?",
+   "label_id": "Diterima?",
    "parent": null
   },
   {
    "id": "n15",
    "type": "endEvent",
    "label": "Not accepted",
+   "label_id": "Tidak diterima",
    "parent": null
   },
   {
    "id": "n16",
    "type": "task",
    "label": "Re-register",
+   "label_id": "Daftar ulang",
    "parent": null
   },
   {
    "id": "n17",
    "type": "task",
    "label": "Issue NIM",
+   "label_id": "Terbitkan NIM",
    "parent": null
   },
   {
    "id": "n18",
    "type": "endEvent",
    "label": "Student enrolled",
+   "label_id": "Mahasiswa terdaftar",
    "parent": null
   }
  ],
@@ -117,6 +135,7 @@
    "source": "n1",
    "target": "n2",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -125,6 +144,7 @@
    "source": "n2",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -133,6 +153,7 @@
    "source": "n3",
    "target": "n4",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -141,6 +162,7 @@
    "source": "n4",
    "target": "n5",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -149,6 +171,7 @@
    "source": "n5",
    "target": "n6",
    "label": "no",
+   "label_id": "tidak",
    "order": null
   },
   {
@@ -157,6 +180,7 @@
    "source": "n5",
    "target": "n7",
    "label": "yes",
+   "label_id": "ya",
    "order": null
   },
   {
@@ -165,6 +189,7 @@
    "source": "n7",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -173,6 +198,7 @@
    "source": "n8",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -181,6 +207,7 @@
    "source": "n9",
    "target": "n10",
    "label": "test",
+   "label_id": "tes",
    "order": null
   },
   {
@@ -189,6 +216,7 @@
    "source": "n9",
    "target": "n11",
    "label": "portfolio",
+   "label_id": "portofolio",
    "order": null
   },
   {
@@ -197,6 +225,7 @@
    "source": "n10",
    "target": "n12",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -205,6 +234,7 @@
    "source": "n11",
    "target": "n12",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -213,6 +243,7 @@
    "source": "n12",
    "target": "n13",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -221,6 +252,7 @@
    "source": "n13",
    "target": "n14",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -229,6 +261,7 @@
    "source": "n14",
    "target": "n15",
    "label": "no",
+   "label_id": "tidak",
    "order": null
   },
   {
@@ -237,6 +270,7 @@
    "source": "n14",
    "target": "n16",
    "label": "yes",
+   "label_id": "ya",
    "order": null
   },
   {
@@ -245,6 +279,7 @@
    "source": "n16",
    "target": "n17",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -253,6 +288,7 @@
    "source": "n17",
    "target": "n18",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

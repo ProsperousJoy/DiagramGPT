@@ -5,162 +5,189 @@
    "id": "n1",
    "type": "startEvent",
    "label": "Application received",
+   "label_id": "Permohonan diterima",
    "parent": null
   },
   {
    "id": "n2",
    "type": "task",
    "label": "Register application",
+   "label_id": "Daftarkan permohonan",
    "parent": null
   },
   {
    "id": "n3",
    "type": "exclusiveGateway",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n4",
    "type": "task",
    "label": "Check document completeness",
+   "label_id": "Periksa kelengkapan dokumen",
    "parent": null
   },
   {
    "id": "n5",
    "type": "exclusiveGateway",
    "label": "Complete?",
+   "label_id": "Lengkap?",
    "parent": null
   },
   {
    "id": "n6",
    "type": "task",
    "label": "Request missing documents",
+   "label_id": "Minta dokumen yang kurang",
    "parent": null
   },
   {
    "id": "n7",
    "type": "task",
    "label": "Verify e-KTP at Dukcapil",
+   "label_id": "Verifikasi e-KTP di Dukcapil",
    "parent": null
   },
   {
    "id": "n8",
    "type": "exclusiveGateway",
    "label": "e-KTP valid?",
+   "label_id": "e-KTP valid?",
    "parent": null
   },
   {
    "id": "n9",
    "type": "task",
    "label": "Check SLIK at OJK",
+   "label_id": "Periksa SLIK di OJK",
    "parent": null
   },
   {
    "id": "n10",
    "type": "exclusiveGateway",
    "label": "SLIK acceptable?",
+   "label_id": "SLIK dapat diterima?",
    "parent": null
   },
   {
    "id": "n11",
    "type": "task",
    "label": "Survey collateral",
+   "label_id": "Survei agunan",
    "parent": null
   },
   {
    "id": "n12",
    "type": "exclusiveGateway",
    "label": "Collateral sufficient?",
+   "label_id": "Agunan memadai?",
    "parent": null
   },
   {
    "id": "n13",
    "type": "task",
    "label": "Analyse credit",
+   "label_id": "Analisis Kredit",
    "parent": null
   },
   {
    "id": "n14",
    "type": "task",
    "label": "Calculate credit score",
+   "label_id": "Hitung skor kredit",
    "parent": null
   },
   {
    "id": "n15",
    "type": "exclusiveGateway",
    "label": "Amount above Rp 50 million?",
+   "label_id": "Jumlah di atas Rp 50 juta?",
    "parent": null
   },
   {
    "id": "n16",
    "type": "task",
    "label": "Credit committee approval",
+   "label_id": "Persetujuan komite kredit",
    "parent": null
   },
   {
    "id": "n17",
    "type": "task",
    "label": "Branch manager approval",
+   "label_id": "Persetujuan kepala cabang",
    "parent": null
   },
   {
    "id": "n18",
    "type": "exclusiveGateway",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n19",
    "type": "exclusiveGateway",
    "label": "Approved?",
+   "label_id": "Disetujui?",
    "parent": null
   },
   {
    "id": "n20",
    "type": "exclusiveGateway",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n21",
    "type": "task",
    "label": "Notify rejection",
+   "label_id": "Beri tahu penolakan",
    "parent": null
   },
   {
    "id": "n22",
    "type": "endEvent",
    "label": "Application rejected",
+   "label_id": "Permohonan ditolak",
    "parent": null
   },
   {
    "id": "n23",
    "type": "task",
    "label": "Sign loan contract",
+   "label_id": "Tandatangani perjanjian kredit",
    "parent": null
   },
   {
    "id": "n24",
    "type": "task",
    "label": "Register credit life insurance",
+   "label_id": "Daftarkan asuransi jiwa kredit",
    "parent": null
   },
   {
    "id": "n25",
    "type": "task",
    "label": "Disburse loan",
+   "label_id": "Cairkan kredit",
    "parent": null
   },
   {
    "id": "n26",
    "type": "task",
    "label": "Generate repayment schedule",
+   "label_id": "Buat jadwal angsuran",
    "parent": null
   },
   {
    "id": "n27",
    "type": "endEvent",
    "label": "Loan disbursed",
+   "label_id": "Kredit dicairkan",
    "parent": null
   }
  ],
@@ -171,6 +198,7 @@
    "source": "n1",
    "target": "n2",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -179,6 +207,7 @@
    "source": "n2",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -187,6 +216,7 @@
    "source": "n3",
    "target": "n4",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -195,6 +225,7 @@
    "source": "n4",
    "target": "n5",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -203,6 +234,7 @@
    "source": "n5",
    "target": "n6",
    "label": "no",
+   "label_id": "tidak",
    "order": null
   },
   {
@@ -211,6 +243,7 @@
    "source": "n6",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -219,6 +252,7 @@
    "source": "n5",
    "target": "n7",
    "label": "yes",
+   "label_id": "ya",
    "order": null
   },
   {
@@ -227,6 +261,7 @@
    "source": "n7",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -235,6 +270,7 @@
    "source": "n8",
    "target": "n9",
    "label": "yes",
+   "label_id": "ya",
    "order": null
   },
   {
@@ -243,6 +279,7 @@
    "source": "n8",
    "target": "n20",
    "label": "no",
+   "label_id": "tidak",
    "order": null
   },
   {
@@ -251,6 +288,7 @@
    "source": "n9",
    "target": "n10",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -259,6 +297,7 @@
    "source": "n10",
    "target": "n11",
    "label": "yes",
+   "label_id": "ya",
    "order": null
   },
   {
@@ -267,6 +306,7 @@
    "source": "n10",
    "target": "n20",
    "label": "no",
+   "label_id": "tidak",
    "order": null
   },
   {
@@ -275,6 +315,7 @@
    "source": "n11",
    "target": "n12",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -283,6 +324,7 @@
    "source": "n12",
    "target": "n14",
    "label": "yes",
+   "label_id": "ya",
    "order": null
   },
   {
@@ -291,6 +333,7 @@
    "source": "n12",
    "target": "n20",
    "label": "no",
+   "label_id": "tidak",
    "order": null
   },
   {
@@ -299,6 +342,7 @@
    "source": "n14",
    "target": "n13",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -307,6 +351,7 @@
    "source": "n13",
    "target": "n15",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -315,6 +360,7 @@
    "source": "n15",
    "target": "n16",
    "label": "yes",
+   "label_id": "ya",
    "order": null
   },
   {
@@ -323,6 +369,7 @@
    "source": "n15",
    "target": "n17",
    "label": "no",
+   "label_id": "tidak",
    "order": null
   },
   {
@@ -331,6 +378,7 @@
    "source": "n16",
    "target": "n18",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -339,6 +387,7 @@
    "source": "n17",
    "target": "n18",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -347,6 +396,7 @@
    "source": "n18",
    "target": "n19",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -355,6 +405,7 @@
    "source": "n19",
    "target": "n23",
    "label": "yes",
+   "label_id": "ya",
    "order": null
   },
   {
@@ -363,6 +414,7 @@
    "source": "n19",
    "target": "n20",
    "label": "no",
+   "label_id": "tidak",
    "order": null
   },
   {
@@ -371,6 +423,7 @@
    "source": "n20",
    "target": "n21",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -379,6 +432,7 @@
    "source": "n21",
    "target": "n22",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -387,6 +441,7 @@
    "source": "n23",
    "target": "n24",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -395,6 +450,7 @@
    "source": "n24",
    "target": "n25",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -403,6 +459,7 @@
    "source": "n25",
    "target": "n26",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -411,6 +468,7 @@
    "source": "n26",
    "target": "n27",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

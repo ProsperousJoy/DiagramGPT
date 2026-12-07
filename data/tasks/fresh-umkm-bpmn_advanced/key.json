@@ -5,84 +5,98 @@
    "id": "n1",
    "type": "pool",
    "label": "Shop",
+   "label_id": "Toko",
    "parent": null
   },
   {
    "id": "n2",
    "type": "pool",
    "label": "Courier",
+   "label_id": "Kurir",
    "parent": null
   },
   {
    "id": "n3",
    "type": "lane",
    "label": "Admin",
+   "label_id": "Admin",
    "parent": "n1"
   },
   {
    "id": "n4",
    "type": "lane",
    "label": "Packer",
+   "label_id": "Pengemas",
    "parent": "n1"
   },
   {
    "id": "n5",
    "type": "startEvent",
    "label": "Payment confirmed",
+   "label_id": "Pembayaran dikonfirmasi",
    "parent": "n3"
   },
   {
    "id": "n6",
    "type": "parallelGateway",
    "label": "",
+   "label_id": "",
    "parent": "n3"
   },
   {
    "id": "n7",
    "type": "task",
    "label": "Update stock",
+   "label_id": "Perbarui stok",
    "parent": "n3"
   },
   {
    "id": "n8",
    "type": "task",
    "label": "Pack order",
+   "label_id": "Kemas pesanan",
    "parent": "n4"
   },
   {
    "id": "n9",
    "type": "parallelGateway",
    "label": "",
+   "label_id": "",
    "parent": "n4"
   },
   {
    "id": "n10",
    "type": "sendTask",
    "label": "Hand over parcel",
+   "label_id": "Serahkan paket",
    "parent": "n4"
   },
   {
    "id": "n11",
    "type": "endEvent",
    "label": "Order handed over",
+   "label_id": "Pesanan diserahkan",
    "parent": "n4"
   },
   {
    "id": "n12",
    "type": "messageStartEvent",
    "label": "Parcel received",
+   "label_id": "Paket diterima",
    "parent": "n2"
   },
   {
    "id": "n13",
    "type": "task",
    "label": "Deliver parcel",
+   "label_id": "Antar paket",
    "parent": "n2"
   },
   {
    "id": "n14",
    "type": "endEvent",
    "label": "Parcel delivered",
+   "label_id": "Paket terkirim",
    "parent": "n2"
   }
  ],
@@ -93,6 +107,7 @@
    "source": "n5",
    "target": "n6",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -101,6 +116,7 @@
    "source": "n6",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -109,6 +125,7 @@
    "source": "n6",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -117,6 +134,7 @@
    "source": "n7",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -125,6 +143,7 @@
    "source": "n8",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -133,6 +152,7 @@
    "source": "n9",
    "target": "n10",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -141,6 +161,7 @@
    "source": "n10",
    "target": "n11",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -149,6 +170,7 @@
    "source": "n10",
    "target": "n12",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -157,6 +179,7 @@
    "source": "n12",
    "target": "n13",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -165,6 +188,7 @@
    "source": "n13",
    "target": "n14",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

@@ -5,60 +5,70 @@
    "id": "n1",
    "type": "component",
    "label": "SIMPUS App",
+   "label_id": "Aplikasi SIMPUS",
    "parent": null
   },
   {
    "id": "n2",
    "type": "component",
    "label": "BPJS Integration",
+   "label_id": "Integrasi BPJS",
    "parent": null
   },
   {
    "id": "n3",
    "type": "component",
    "label": "Patient Database",
+   "label_id": "Basis data pasien",
    "parent": null
   },
   {
    "id": "n4",
    "type": "component",
    "label": "Report Exporter",
+   "label_id": "Pengekspor laporan",
    "parent": null
   },
   {
    "id": "n5",
    "type": "providedInterface",
    "label": "Eligibility Check",
+   "label_id": "Pemeriksaan kelayakan",
    "parent": null
   },
   {
    "id": "n6",
    "type": "requiredInterface",
    "label": "Eligibility Check",
+   "label_id": "Pemeriksaan kelayakan",
    "parent": null
   },
   {
    "id": "n7",
    "type": "providedInterface",
    "label": "Patient Data",
+   "label_id": "Data pasien",
    "parent": null
   },
   {
    "id": "n8",
    "type": "requiredInterface",
    "label": "Patient Data",
+   "label_id": "Data pasien",
    "parent": null
   },
   {
    "id": "n9",
    "type": "providedInterface",
    "label": "Report Data",
+   "label_id": "Data laporan",
    "parent": null
   },
   {
    "id": "n10",
    "type": "requiredInterface",
    "label": "Report Data",
+   "label_id": "Data laporan",
    "parent": null
   }
  ],
@@ -69,6 +79,7 @@
    "source": "n2",
    "target": "n5",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -77,6 +88,7 @@
    "source": "n1",
    "target": "n6",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -85,6 +97,7 @@
    "source": "n3",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -93,6 +106,7 @@
    "source": "n1",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -101,6 +115,7 @@
    "source": "n1",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -109,6 +124,7 @@
    "source": "n4",
    "target": "n10",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

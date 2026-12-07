@@ -5,6 +5,7 @@
    "id": "n1",
    "type": "abstractClass",
    "label": "Officer",
+   "label_id": "Petugas",
    "parent": null,
    "attributes": [
     "name: String",
@@ -16,6 +17,7 @@
    "id": "n2",
    "type": "class",
    "label": "Front-desk officer",
+   "label_id": "Petugas loket",
    "parent": null,
    "attributes": [],
    "operations": [
@@ -26,6 +28,7 @@
    "id": "n3",
    "type": "class",
    "label": "Technical verifier",
+   "label_id": "Verifikator teknis",
    "parent": null,
    "attributes": [
     "agency: String"
@@ -38,6 +41,7 @@
    "id": "n4",
    "type": "class",
    "label": "Field inspector",
+   "label_id": "Pemeriksa lapangan",
    "parent": null,
    "attributes": [],
    "operations": [
@@ -48,6 +52,7 @@
    "id": "n5",
    "type": "class",
    "label": "Head of office",
+   "label_id": "Kepala kantor",
    "parent": null,
    "attributes": [],
    "operations": [
@@ -58,6 +63,7 @@
    "id": "n6",
    "type": "class",
    "label": "Applicant",
+   "label_id": "Pemohon",
    "parent": null,
    "attributes": [
     "name: String",
@@ -70,6 +76,7 @@
    "id": "n7",
    "type": "class",
    "label": "Permit application",
+   "label_id": "Permohonan izin",
    "parent": null,
    "attributes": [
     "applicationNo: String",
@@ -83,6 +90,7 @@
    "id": "n8",
    "type": "enumeration",
    "label": "Application status",
+   "label_id": "Status permohonan",
    "parent": null,
    "attributes": [
     "SUBMITTED",
@@ -97,6 +105,7 @@
    "id": "n9",
    "type": "class",
    "label": "Document",
+   "label_id": "Dokumen",
    "parent": null,
    "attributes": [
     "type: String",
@@ -108,6 +117,7 @@
    "id": "n10",
    "type": "class",
    "label": "Building",
+   "label_id": "Bangunan",
    "parent": null,
    "attributes": [
     "address: String",
@@ -120,6 +130,7 @@
    "id": "n11",
    "type": "class",
    "label": "Inspection",
+   "label_id": "Pemeriksaan",
    "parent": null,
    "attributes": [
     "inspectionDate: Date",
@@ -131,6 +142,7 @@
    "id": "n12",
    "type": "class",
    "label": "Payment",
+   "label_id": "Pembayaran",
    "parent": null,
    "attributes": [
     "amount: Decimal",
@@ -142,6 +154,7 @@
    "id": "n13",
    "type": "class",
    "label": "Permit",
+   "label_id": "Izin",
    "parent": null,
    "attributes": [
     "permitNo: String",
@@ -157,6 +170,7 @@
    "source": "n2",
    "target": "n1",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -165,6 +179,7 @@
    "source": "n3",
    "target": "n1",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -173,6 +188,7 @@
    "source": "n4",
    "target": "n1",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -181,6 +197,7 @@
    "source": "n5",
    "target": "n1",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -189,6 +206,7 @@
    "source": "n6",
    "target": "n7",
    "label": "submits",
+   "label_id": "mengajukan",
    "order": null
   },
   {
@@ -197,6 +215,7 @@
    "source": "n7",
    "target": "n9",
    "label": "contains",
+   "label_id": "berisi",
    "order": null
   },
   {
@@ -205,6 +224,7 @@
    "source": "n7",
    "target": "n10",
    "label": "concerns",
+   "label_id": "berkaitan dengan",
    "order": null
   },
   {
@@ -213,6 +233,7 @@
    "source": "n7",
    "target": "n8",
    "label": "has status",
+   "label_id": "memiliki status",
    "order": null
   },
   {
@@ -221,6 +242,7 @@
    "source": "n7",
    "target": "n3",
    "label": "verified by",
+   "label_id": "diverifikasi oleh",
    "order": null
   },
   {
@@ -229,6 +251,7 @@
    "source": "n7",
    "target": "n11",
    "label": "requires",
+   "label_id": "membutuhkan",
    "order": null
   },
   {
@@ -237,6 +260,7 @@
    "source": "n11",
    "target": "n4",
    "label": "performed by",
+   "label_id": "dilakukan oleh",
    "order": null
   },
   {
@@ -245,6 +269,7 @@
    "source": "n7",
    "target": "n12",
    "label": "settled by",
+   "label_id": "dilunasi melalui",
    "order": null
   },
   {
@@ -253,6 +278,7 @@
    "source": "n7",
    "target": "n13",
    "label": "results in",
+   "label_id": "menghasilkan",
    "order": null
   },
   {
@@ -261,6 +287,7 @@
    "source": "n5",
    "target": "n13",
    "label": "signs",
+   "label_id": "menandatangani",
    "order": null
   }
  ]

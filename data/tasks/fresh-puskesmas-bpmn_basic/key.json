@@ -5,54 +5,63 @@
    "id": "n1",
    "type": "startEvent",
    "label": "Patient registered",
+   "label_id": "Pasien terdaftar",
    "parent": null
   },
   {
    "id": "n2",
    "type": "task",
    "label": "Examine patient",
+   "label_id": "Periksa pasien",
    "parent": null
   },
   {
    "id": "n3",
    "type": "task",
    "label": "Write prescription",
+   "label_id": "Tulis resep",
    "parent": null
   },
   {
    "id": "n4",
    "type": "exclusiveGateway",
    "label": "Medicine in stock?",
+   "label_id": "Obat tersedia?",
    "parent": null
   },
   {
    "id": "n5",
    "type": "task",
    "label": "Dispense medicine",
+   "label_id": "Serahkan obat",
    "parent": null
   },
   {
    "id": "n6",
    "type": "task",
    "label": "Refer to outside pharmacy",
+   "label_id": "Rujuk ke apotek luar",
    "parent": null
   },
   {
    "id": "n7",
    "type": "exclusiveGateway",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n8",
    "type": "task",
    "label": "Explain usage",
+   "label_id": "Jelaskan cara pakai",
    "parent": null
   },
   {
    "id": "n9",
    "type": "endEvent",
    "label": "Visit completed",
+   "label_id": "Kunjungan selesai",
    "parent": null
   }
  ],
@@ -63,6 +72,7 @@
    "source": "n1",
    "target": "n2",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -71,6 +81,7 @@
    "source": "n2",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -79,6 +90,7 @@
    "source": "n3",
    "target": "n4",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -87,6 +99,7 @@
    "source": "n4",
    "target": "n5",
    "label": "yes",
+   "label_id": "ya",
    "order": null
   },
   {
@@ -95,6 +108,7 @@
    "source": "n4",
    "target": "n6",
    "label": "no",
+   "label_id": "tidak",
    "order": null
   },
   {
@@ -103,6 +117,7 @@
    "source": "n5",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -111,6 +126,7 @@
    "source": "n6",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -119,6 +135,7 @@
    "source": "n7",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -127,6 +144,7 @@
    "source": "n8",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

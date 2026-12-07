@@ -5,36 +5,42 @@
    "id": "n1",
    "type": "actor",
    "label": "Patient",
+   "label_id": "Pasien",
    "parent": null
   },
   {
    "id": "n2",
    "type": "actor",
    "label": "Registration Officer",
+   "label_id": "Petugas pendaftaran",
    "parent": null
   },
   {
    "id": "n3",
    "type": "lifeline",
    "label": "SIMPUS",
+   "label_id": "SIMPUS",
    "parent": null
   },
   {
    "id": "n4",
    "type": "lifeline",
    "label": "BPJS Kesehatan",
+   "label_id": "BPJS Kesehatan",
    "parent": null
   },
   {
    "id": "n5",
    "type": "actor",
    "label": "Doctor",
+   "label_id": "Dokter",
    "parent": null
   },
   {
    "id": "n6",
    "type": "actor",
    "label": "Pharmacist",
+   "label_id": "Apoteker",
    "parent": null
   }
  ],
@@ -45,6 +51,7 @@
    "source": "n1",
    "target": "n2",
    "label": "Present BPJS card",
+   "label_id": "Tunjukkan kartu BPJS",
    "order": 1
   },
   {
@@ -53,6 +60,7 @@
    "source": "n2",
    "target": "n3",
    "label": "Register visit",
+   "label_id": "Daftarkan kunjungan",
    "order": 2
   },
   {
@@ -61,6 +69,7 @@
    "source": "n3",
    "target": "n4",
    "label": "Check eligibility",
+   "label_id": "Periksa kelayakan",
    "order": 3
   },
   {
@@ -69,6 +78,7 @@
    "source": "n4",
    "target": "n3",
    "label": "Eligible",
+   "label_id": "Layak",
    "order": 4
   },
   {
@@ -77,6 +87,7 @@
    "source": "n3",
    "target": "n2",
    "label": "Visit registered",
+   "label_id": "Kunjungan terdaftar",
    "order": 5
   },
   {
@@ -85,6 +96,7 @@
    "source": "n5",
    "target": "n3",
    "label": "Save prescription",
+   "label_id": "Simpan resep",
    "order": 6
   },
   {
@@ -93,6 +105,7 @@
    "source": "n6",
    "target": "n3",
    "label": "Get prescription",
+   "label_id": "Ambil resep",
    "order": 7
   },
   {
@@ -101,6 +114,7 @@
    "source": "n3",
    "target": "n6",
    "label": "Prescription",
+   "label_id": "Resep",
    "order": 8
   },
   {
@@ -109,6 +123,7 @@
    "source": "n6",
    "target": "n1",
    "label": "Hand over medicine",
+   "label_id": "Serahkan obat",
    "order": 9
   }
  ]
