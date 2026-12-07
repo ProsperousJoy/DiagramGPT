@@ -1,0 +1,87 @@
+{
+ "diagram_type": "bpmn_advanced",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "startEvent",
+   "label": "",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "pool",
+   "label": "Process",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "lane",
+   "label": "INQ",
+   "parent": "n2"
+  },
+  {
+   "id": "n4",
+   "type": "lane",
+   "label": "IP",
+   "parent": "n2"
+  },
+  {
+   "id": "n5",
+   "type": "task",
+   "label": "transmits the transaction data request",
+   "parent": "n3"
+  },
+  {
+   "id": "n6",
+   "type": "task",
+   "label": "checks the request of the INQ",
+   "parent": "n4"
+  },
+  {
+   "id": "n7",
+   "type": "task",
+   "label": "answers the question of the INQ",
+   "parent": "n4"
+  },
+  {
+   "id": "n8",
+   "type": "endEvent",
+   "label": "",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "sequenceFlow",
+   "source": "n5",
+   "target": "n6",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "sequenceFlow",
+   "source": "n6",
+   "target": "n7",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "sequenceFlow",
+   "source": "n1",
+   "target": "n5",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "sequenceFlow",
+   "source": "n7",
+   "target": "n8",
+   "label": "",
+   "order": null
+  }
+ ]
+}

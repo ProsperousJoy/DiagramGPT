@@ -1,0 +1,299 @@
+{
+ "diagram_type": "bpmn_advanced",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "pool",
+   "label": "Attendee",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "startEvent",
+   "label": "Wants a ticket",
+   "parent": "n1"
+  },
+  {
+   "id": "n3",
+   "type": "task",
+   "label": "Choose ticket",
+   "parent": "n1"
+  },
+  {
+   "id": "n4",
+   "type": "task",
+   "label": "Pay via e-wallet",
+   "parent": "n1"
+  },
+  {
+   "id": "n5",
+   "type": "receiveTask",
+   "label": "Receive e-ticket",
+   "parent": "n1"
+  },
+  {
+   "id": "n6",
+   "type": "task",
+   "label": "Show QR at gate",
+   "parent": "n1"
+  },
+  {
+   "id": "n7",
+   "type": "endEvent",
+   "label": "Attends event",
+   "parent": "n1"
+  },
+  {
+   "id": "n8",
+   "type": "pool",
+   "label": "Organizer",
+   "parent": null
+  },
+  {
+   "id": "n9",
+   "type": "lane",
+   "label": "Box Office",
+   "parent": "n8"
+  },
+  {
+   "id": "n10",
+   "type": "lane",
+   "label": "Gate Staff",
+   "parent": "n8"
+  },
+  {
+   "id": "n11",
+   "type": "messageStartEvent",
+   "label": "Order received",
+   "parent": "n9"
+  },
+  {
+   "id": "n12",
+   "type": "task",
+   "label": "Reserve seat",
+   "parent": "n9"
+  },
+  {
+   "id": "n13",
+   "type": "receiveTask",
+   "label": "Receive payment",
+   "parent": "n9"
+  },
+  {
+   "id": "n14",
+   "type": "parallelGateway",
+   "label": "",
+   "parent": "n9"
+  },
+  {
+   "id": "n15",
+   "type": "task",
+   "label": "Generate QR code",
+   "parent": "n9"
+  },
+  {
+   "id": "n16",
+   "type": "task",
+   "label": "Update seat map",
+   "parent": "n9"
+  },
+  {
+   "id": "n17",
+   "type": "parallelGateway",
+   "label": "",
+   "parent": "n9"
+  },
+  {
+   "id": "n18",
+   "type": "sendTask",
+   "label": "Send e-ticket",
+   "parent": "n9"
+  },
+  {
+   "id": "n19",
+   "type": "endEvent",
+   "label": "Ticket sent",
+   "parent": "n9"
+  },
+  {
+   "id": "n20",
+   "type": "messageStartEvent",
+   "label": "QR presented",
+   "parent": "n10"
+  },
+  {
+   "id": "n21",
+   "type": "task",
+   "label": "Scan ticket",
+   "parent": "n10"
+  },
+  {
+   "id": "n22",
+   "type": "endEvent",
+   "label": "Attendee admitted",
+   "parent": "n10"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "sequenceFlow",
+   "source": "n2",
+   "target": "n3",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "sequenceFlow",
+   "source": "n3",
+   "target": "n4",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "sequenceFlow",
+   "source": "n4",
+   "target": "n5",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "sequenceFlow",
+   "source": "n5",
+   "target": "n6",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "sequenceFlow",
+   "source": "n6",
+   "target": "n7",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "sequenceFlow",
+   "source": "n11",
+   "target": "n12",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "sequenceFlow",
+   "source": "n12",
+   "target": "n13",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "sequenceFlow",
+   "source": "n13",
+   "target": "n14",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "sequenceFlow",
+   "source": "n14",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "sequenceFlow",
+   "source": "n14",
+   "target": "n16",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "sequenceFlow",
+   "source": "n15",
+   "target": "n17",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "sequenceFlow",
+   "source": "n16",
+   "target": "n17",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "sequenceFlow",
+   "source": "n17",
+   "target": "n18",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "sequenceFlow",
+   "source": "n18",
+   "target": "n19",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e15",
+   "type": "sequenceFlow",
+   "source": "n20",
+   "target": "n21",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e16",
+   "type": "sequenceFlow",
+   "source": "n21",
+   "target": "n22",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e17",
+   "type": "messageFlow",
+   "source": "n3",
+   "target": "n11",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e18",
+   "type": "messageFlow",
+   "source": "n4",
+   "target": "n13",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e19",
+   "type": "messageFlow",
+   "source": "n18",
+   "target": "n5",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e20",
+   "type": "messageFlow",
+   "source": "n6",
+   "target": "n20",
+   "label": "",
+   "order": null
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "diagram_type": "uml_usecase",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "systemBoundary",
+   "label": "PMB Portal",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "actor",
+   "label": "Applicant",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "actor",
+   "label": "Admissions Staff",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "actor",
+   "label": "Faculty Reviewer",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "actor",
+   "label": "Finance Officer",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "actor",
+   "label": "Registry Officer",
+   "parent": null
+  },
+  {
+   "id": "n7",
+   "type": "actor",
+   "label": "Bank",
+   "parent": null
+  },
+  {
+   "id": "n8",
+   "type": "actor",
+   "label": "PDDikti",
+   "parent": null
+  },
+  {
+   "id": "n9",
+   "type": "useCase",
+   "label": "Register online",
+   "parent": "n1"
+  },
+  {
+   "id": "n10",
+   "type": "useCase",
+   "label": "Upload documents",
+   "parent": "n1"
+  },
+  {
+   "id": "n11",
+   "type": "useCase",
+   "label": "Generate virtual account",
+   "parent": "n1"
+  },
+  {
+   "id": "n12",
+   "type": "useCase",
+   "label": "Pay registration fee",
+   "parent": "n1"
+  },
+  {
+   "id": "n13",
+   "type": "useCase",
+   "label": "Verify documents",
+   "parent": "n1"
+  },
+  {
+   "id": "n14",
+   "type": "useCase",
+   "label": "Request correction",
+   "parent": "n1"
+  },
+  {
+   "id": "n15",
+   "type": "useCase",
+   "label": "Confirm payment",
+   "parent": "n1"
+  },
+  {
+   "id": "n16",
+   "type": "useCase",
+   "label": "Score applicant",
+   "parent": "n1"
+  },
+  {
+   "id": "n17",
+   "type": "useCase",
+   "label": "Announce result",
+   "parent": "n1"
+  },
+  {
+   "id": "n18",
+   "type": "useCase",
+   "label": "Re-register",
+   "parent": "n1"
+  },
+  {
+   "id": "n19",
+   "type": "useCase",
+   "label": "Issue NIM",
+   "parent": "n1"
+  },
+  {
+   "id": "n20",
+   "type": "useCase",
+   "label": "Report to PDDikti",
+   "parent": "n1"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "association",
+   "source": "n2",
+   "target": "n9",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "association",
+   "source": "n2",
+   "target": "n10",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "association",
+   "source": "n2",
+   "target": "n12",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "association",
+   "source": "n2",
+   "target": "n18",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "association",
+   "source": "n3",
+   "target": "n13",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "association",
+   "source": "n3",
+   "target": "n17",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "association",
+   "source": "n4",
+   "target": "n16",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "association",
+   "source": "n5",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "association",
+   "source": "n7",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "association",
+   "source": "n6",
+   "target": "n19",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "association",
+   "source": "n8",
+   "target": "n20",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "include",
+   "source": "n12",
+   "target": "n11",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "include",
+   "source": "n19",
+   "target": "n20",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "extend",
+   "source": "n14",
+   "target": "n13",
+   "label": "",
+   "order": null
+  }
+ ]
+}

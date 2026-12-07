@@ -1,0 +1,253 @@
+{
+ "diagram_type": "bpmn_basic",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "startEvent",
+   "label": "Application submitted",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "exclusiveGateway",
+   "label": "",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "task",
+   "label": "Check documents",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "exclusiveGateway",
+   "label": "Documents complete?",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "task",
+   "label": "Request revision",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "task",
+   "label": "Verify technical plan",
+   "parent": null
+  },
+  {
+   "id": "n7",
+   "type": "exclusiveGateway",
+   "label": "Site visit needed?",
+   "parent": null
+  },
+  {
+   "id": "n8",
+   "type": "task",
+   "label": "Inspect site",
+   "parent": null
+  },
+  {
+   "id": "n9",
+   "type": "exclusiveGateway",
+   "label": "",
+   "parent": null
+  },
+  {
+   "id": "n10",
+   "type": "exclusiveGateway",
+   "label": "Technically compliant?",
+   "parent": null
+  },
+  {
+   "id": "n11",
+   "type": "task",
+   "label": "Send rejection notice",
+   "parent": null
+  },
+  {
+   "id": "n12",
+   "type": "task",
+   "label": "Issue payment bill",
+   "parent": null
+  },
+  {
+   "id": "n13",
+   "type": "task",
+   "label": "Confirm payment",
+   "parent": null
+  },
+  {
+   "id": "n14",
+   "type": "task",
+   "label": "Sign permit",
+   "parent": null
+  },
+  {
+   "id": "n15",
+   "type": "task",
+   "label": "Issue permit",
+   "parent": null
+  },
+  {
+   "id": "n16",
+   "type": "endEvent",
+   "label": "Permit issued",
+   "parent": null
+  },
+  {
+   "id": "n17",
+   "type": "endEvent",
+   "label": "Application rejected",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "sequenceFlow",
+   "source": "n1",
+   "target": "n2",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "sequenceFlow",
+   "source": "n2",
+   "target": "n3",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "sequenceFlow",
+   "source": "n3",
+   "target": "n4",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "sequenceFlow",
+   "source": "n4",
+   "target": "n6",
+   "label": "yes",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "sequenceFlow",
+   "source": "n4",
+   "target": "n5",
+   "label": "no",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "sequenceFlow",
+   "source": "n5",
+   "target": "n2",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "sequenceFlow",
+   "source": "n6",
+   "target": "n7",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "sequenceFlow",
+   "source": "n7",
+   "target": "n8",
+   "label": "yes",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "sequenceFlow",
+   "source": "n7",
+   "target": "n9",
+   "label": "no",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "sequenceFlow",
+   "source": "n8",
+   "target": "n9",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "sequenceFlow",
+   "source": "n9",
+   "target": "n10",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "sequenceFlow",
+   "source": "n10",
+   "target": "n12",
+   "label": "yes",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "sequenceFlow",
+   "source": "n10",
+   "target": "n11",
+   "label": "no",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "sequenceFlow",
+   "source": "n11",
+   "target": "n17",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e15",
+   "type": "sequenceFlow",
+   "source": "n12",
+   "target": "n13",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e16",
+   "type": "sequenceFlow",
+   "source": "n13",
+   "target": "n14",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e17",
+   "type": "sequenceFlow",
+   "source": "n14",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e18",
+   "type": "sequenceFlow",
+   "source": "n15",
+   "target": "n16",
+   "label": "",
+   "order": null
+  }
+ ]
+}

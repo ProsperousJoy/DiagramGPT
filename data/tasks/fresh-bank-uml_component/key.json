@@ -1,0 +1,427 @@
+{
+ "diagram_type": "uml_component",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "component",
+   "label": "Mobile Banking App",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "component",
+   "label": "ESB API Gateway",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "component",
+   "label": "Loan Origination System",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "component",
+   "label": "Core Banking System",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "component",
+   "label": "SLIK Connector",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "component",
+   "label": "Dukcapil Connector",
+   "parent": null
+  },
+  {
+   "id": "n7",
+   "type": "component",
+   "label": "Credit Scoring Module",
+   "parent": null
+  },
+  {
+   "id": "n8",
+   "type": "component",
+   "label": "Notification Service",
+   "parent": null
+  },
+  {
+   "id": "n9",
+   "type": "component",
+   "label": "Teller Application",
+   "parent": null
+  },
+  {
+   "id": "n10",
+   "type": "component",
+   "label": "Insurance Connector",
+   "parent": null
+  },
+  {
+   "id": "n11",
+   "type": "providedInterface",
+   "label": "Mobile API",
+   "parent": null
+  },
+  {
+   "id": "n12",
+   "type": "requiredInterface",
+   "label": "Mobile API",
+   "parent": null
+  },
+  {
+   "id": "n13",
+   "type": "providedInterface",
+   "label": "Loan Application API",
+   "parent": null
+  },
+  {
+   "id": "n14",
+   "type": "requiredInterface",
+   "label": "Loan Application API",
+   "parent": null
+  },
+  {
+   "id": "n15",
+   "type": "providedInterface",
+   "label": "Account API",
+   "parent": null
+  },
+  {
+   "id": "n16",
+   "type": "requiredInterface",
+   "label": "Account API",
+   "parent": null
+  },
+  {
+   "id": "n17",
+   "type": "providedInterface",
+   "label": "Credit History Query",
+   "parent": null
+  },
+  {
+   "id": "n18",
+   "type": "requiredInterface",
+   "label": "Credit History Query",
+   "parent": null
+  },
+  {
+   "id": "n19",
+   "type": "providedInterface",
+   "label": "Identity Check",
+   "parent": null
+  },
+  {
+   "id": "n20",
+   "type": "requiredInterface",
+   "label": "Identity Check",
+   "parent": null
+  },
+  {
+   "id": "n21",
+   "type": "providedInterface",
+   "label": "Scoring API",
+   "parent": null
+  },
+  {
+   "id": "n22",
+   "type": "requiredInterface",
+   "label": "Scoring API",
+   "parent": null
+  },
+  {
+   "id": "n23",
+   "type": "providedInterface",
+   "label": "Notify API",
+   "parent": null
+  },
+  {
+   "id": "n24",
+   "type": "requiredInterface",
+   "label": "Notify API",
+   "parent": null
+  },
+  {
+   "id": "n25",
+   "type": "providedInterface",
+   "label": "Payment Posting",
+   "parent": null
+  },
+  {
+   "id": "n26",
+   "type": "requiredInterface",
+   "label": "Payment Posting",
+   "parent": null
+  },
+  {
+   "id": "n27",
+   "type": "providedInterface",
+   "label": "Payment Alert",
+   "parent": null
+  },
+  {
+   "id": "n28",
+   "type": "requiredInterface",
+   "label": "Payment Alert",
+   "parent": null
+  },
+  {
+   "id": "n29",
+   "type": "providedInterface",
+   "label": "Policy API",
+   "parent": null
+  },
+  {
+   "id": "n30",
+   "type": "requiredInterface",
+   "label": "Policy API",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "provides",
+   "source": "n2",
+   "target": "n11",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "requires",
+   "source": "n1",
+   "target": "n12",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "assembly",
+   "source": "n1",
+   "target": "n2",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "provides",
+   "source": "n3",
+   "target": "n13",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "requires",
+   "source": "n2",
+   "target": "n14",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "assembly",
+   "source": "n2",
+   "target": "n3",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "provides",
+   "source": "n4",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "requires",
+   "source": "n3",
+   "target": "n16",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "assembly",
+   "source": "n3",
+   "target": "n4",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "provides",
+   "source": "n5",
+   "target": "n17",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "requires",
+   "source": "n3",
+   "target": "n18",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "assembly",
+   "source": "n3",
+   "target": "n5",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "provides",
+   "source": "n6",
+   "target": "n19",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "requires",
+   "source": "n3",
+   "target": "n20",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e15",
+   "type": "assembly",
+   "source": "n3",
+   "target": "n6",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e16",
+   "type": "provides",
+   "source": "n7",
+   "target": "n21",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e17",
+   "type": "requires",
+   "source": "n3",
+   "target": "n22",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e18",
+   "type": "assembly",
+   "source": "n3",
+   "target": "n7",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e19",
+   "type": "provides",
+   "source": "n8",
+   "target": "n23",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e20",
+   "type": "requires",
+   "source": "n3",
+   "target": "n24",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e21",
+   "type": "assembly",
+   "source": "n3",
+   "target": "n8",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e22",
+   "type": "provides",
+   "source": "n4",
+   "target": "n25",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e23",
+   "type": "requires",
+   "source": "n9",
+   "target": "n26",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e24",
+   "type": "assembly",
+   "source": "n9",
+   "target": "n4",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e25",
+   "type": "provides",
+   "source": "n8",
+   "target": "n27",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e26",
+   "type": "requires",
+   "source": "n4",
+   "target": "n28",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e27",
+   "type": "assembly",
+   "source": "n4",
+   "target": "n8",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e28",
+   "type": "provides",
+   "source": "n10",
+   "target": "n29",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e29",
+   "type": "requires",
+   "source": "n3",
+   "target": "n30",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e30",
+   "type": "assembly",
+   "source": "n3",
+   "target": "n10",
+   "label": "",
+   "order": null
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "diagram_type": "uml_activity",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "initialNode",
+   "label": "",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "merge",
+   "label": "",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "action",
+   "label": "Enter destination",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "action",
+   "label": "Show fare estimate",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "decision",
+   "label": "",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "action",
+   "label": "Request ride",
+   "parent": null
+  },
+  {
+   "id": "n7",
+   "type": "action",
+   "label": "Match driver",
+   "parent": null
+  },
+  {
+   "id": "n8",
+   "type": "fork",
+   "label": "",
+   "parent": null
+  },
+  {
+   "id": "n9",
+   "type": "action",
+   "label": "Drive to pickup",
+   "parent": null
+  },
+  {
+   "id": "n10",
+   "type": "action",
+   "label": "Track driver on map",
+   "parent": null
+  },
+  {
+   "id": "n11",
+   "type": "join",
+   "label": "",
+   "parent": null
+  },
+  {
+   "id": "n12",
+   "type": "action",
+   "label": "Ride to destination",
+   "parent": null
+  },
+  {
+   "id": "n13",
+   "type": "action",
+   "label": "Pay fare",
+   "parent": null
+  },
+  {
+   "id": "n14",
+   "type": "objectNode",
+   "label": "Receipt",
+   "parent": null
+  },
+  {
+   "id": "n15",
+   "type": "action",
+   "label": "Rate driver",
+   "parent": null
+  },
+  {
+   "id": "n16",
+   "type": "activityFinal",
+   "label": "",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "controlFlow",
+   "source": "n1",
+   "target": "n2",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "controlFlow",
+   "source": "n2",
+   "target": "n3",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "controlFlow",
+   "source": "n3",
+   "target": "n4",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "controlFlow",
+   "source": "n4",
+   "target": "n5",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "controlFlow",
+   "source": "n5",
+   "target": "n6",
+   "label": "[fare accepted]",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "controlFlow",
+   "source": "n5",
+   "target": "n2",
+   "label": "[fare rejected]",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "controlFlow",
+   "source": "n6",
+   "target": "n7",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "controlFlow",
+   "source": "n7",
+   "target": "n8",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "controlFlow",
+   "source": "n8",
+   "target": "n9",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "controlFlow",
+   "source": "n8",
+   "target": "n10",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "controlFlow",
+   "source": "n9",
+   "target": "n11",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "controlFlow",
+   "source": "n10",
+   "target": "n11",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "controlFlow",
+   "source": "n11",
+   "target": "n12",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "controlFlow",
+   "source": "n12",
+   "target": "n13",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e15",
+   "type": "objectFlow",
+   "source": "n13",
+   "target": "n14",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e16",
+   "type": "objectFlow",
+   "source": "n14",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e17",
+   "type": "controlFlow",
+   "source": "n15",
+   "target": "n16",
+   "label": "",
+   "order": null
+  }
+ ]
+}

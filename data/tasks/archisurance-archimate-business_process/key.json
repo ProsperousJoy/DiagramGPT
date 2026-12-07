@@ -1,0 +1,372 @@
+{
+ "diagram_type": "archimate",
+ "nodes": [
+  {
+   "id": "id-521",
+   "type": "BusinessRole",
+   "label": "Customer",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-651",
+   "type": "BusinessEvent",
+   "label": "Damage Occured",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-674",
+   "type": "BusinessObject",
+   "label": "Customer File",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-673",
+   "type": "BusinessObject",
+   "label": "Damage Claim",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-740",
+   "type": "BusinessCollaboration",
+   "label": "Contracting",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-556",
+   "type": "BusinessProcess",
+   "label": "Handle Claim",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-572",
+   "type": "BusinessProcess",
+   "label": "Accept",
+   "label_id": "",
+   "parent": "id-556"
+  },
+  {
+   "id": "id-564",
+   "type": "BusinessProcess",
+   "label": "Register",
+   "label_id": "",
+   "parent": "id-556"
+  },
+  {
+   "id": "id-580",
+   "type": "BusinessProcess",
+   "label": "Valuate",
+   "label_id": "",
+   "parent": "id-556"
+  },
+  {
+   "id": "id-588",
+   "type": "BusinessProcess",
+   "label": "Pay",
+   "label_id": "",
+   "parent": "id-556"
+  },
+  {
+   "id": "id-514",
+   "type": "BusinessRole",
+   "label": "Insurer",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-507",
+   "type": "BusinessRole",
+   "label": "Intermediary",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-650",
+   "type": "BusinessEvent",
+   "label": "Request for Insurance",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-676",
+   "type": "Representation",
+   "label": "Claim Form",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-596",
+   "type": "BusinessProcess",
+   "label": "Close Contract",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-612",
+   "type": "BusinessProcess",
+   "label": "Create Contract",
+   "label_id": "",
+   "parent": "id-596"
+  },
+  {
+   "id": "id-722",
+   "type": "BusinessInteraction",
+   "label": "Check and Sign Contract",
+   "label_id": "",
+   "parent": "id-596"
+  },
+  {
+   "id": "id-721",
+   "type": "BusinessInteraction",
+   "label": "Formalise Request",
+   "label_id": "",
+   "parent": "id-596"
+  },
+  {
+   "id": "id-675",
+   "type": "BusinessObject",
+   "label": "Insurance Policy",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-733",
+   "type": "BusinessCollaboration",
+   "label": "Negotiation",
+   "label_id": "",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "id-95f13189",
+   "type": "Triggering",
+   "source": "id-521",
+   "target": "id-650",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-655",
+   "type": "Triggering",
+   "source": "id-651",
+   "target": "id-564",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-764",
+   "type": "Aggregation",
+   "source": "id-740",
+   "target": "id-514",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-762",
+   "type": "Aggregation",
+   "source": "id-740",
+   "target": "id-507",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-768",
+   "type": "Aggregation",
+   "source": "id-740",
+   "target": "id-521",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-4a214d41",
+   "type": "Assignment",
+   "source": "id-740",
+   "target": "id-722",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-695",
+   "type": "Access",
+   "source": "id-572",
+   "target": "id-674",
+   "label": "read",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-704",
+   "type": "Access",
+   "source": "id-572",
+   "target": "id-673",
+   "label": "read",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-706",
+   "type": "Access",
+   "source": "id-572",
+   "target": "id-675",
+   "label": "read",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-659",
+   "type": "Triggering",
+   "source": "id-572",
+   "target": "id-580",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-693",
+   "type": "Access",
+   "source": "id-564",
+   "target": "id-674",
+   "label": "create/ update",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-657",
+   "type": "Triggering",
+   "source": "id-564",
+   "target": "id-572",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-697",
+   "type": "Access",
+   "source": "id-564",
+   "target": "id-673",
+   "label": "create/ update",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-708",
+   "type": "Access",
+   "source": "id-580",
+   "target": "id-673",
+   "label": "crud",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-661",
+   "type": "Triggering",
+   "source": "id-580",
+   "target": "id-588",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-90702769",
+   "type": "Access",
+   "source": "id-588",
+   "target": "id-674",
+   "label": "update",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-774",
+   "type": "Assignment",
+   "source": "id-514",
+   "target": "id-612",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-732",
+   "type": "Triggering",
+   "source": "id-650",
+   "target": "id-721",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-718",
+   "type": "Realization",
+   "source": "id-676",
+   "target": "id-673",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-2d89d4e7",
+   "type": "Triggering",
+   "source": "id-612",
+   "target": "id-722",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-728",
+   "type": "Triggering",
+   "source": "id-721",
+   "target": "id-612",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-756",
+   "type": "Aggregation",
+   "source": "id-733",
+   "target": "id-521",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-772",
+   "type": "Assignment",
+   "source": "id-733",
+   "target": "id-721",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-760",
+   "type": "Aggregation",
+   "source": "id-733",
+   "target": "id-507",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-758",
+   "type": "Aggregation",
+   "source": "id-733",
+   "target": "id-514",
+   "label": "",
+   "label_id": "",
+   "order": null
+  }
+ ]
+}

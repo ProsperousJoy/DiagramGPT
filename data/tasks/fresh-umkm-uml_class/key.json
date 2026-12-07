@@ -1,0 +1,152 @@
+{
+ "diagram_type": "uml_class",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "class",
+   "label": "Customer",
+   "parent": null,
+   "attributes": [
+    "name: String",
+    "phone: String",
+    "address: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n2",
+   "type": "class",
+   "label": "Order",
+   "parent": null,
+   "attributes": [
+    "orderId: String",
+    "orderDate: Date",
+    "status: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n3",
+   "type": "class",
+   "label": "Order Item",
+   "parent": null,
+   "attributes": [
+    "quantity: int",
+    "price: Decimal"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n4",
+   "type": "class",
+   "label": "Product",
+   "parent": null,
+   "attributes": [
+    "sku: String",
+    "name: String",
+    "price: Decimal"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n5",
+   "type": "class",
+   "label": "Payment",
+   "parent": null,
+   "attributes": [
+    "amount: Decimal",
+    "method: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n6",
+   "type": "class",
+   "label": "Bank Transfer Payment",
+   "parent": null,
+   "attributes": [
+    "bankName: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n7",
+   "type": "class",
+   "label": "QRIS Payment",
+   "parent": null,
+   "attributes": [
+    "qrisCode: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n8",
+   "type": "class",
+   "label": "Shipment",
+   "parent": null,
+   "attributes": [
+    "trackingNo: String",
+    "courier: String"
+   ],
+   "operations": []
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "association",
+   "source": "n1",
+   "target": "n2",
+   "label": "places",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "composition",
+   "source": "n2",
+   "target": "n3",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "association",
+   "source": "n3",
+   "target": "n4",
+   "label": "refers to",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "association",
+   "source": "n2",
+   "target": "n5",
+   "label": "paid by",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "association",
+   "source": "n2",
+   "target": "n8",
+   "label": "shipped as",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "generalization",
+   "source": "n6",
+   "target": "n5",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "generalization",
+   "source": "n7",
+   "target": "n5",
+   "label": "",
+   "order": null
+  }
+ ]
+}

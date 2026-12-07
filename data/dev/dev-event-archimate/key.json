@@ -1,0 +1,403 @@
+{
+ "diagram_type": "archimate",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "BusinessActor",
+   "label": "Attendee",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "BusinessRole",
+   "label": "Box Office Staff",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "BusinessRole",
+   "label": "Gate Staff",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "BusinessProcess",
+   "label": "Sell Ticket",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "BusinessProcess",
+   "label": "Check Ticket",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "BusinessService",
+   "label": "Ticketing Service",
+   "parent": null
+  },
+  {
+   "id": "n7",
+   "type": "BusinessService",
+   "label": "Entry Service",
+   "parent": null
+  },
+  {
+   "id": "n8",
+   "type": "BusinessObject",
+   "label": "Ticket",
+   "parent": null
+  },
+  {
+   "id": "n9",
+   "type": "BusinessObject",
+   "label": "Order",
+   "parent": null
+  },
+  {
+   "id": "n10",
+   "type": "Product",
+   "label": "Event Pass",
+   "parent": null
+  },
+  {
+   "id": "n11",
+   "type": "ApplicationComponent",
+   "label": "Ticketing App",
+   "parent": null
+  },
+  {
+   "id": "n12",
+   "type": "ApplicationComponent",
+   "label": "Gate Scanner App",
+   "parent": null
+  },
+  {
+   "id": "n13",
+   "type": "ApplicationComponent",
+   "label": "Payment Gateway",
+   "parent": null
+  },
+  {
+   "id": "n14",
+   "type": "ApplicationFunction",
+   "label": "Order Handling",
+   "parent": null
+  },
+  {
+   "id": "n15",
+   "type": "ApplicationFunction",
+   "label": "Ticket Validation",
+   "parent": null
+  },
+  {
+   "id": "n16",
+   "type": "ApplicationService",
+   "label": "Ticket Issuing Service",
+   "parent": null
+  },
+  {
+   "id": "n17",
+   "type": "ApplicationService",
+   "label": "Validation Service",
+   "parent": null
+  },
+  {
+   "id": "n18",
+   "type": "DataObject",
+   "label": "Order Record",
+   "parent": null
+  },
+  {
+   "id": "n19",
+   "type": "DataObject",
+   "label": "Ticket Record",
+   "parent": null
+  },
+  {
+   "id": "n20",
+   "type": "Node",
+   "label": "Web Server",
+   "parent": null
+  },
+  {
+   "id": "n21",
+   "type": "Node",
+   "label": "Database Server",
+   "parent": null
+  },
+  {
+   "id": "n22",
+   "type": "Device",
+   "label": "Mobile Scanner",
+   "parent": null
+  },
+  {
+   "id": "n23",
+   "type": "SystemSoftware",
+   "label": "Database",
+   "parent": null
+  },
+  {
+   "id": "n24",
+   "type": "Artifact",
+   "label": "Ticketing Package",
+   "parent": null
+  },
+  {
+   "id": "n25",
+   "type": "TechnologyService",
+   "label": "Hosting Service",
+   "parent": null
+  },
+  {
+   "id": "n26",
+   "type": "CommunicationNetwork",
+   "label": "Mobile Network",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "Assignment",
+   "source": "n2",
+   "target": "n4",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "Assignment",
+   "source": "n3",
+   "target": "n5",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "Realization",
+   "source": "n4",
+   "target": "n6",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "Realization",
+   "source": "n5",
+   "target": "n7",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "Serving",
+   "source": "n6",
+   "target": "n1",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "Serving",
+   "source": "n7",
+   "target": "n1",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "Access",
+   "source": "n4",
+   "target": "n9",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "Access",
+   "source": "n5",
+   "target": "n8",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "Aggregation",
+   "source": "n10",
+   "target": "n6",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "Aggregation",
+   "source": "n10",
+   "target": "n7",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "Assignment",
+   "source": "n11",
+   "target": "n14",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "Assignment",
+   "source": "n12",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "Realization",
+   "source": "n14",
+   "target": "n16",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "Realization",
+   "source": "n15",
+   "target": "n17",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e15",
+   "type": "Serving",
+   "source": "n16",
+   "target": "n4",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e16",
+   "type": "Serving",
+   "source": "n17",
+   "target": "n5",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e17",
+   "type": "Access",
+   "source": "n14",
+   "target": "n18",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e18",
+   "type": "Access",
+   "source": "n15",
+   "target": "n19",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e19",
+   "type": "Realization",
+   "source": "n18",
+   "target": "n9",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e20",
+   "type": "Realization",
+   "source": "n19",
+   "target": "n8",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e21",
+   "type": "Serving",
+   "source": "n13",
+   "target": "n11",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e22",
+   "type": "Assignment",
+   "source": "n20",
+   "target": "n24",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e23",
+   "type": "Realization",
+   "source": "n24",
+   "target": "n11",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e24",
+   "type": "Composition",
+   "source": "n21",
+   "target": "n23",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e25",
+   "type": "Realization",
+   "source": "n20",
+   "target": "n25",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e26",
+   "type": "Serving",
+   "source": "n25",
+   "target": "n11",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e27",
+   "type": "Serving",
+   "source": "n22",
+   "target": "n12",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e28",
+   "type": "Association",
+   "source": "n22",
+   "target": "n26",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e29",
+   "type": "Association",
+   "source": "n20",
+   "target": "n26",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e30",
+   "type": "Serving",
+   "source": "n23",
+   "target": "n20",
+   "label": "",
+   "order": null
+  }
+ ]
+}

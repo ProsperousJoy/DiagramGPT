@@ -1,0 +1,129 @@
+{
+ "diagram_type": "uml_state",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "initialState",
+   "label": "",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "state",
+   "label": "Available",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "state",
+   "label": "Borrowed",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "state",
+   "label": "Reserved",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "state",
+   "label": "Overdue",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "state",
+   "label": "Lost",
+   "parent": null
+  },
+  {
+   "id": "n7",
+   "type": "finalState",
+   "label": "",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "transition",
+   "source": "n1",
+   "target": "n2",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "transition",
+   "source": "n2",
+   "target": "n3",
+   "label": "borrow [member valid] / create loan",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "transition",
+   "source": "n3",
+   "target": "n2",
+   "label": "return",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "transition",
+   "source": "n3",
+   "target": "n5",
+   "label": "dueDatePassed",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "transition",
+   "source": "n5",
+   "target": "n2",
+   "label": "return / charge fine",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "transition",
+   "source": "n2",
+   "target": "n4",
+   "label": "reserve",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "transition",
+   "source": "n4",
+   "target": "n3",
+   "label": "pickUp / create loan",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "transition",
+   "source": "n4",
+   "target": "n2",
+   "label": "holdExpired",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "transition",
+   "source": "n5",
+   "target": "n6",
+   "label": "60 days passed [not returned]",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "transition",
+   "source": "n6",
+   "target": "n7",
+   "label": "write off",
+   "order": null
+  }
+ ]
+}

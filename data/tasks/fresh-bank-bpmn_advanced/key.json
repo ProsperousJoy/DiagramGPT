@@ -1,0 +1,537 @@
+{
+ "diagram_type": "bpmn_advanced",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "pool",
+   "label": "Customer",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "pool",
+   "label": "Bank Branch",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "pool",
+   "label": "OJK SLIK",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "startEvent",
+   "label": "Need working capital",
+   "parent": "n1"
+  },
+  {
+   "id": "n5",
+   "type": "sendTask",
+   "label": "Submit application",
+   "parent": "n1"
+  },
+  {
+   "id": "n6",
+   "type": "messageIntermediateEvent",
+   "label": "Decision received",
+   "parent": "n1"
+  },
+  {
+   "id": "n7",
+   "type": "exclusiveGateway",
+   "label": "Approved?",
+   "parent": "n1"
+  },
+  {
+   "id": "n8",
+   "type": "task",
+   "label": "Sign loan contract",
+   "parent": "n1"
+  },
+  {
+   "id": "n9",
+   "type": "endEvent",
+   "label": "Contract signed",
+   "parent": "n1"
+  },
+  {
+   "id": "n10",
+   "type": "endEvent",
+   "label": "Application declined",
+   "parent": "n1"
+  },
+  {
+   "id": "n11",
+   "type": "lane",
+   "label": "Customer Service",
+   "parent": "n2"
+  },
+  {
+   "id": "n12",
+   "type": "lane",
+   "label": "Account Officer",
+   "parent": "n2"
+  },
+  {
+   "id": "n13",
+   "type": "lane",
+   "label": "Credit Analyst",
+   "parent": "n2"
+  },
+  {
+   "id": "n14",
+   "type": "lane",
+   "label": "Branch Manager",
+   "parent": "n2"
+  },
+  {
+   "id": "n15",
+   "type": "lane",
+   "label": "Loan Administration",
+   "parent": "n2"
+  },
+  {
+   "id": "n16",
+   "type": "messageStartEvent",
+   "label": "Application received",
+   "parent": "n11"
+  },
+  {
+   "id": "n17",
+   "type": "task",
+   "label": "Register application",
+   "parent": "n11"
+  },
+  {
+   "id": "n18",
+   "type": "serviceTask",
+   "label": "Verify e-KTP at Dukcapil",
+   "parent": "n11"
+  },
+  {
+   "id": "n19",
+   "type": "sendTask",
+   "label": "Request SLIK report",
+   "parent": "n11"
+  },
+  {
+   "id": "n20",
+   "type": "receiveTask",
+   "label": "Receive SLIK report",
+   "parent": "n11"
+  },
+  {
+   "id": "n21",
+   "type": "boundaryEvent",
+   "label": "SLIK timeout",
+   "parent": "n20"
+  },
+  {
+   "id": "n22",
+   "type": "task",
+   "label": "Follow up with OJK",
+   "parent": "n11"
+  },
+  {
+   "id": "n23",
+   "type": "parallelGateway",
+   "label": "",
+   "parent": "n11"
+  },
+  {
+   "id": "n24",
+   "type": "task",
+   "label": "Survey collateral",
+   "parent": "n12"
+  },
+  {
+   "id": "n25",
+   "type": "task",
+   "label": "Calculate credit score",
+   "parent": "n13"
+  },
+  {
+   "id": "n26",
+   "type": "parallelGateway",
+   "label": "",
+   "parent": "n13"
+  },
+  {
+   "id": "n27",
+   "type": "task",
+   "label": "Analyse credit",
+   "parent": "n13"
+  },
+  {
+   "id": "n28",
+   "type": "exclusiveGateway",
+   "label": "Amount above Rp 50 million?",
+   "parent": "n14"
+  },
+  {
+   "id": "n29",
+   "type": "task",
+   "label": "Credit committee approval",
+   "parent": "n14"
+  },
+  {
+   "id": "n30",
+   "type": "task",
+   "label": "Branch manager approval",
+   "parent": "n14"
+  },
+  {
+   "id": "n31",
+   "type": "exclusiveGateway",
+   "label": "",
+   "parent": "n14"
+  },
+  {
+   "id": "n32",
+   "type": "exclusiveGateway",
+   "label": "Credit approved?",
+   "parent": "n14"
+  },
+  {
+   "id": "n33",
+   "type": "sendTask",
+   "label": "Send approval notice",
+   "parent": "n11"
+  },
+  {
+   "id": "n34",
+   "type": "sendTask",
+   "label": "Send rejection notice",
+   "parent": "n11"
+  },
+  {
+   "id": "n35",
+   "type": "endEvent",
+   "label": "Application rejected",
+   "parent": "n11"
+  },
+  {
+   "id": "n36",
+   "type": "receiveTask",
+   "label": "Receive signed contract",
+   "parent": "n15"
+  },
+  {
+   "id": "n37",
+   "type": "task",
+   "label": "Disburse loan",
+   "parent": "n15"
+  },
+  {
+   "id": "n38",
+   "type": "task",
+   "label": "Generate repayment schedule",
+   "parent": "n15"
+  },
+  {
+   "id": "n39",
+   "type": "endEvent",
+   "label": "Loan disbursed",
+   "parent": "n15"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "sequenceFlow",
+   "source": "n4",
+   "target": "n5",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "sequenceFlow",
+   "source": "n5",
+   "target": "n6",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "sequenceFlow",
+   "source": "n6",
+   "target": "n7",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "sequenceFlow",
+   "source": "n7",
+   "target": "n8",
+   "label": "yes",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "sequenceFlow",
+   "source": "n7",
+   "target": "n10",
+   "label": "no",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "sequenceFlow",
+   "source": "n8",
+   "target": "n9",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "sequenceFlow",
+   "source": "n16",
+   "target": "n17",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "sequenceFlow",
+   "source": "n17",
+   "target": "n18",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "sequenceFlow",
+   "source": "n18",
+   "target": "n19",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "sequenceFlow",
+   "source": "n19",
+   "target": "n20",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "sequenceFlow",
+   "source": "n21",
+   "target": "n22",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "sequenceFlow",
+   "source": "n22",
+   "target": "n19",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "sequenceFlow",
+   "source": "n20",
+   "target": "n23",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "sequenceFlow",
+   "source": "n23",
+   "target": "n24",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e15",
+   "type": "sequenceFlow",
+   "source": "n23",
+   "target": "n25",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e16",
+   "type": "sequenceFlow",
+   "source": "n24",
+   "target": "n26",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e17",
+   "type": "sequenceFlow",
+   "source": "n25",
+   "target": "n26",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e18",
+   "type": "sequenceFlow",
+   "source": "n26",
+   "target": "n27",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e19",
+   "type": "sequenceFlow",
+   "source": "n27",
+   "target": "n28",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e20",
+   "type": "sequenceFlow",
+   "source": "n28",
+   "target": "n29",
+   "label": "yes",
+   "order": null
+  },
+  {
+   "id": "e21",
+   "type": "sequenceFlow",
+   "source": "n28",
+   "target": "n30",
+   "label": "no",
+   "order": null
+  },
+  {
+   "id": "e22",
+   "type": "sequenceFlow",
+   "source": "n29",
+   "target": "n31",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e23",
+   "type": "sequenceFlow",
+   "source": "n30",
+   "target": "n31",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e24",
+   "type": "sequenceFlow",
+   "source": "n31",
+   "target": "n32",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e25",
+   "type": "sequenceFlow",
+   "source": "n32",
+   "target": "n33",
+   "label": "yes",
+   "order": null
+  },
+  {
+   "id": "e26",
+   "type": "sequenceFlow",
+   "source": "n32",
+   "target": "n34",
+   "label": "no",
+   "order": null
+  },
+  {
+   "id": "e27",
+   "type": "sequenceFlow",
+   "source": "n34",
+   "target": "n35",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e28",
+   "type": "sequenceFlow",
+   "source": "n33",
+   "target": "n36",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e29",
+   "type": "sequenceFlow",
+   "source": "n36",
+   "target": "n37",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e30",
+   "type": "sequenceFlow",
+   "source": "n37",
+   "target": "n38",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e31",
+   "type": "sequenceFlow",
+   "source": "n38",
+   "target": "n39",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e32",
+   "type": "messageFlow",
+   "source": "n5",
+   "target": "n16",
+   "label": "application",
+   "order": null
+  },
+  {
+   "id": "e33",
+   "type": "messageFlow",
+   "source": "n19",
+   "target": "n3",
+   "label": "SLIK request",
+   "order": null
+  },
+  {
+   "id": "e34",
+   "type": "messageFlow",
+   "source": "n3",
+   "target": "n20",
+   "label": "SLIK report",
+   "order": null
+  },
+  {
+   "id": "e35",
+   "type": "messageFlow",
+   "source": "n33",
+   "target": "n6",
+   "label": "approval",
+   "order": null
+  },
+  {
+   "id": "e36",
+   "type": "messageFlow",
+   "source": "n34",
+   "target": "n6",
+   "label": "rejection",
+   "order": null
+  },
+  {
+   "id": "e37",
+   "type": "messageFlow",
+   "source": "n8",
+   "target": "n36",
+   "label": "signed contract",
+   "order": null
+  }
+ ]
+}

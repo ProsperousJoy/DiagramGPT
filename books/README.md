@@ -15,3 +15,7 @@ Everyone keeps their own copy in this folder so paths are identical.
 What *is* committed, because it is our own work derived from the specs (facts, not copied text):
 - `schema/vocab.yaml` — allowed element and relationship types per diagram type
 - `tools/check_notation.py` rule tables — notation rules taken from the specs
+
+Note on `schema/archimate_relationships.json`: the official ArchiMate 3.2 Appendix B pages require a login,
+so the table was built from the Archi project's `relationships.xml` (MIT licence, marked ArchiMate 3.2):
+https://github.com/archimatetool/archi . Spot-check a few rows against the spec if you have access.

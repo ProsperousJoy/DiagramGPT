@@ -1,0 +1,637 @@
+{
+ "diagram_type": "bpmn_advanced",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "startEvent",
+   "label": "",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "pool",
+   "label": "Process",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "lane",
+   "label": "CIS",
+   "parent": "n2"
+  },
+  {
+   "id": "n4",
+   "type": "lane",
+   "label": "Customer",
+   "parent": "n2"
+  },
+  {
+   "id": "n5",
+   "type": "lane",
+   "label": "Customer service",
+   "parent": "n2"
+  },
+  {
+   "id": "n6",
+   "type": "lane",
+   "label": "Grid operator",
+   "parent": "n2"
+  },
+  {
+   "id": "n7",
+   "type": "lane",
+   "label": "Old supplier",
+   "parent": "n2"
+  },
+  {
+   "id": "n8",
+   "type": "task",
+   "label": "transmits his data",
+   "parent": "n4"
+  },
+  {
+   "id": "n9",
+   "type": "task",
+   "label": "received The customer data",
+   "parent": null
+  },
+  {
+   "id": "n10",
+   "type": "task",
+   "label": "entered a customer data object",
+   "parent": "n5"
+  },
+  {
+   "id": "n11",
+   "type": "task",
+   "label": "compared it the internal customer data base",
+   "parent": null
+  },
+  {
+   "id": "n12",
+   "type": "task",
+   "label": "checked it",
+   "parent": null
+  },
+  {
+   "id": "n13",
+   "type": "exclusiveGateway",
+   "label": "In case of",
+   "parent": null
+  },
+  {
+   "id": "n14",
+   "type": "task",
+   "label": "corrected these",
+   "parent": null
+  },
+  {
+   "id": "n15",
+   "type": "exclusiveGateway",
+   "label": "In case",
+   "parent": null
+  },
+  {
+   "id": "n16",
+   "type": "task",
+   "label": "created a new customer object",
+   "parent": null
+  },
+  {
+   "id": "n17",
+   "type": "task",
+   "label": "prepare the contract documents for the power supplier switch",
+   "parent": null
+  },
+  {
+   "id": "n18",
+   "type": "task",
+   "label": "check the contract documents",
+   "parent": "n3"
+  },
+  {
+   "id": "n19",
+   "type": "exclusiveGateway",
+   "label": "In case of (2)",
+   "parent": null
+  },
+  {
+   "id": "n20",
+   "type": "task",
+   "label": "analyzed the causing issues",
+   "parent": null
+  },
+  {
+   "id": "n21",
+   "type": "task",
+   "label": "resolved the causing issues",
+   "parent": null
+  },
+  {
+   "id": "n22",
+   "type": "task",
+   "label": "generated the contract documents",
+   "parent": null
+  },
+  {
+   "id": "n23",
+   "type": "task",
+   "label": "sent out a confirmation document",
+   "parent": null
+  },
+  {
+   "id": "n24",
+   "type": "task",
+   "label": "sent out A request",
+   "parent": "n3"
+  },
+  {
+   "id": "n25",
+   "type": "task",
+   "label": "checked The switch-over request",
+   "parent": "n6"
+  },
+  {
+   "id": "n26",
+   "type": "task",
+   "label": "transmits a response comment",
+   "parent": "n6"
+  },
+  {
+   "id": "n27",
+   "type": "exclusiveGateway",
+   "label": "In the case of",
+   "parent": null
+  },
+  {
+   "id": "n28",
+   "type": "task",
+   "label": "inform",
+   "parent": "n6"
+  },
+  {
+   "id": "n29",
+   "type": "task",
+   "label": "demand the resolution of the conflict",
+   "parent": "n6"
+  },
+  {
+   "id": "n30",
+   "type": "task",
+   "label": "communicates",
+   "parent": "n6"
+  },
+  {
+   "id": "n31",
+   "type": "task",
+   "label": "carries out the termination of the sales agreement",
+   "parent": "n6"
+  },
+  {
+   "id": "n32",
+   "type": "task",
+   "label": "creates a CIS contract",
+   "parent": "n5"
+  },
+  {
+   "id": "n33",
+   "type": "task",
+   "label": "check the contract details",
+   "parent": "n4"
+  },
+  {
+   "id": "n34",
+   "type": "exclusiveGateway",
+   "label": "either",
+   "parent": null
+  },
+  {
+   "id": "n35",
+   "type": "task",
+   "label": "withdraw the switch contract",
+   "parent": null
+  },
+  {
+   "id": "n36",
+   "type": "task",
+   "label": "confirm it",
+   "parent": null
+  },
+  {
+   "id": "n37",
+   "type": "task",
+   "label": "transmits the power meter data",
+   "parent": "n6"
+  },
+  {
+   "id": "n38",
+   "type": "parallelGateway",
+   "label": "At the same time",
+   "parent": null
+  },
+  {
+   "id": "n39",
+   "type": "task",
+   "label": "computes the final billing",
+   "parent": "n6"
+  },
+  {
+   "id": "n40",
+   "type": "task",
+   "label": "sends it",
+   "parent": "n6"
+  },
+  {
+   "id": "n41",
+   "type": "task",
+   "label": "creates the final billing",
+   "parent": "n7"
+  },
+  {
+   "id": "n42",
+   "type": "task",
+   "label": "sends the final billing",
+   "parent": "n7"
+  },
+  {
+   "id": "n43",
+   "type": "task",
+   "label": "receiving the meter data",
+   "parent": "n5"
+  },
+  {
+   "id": "n44",
+   "type": "task",
+   "label": "imports the meter data",
+   "parent": "n5"
+  },
+  {
+   "id": "n45",
+   "type": "endEvent",
+   "label": "",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "sequenceFlow",
+   "source": "n8",
+   "target": "n9",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "sequenceFlow",
+   "source": "n9",
+   "target": "n10",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "sequenceFlow",
+   "source": "n10",
+   "target": "n11",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "sequenceFlow",
+   "source": "n11",
+   "target": "n12",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "sequenceFlow",
+   "source": "n12",
+   "target": "n13",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "sequenceFlow",
+   "source": "n13",
+   "target": "n14",
+   "label": "any errors",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "sequenceFlow",
+   "source": "n13",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "sequenceFlow",
+   "source": "n14",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "sequenceFlow",
+   "source": "n15",
+   "target": "n16",
+   "label": "the customer does not exist in the customer data base",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "sequenceFlow",
+   "source": "n15",
+   "target": "n18",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "sequenceFlow",
+   "source": "n16",
+   "target": "n17",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "sequenceFlow",
+   "source": "n17",
+   "target": "n18",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "sequenceFlow",
+   "source": "n18",
+   "target": "n19",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "sequenceFlow",
+   "source": "n19",
+   "target": "n20",
+   "label": "a negative response",
+   "order": null
+  },
+  {
+   "id": "e15",
+   "type": "sequenceFlow",
+   "source": "n19",
+   "target": "n23",
+   "label": "a positive response",
+   "order": null
+  },
+  {
+   "id": "e16",
+   "type": "sequenceFlow",
+   "source": "n20",
+   "target": "n21",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e17",
+   "type": "sequenceFlow",
+   "source": "n21",
+   "target": "n22",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e18",
+   "type": "sequenceFlow",
+   "source": "n22",
+   "target": "n18",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e19",
+   "type": "sequenceFlow",
+   "source": "n23",
+   "target": "n24",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e20",
+   "type": "sequenceFlow",
+   "source": "n24",
+   "target": "n25",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e21",
+   "type": "sequenceFlow",
+   "source": "n25",
+   "target": "n26",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e22",
+   "type": "sequenceFlow",
+   "source": "n26",
+   "target": "n27",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e23",
+   "type": "sequenceFlow",
+   "source": "n27",
+   "target": "n28",
+   "label": "supplier concurrence",
+   "order": null
+  },
+  {
+   "id": "e24",
+   "type": "sequenceFlow",
+   "source": "n27",
+   "target": "n32",
+   "label": "there are not any objections by the grid operator",
+   "order": null
+  },
+  {
+   "id": "e25",
+   "type": "sequenceFlow",
+   "source": "n28",
+   "target": "n29",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e26",
+   "type": "sequenceFlow",
+   "source": "n29",
+   "target": "n30",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e27",
+   "type": "sequenceFlow",
+   "source": "n30",
+   "target": "n31",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e28",
+   "type": "sequenceFlow",
+   "source": "n32",
+   "target": "n33",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e29",
+   "type": "sequenceFlow",
+   "source": "n33",
+   "target": "n34",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e30",
+   "type": "sequenceFlow",
+   "source": "n34",
+   "target": "n35",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e31",
+   "type": "sequenceFlow",
+   "source": "n34",
+   "target": "n36",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e32",
+   "type": "sequenceFlow",
+   "source": "n36",
+   "target": "n37",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e33",
+   "type": "sequenceFlow",
+   "source": "n37",
+   "target": "n38",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e34",
+   "type": "sequenceFlow",
+   "source": "n38",
+   "target": "n37",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e35",
+   "type": "sequenceFlow",
+   "source": "n38",
+   "target": "n39",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e36",
+   "type": "sequenceFlow",
+   "source": "n38",
+   "target": "n41",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e37",
+   "type": "sequenceFlow",
+   "source": "n39",
+   "target": "n40",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e38",
+   "type": "sequenceFlow",
+   "source": "n40",
+   "target": "n43",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e39",
+   "type": "sequenceFlow",
+   "source": "n41",
+   "target": "n42",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e40",
+   "type": "sequenceFlow",
+   "source": "n42",
+   "target": "n43",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e41",
+   "type": "sequenceFlow",
+   "source": "n43",
+   "target": "n44",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e42",
+   "type": "sequenceFlow",
+   "source": "n1",
+   "target": "n8",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e43",
+   "type": "sequenceFlow",
+   "source": "n31",
+   "target": "n45",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e44",
+   "type": "sequenceFlow",
+   "source": "n35",
+   "target": "n45",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e45",
+   "type": "sequenceFlow",
+   "source": "n44",
+   "target": "n45",
+   "label": "",
+   "order": null
+  }
+ ]
+}

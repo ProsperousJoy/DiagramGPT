@@ -1,0 +1,323 @@
+{
+ "diagram_type": "uml_state",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "initialState",
+   "label": "",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "state",
+   "label": "Draft",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "state",
+   "label": "Submitted",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "compositeState",
+   "label": "Under Review",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "initialState",
+   "label": "",
+   "parent": "n4"
+  },
+  {
+   "id": "n6",
+   "type": "state",
+   "label": "KYC Check",
+   "parent": "n4"
+  },
+  {
+   "id": "n7",
+   "type": "state",
+   "label": "SLIK Check",
+   "parent": "n4"
+  },
+  {
+   "id": "n8",
+   "type": "state",
+   "label": "Collateral Survey",
+   "parent": "n4"
+  },
+  {
+   "id": "n9",
+   "type": "state",
+   "label": "Credit Analysis",
+   "parent": "n4"
+  },
+  {
+   "id": "n10",
+   "type": "state",
+   "label": "Awaiting Approval",
+   "parent": null
+  },
+  {
+   "id": "n11",
+   "type": "choice",
+   "label": "Decision",
+   "parent": null
+  },
+  {
+   "id": "n12",
+   "type": "state",
+   "label": "Approved",
+   "parent": null
+  },
+  {
+   "id": "n13",
+   "type": "state",
+   "label": "Rejected",
+   "parent": null
+  },
+  {
+   "id": "n14",
+   "type": "state",
+   "label": "Cancelled",
+   "parent": null
+  },
+  {
+   "id": "n15",
+   "type": "state",
+   "label": "Contract Signed",
+   "parent": null
+  },
+  {
+   "id": "n16",
+   "type": "compositeState",
+   "label": "Active Loan",
+   "parent": null
+  },
+  {
+   "id": "n17",
+   "type": "initialState",
+   "label": "",
+   "parent": "n16"
+  },
+  {
+   "id": "n18",
+   "type": "state",
+   "label": "Current",
+   "parent": "n16"
+  },
+  {
+   "id": "n19",
+   "type": "state",
+   "label": "Overdue",
+   "parent": "n16"
+  },
+  {
+   "id": "n20",
+   "type": "state",
+   "label": "Closed",
+   "parent": null
+  },
+  {
+   "id": "n21",
+   "type": "finalState",
+   "label": "",
+   "parent": null
+  },
+  {
+   "id": "n22",
+   "type": "finalState",
+   "label": "",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "transition",
+   "source": "n1",
+   "target": "n2",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "transition",
+   "source": "n2",
+   "target": "n3",
+   "label": "submit [documents complete] / register in LOS",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "transition",
+   "source": "n2",
+   "target": "n14",
+   "label": "withdraw",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "transition",
+   "source": "n3",
+   "target": "n4",
+   "label": "start review",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "transition",
+   "source": "n5",
+   "target": "n6",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "transition",
+   "source": "n6",
+   "target": "n7",
+   "label": "e-KTP verified / request SLIK report",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "transition",
+   "source": "n7",
+   "target": "n8",
+   "label": "SLIK acceptable",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "transition",
+   "source": "n8",
+   "target": "n9",
+   "label": "collateral sufficient / calculate credit score",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "transition",
+   "source": "n4",
+   "target": "n13",
+   "label": "check failed / notify customer",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "transition",
+   "source": "n4",
+   "target": "n10",
+   "label": "analysis done / send recommendation",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "transition",
+   "source": "n10",
+   "target": "n11",
+   "label": "decision made",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "transition",
+   "source": "n11",
+   "target": "n12",
+   "label": "[approved] / notify customer",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "transition",
+   "source": "n11",
+   "target": "n13",
+   "label": "[rejected] / notify customer",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "transition",
+   "source": "n12",
+   "target": "n15",
+   "label": "customer signs / bind collateral",
+   "order": null
+  },
+  {
+   "id": "e15",
+   "type": "transition",
+   "source": "n12",
+   "target": "n14",
+   "label": "offer expired",
+   "order": null
+  },
+  {
+   "id": "e16",
+   "type": "transition",
+   "source": "n15",
+   "target": "n16",
+   "label": "disburse / generate repayment schedule",
+   "order": null
+  },
+  {
+   "id": "e17",
+   "type": "transition",
+   "source": "n17",
+   "target": "n18",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e18",
+   "type": "transition",
+   "source": "n18",
+   "target": "n19",
+   "label": "installment missed [due date passed]",
+   "order": null
+  },
+  {
+   "id": "e19",
+   "type": "transition",
+   "source": "n19",
+   "target": "n18",
+   "label": "pay installment [arrears paid]",
+   "order": null
+  },
+  {
+   "id": "e20",
+   "type": "transition",
+   "source": "n16",
+   "target": "n20",
+   "label": "last installment paid",
+   "order": null
+  },
+  {
+   "id": "e21",
+   "type": "transition",
+   "source": "n20",
+   "target": "n21",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e22",
+   "type": "transition",
+   "source": "n13",
+   "target": "n22",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e23",
+   "type": "transition",
+   "source": "n14",
+   "target": "n22",
+   "label": "",
+   "order": null
+  }
+ ]
+}

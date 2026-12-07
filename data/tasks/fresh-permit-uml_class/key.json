@@ -1,0 +1,267 @@
+{
+ "diagram_type": "uml_class",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "abstractClass",
+   "label": "Officer",
+   "parent": null,
+   "attributes": [
+    "name: String",
+    "employeeId: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n2",
+   "type": "class",
+   "label": "Front-desk officer",
+   "parent": null,
+   "attributes": [],
+   "operations": [
+    "checkDocuments()"
+   ]
+  },
+  {
+   "id": "n3",
+   "type": "class",
+   "label": "Technical verifier",
+   "parent": null,
+   "attributes": [
+    "agency: String"
+   ],
+   "operations": [
+    "verifyPlan()"
+   ]
+  },
+  {
+   "id": "n4",
+   "type": "class",
+   "label": "Field inspector",
+   "parent": null,
+   "attributes": [],
+   "operations": [
+    "inspectSite()"
+   ]
+  },
+  {
+   "id": "n5",
+   "type": "class",
+   "label": "Head of office",
+   "parent": null,
+   "attributes": [],
+   "operations": [
+    "signPermit()"
+   ]
+  },
+  {
+   "id": "n6",
+   "type": "class",
+   "label": "Applicant",
+   "parent": null,
+   "attributes": [
+    "name: String",
+    "nik: String",
+    "phone: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n7",
+   "type": "class",
+   "label": "Permit application",
+   "parent": null,
+   "attributes": [
+    "applicationNo: String",
+    "submittedDate: Date"
+   ],
+   "operations": [
+    "submit()"
+   ]
+  },
+  {
+   "id": "n8",
+   "type": "enumeration",
+   "label": "Application status",
+   "parent": null,
+   "attributes": [
+    "SUBMITTED",
+    "UNDER_REVIEW",
+    "REVISION_REQUESTED",
+    "APPROVED",
+    "REJECTED"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n9",
+   "type": "class",
+   "label": "Document",
+   "parent": null,
+   "attributes": [
+    "type: String",
+    "fileName: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n10",
+   "type": "class",
+   "label": "Building",
+   "parent": null,
+   "attributes": [
+    "address: String",
+    "floorArea: Decimal",
+    "function: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n11",
+   "type": "class",
+   "label": "Inspection",
+   "parent": null,
+   "attributes": [
+    "inspectionDate: Date",
+    "result: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n12",
+   "type": "class",
+   "label": "Payment",
+   "parent": null,
+   "attributes": [
+    "amount: Decimal",
+    "paidDate: Date"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n13",
+   "type": "class",
+   "label": "Permit",
+   "parent": null,
+   "attributes": [
+    "permitNo: String",
+    "issueDate: Date"
+   ],
+   "operations": []
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "generalization",
+   "source": "n2",
+   "target": "n1",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "generalization",
+   "source": "n3",
+   "target": "n1",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "generalization",
+   "source": "n4",
+   "target": "n1",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "generalization",
+   "source": "n5",
+   "target": "n1",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "association",
+   "source": "n6",
+   "target": "n7",
+   "label": "submits",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "composition",
+   "source": "n7",
+   "target": "n9",
+   "label": "contains",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "association",
+   "source": "n7",
+   "target": "n10",
+   "label": "concerns",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "association",
+   "source": "n7",
+   "target": "n8",
+   "label": "has status",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "association",
+   "source": "n7",
+   "target": "n3",
+   "label": "verified by",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "association",
+   "source": "n7",
+   "target": "n11",
+   "label": "requires",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "association",
+   "source": "n11",
+   "target": "n4",
+   "label": "performed by",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "association",
+   "source": "n7",
+   "target": "n12",
+   "label": "settled by",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "association",
+   "source": "n7",
+   "target": "n13",
+   "label": "results in",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "association",
+   "source": "n5",
+   "target": "n13",
+   "label": "signs",
+   "order": null
+  }
+ ]
+}

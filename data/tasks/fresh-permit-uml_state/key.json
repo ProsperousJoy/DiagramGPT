@@ -1,0 +1,191 @@
+{
+ "diagram_type": "uml_state",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "initialState",
+   "label": "",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "state",
+   "label": "Draft",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "state",
+   "label": "Submitted",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "state",
+   "label": "Document check",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "state",
+   "label": "Revision requested",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "state",
+   "label": "Technical verification",
+   "parent": null
+  },
+  {
+   "id": "n7",
+   "type": "choice",
+   "label": "",
+   "parent": null
+  },
+  {
+   "id": "n8",
+   "type": "state",
+   "label": "Awaiting payment",
+   "parent": null
+  },
+  {
+   "id": "n9",
+   "type": "state",
+   "label": "Awaiting signature",
+   "parent": null
+  },
+  {
+   "id": "n10",
+   "type": "state",
+   "label": "Permit issued",
+   "parent": null
+  },
+  {
+   "id": "n11",
+   "type": "state",
+   "label": "Rejected",
+   "parent": null
+  },
+  {
+   "id": "n12",
+   "type": "finalState",
+   "label": "",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "transition",
+   "source": "n1",
+   "target": "n2",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "transition",
+   "source": "n2",
+   "target": "n3",
+   "label": "submit",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "transition",
+   "source": "n3",
+   "target": "n4",
+   "label": "assign officer",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "transition",
+   "source": "n4",
+   "target": "n5",
+   "label": "check done [documents incomplete] / notify applicant",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "transition",
+   "source": "n5",
+   "target": "n4",
+   "label": "resubmit",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "transition",
+   "source": "n5",
+   "target": "n11",
+   "label": "30 days expired / send rejection notice",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "transition",
+   "source": "n4",
+   "target": "n6",
+   "label": "check done [documents complete]",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "transition",
+   "source": "n6",
+   "target": "n7",
+   "label": "verification done",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "transition",
+   "source": "n7",
+   "target": "n8",
+   "label": "[compliant] / issue payment bill",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "transition",
+   "source": "n7",
+   "target": "n11",
+   "label": "[not compliant] / send rejection notice",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "transition",
+   "source": "n8",
+   "target": "n9",
+   "label": "payment confirmed",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "transition",
+   "source": "n9",
+   "target": "n10",
+   "label": "sign / issue permit",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "transition",
+   "source": "n10",
+   "target": "n12",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "transition",
+   "source": "n11",
+   "target": "n12",
+   "label": "",
+   "order": null
+  }
+ ]
+}

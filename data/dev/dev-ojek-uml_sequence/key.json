@@ -1,0 +1,125 @@
+{
+ "diagram_type": "uml_sequence",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "actor",
+   "label": "Passenger",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "lifeline",
+   "label": "Ride App",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "lifeline",
+   "label": "Matching Service",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "actor",
+   "label": "Driver",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "lifeline",
+   "label": "Wallet",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "syncMessage",
+   "source": "n1",
+   "target": "n2",
+   "label": "requestRide",
+   "order": 1
+  },
+  {
+   "id": "e2",
+   "type": "syncMessage",
+   "source": "n2",
+   "target": "n3",
+   "label": "findDriver",
+   "order": 2
+  },
+  {
+   "id": "e3",
+   "type": "asyncMessage",
+   "source": "n3",
+   "target": "n4",
+   "label": "offerRide",
+   "order": 3
+  },
+  {
+   "id": "e4",
+   "type": "replyMessage",
+   "source": "n4",
+   "target": "n3",
+   "label": "accept",
+   "order": 4
+  },
+  {
+   "id": "e5",
+   "type": "replyMessage",
+   "source": "n3",
+   "target": "n2",
+   "label": "driverAssigned",
+   "order": 5
+  },
+  {
+   "id": "e6",
+   "type": "replyMessage",
+   "source": "n2",
+   "target": "n1",
+   "label": "driverDetails",
+   "order": 6
+  },
+  {
+   "id": "e7",
+   "type": "syncMessage",
+   "source": "n4",
+   "target": "n2",
+   "label": "startTrip",
+   "order": 7
+  },
+  {
+   "id": "e8",
+   "type": "syncMessage",
+   "source": "n4",
+   "target": "n2",
+   "label": "endTrip",
+   "order": 8
+  },
+  {
+   "id": "e9",
+   "type": "syncMessage",
+   "source": "n2",
+   "target": "n5",
+   "label": "debitFare",
+   "order": 9
+  },
+  {
+   "id": "e10",
+   "type": "replyMessage",
+   "source": "n5",
+   "target": "n2",
+   "label": "paid",
+   "order": 10
+  },
+  {
+   "id": "e11",
+   "type": "asyncMessage",
+   "source": "n2",
+   "target": "n1",
+   "label": "sendReceipt",
+   "order": 11
+  }
+ ]
+}

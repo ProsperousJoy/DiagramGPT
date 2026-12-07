@@ -48,6 +48,7 @@ Rules:
 - `type` must be in `schema/vocab.yaml` for that diagram type.
 - `source`/`target`/`parent` must be ids of nodes in the same file.
 - `parent` = containment (lane in pool, element in partition/boundary/composite state/fragment).
+  A BPMN `boundaryEvent`'s parent is the activity it is attached to. A message-only (black-box) pool has no child nodes; messageFlows connect to the pool itself.
 - `order` is required (1, 2, 3...) on every message edge of `uml_sequence`, otherwise null.
 - `label_id` (Indonesian) is filled in when the Indonesian prompt is written.
 - `attributes`/`operations` only for class/interface/enumeration; optional and not scored in the MVP.

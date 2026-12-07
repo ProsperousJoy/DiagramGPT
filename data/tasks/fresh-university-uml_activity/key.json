@@ -1,0 +1,269 @@
+{
+ "diagram_type": "uml_activity",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "partition",
+   "label": "Applicant",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "partition",
+   "label": "Admissions Staff",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "partition",
+   "label": "Finance Officer",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "partition",
+   "label": "Faculty Reviewer",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "partition",
+   "label": "Registry Officer",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "initialNode",
+   "label": "",
+   "parent": "n1"
+  },
+  {
+   "id": "n7",
+   "type": "action",
+   "label": "Register online",
+   "parent": "n1"
+  },
+  {
+   "id": "n8",
+   "type": "merge",
+   "label": "",
+   "parent": "n1"
+  },
+  {
+   "id": "n9",
+   "type": "action",
+   "label": "Upload documents",
+   "parent": "n1"
+  },
+  {
+   "id": "n10",
+   "type": "action",
+   "label": "Verify documents",
+   "parent": "n2"
+  },
+  {
+   "id": "n11",
+   "type": "decision",
+   "label": "",
+   "parent": "n2"
+  },
+  {
+   "id": "n12",
+   "type": "action",
+   "label": "Request correction",
+   "parent": "n2"
+  },
+  {
+   "id": "n13",
+   "type": "fork",
+   "label": "",
+   "parent": "n2"
+  },
+  {
+   "id": "n14",
+   "type": "action",
+   "label": "Pay registration fee",
+   "parent": "n1"
+  },
+  {
+   "id": "n15",
+   "type": "action",
+   "label": "Confirm payment",
+   "parent": "n3"
+  },
+  {
+   "id": "n16",
+   "type": "action",
+   "label": "Score applicant",
+   "parent": "n4"
+  },
+  {
+   "id": "n17",
+   "type": "join",
+   "label": "",
+   "parent": "n2"
+  },
+  {
+   "id": "n18",
+   "type": "action",
+   "label": "Announce result",
+   "parent": "n2"
+  },
+  {
+   "id": "n19",
+   "type": "action",
+   "label": "Re-register",
+   "parent": "n1"
+  },
+  {
+   "id": "n20",
+   "type": "action",
+   "label": "Issue NIM",
+   "parent": "n5"
+  },
+  {
+   "id": "n21",
+   "type": "activityFinal",
+   "label": "",
+   "parent": "n5"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "controlFlow",
+   "source": "n6",
+   "target": "n7",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "controlFlow",
+   "source": "n7",
+   "target": "n8",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "controlFlow",
+   "source": "n8",
+   "target": "n9",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "controlFlow",
+   "source": "n9",
+   "target": "n10",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "controlFlow",
+   "source": "n10",
+   "target": "n11",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "controlFlow",
+   "source": "n11",
+   "target": "n12",
+   "label": "documents incomplete",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "controlFlow",
+   "source": "n12",
+   "target": "n8",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "controlFlow",
+   "source": "n11",
+   "target": "n13",
+   "label": "documents valid",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "controlFlow",
+   "source": "n13",
+   "target": "n14",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "controlFlow",
+   "source": "n14",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "controlFlow",
+   "source": "n13",
+   "target": "n16",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "controlFlow",
+   "source": "n15",
+   "target": "n17",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "controlFlow",
+   "source": "n16",
+   "target": "n17",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "controlFlow",
+   "source": "n17",
+   "target": "n18",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e15",
+   "type": "controlFlow",
+   "source": "n18",
+   "target": "n19",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e16",
+   "type": "controlFlow",
+   "source": "n19",
+   "target": "n20",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e17",
+   "type": "controlFlow",
+   "source": "n20",
+   "target": "n21",
+   "label": "",
+   "order": null
+  }
+ ]
+}

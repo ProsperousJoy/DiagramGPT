@@ -1,0 +1,417 @@
+{
+ "diagram_type": "bpmn_basic",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "startEvent",
+   "label": "Application received",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "task",
+   "label": "Register application",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "exclusiveGateway",
+   "label": "",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "task",
+   "label": "Check document completeness",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "exclusiveGateway",
+   "label": "Complete?",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "task",
+   "label": "Request missing documents",
+   "parent": null
+  },
+  {
+   "id": "n7",
+   "type": "task",
+   "label": "Verify e-KTP at Dukcapil",
+   "parent": null
+  },
+  {
+   "id": "n8",
+   "type": "exclusiveGateway",
+   "label": "e-KTP valid?",
+   "parent": null
+  },
+  {
+   "id": "n9",
+   "type": "task",
+   "label": "Check SLIK at OJK",
+   "parent": null
+  },
+  {
+   "id": "n10",
+   "type": "exclusiveGateway",
+   "label": "SLIK acceptable?",
+   "parent": null
+  },
+  {
+   "id": "n11",
+   "type": "task",
+   "label": "Survey collateral",
+   "parent": null
+  },
+  {
+   "id": "n12",
+   "type": "exclusiveGateway",
+   "label": "Collateral sufficient?",
+   "parent": null
+  },
+  {
+   "id": "n13",
+   "type": "task",
+   "label": "Analyse credit",
+   "parent": null
+  },
+  {
+   "id": "n14",
+   "type": "task",
+   "label": "Calculate credit score",
+   "parent": null
+  },
+  {
+   "id": "n15",
+   "type": "exclusiveGateway",
+   "label": "Amount above Rp 50 million?",
+   "parent": null
+  },
+  {
+   "id": "n16",
+   "type": "task",
+   "label": "Credit committee approval",
+   "parent": null
+  },
+  {
+   "id": "n17",
+   "type": "task",
+   "label": "Branch manager approval",
+   "parent": null
+  },
+  {
+   "id": "n18",
+   "type": "exclusiveGateway",
+   "label": "",
+   "parent": null
+  },
+  {
+   "id": "n19",
+   "type": "exclusiveGateway",
+   "label": "Approved?",
+   "parent": null
+  },
+  {
+   "id": "n20",
+   "type": "exclusiveGateway",
+   "label": "",
+   "parent": null
+  },
+  {
+   "id": "n21",
+   "type": "task",
+   "label": "Notify rejection",
+   "parent": null
+  },
+  {
+   "id": "n22",
+   "type": "endEvent",
+   "label": "Application rejected",
+   "parent": null
+  },
+  {
+   "id": "n23",
+   "type": "task",
+   "label": "Sign loan contract",
+   "parent": null
+  },
+  {
+   "id": "n24",
+   "type": "task",
+   "label": "Register credit life insurance",
+   "parent": null
+  },
+  {
+   "id": "n25",
+   "type": "task",
+   "label": "Disburse loan",
+   "parent": null
+  },
+  {
+   "id": "n26",
+   "type": "task",
+   "label": "Generate repayment schedule",
+   "parent": null
+  },
+  {
+   "id": "n27",
+   "type": "endEvent",
+   "label": "Loan disbursed",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "sequenceFlow",
+   "source": "n1",
+   "target": "n2",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "sequenceFlow",
+   "source": "n2",
+   "target": "n3",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "sequenceFlow",
+   "source": "n3",
+   "target": "n4",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "sequenceFlow",
+   "source": "n4",
+   "target": "n5",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "sequenceFlow",
+   "source": "n5",
+   "target": "n6",
+   "label": "no",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "sequenceFlow",
+   "source": "n6",
+   "target": "n3",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "sequenceFlow",
+   "source": "n5",
+   "target": "n7",
+   "label": "yes",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "sequenceFlow",
+   "source": "n7",
+   "target": "n8",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "sequenceFlow",
+   "source": "n8",
+   "target": "n9",
+   "label": "yes",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "sequenceFlow",
+   "source": "n8",
+   "target": "n20",
+   "label": "no",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "sequenceFlow",
+   "source": "n9",
+   "target": "n10",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "sequenceFlow",
+   "source": "n10",
+   "target": "n11",
+   "label": "yes",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "sequenceFlow",
+   "source": "n10",
+   "target": "n20",
+   "label": "no",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "sequenceFlow",
+   "source": "n11",
+   "target": "n12",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e15",
+   "type": "sequenceFlow",
+   "source": "n12",
+   "target": "n14",
+   "label": "yes",
+   "order": null
+  },
+  {
+   "id": "e16",
+   "type": "sequenceFlow",
+   "source": "n12",
+   "target": "n20",
+   "label": "no",
+   "order": null
+  },
+  {
+   "id": "e17",
+   "type": "sequenceFlow",
+   "source": "n14",
+   "target": "n13",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e18",
+   "type": "sequenceFlow",
+   "source": "n13",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e19",
+   "type": "sequenceFlow",
+   "source": "n15",
+   "target": "n16",
+   "label": "yes",
+   "order": null
+  },
+  {
+   "id": "e20",
+   "type": "sequenceFlow",
+   "source": "n15",
+   "target": "n17",
+   "label": "no",
+   "order": null
+  },
+  {
+   "id": "e21",
+   "type": "sequenceFlow",
+   "source": "n16",
+   "target": "n18",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e22",
+   "type": "sequenceFlow",
+   "source": "n17",
+   "target": "n18",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e23",
+   "type": "sequenceFlow",
+   "source": "n18",
+   "target": "n19",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e24",
+   "type": "sequenceFlow",
+   "source": "n19",
+   "target": "n23",
+   "label": "yes",
+   "order": null
+  },
+  {
+   "id": "e25",
+   "type": "sequenceFlow",
+   "source": "n19",
+   "target": "n20",
+   "label": "no",
+   "order": null
+  },
+  {
+   "id": "e26",
+   "type": "sequenceFlow",
+   "source": "n20",
+   "target": "n21",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e27",
+   "type": "sequenceFlow",
+   "source": "n21",
+   "target": "n22",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e28",
+   "type": "sequenceFlow",
+   "source": "n23",
+   "target": "n24",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e29",
+   "type": "sequenceFlow",
+   "source": "n24",
+   "target": "n25",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e30",
+   "type": "sequenceFlow",
+   "source": "n25",
+   "target": "n26",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e31",
+   "type": "sequenceFlow",
+   "source": "n26",
+   "target": "n27",
+   "label": "",
+   "order": null
+  }
+ ]
+}

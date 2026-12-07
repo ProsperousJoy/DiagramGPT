@@ -1,0 +1,171 @@
+{
+ "diagram_type": "bpmn_advanced",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "pool",
+   "label": "Shop",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "pool",
+   "label": "Courier",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "lane",
+   "label": "Admin",
+   "parent": "n1"
+  },
+  {
+   "id": "n4",
+   "type": "lane",
+   "label": "Packer",
+   "parent": "n1"
+  },
+  {
+   "id": "n5",
+   "type": "startEvent",
+   "label": "Payment confirmed",
+   "parent": "n3"
+  },
+  {
+   "id": "n6",
+   "type": "parallelGateway",
+   "label": "",
+   "parent": "n3"
+  },
+  {
+   "id": "n7",
+   "type": "task",
+   "label": "Update stock",
+   "parent": "n3"
+  },
+  {
+   "id": "n8",
+   "type": "task",
+   "label": "Pack order",
+   "parent": "n4"
+  },
+  {
+   "id": "n9",
+   "type": "parallelGateway",
+   "label": "",
+   "parent": "n4"
+  },
+  {
+   "id": "n10",
+   "type": "sendTask",
+   "label": "Hand over parcel",
+   "parent": "n4"
+  },
+  {
+   "id": "n11",
+   "type": "endEvent",
+   "label": "Order handed over",
+   "parent": "n4"
+  },
+  {
+   "id": "n12",
+   "type": "messageStartEvent",
+   "label": "Parcel received",
+   "parent": "n2"
+  },
+  {
+   "id": "n13",
+   "type": "task",
+   "label": "Deliver parcel",
+   "parent": "n2"
+  },
+  {
+   "id": "n14",
+   "type": "endEvent",
+   "label": "Parcel delivered",
+   "parent": "n2"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "sequenceFlow",
+   "source": "n5",
+   "target": "n6",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "sequenceFlow",
+   "source": "n6",
+   "target": "n7",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "sequenceFlow",
+   "source": "n6",
+   "target": "n8",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "sequenceFlow",
+   "source": "n7",
+   "target": "n9",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "sequenceFlow",
+   "source": "n8",
+   "target": "n9",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "sequenceFlow",
+   "source": "n9",
+   "target": "n10",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "sequenceFlow",
+   "source": "n10",
+   "target": "n11",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "messageFlow",
+   "source": "n10",
+   "target": "n12",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "sequenceFlow",
+   "source": "n12",
+   "target": "n13",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "sequenceFlow",
+   "source": "n13",
+   "target": "n14",
+   "label": "",
+   "order": null
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "diagram_type": "archimate",
+ "nodes": [
+  {
+   "id": "id-528",
+   "type": "BusinessRole",
+   "label": "Customer's Bank",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-514",
+   "type": "BusinessRole",
+   "label": "Insurer",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-495",
+   "type": "BusinessFunction",
+   "label": "Asset Management",
+   "label_id": "",
+   "parent": "id-514"
+  },
+  {
+   "id": "id-483",
+   "type": "BusinessFunction",
+   "label": "Contracting",
+   "label_id": "",
+   "parent": "id-514"
+  },
+  {
+   "id": "id-471",
+   "type": "BusinessFunction",
+   "label": "Maintaining Intermediary Relations",
+   "label_id": "",
+   "parent": "id-514"
+  },
+  {
+   "id": "id-477",
+   "type": "BusinessFunction",
+   "label": "Maintaining Customer Relations",
+   "label_id": "",
+   "parent": "id-514"
+  },
+  {
+   "id": "id-489",
+   "type": "BusinessFunction",
+   "label": "Claims Handling",
+   "label_id": "",
+   "parent": "id-514"
+  },
+  {
+   "id": "id-501",
+   "type": "BusinessFunction",
+   "label": "Financial Handling",
+   "label_id": "",
+   "parent": "id-514"
+  },
+  {
+   "id": "id-507",
+   "type": "BusinessRole",
+   "label": "Intermediary",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-521",
+   "type": "BusinessRole",
+   "label": "Customer",
+   "label_id": "",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "id-1778",
+   "type": "Flow",
+   "source": "id-528",
+   "target": "id-501",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1762",
+   "type": "Flow",
+   "source": "id-495",
+   "target": "id-483",
+   "label": "asset info",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1786",
+   "type": "Flow",
+   "source": "id-495",
+   "target": "id-501",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1758",
+   "type": "Flow",
+   "source": "id-483",
+   "target": "id-471",
+   "label": "contract info",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1760",
+   "type": "Flow",
+   "source": "id-483",
+   "target": "id-495",
+   "label": "contract info.",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1756",
+   "type": "Flow",
+   "source": "id-471",
+   "target": "id-483",
+   "label": "customer information",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1782",
+   "type": "Flow",
+   "source": "id-471",
+   "target": "id-507",
+   "label": "product info.",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1764",
+   "type": "Flow",
+   "source": "id-477",
+   "target": "id-489",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1774",
+   "type": "Flow",
+   "source": "id-477",
+   "target": "id-521",
+   "label": "insurance info",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1768",
+   "type": "Flow",
+   "source": "id-489",
+   "target": "id-501",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1784",
+   "type": "Flow",
+   "source": "id-489",
+   "target": "id-521",
+   "label": "claim info",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1766",
+   "type": "Flow",
+   "source": "id-489",
+   "target": "id-477",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1788",
+   "type": "Flow",
+   "source": "id-501",
+   "target": "id-495",
+   "label": "money",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1770",
+   "type": "Flow",
+   "source": "id-501",
+   "target": "id-489",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1776",
+   "type": "Flow",
+   "source": "id-501",
+   "target": "id-528",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1780",
+   "type": "Flow",
+   "source": "id-507",
+   "target": "id-471",
+   "label": "cust. info",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1750",
+   "type": "Flow",
+   "source": "id-507",
+   "target": "id-521",
+   "label": "Product Information",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1752",
+   "type": "Flow",
+   "source": "id-521",
+   "target": "id-507",
+   "label": "Customer Information",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1772",
+   "type": "Flow",
+   "source": "id-521",
+   "target": "id-477",
+   "label": "claims",
+   "label_id": "",
+   "order": null
+  }
+ ]
+}

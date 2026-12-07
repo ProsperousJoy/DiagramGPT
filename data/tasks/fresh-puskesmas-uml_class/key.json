@@ -1,0 +1,164 @@
+{
+ "diagram_type": "uml_class",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "class",
+   "label": "Patient",
+   "parent": null,
+   "attributes": [
+    "nik: String",
+    "name: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n2",
+   "type": "class",
+   "label": "Visit",
+   "parent": null,
+   "attributes": [
+    "date: Date",
+    "diagnosis: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n3",
+   "type": "class",
+   "label": "BPJS Membership",
+   "parent": null,
+   "attributes": [
+    "cardNumber: String",
+    "status: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n4",
+   "type": "class",
+   "label": "Prescription",
+   "parent": null,
+   "attributes": [
+    "issuedAt: Date",
+    "status: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n5",
+   "type": "class",
+   "label": "Prescription Item",
+   "parent": null,
+   "attributes": [
+    "dose: String",
+    "quantity: int"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n6",
+   "type": "class",
+   "label": "Medicine",
+   "parent": null,
+   "attributes": [
+    "name: String",
+    "stock: int"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n7",
+   "type": "class",
+   "label": "Staff",
+   "parent": null,
+   "attributes": [
+    "staffId: String",
+    "name: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n8",
+   "type": "class",
+   "label": "Doctor",
+   "parent": null,
+   "attributes": [],
+   "operations": []
+  },
+  {
+   "id": "n9",
+   "type": "class",
+   "label": "Pharmacist",
+   "parent": null,
+   "attributes": [],
+   "operations": []
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "generalization",
+   "source": "n8",
+   "target": "n7",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "generalization",
+   "source": "n9",
+   "target": "n7",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "association",
+   "source": "n1",
+   "target": "n2",
+   "label": "has",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "association",
+   "source": "n1",
+   "target": "n3",
+   "label": "holds",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "association",
+   "source": "n8",
+   "target": "n2",
+   "label": "examines",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "association",
+   "source": "n2",
+   "target": "n4",
+   "label": "results in",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "composition",
+   "source": "n4",
+   "target": "n5",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "association",
+   "source": "n5",
+   "target": "n6",
+   "label": "refers to",
+   "order": null
+  }
+ ]
+}

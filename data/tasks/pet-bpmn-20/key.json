@@ -1,0 +1,677 @@
+{
+ "diagram_type": "bpmn_advanced",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "startEvent",
+   "label": "",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "pool",
+   "label": "Process",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "lane",
+   "label": "Family doctor",
+   "parent": "n2"
+  },
+  {
+   "id": "n4",
+   "type": "lane",
+   "label": "First and second intaker together with the team-leader and the attending psychiatrist",
+   "parent": "n2"
+  },
+  {
+   "id": "n5",
+   "type": "lane",
+   "label": "First intaker",
+   "parent": "n2"
+  },
+  {
+   "id": "n6",
+   "type": "lane",
+   "label": "It",
+   "parent": "n2"
+  },
+  {
+   "id": "n7",
+   "type": "lane",
+   "label": "Nursing officer",
+   "parent": "n2"
+  },
+  {
+   "id": "n8",
+   "type": "lane",
+   "label": "Nursing officer responsible",
+   "parent": "n2"
+  },
+  {
+   "id": "n9",
+   "type": "lane",
+   "label": "Second intaker",
+   "parent": "n2"
+  },
+  {
+   "id": "n10",
+   "type": "lane",
+   "label": "Secretarial office",
+   "parent": "n2"
+  },
+  {
+   "id": "n11",
+   "type": "lane",
+   "label": "Secretarial worker",
+   "parent": "n2"
+  },
+  {
+   "id": "n12",
+   "type": "lane",
+   "label": "Team-leader",
+   "parent": "n2"
+  },
+  {
+   "id": "n13",
+   "type": "lane",
+   "label": "They",
+   "parent": "n2"
+  },
+  {
+   "id": "n14",
+   "type": "task",
+   "label": "done This notice",
+   "parent": "n3"
+  },
+  {
+   "id": "n15",
+   "type": "task",
+   "label": "inquires the name and residence of the patient",
+   "parent": "n11"
+  },
+  {
+   "id": "n16",
+   "type": "task",
+   "label": "put through the doctor",
+   "parent": "n8"
+  },
+  {
+   "id": "n17",
+   "type": "task",
+   "label": "makes a full inquiry",
+   "parent": "n7"
+  },
+  {
+   "id": "n18",
+   "type": "task",
+   "label": "recorded This information",
+   "parent": "n7"
+  },
+  {
+   "id": "n19",
+   "type": "task",
+   "label": "handed in this form",
+   "parent": "n7"
+  },
+  {
+   "id": "n20",
+   "type": "task",
+   "label": "stored the information on the form",
+   "parent": "n10"
+  },
+  {
+   "id": "n21",
+   "type": "task",
+   "label": "printed the information on the form",
+   "parent": "n10"
+  },
+  {
+   "id": "n22",
+   "type": "exclusiveGateway",
+   "label": "For",
+   "parent": null
+  },
+  {
+   "id": "n23",
+   "type": "task",
+   "label": "created a patient file",
+   "parent": "n10"
+  },
+  {
+   "id": "n24",
+   "type": "task",
+   "label": "stored The registration form the print from the information system",
+   "parent": "n10"
+  },
+  {
+   "id": "n25",
+   "type": "task",
+   "label": "produced two registration cards",
+   "parent": "n10"
+  },
+  {
+   "id": "n26",
+   "type": "task",
+   "label": "added The new patient",
+   "parent": "n10"
+  },
+  {
+   "id": "n27",
+   "type": "task",
+   "label": "takes place a staff meeting",
+   "parent": null
+  },
+  {
+   "id": "n28",
+   "type": "task",
+   "label": "assigns all new patients",
+   "parent": "n12"
+  },
+  {
+   "id": "n29",
+   "type": "task",
+   "label": "recorded The assignments",
+   "parent": "n12"
+  },
+  {
+   "id": "n30",
+   "type": "task",
+   "label": "handed The assignments",
+   "parent": "n12"
+  },
+  {
+   "id": "n31",
+   "type": "task",
+   "label": "determined the medical file of the patient",
+   "parent": "n10"
+  },
+  {
+   "id": "n32",
+   "type": "task",
+   "label": "added This information",
+   "parent": "n10"
+  },
+  {
+   "id": "n33",
+   "type": "task",
+   "label": "stores the assignment of each patient of the assignment list",
+   "parent": "n10"
+  },
+  {
+   "id": "n34",
+   "type": "task",
+   "label": "passes the produced registration cards",
+   "parent": "n6"
+  },
+  {
+   "id": "n35",
+   "type": "exclusiveGateway",
+   "label": "For each patient for which",
+   "parent": null
+  },
+  {
+   "id": "n36",
+   "type": "task",
+   "label": "prepares",
+   "parent": "n10"
+  },
+  {
+   "id": "n37",
+   "type": "task",
+   "label": "sends a letter a letter",
+   "parent": "n10"
+  },
+  {
+   "id": "n38",
+   "type": "task",
+   "label": "received this copy",
+   "parent": null
+  },
+  {
+   "id": "n39",
+   "type": "task",
+   "label": "inform",
+   "parent": "n10"
+  },
+  {
+   "id": "n40",
+   "type": "task",
+   "label": "add the copy",
+   "parent": "n10"
+  },
+  {
+   "id": "n41",
+   "type": "task",
+   "label": "plans a meeting with the patient",
+   "parent": "n5"
+  },
+  {
+   "id": "n42",
+   "type": "task",
+   "label": "examined the patient",
+   "parent": "n5"
+  },
+  {
+   "id": "n43",
+   "type": "task",
+   "label": "registered Additional observations",
+   "parent": "n5"
+  },
+  {
+   "id": "n44",
+   "type": "task",
+   "label": "puts a copy of these notes",
+   "parent": "n5"
+  },
+  {
+   "id": "n45",
+   "type": "task",
+   "label": "added The standard checklist",
+   "parent": "n5"
+  },
+  {
+   "id": "n46",
+   "type": "task",
+   "label": "plans the first meeting",
+   "parent": "n9"
+  },
+  {
+   "id": "n47",
+   "type": "exclusiveGateway",
+   "label": "if",
+   "parent": null
+  },
+  {
+   "id": "n48",
+   "type": "task",
+   "label": "types out these tapes",
+   "parent": "n10"
+  },
+  {
+   "id": "n49",
+   "type": "task",
+   "label": "added the information",
+   "parent": "n10"
+  },
+  {
+   "id": "n50",
+   "type": "task",
+   "label": "puts the patient",
+   "parent": "n10"
+  },
+  {
+   "id": "n51",
+   "type": "task",
+   "label": "provide a list of these patients",
+   "parent": "n13"
+  },
+  {
+   "id": "n52",
+   "type": "task",
+   "label": "formulate a treatment plan",
+   "parent": "n4"
+  },
+  {
+   "id": "n53",
+   "type": "endEvent",
+   "label": "",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "sequenceFlow",
+   "source": "n14",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "sequenceFlow",
+   "source": "n15",
+   "target": "n16",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "sequenceFlow",
+   "source": "n16",
+   "target": "n17",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "sequenceFlow",
+   "source": "n17",
+   "target": "n18",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "sequenceFlow",
+   "source": "n18",
+   "target": "n19",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "sequenceFlow",
+   "source": "n19",
+   "target": "n20",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "sequenceFlow",
+   "source": "n20",
+   "target": "n21",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "sequenceFlow",
+   "source": "n21",
+   "target": "n22",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "sequenceFlow",
+   "source": "n22",
+   "target": "n23",
+   "label": "new patients",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "sequenceFlow",
+   "source": "n22",
+   "target": "n27",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "sequenceFlow",
+   "source": "n23",
+   "target": "n24",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "sequenceFlow",
+   "source": "n24",
+   "target": "n25",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "sequenceFlow",
+   "source": "n25",
+   "target": "n26",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "sequenceFlow",
+   "source": "n26",
+   "target": "n27",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e15",
+   "type": "sequenceFlow",
+   "source": "n27",
+   "target": "n28",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e16",
+   "type": "sequenceFlow",
+   "source": "n28",
+   "target": "n29",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e17",
+   "type": "sequenceFlow",
+   "source": "n29",
+   "target": "n31",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e18",
+   "type": "sequenceFlow",
+   "source": "n31",
+   "target": "n32",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e19",
+   "type": "sequenceFlow",
+   "source": "n32",
+   "target": "n33",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e20",
+   "type": "sequenceFlow",
+   "source": "n33",
+   "target": "n34",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e21",
+   "type": "sequenceFlow",
+   "source": "n34",
+   "target": "n35",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e22",
+   "type": "sequenceFlow",
+   "source": "n35",
+   "target": "n36",
+   "label": "the medical file is required",
+   "order": null
+  },
+  {
+   "id": "e23",
+   "type": "sequenceFlow",
+   "source": "n35",
+   "target": "n41",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e24",
+   "type": "sequenceFlow",
+   "source": "n36",
+   "target": "n37",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e25",
+   "type": "sequenceFlow",
+   "source": "n37",
+   "target": "n38",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e26",
+   "type": "sequenceFlow",
+   "source": "n38",
+   "target": "n39",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e27",
+   "type": "sequenceFlow",
+   "source": "n39",
+   "target": "n40",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e28",
+   "type": "sequenceFlow",
+   "source": "n40",
+   "target": "n41",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e29",
+   "type": "sequenceFlow",
+   "source": "n41",
+   "target": "n42",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e30",
+   "type": "sequenceFlow",
+   "source": "n42",
+   "target": "n43",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e31",
+   "type": "sequenceFlow",
+   "source": "n43",
+   "target": "n44",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e32",
+   "type": "sequenceFlow",
+   "source": "n44",
+   "target": "n45",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e33",
+   "type": "sequenceFlow",
+   "source": "n45",
+   "target": "n47",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e34",
+   "type": "sequenceFlow",
+   "source": "n46",
+   "target": "n48",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e35",
+   "type": "sequenceFlow",
+   "source": "n47",
+   "target": "n46",
+   "label": "required has been received",
+   "order": null
+  },
+  {
+   "id": "e36",
+   "type": "sequenceFlow",
+   "source": "n47",
+   "target": "n50",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e37",
+   "type": "sequenceFlow",
+   "source": "n48",
+   "target": "n49",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e38",
+   "type": "sequenceFlow",
+   "source": "n49",
+   "target": "n50",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e39",
+   "type": "sequenceFlow",
+   "source": "n50",
+   "target": "n51",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e40",
+   "type": "sequenceFlow",
+   "source": "n51",
+   "target": "n52",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e41",
+   "type": "sequenceFlow",
+   "source": "n1",
+   "target": "n14",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e42",
+   "type": "sequenceFlow",
+   "source": "n1",
+   "target": "n30",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e43",
+   "type": "sequenceFlow",
+   "source": "n30",
+   "target": "n53",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e44",
+   "type": "sequenceFlow",
+   "source": "n52",
+   "target": "n53",
+   "label": "",
+   "order": null
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "diagram_type": "bpmn_advanced",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "startEvent",
+   "label": "",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "pool",
+   "label": "Process",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "lane",
+   "label": "Assembler AG",
+   "parent": "n2"
+  },
+  {
+   "id": "n4",
+   "type": "lane",
+   "label": "Supplier",
+   "parent": "n2"
+  },
+  {
+   "id": "n5",
+   "type": "task",
+   "label": "places an order",
+   "parent": "n3"
+  },
+  {
+   "id": "n6",
+   "type": "task",
+   "label": "sends the order",
+   "parent": "n3"
+  },
+  {
+   "id": "n7",
+   "type": "task",
+   "label": "processes the order",
+   "parent": "n4"
+  },
+  {
+   "id": "n8",
+   "type": "task",
+   "label": "sends an invoice",
+   "parent": "n4"
+  },
+  {
+   "id": "n9",
+   "type": "task",
+   "label": "receives the invoice",
+   "parent": null
+  },
+  {
+   "id": "n10",
+   "type": "endEvent",
+   "label": "",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "sequenceFlow",
+   "source": "n5",
+   "target": "n6",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "sequenceFlow",
+   "source": "n6",
+   "target": "n7",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "sequenceFlow",
+   "source": "n7",
+   "target": "n8",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "sequenceFlow",
+   "source": "n8",
+   "target": "n9",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "sequenceFlow",
+   "source": "n1",
+   "target": "n5",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "sequenceFlow",
+   "source": "n9",
+   "target": "n10",
+   "label": "",
+   "order": null
+  }
+ ]
+}

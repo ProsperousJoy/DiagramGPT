@@ -1,0 +1,480 @@
+{
+ "diagram_type": "uml_class",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "abstractClass",
+   "label": "Customer",
+   "parent": null,
+   "attributes": [
+    "nik: String",
+    "name: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n2",
+   "type": "class",
+   "label": "Individual Customer",
+   "parent": null,
+   "attributes": [
+    "birthDate: Date"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n3",
+   "type": "class",
+   "label": "Micro Business Owner",
+   "parent": null,
+   "attributes": [
+    "businessName: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n4",
+   "type": "class",
+   "label": "Savings Account",
+   "parent": null,
+   "attributes": [
+    "accountNo: String",
+    "balance: Decimal"
+   ],
+   "operations": [
+    "credit(amount)"
+   ]
+  },
+  {
+   "id": "n5",
+   "type": "class",
+   "label": "Loan Application",
+   "parent": null,
+   "attributes": [
+    "applicationId: String",
+    "amount: Decimal",
+    "submittedOn: Date"
+   ],
+   "operations": [
+    "submit()"
+   ]
+  },
+  {
+   "id": "n6",
+   "type": "enumeration",
+   "label": "Loan Status",
+   "parent": null,
+   "attributes": [
+    "DRAFT",
+    "SUBMITTED",
+    "UNDER_REVIEW",
+    "APPROVED",
+    "REJECTED"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n7",
+   "type": "class",
+   "label": "Collateral",
+   "parent": null,
+   "attributes": [
+    "type: String",
+    "value: Decimal"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n8",
+   "type": "class",
+   "label": "Credit Score",
+   "parent": null,
+   "attributes": [
+    "score: Integer"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n9",
+   "type": "class",
+   "label": "Approval Decision",
+   "parent": null,
+   "attributes": [
+    "approved: Boolean",
+    "decidedOn: Date"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n10",
+   "type": "class",
+   "label": "Loan Contract",
+   "parent": null,
+   "attributes": [
+    "contractNo: String",
+    "signedOn: Date"
+   ],
+   "operations": [
+    "sign()"
+   ]
+  },
+  {
+   "id": "n11",
+   "type": "class",
+   "label": "Repayment Schedule",
+   "parent": null,
+   "attributes": [
+    "tenorMonths: Integer"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n12",
+   "type": "class",
+   "label": "Installment",
+   "parent": null,
+   "attributes": [
+    "dueDate: Date",
+    "amount: Decimal"
+   ],
+   "operations": [
+    "pay()"
+   ]
+  },
+  {
+   "id": "n13",
+   "type": "class",
+   "label": "Disbursement",
+   "parent": null,
+   "attributes": [
+    "amount: Decimal",
+    "date: Date"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n14",
+   "type": "class",
+   "label": "Insurance Policy",
+   "parent": null,
+   "attributes": [
+    "policyNo: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n15",
+   "type": "abstractClass",
+   "label": "Bank Employee",
+   "parent": null,
+   "attributes": [
+    "employeeId: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n16",
+   "type": "class",
+   "label": "Customer Service",
+   "parent": null,
+   "attributes": [],
+   "operations": []
+  },
+  {
+   "id": "n17",
+   "type": "class",
+   "label": "Account Officer",
+   "parent": null,
+   "attributes": [],
+   "operations": [
+    "surveyCollateral()"
+   ]
+  },
+  {
+   "id": "n18",
+   "type": "class",
+   "label": "Credit Analyst",
+   "parent": null,
+   "attributes": [],
+   "operations": [
+    "scoreCredit()"
+   ]
+  },
+  {
+   "id": "n19",
+   "type": "class",
+   "label": "Branch Manager",
+   "parent": null,
+   "attributes": [
+    "approvalLimit: Decimal"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n20",
+   "type": "class",
+   "label": "Branch",
+   "parent": null,
+   "attributes": [
+    "branchCode: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n21",
+   "type": "class",
+   "label": "Credit Committee",
+   "parent": null,
+   "attributes": [],
+   "operations": []
+  },
+  {
+   "id": "n22",
+   "type": "interface",
+   "label": "Credit Bureau Service",
+   "parent": null,
+   "operations": [
+    "queryHistory(nik)"
+   ]
+  },
+  {
+   "id": "n23",
+   "type": "class",
+   "label": "SLIK Adapter",
+   "parent": null
+  },
+  {
+   "id": "n24",
+   "type": "interface",
+   "label": "Identity Verification Service",
+   "parent": null,
+   "operations": [
+    "verifyEKtp(nik)"
+   ]
+  },
+  {
+   "id": "n25",
+   "type": "class",
+   "label": "Dukcapil Adapter",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "generalization",
+   "source": "n2",
+   "target": "n1",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "generalization",
+   "source": "n3",
+   "target": "n1",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "generalization",
+   "source": "n16",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "generalization",
+   "source": "n17",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "generalization",
+   "source": "n18",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "generalization",
+   "source": "n19",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "realization",
+   "source": "n23",
+   "target": "n22",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "realization",
+   "source": "n25",
+   "target": "n24",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "composition",
+   "source": "n10",
+   "target": "n11",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "composition",
+   "source": "n11",
+   "target": "n12",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "composition",
+   "source": "n5",
+   "target": "n8",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "aggregation",
+   "source": "n20",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "aggregation",
+   "source": "n5",
+   "target": "n7",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "aggregation",
+   "source": "n21",
+   "target": "n19",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e15",
+   "type": "association",
+   "source": "n1",
+   "target": "n4",
+   "label": "owns",
+   "order": null
+  },
+  {
+   "id": "e16",
+   "type": "association",
+   "source": "n1",
+   "target": "n5",
+   "label": "submits",
+   "order": null
+  },
+  {
+   "id": "e17",
+   "type": "association",
+   "source": "n17",
+   "target": "n5",
+   "label": "surveys",
+   "order": null
+  },
+  {
+   "id": "e18",
+   "type": "association",
+   "source": "n18",
+   "target": "n5",
+   "label": "analyses",
+   "order": null
+  },
+  {
+   "id": "e19",
+   "type": "association",
+   "source": "n5",
+   "target": "n10",
+   "label": "leads to",
+   "order": null
+  },
+  {
+   "id": "e20",
+   "type": "association",
+   "source": "n5",
+   "target": "n6",
+   "label": "has status",
+   "order": null
+  },
+  {
+   "id": "e21",
+   "type": "association",
+   "source": "n10",
+   "target": "n13",
+   "label": "paid out by",
+   "order": null
+  },
+  {
+   "id": "e22",
+   "type": "association",
+   "source": "n13",
+   "target": "n4",
+   "label": "credits",
+   "order": null
+  },
+  {
+   "id": "e23",
+   "type": "association",
+   "source": "n10",
+   "target": "n14",
+   "label": "covered by",
+   "order": null
+  },
+  {
+   "id": "e24",
+   "type": "association",
+   "source": "n21",
+   "target": "n9",
+   "label": "issues",
+   "order": null
+  },
+  {
+   "id": "e25",
+   "type": "association",
+   "source": "n9",
+   "target": "n5",
+   "label": "decides",
+   "order": null
+  },
+  {
+   "id": "e26",
+   "type": "dependency",
+   "source": "n16",
+   "target": "n24",
+   "label": "uses",
+   "order": null
+  },
+  {
+   "id": "e27",
+   "type": "dependency",
+   "source": "n18",
+   "target": "n22",
+   "label": "queries",
+   "order": null
+  }
+ ]
+}

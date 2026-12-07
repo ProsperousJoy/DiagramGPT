@@ -1,0 +1,115 @@
+{
+ "diagram_type": "uml_sequence",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "actor",
+   "label": "Patient",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "actor",
+   "label": "Registration Officer",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "lifeline",
+   "label": "SIMPUS",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "lifeline",
+   "label": "BPJS Kesehatan",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "actor",
+   "label": "Doctor",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "actor",
+   "label": "Pharmacist",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "syncMessage",
+   "source": "n1",
+   "target": "n2",
+   "label": "Present BPJS card",
+   "order": 1
+  },
+  {
+   "id": "e2",
+   "type": "syncMessage",
+   "source": "n2",
+   "target": "n3",
+   "label": "Register visit",
+   "order": 2
+  },
+  {
+   "id": "e3",
+   "type": "syncMessage",
+   "source": "n3",
+   "target": "n4",
+   "label": "Check eligibility",
+   "order": 3
+  },
+  {
+   "id": "e4",
+   "type": "replyMessage",
+   "source": "n4",
+   "target": "n3",
+   "label": "Eligible",
+   "order": 4
+  },
+  {
+   "id": "e5",
+   "type": "replyMessage",
+   "source": "n3",
+   "target": "n2",
+   "label": "Visit registered",
+   "order": 5
+  },
+  {
+   "id": "e6",
+   "type": "syncMessage",
+   "source": "n5",
+   "target": "n3",
+   "label": "Save prescription",
+   "order": 6
+  },
+  {
+   "id": "e7",
+   "type": "syncMessage",
+   "source": "n6",
+   "target": "n3",
+   "label": "Get prescription",
+   "order": 7
+  },
+  {
+   "id": "e8",
+   "type": "replyMessage",
+   "source": "n3",
+   "target": "n6",
+   "label": "Prescription",
+   "order": 8
+  },
+  {
+   "id": "e9",
+   "type": "syncMessage",
+   "source": "n6",
+   "target": "n1",
+   "label": "Hand over medicine",
+   "order": 9
+  }
+ ]
+}

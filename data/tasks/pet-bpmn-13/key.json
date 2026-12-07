@@ -1,0 +1,227 @@
+{
+ "diagram_type": "bpmn_advanced",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "startEvent",
+   "label": "",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "pool",
+   "label": "Process",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "lane",
+   "label": "Company",
+   "parent": "n2"
+  },
+  {
+   "id": "n4",
+   "type": "lane",
+   "label": "They",
+   "parent": "n2"
+  },
+  {
+   "id": "n5",
+   "type": "lane",
+   "label": "Underwriters",
+   "parent": "n2"
+  },
+  {
+   "id": "n6",
+   "type": "task",
+   "label": "makes the decision to go public",
+   "parent": "n3"
+  },
+  {
+   "id": "n7",
+   "type": "task",
+   "label": "select the underwriters",
+   "parent": "n3"
+  },
+  {
+   "id": "n8",
+   "type": "task",
+   "label": "prepare a registration statement for the approval of the Securities and Exchange Commission (SEC)",
+   "parent": "n4"
+  },
+  {
+   "id": "n9",
+   "type": "task",
+   "label": "check",
+   "parent": "n4"
+  },
+  {
+   "id": "n10",
+   "type": "parallelGateway",
+   "label": "While",
+   "parent": null
+  },
+  {
+   "id": "n11",
+   "type": "task",
+   "label": "awaiting approval",
+   "parent": null
+  },
+  {
+   "id": "n12",
+   "type": "task",
+   "label": "firm up the issue price",
+   "parent": "n5"
+  },
+  {
+   "id": "n13",
+   "type": "task",
+   "label": "arrange a road show",
+   "parent": "n4"
+  },
+  {
+   "id": "n14",
+   "type": "task",
+   "label": "receive clearance",
+   "parent": "n4"
+  },
+  {
+   "id": "n15",
+   "type": "task",
+   "label": "fix the issue price",
+   "parent": "n5"
+  },
+  {
+   "id": "n16",
+   "type": "task",
+   "label": "enter into a firm commitment to buy the stock",
+   "parent": "n4"
+  },
+  {
+   "id": "n17",
+   "type": "task",
+   "label": "offer it",
+   "parent": "n4"
+  },
+  {
+   "id": "n18",
+   "type": "endEvent",
+   "label": "",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "sequenceFlow",
+   "source": "n6",
+   "target": "n7",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "sequenceFlow",
+   "source": "n7",
+   "target": "n8",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "sequenceFlow",
+   "source": "n8",
+   "target": "n9",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "sequenceFlow",
+   "source": "n9",
+   "target": "n10",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "sequenceFlow",
+   "source": "n10",
+   "target": "n11",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "sequenceFlow",
+   "source": "n10",
+   "target": "n12",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "sequenceFlow",
+   "source": "n11",
+   "target": "n14",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "sequenceFlow",
+   "source": "n12",
+   "target": "n13",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "sequenceFlow",
+   "source": "n13",
+   "target": "n14",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "sequenceFlow",
+   "source": "n14",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "sequenceFlow",
+   "source": "n15",
+   "target": "n16",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "sequenceFlow",
+   "source": "n16",
+   "target": "n17",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "sequenceFlow",
+   "source": "n1",
+   "target": "n6",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "sequenceFlow",
+   "source": "n17",
+   "target": "n18",
+   "label": "",
+   "order": null
+  }
+ ]
+}

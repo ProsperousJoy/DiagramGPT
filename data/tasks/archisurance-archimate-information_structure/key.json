@@ -1,0 +1,292 @@
+{
+ "diagram_type": "archimate",
+ "nodes": [
+  {
+   "id": "id-838",
+   "type": "DataObject",
+   "label": "Insurance Policy Data",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-946",
+   "type": "DataObject",
+   "label": "Insurance Request Data",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-796",
+   "type": "BusinessObject",
+   "label": "Legal aid Insurance Policy",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-792",
+   "type": "BusinessObject",
+   "label": "Insurance Request",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-795",
+   "type": "BusinessObject",
+   "label": "Liability Insurance Policy",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-675",
+   "type": "BusinessObject",
+   "label": "Insurance Policy",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-676",
+   "type": "Representation",
+   "label": "Claim Form",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-791",
+   "type": "BusinessObject",
+   "label": "Customer",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-793",
+   "type": "BusinessObject",
+   "label": "Travel Insurance Policy",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-837",
+   "type": "DataObject",
+   "label": "Customer File Data",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-674",
+   "type": "BusinessObject",
+   "label": "Customer File",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-673",
+   "type": "BusinessObject",
+   "label": "Damage Claim",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-794",
+   "type": "BusinessObject",
+   "label": "Car Insurance Policy",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-803",
+   "type": "BusinessObject",
+   "label": "Home Insurance Policy",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "id-839",
+   "type": "DataObject",
+   "label": "Damage Claim Data",
+   "label_id": "",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "id-965",
+   "type": "Realization",
+   "source": "id-838",
+   "target": "id-794",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-959",
+   "type": "Realization",
+   "source": "id-838",
+   "target": "id-796",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-963",
+   "type": "Realization",
+   "source": "id-838",
+   "target": "id-803",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-967",
+   "type": "Realization",
+   "source": "id-838",
+   "target": "id-793",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-961",
+   "type": "Realization",
+   "source": "id-838",
+   "target": "id-795",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-953",
+   "type": "Realization",
+   "source": "id-946",
+   "target": "id-792",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-826",
+   "type": "Specialization",
+   "source": "id-796",
+   "target": "id-675",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-824",
+   "type": "Specialization",
+   "source": "id-795",
+   "target": "id-675",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-814",
+   "type": "Aggregation",
+   "source": "id-675",
+   "target": "id-673",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-816",
+   "type": "Aggregation",
+   "source": "id-675",
+   "target": "id-792",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-718",
+   "type": "Realization",
+   "source": "id-676",
+   "target": "id-673",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-806",
+   "type": "Aggregation",
+   "source": "id-791",
+   "target": "id-674",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-818",
+   "type": "Specialization",
+   "source": "id-793",
+   "target": "id-675",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-955",
+   "type": "Realization",
+   "source": "id-837",
+   "target": "id-674",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-808",
+   "type": "Composition",
+   "source": "id-674",
+   "target": "id-792",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-810",
+   "type": "Composition",
+   "source": "id-674",
+   "target": "id-675",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-812",
+   "type": "Composition",
+   "source": "id-674",
+   "target": "id-673",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-820",
+   "type": "Specialization",
+   "source": "id-794",
+   "target": "id-675",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-822",
+   "type": "Specialization",
+   "source": "id-803",
+   "target": "id-675",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-957",
+   "type": "Realization",
+   "source": "id-839",
+   "target": "id-673",
+   "label": "",
+   "label_id": "",
+   "order": null
+  }
+ ]
+}

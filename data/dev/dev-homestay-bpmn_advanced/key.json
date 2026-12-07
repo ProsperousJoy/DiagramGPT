@@ -1,0 +1,397 @@
+{
+ "diagram_type": "bpmn_advanced",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "pool",
+   "label": "Guest",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "startEvent",
+   "label": "Need a room",
+   "parent": "n1"
+  },
+  {
+   "id": "n3",
+   "type": "task",
+   "label": "Request booking",
+   "parent": "n1"
+  },
+  {
+   "id": "n4",
+   "type": "receiveTask",
+   "label": "Receive quote",
+   "parent": "n1"
+  },
+  {
+   "id": "n5",
+   "type": "exclusiveGateway",
+   "label": "Accept quote?",
+   "parent": "n1"
+  },
+  {
+   "id": "n6",
+   "type": "task",
+   "label": "Pay deposit",
+   "parent": "n1"
+  },
+  {
+   "id": "n7",
+   "type": "receiveTask",
+   "label": "Receive confirmation",
+   "parent": "n1"
+  },
+  {
+   "id": "n8",
+   "type": "task",
+   "label": "Check in",
+   "parent": "n1"
+  },
+  {
+   "id": "n9",
+   "type": "endEvent",
+   "label": "Stay started",
+   "parent": "n1"
+  },
+  {
+   "id": "n10",
+   "type": "endEvent",
+   "label": "Booking cancelled",
+   "parent": "n1"
+  },
+  {
+   "id": "n11",
+   "type": "pool",
+   "label": "Homestay",
+   "parent": null
+  },
+  {
+   "id": "n12",
+   "type": "lane",
+   "label": "Host",
+   "parent": "n11"
+  },
+  {
+   "id": "n13",
+   "type": "lane",
+   "label": "Cleaner",
+   "parent": "n11"
+  },
+  {
+   "id": "n14",
+   "type": "messageStartEvent",
+   "label": "Booking request received",
+   "parent": "n12"
+  },
+  {
+   "id": "n15",
+   "type": "task",
+   "label": "Check availability",
+   "parent": "n12"
+  },
+  {
+   "id": "n16",
+   "type": "exclusiveGateway",
+   "label": "Room free?",
+   "parent": "n12"
+  },
+  {
+   "id": "n17",
+   "type": "endEvent",
+   "label": "Request declined",
+   "parent": "n12"
+  },
+  {
+   "id": "n18",
+   "type": "sendTask",
+   "label": "Send quote",
+   "parent": "n12"
+  },
+  {
+   "id": "n19",
+   "type": "receiveTask",
+   "label": "Receive deposit",
+   "parent": "n12"
+  },
+  {
+   "id": "n20",
+   "type": "boundaryEvent",
+   "label": "48 hours",
+   "parent": "n19"
+  },
+  {
+   "id": "n21",
+   "type": "task",
+   "label": "Release room",
+   "parent": "n12"
+  },
+  {
+   "id": "n22",
+   "type": "endEvent",
+   "label": "Booking expired",
+   "parent": "n12"
+  },
+  {
+   "id": "n23",
+   "type": "parallelGateway",
+   "label": "",
+   "parent": "n12"
+  },
+  {
+   "id": "n24",
+   "type": "sendTask",
+   "label": "Send confirmation",
+   "parent": "n12"
+  },
+  {
+   "id": "n25",
+   "type": "parallelGateway",
+   "label": "",
+   "parent": "n12"
+  },
+  {
+   "id": "n26",
+   "type": "task",
+   "label": "Welcome guest",
+   "parent": "n12"
+  },
+  {
+   "id": "n27",
+   "type": "endEvent",
+   "label": "Guest welcomed",
+   "parent": "n12"
+  },
+  {
+   "id": "n28",
+   "type": "task",
+   "label": "Clean room",
+   "parent": "n13"
+  },
+  {
+   "id": "n29",
+   "type": "task",
+   "label": "Prepare welcome kit",
+   "parent": "n13"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "sequenceFlow",
+   "source": "n2",
+   "target": "n3",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "sequenceFlow",
+   "source": "n3",
+   "target": "n4",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "sequenceFlow",
+   "source": "n4",
+   "target": "n5",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "sequenceFlow",
+   "source": "n5",
+   "target": "n6",
+   "label": "yes",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "sequenceFlow",
+   "source": "n5",
+   "target": "n10",
+   "label": "no",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "sequenceFlow",
+   "source": "n6",
+   "target": "n7",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "sequenceFlow",
+   "source": "n7",
+   "target": "n8",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "sequenceFlow",
+   "source": "n8",
+   "target": "n9",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "sequenceFlow",
+   "source": "n14",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "sequenceFlow",
+   "source": "n15",
+   "target": "n16",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "sequenceFlow",
+   "source": "n16",
+   "target": "n17",
+   "label": "no",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "sequenceFlow",
+   "source": "n16",
+   "target": "n18",
+   "label": "yes",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "sequenceFlow",
+   "source": "n18",
+   "target": "n19",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "sequenceFlow",
+   "source": "n19",
+   "target": "n23",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e15",
+   "type": "sequenceFlow",
+   "source": "n20",
+   "target": "n21",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e16",
+   "type": "sequenceFlow",
+   "source": "n21",
+   "target": "n22",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e17",
+   "type": "sequenceFlow",
+   "source": "n23",
+   "target": "n24",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e18",
+   "type": "sequenceFlow",
+   "source": "n23",
+   "target": "n28",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e19",
+   "type": "sequenceFlow",
+   "source": "n28",
+   "target": "n29",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e20",
+   "type": "sequenceFlow",
+   "source": "n24",
+   "target": "n25",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e21",
+   "type": "sequenceFlow",
+   "source": "n29",
+   "target": "n25",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e22",
+   "type": "sequenceFlow",
+   "source": "n25",
+   "target": "n26",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e23",
+   "type": "sequenceFlow",
+   "source": "n26",
+   "target": "n27",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e24",
+   "type": "messageFlow",
+   "source": "n3",
+   "target": "n14",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e25",
+   "type": "messageFlow",
+   "source": "n18",
+   "target": "n4",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e26",
+   "type": "messageFlow",
+   "source": "n6",
+   "target": "n19",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e27",
+   "type": "messageFlow",
+   "source": "n24",
+   "target": "n7",
+   "label": "",
+   "order": null
+  }
+ ]
+}

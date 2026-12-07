@@ -1,0 +1,115 @@
+{
+ "diagram_type": "uml_usecase",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "systemBoundary",
+   "label": "SIMPUS",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "useCase",
+   "label": "Register patient",
+   "parent": "n1"
+  },
+  {
+   "id": "n3",
+   "type": "useCase",
+   "label": "Verify BPJS card",
+   "parent": "n1"
+  },
+  {
+   "id": "n4",
+   "type": "useCase",
+   "label": "Record examination",
+   "parent": "n1"
+  },
+  {
+   "id": "n5",
+   "type": "useCase",
+   "label": "Issue prescription",
+   "parent": "n1"
+  },
+  {
+   "id": "n6",
+   "type": "useCase",
+   "label": "Dispense medicine",
+   "parent": "n1"
+  },
+  {
+   "id": "n7",
+   "type": "actor",
+   "label": "Registration Officer",
+   "parent": null
+  },
+  {
+   "id": "n8",
+   "type": "actor",
+   "label": "Doctor",
+   "parent": null
+  },
+  {
+   "id": "n9",
+   "type": "actor",
+   "label": "Pharmacist",
+   "parent": null
+  },
+  {
+   "id": "n10",
+   "type": "actor",
+   "label": "BPJS Kesehatan",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "association",
+   "source": "n7",
+   "target": "n2",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "association",
+   "source": "n8",
+   "target": "n4",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "association",
+   "source": "n8",
+   "target": "n5",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "association",
+   "source": "n9",
+   "target": "n6",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "association",
+   "source": "n10",
+   "target": "n3",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "include",
+   "source": "n2",
+   "target": "n3",
+   "label": "",
+   "order": null
+  }
+ ]
+}

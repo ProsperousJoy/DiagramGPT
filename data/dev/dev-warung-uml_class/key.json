@@ -1,0 +1,167 @@
+{
+ "diagram_type": "uml_class",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "class",
+   "label": "Customer",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "class",
+   "label": "Table",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "class",
+   "label": "Order",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "class",
+   "label": "OrderItem",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "class",
+   "label": "MenuItem",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "class",
+   "label": "Bill",
+   "parent": null
+  },
+  {
+   "id": "n7",
+   "type": "abstractClass",
+   "label": "Payment",
+   "parent": null
+  },
+  {
+   "id": "n8",
+   "type": "class",
+   "label": "CashPayment",
+   "parent": null
+  },
+  {
+   "id": "n9",
+   "type": "class",
+   "label": "QrisPayment",
+   "parent": null
+  },
+  {
+   "id": "n10",
+   "type": "class",
+   "label": "Waiter",
+   "parent": null
+  },
+  {
+   "id": "n11",
+   "type": "enumeration",
+   "label": "OrderStatus",
+   "parent": null
+  },
+  {
+   "id": "n12",
+   "type": "class",
+   "label": "Ingredient",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "association",
+   "source": "n1",
+   "target": "n3",
+   "label": "places",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "association",
+   "source": "n3",
+   "target": "n2",
+   "label": "served at",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "composition",
+   "source": "n3",
+   "target": "n4",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "association",
+   "source": "n4",
+   "target": "n5",
+   "label": "refers to",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "aggregation",
+   "source": "n5",
+   "target": "n12",
+   "label": "uses",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "association",
+   "source": "n6",
+   "target": "n3",
+   "label": "for",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "association",
+   "source": "n7",
+   "target": "n6",
+   "label": "settles",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "generalization",
+   "source": "n8",
+   "target": "n7",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "generalization",
+   "source": "n9",
+   "target": "n7",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "association",
+   "source": "n10",
+   "target": "n3",
+   "label": "takes",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "association",
+   "source": "n3",
+   "target": "n11",
+   "label": "status",
+   "order": null
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "diagram_type": "uml_sequence",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "actor",
+   "label": "Applicant",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "actor",
+   "label": "Technical verifier",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "actor",
+   "label": "Field inspector",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "lifeline",
+   "label": "Permit Portal",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "lifeline",
+   "label": "Document Management System",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "lifeline",
+   "label": "Regional Bank",
+   "parent": null
+  },
+  {
+   "id": "n7",
+   "type": "lifeline",
+   "label": "E-Signature Service",
+   "parent": null
+  },
+  {
+   "id": "n8",
+   "type": "lifeline",
+   "label": "OSS System",
+   "parent": null
+  },
+  {
+   "id": "n9",
+   "type": "fragmentLoop",
+   "label": "[until documents complete]",
+   "parent": null
+  },
+  {
+   "id": "n10",
+   "type": "fragmentAlt",
+   "label": "[payment confirmed]",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "syncMessage",
+   "source": "n1",
+   "target": "n4",
+   "label": "Submit application",
+   "order": 1
+  },
+  {
+   "id": "e2",
+   "type": "syncMessage",
+   "source": "n4",
+   "target": "n5",
+   "label": "Store documents",
+   "order": 2
+  },
+  {
+   "id": "e3",
+   "type": "replyMessage",
+   "source": "n5",
+   "target": "n4",
+   "label": "Document ID",
+   "order": 3
+  },
+  {
+   "id": "e4",
+   "type": "asyncMessage",
+   "source": "n4",
+   "target": "n2",
+   "label": "Notify verification task",
+   "order": 4
+  },
+  {
+   "id": "e5",
+   "type": "syncMessage",
+   "source": "n2",
+   "target": "n4",
+   "label": "Record verification result",
+   "order": 5
+  },
+  {
+   "id": "e6",
+   "type": "asyncMessage",
+   "source": "n4",
+   "target": "n3",
+   "label": "Assign inspection",
+   "order": 6
+  },
+  {
+   "id": "e7",
+   "type": "syncMessage",
+   "source": "n3",
+   "target": "n4",
+   "label": "Upload inspection report",
+   "order": 7
+  },
+  {
+   "id": "e8",
+   "type": "asyncMessage",
+   "source": "n4",
+   "target": "n1",
+   "label": "Send payment bill",
+   "order": 8
+  },
+  {
+   "id": "e9",
+   "type": "syncMessage",
+   "source": "n1",
+   "target": "n6",
+   "label": "Pay retribution",
+   "order": 9
+  },
+  {
+   "id": "e10",
+   "type": "asyncMessage",
+   "source": "n6",
+   "target": "n4",
+   "label": "Confirm payment",
+   "order": 10
+  },
+  {
+   "id": "e11",
+   "type": "syncMessage",
+   "source": "n4",
+   "target": "n7",
+   "label": "Request signature",
+   "order": 11
+  },
+  {
+   "id": "e12",
+   "type": "replyMessage",
+   "source": "n7",
+   "target": "n4",
+   "label": "Signed permit",
+   "order": 12
+  },
+  {
+   "id": "e13",
+   "type": "syncMessage",
+   "source": "n4",
+   "target": "n5",
+   "label": "Archive permit",
+   "order": 13
+  },
+  {
+   "id": "e14",
+   "type": "syncMessage",
+   "source": "n4",
+   "target": "n8",
+   "label": "Update permit status",
+   "order": 14
+  },
+  {
+   "id": "e15",
+   "type": "asyncMessage",
+   "source": "n4",
+   "target": "n1",
+   "label": "Notify permit issued",
+   "order": 15
+  }
+ ]
+}
