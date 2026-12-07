@@ -52,6 +52,35 @@ Rules:
 - `label_id` (Indonesian) is filled in when the Indonesian prompt is written.
 - `attributes`/`operations` only for class/interface/enumeration; optional and not scored in the MVP.
 - Labels: short, as a person would write them on the diagram ("Verify BPJS card", not a sentence).
+- No two nodes in one key may share the same type and label (empty-label gateways/forks are fine).
+
+### Edge direction (source -> target), used by keys AND outputs
+| Diagram | Edge type | source | target |
+| --- | --- | --- | --- |
+| BPMN | sequenceFlow | from node | to node |
+| BPMN | messageFlow | sender (pool or node) | receiver (pool or node) |
+| BPMN | association | artifact/data | activity |
+| UML class | generalization | subclass | superclass |
+| UML class | realization | implementing class | interface |
+| UML class | composition, aggregation | whole (diamond end) | part |
+| UML class | association, dependency | navigable-from / client | navigable-to / supplier |
+| UML sequence | any message | sender lifeline | receiver lifeline |
+| UML activity | controlFlow, objectFlow | from node | to node (guard in `label`) |
+| UML use case | association | actor | use case |
+| UML use case | include | base use case | included use case |
+| UML use case | extend | extending use case | base use case |
+| UML use case | generalization | child | parent |
+| UML state | transition | from state | to state (`trigger [guard] / effect` in `label`) |
+| UML component | provides / requires | component | providedInterface / requiredInterface |
+| UML component | assembly | requiring component | providing component |
+| UML component | dependency, realization | client | supplier |
+| ArchiMate | Serving | the element that serves | the element served |
+| ArchiMate | Realization | realizing element | realized element |
+| ArchiMate | Assignment | active structure / actor | behavior / role |
+| ArchiMate | Access | behavior | passive object |
+| ArchiMate | Composition, Aggregation | whole | part |
+| ArchiMate | Triggering, Flow, Influence | from | to |
+| ArchiMate | Specialization | specific | general |
 
 ## 2. Prompts
 - `prompt.en.md` is self-contained: background + what to draw ("Create a UML class diagram of ...").
