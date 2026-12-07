@@ -3,7 +3,7 @@
 
 Nodes: matched one-to-one within the same dgType by label similarity
   sim = max(fuzzy ratio, multilingual embedding cosine), against both `label` and `label_id`
-  (so an English label in an Indonesian answer still counts). A pair counts when sim >= THRESHOLD.
+  (so an English label in an Indonesian answer still counts). A pair counts when sim >= THRESHOLD (0.7).
   Unlabelled key nodes (gateways, start/end events, forks...) are matched in a second pass by
   how many of their already-matched neighbours agree.
 Edges: an output edge matches a key edge when the type is equal and both endpoints are matched
@@ -23,7 +23,7 @@ from scipy.optimize import linear_sum_assignment
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from drawio_to_graph import to_graph  # noqa: E402
 
-THRESHOLD = 0.6
+THRESHOLD = 0.7
 UNDIRECTED = {"association", "Association"}
 EMBED_MODEL = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 _embedder, _cache, USE_EMBED = None, {}, os.environ.get("DGPT_NO_EMBED") != "1"
