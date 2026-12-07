@@ -1,4 +1,4 @@
-A descriptive model that combines the common BPMN elements in one collaboration: two pools with lanes, timer, message and plain start and end events, tasks, user and service tasks, call activities, sub-processes, gateways, a data object and a data store. Create a BPMN collaboration diagram of this model.
+A descriptive model that combines the common process elements in one collaboration: two pools with lanes, timer, message and plain start and end events, tasks, user and service tasks, call activities, sub-processes, gateways, a data object and a data store. Create a BPMN collaboration diagram of this model.
 
 The pool "Participant" has no lanes. Its process starts with the timer start event "Start Event Timer" and continues to "Abstract Task 1", then "User Task 2", then "Service Task 3", and ends at "End Event None 1". "Abstract Task 1" sends a message to "Start Event Message" in the pool "Pool", and "End Event Message" in "Pool" sends a message to "Service Task 3".
 

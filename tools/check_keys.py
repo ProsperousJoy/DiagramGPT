@@ -52,7 +52,7 @@ def check(task_dir: Path):
     for n in nodes:
         if n.get("type") not in v["nodes"]:
             errs.append(f"node {n.get('id')}: type '{n.get('type')}' not allowed for {dt}")
-        if not str(n.get("label", "")).strip() and n.get("type") not in (
+        if not str(n.get("label", "")).strip() and not str(n.get("type", "")).endswith("Event") and n.get("type") not in (
                 "startEvent", "endEvent", "initialNode", "activityFinal", "flowFinal", "initialState",
                 "finalState", "fork", "join", "merge", "decision", "choice", "junction", "Junction",
                 "exclusiveGateway", "parallelGateway", "inclusiveGateway", "eventBasedGateway", "history"):

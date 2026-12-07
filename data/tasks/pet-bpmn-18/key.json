@@ -5,7 +5,7 @@
    "id": "n1",
    "type": "startEvent",
    "label": "",
-   "parent": null
+   "parent": "n8"
   },
   {
    "id": "n2",
@@ -59,13 +59,13 @@
    "id": "n10",
    "type": "task",
    "label": "receives invoices",
-   "parent": null
+   "parent": "n8"
   },
   {
    "id": "n11",
    "type": "task",
    "label": "received These",
-   "parent": null
+   "parent": "n8"
   },
   {
    "id": "n12",
@@ -125,13 +125,13 @@
    "id": "n21",
    "type": "task",
    "label": "receiving the copy of the invoice",
-   "parent": null
+   "parent": "n9"
   },
   {
    "id": "n22",
    "type": "exclusiveGateway",
-   "label": "Should",
-   "parent": null
+   "label": "",
+   "parent": "n6"
   },
   {
    "id": "n23",
@@ -154,8 +154,8 @@
   {
    "id": "n26",
    "type": "exclusiveGateway",
-   "label": "if",
-   "parent": null
+   "label": "",
+   "parent": "n6"
   },
   {
    "id": "n27",
@@ -173,7 +173,7 @@
    "id": "n29",
    "type": "task",
    "label": "sent back the copy of the invoice",
-   "parent": null
+   "parent": "n5"
   },
   {
    "id": "n30",
@@ -214,8 +214,8 @@
   {
    "id": "n36",
    "type": "exclusiveGateway",
-   "label": "If",
-   "parent": null
+   "label": "",
+   "parent": "n6"
   },
   {
    "id": "n37",
@@ -227,13 +227,13 @@
    "id": "n38",
    "type": "task",
    "label": "moves back The copy of the invoice including the docket",
-   "parent": null
+   "parent": "n6"
   },
   {
    "id": "n39",
    "type": "exclusiveGateway",
-   "label": "Should (2)",
-   "parent": null
+   "label": "",
+   "parent": "n6"
   },
   {
    "id": "n40",
@@ -257,7 +257,7 @@
    "id": "n43",
    "type": "endEvent",
    "label": "",
-   "parent": null
+   "parent": "n7"
   }
  ],
  "edges": [

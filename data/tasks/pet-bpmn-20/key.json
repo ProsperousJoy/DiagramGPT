@@ -5,7 +5,7 @@
    "id": "n1",
    "type": "startEvent",
    "label": "",
-   "parent": null
+   "parent": "n3"
   },
   {
    "id": "n2",
@@ -130,8 +130,8 @@
   {
    "id": "n22",
    "type": "exclusiveGateway",
-   "label": "For",
-   "parent": null
+   "label": "",
+   "parent": "n10"
   },
   {
    "id": "n23",
@@ -161,7 +161,7 @@
    "id": "n27",
    "type": "task",
    "label": "takes place a staff meeting",
-   "parent": null
+   "parent": "n10"
   },
   {
    "id": "n28",
@@ -208,8 +208,8 @@
   {
    "id": "n35",
    "type": "exclusiveGateway",
-   "label": "For each patient for which",
-   "parent": null
+   "label": "",
+   "parent": "n6"
   },
   {
    "id": "n36",
@@ -227,7 +227,7 @@
    "id": "n38",
    "type": "task",
    "label": "received this copy",
-   "parent": null
+   "parent": "n10"
   },
   {
    "id": "n39",
@@ -280,8 +280,8 @@
   {
    "id": "n47",
    "type": "exclusiveGateway",
-   "label": "if",
-   "parent": null
+   "label": "",
+   "parent": "n5"
   },
   {
    "id": "n48",
@@ -317,7 +317,7 @@
    "id": "n53",
    "type": "endEvent",
    "label": "",
-   "parent": null
+   "parent": "n12"
   }
  ],
  "edges": [

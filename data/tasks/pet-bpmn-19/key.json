@@ -5,7 +5,7 @@
    "id": "n1",
    "type": "startEvent",
    "label": "",
-   "parent": null
+   "parent": "n4"
   },
   {
    "id": "n2",
@@ -53,7 +53,7 @@
    "id": "n9",
    "type": "task",
    "label": "received The customer data",
-   "parent": null
+   "parent": "n4"
   },
   {
    "id": "n10",
@@ -65,43 +65,43 @@
    "id": "n11",
    "type": "task",
    "label": "compared it the internal customer data base",
-   "parent": null
+   "parent": "n5"
   },
   {
    "id": "n12",
    "type": "task",
    "label": "checked it",
-   "parent": null
+   "parent": "n5"
   },
   {
    "id": "n13",
    "type": "exclusiveGateway",
-   "label": "In case of",
-   "parent": null
+   "label": "",
+   "parent": "n5"
   },
   {
    "id": "n14",
    "type": "task",
    "label": "corrected these",
-   "parent": null
+   "parent": "n5"
   },
   {
    "id": "n15",
    "type": "exclusiveGateway",
-   "label": "In case",
-   "parent": null
+   "label": "",
+   "parent": "n5"
   },
   {
    "id": "n16",
    "type": "task",
    "label": "created a new customer object",
-   "parent": null
+   "parent": "n5"
   },
   {
    "id": "n17",
    "type": "task",
    "label": "prepare the contract documents for the power supplier switch",
-   "parent": null
+   "parent": "n5"
   },
   {
    "id": "n18",
@@ -112,32 +112,32 @@
   {
    "id": "n19",
    "type": "exclusiveGateway",
-   "label": "In case of (2)",
-   "parent": null
+   "label": "",
+   "parent": "n3"
   },
   {
    "id": "n20",
    "type": "task",
    "label": "analyzed the causing issues",
-   "parent": null
+   "parent": "n3"
   },
   {
    "id": "n21",
    "type": "task",
    "label": "resolved the causing issues",
-   "parent": null
+   "parent": "n3"
   },
   {
    "id": "n22",
    "type": "task",
    "label": "generated the contract documents",
-   "parent": null
+   "parent": "n3"
   },
   {
    "id": "n23",
    "type": "task",
    "label": "sent out a confirmation document",
-   "parent": null
+   "parent": "n3"
   },
   {
    "id": "n24",
@@ -160,8 +160,8 @@
   {
    "id": "n27",
    "type": "exclusiveGateway",
-   "label": "In the case of",
-   "parent": null
+   "label": "",
+   "parent": "n6"
   },
   {
    "id": "n28",
@@ -202,20 +202,20 @@
   {
    "id": "n34",
    "type": "exclusiveGateway",
-   "label": "either",
-   "parent": null
+   "label": "",
+   "parent": "n4"
   },
   {
    "id": "n35",
    "type": "task",
    "label": "withdraw the switch contract",
-   "parent": null
+   "parent": "n4"
   },
   {
    "id": "n36",
    "type": "task",
    "label": "confirm it",
-   "parent": null
+   "parent": "n4"
   },
   {
    "id": "n37",
@@ -226,8 +226,8 @@
   {
    "id": "n38",
    "type": "parallelGateway",
-   "label": "At the same time",
-   "parent": null
+   "label": "",
+   "parent": "n6"
   },
   {
    "id": "n39",
@@ -269,7 +269,7 @@
    "id": "n45",
    "type": "endEvent",
    "label": "",
-   "parent": null
+   "parent": "n6"
   }
  ],
  "edges": [
