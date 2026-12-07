@@ -1,0 +1,250 @@
+{
+ "diagram_type": "uml_class",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "class",
+   "label": "Album",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "AlbumId: INT",
+    "Title: NVARCHAR(160)"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n2",
+   "type": "class",
+   "label": "Artist",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "ArtistId: INT",
+    "Name: NVARCHAR(120)"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n3",
+   "type": "class",
+   "label": "Customer",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "CustomerId: INT",
+    "FirstName: NVARCHAR(40)",
+    "LastName: NVARCHAR(20)",
+    "Company: NVARCHAR(80)",
+    "Address: NVARCHAR(70)",
+    "City: NVARCHAR(40)",
+    "State: NVARCHAR(40)",
+    "Country: NVARCHAR(40)",
+    "PostalCode: NVARCHAR(10)",
+    "Phone: NVARCHAR(24)",
+    "Fax: NVARCHAR(24)",
+    "Email: NVARCHAR(60)"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n4",
+   "type": "class",
+   "label": "Employee",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "EmployeeId: INT",
+    "LastName: NVARCHAR(20)",
+    "FirstName: NVARCHAR(20)",
+    "Title: NVARCHAR(30)",
+    "BirthDate: DATETIME",
+    "HireDate: DATETIME",
+    "Address: NVARCHAR(70)",
+    "City: NVARCHAR(40)",
+    "State: NVARCHAR(40)",
+    "Country: NVARCHAR(40)",
+    "PostalCode: NVARCHAR(10)",
+    "Phone: NVARCHAR(24)",
+    "Fax: NVARCHAR(24)",
+    "Email: NVARCHAR(60)"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n5",
+   "type": "class",
+   "label": "Genre",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "GenreId: INT",
+    "Name: NVARCHAR(120)"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n6",
+   "type": "class",
+   "label": "Invoice",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "InvoiceId: INT",
+    "InvoiceDate: DATETIME",
+    "BillingAddress: NVARCHAR(70)",
+    "BillingCity: NVARCHAR(40)",
+    "BillingState: NVARCHAR(40)",
+    "BillingCountry: NVARCHAR(40)",
+    "BillingPostalCode: NVARCHAR(10)",
+    "Total: NUMERIC(10,2)"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n7",
+   "type": "class",
+   "label": "InvoiceLine",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "InvoiceLineId: INT",
+    "UnitPrice: NUMERIC(10,2)",
+    "Quantity: INT"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n8",
+   "type": "class",
+   "label": "MediaType",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "MediaTypeId: INT",
+    "Name: NVARCHAR(120)"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n9",
+   "type": "class",
+   "label": "Playlist",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "PlaylistId: INT",
+    "Name: NVARCHAR(120)"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n10",
+   "type": "class",
+   "label": "Track",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "TrackId: INT",
+    "Name: NVARCHAR(200)",
+    "Composer: NVARCHAR(220)",
+    "Milliseconds: INT",
+    "Bytes: INT",
+    "UnitPrice: NUMERIC(10,2)"
+   ],
+   "operations": []
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "association",
+   "source": "n1",
+   "target": "n2",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "association",
+   "source": "n3",
+   "target": "n4",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "association",
+   "source": "n4",
+   "target": "n4",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "association",
+   "source": "n6",
+   "target": "n3",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "association",
+   "source": "n7",
+   "target": "n6",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "association",
+   "source": "n7",
+   "target": "n10",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "association",
+   "source": "n9",
+   "target": "n10",
+   "label": "PlaylistTrack",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "association",
+   "source": "n10",
+   "target": "n1",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "association",
+   "source": "n10",
+   "target": "n5",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "association",
+   "source": "n10",
+   "target": "n8",
+   "label": "",
+   "label_id": "",
+   "order": null
+  }
+ ]
+}

@@ -232,7 +232,6 @@ def convert(doc):
     nodes_out.extend(body)
 
     # start/end events
-    incoming = {n["id"] for n in node_list}
     has_in = {e["target"] for e in edge_list}
     has_out = {e["source"] for e in edge_list}
     start_id, end_id = "start", "end"

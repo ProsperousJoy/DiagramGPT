@@ -1,0 +1,557 @@
+{
+ "diagram_type": "archimate",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "BusinessActor",
+   "label": "Shipper",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "BusinessRole",
+   "label": "Customer Service",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "BusinessRole",
+   "label": "Warehouse Staff",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "BusinessRole",
+   "label": "Dispatcher",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "BusinessRole",
+   "label": "Driver",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "BusinessRole",
+   "label": "Finance Officer",
+   "parent": null
+  },
+  {
+   "id": "n7",
+   "type": "BusinessProcess",
+   "label": "Handle booking",
+   "parent": null
+  },
+  {
+   "id": "n8",
+   "type": "BusinessProcess",
+   "label": "Receive and weigh cargo",
+   "parent": null
+  },
+  {
+   "id": "n9",
+   "type": "BusinessProcess",
+   "label": "Deliver shipment",
+   "parent": null
+  },
+  {
+   "id": "n10",
+   "type": "BusinessProcess",
+   "label": "Invoice customer",
+   "parent": null
+  },
+  {
+   "id": "n11",
+   "type": "BusinessService",
+   "label": "Freight Forwarding Service",
+   "parent": null
+  },
+  {
+   "id": "n12",
+   "type": "BusinessService",
+   "label": "Shipment Tracking Service",
+   "parent": null
+  },
+  {
+   "id": "n13",
+   "type": "BusinessObject",
+   "label": "Shipment",
+   "parent": null
+  },
+  {
+   "id": "n14",
+   "type": "BusinessObject",
+   "label": "Invoice",
+   "parent": null
+  },
+  {
+   "id": "n15",
+   "type": "ApplicationComponent",
+   "label": "Transport Management System",
+   "parent": null
+  },
+  {
+   "id": "n16",
+   "type": "ApplicationComponent",
+   "label": "Warehouse Management System",
+   "parent": null
+  },
+  {
+   "id": "n17",
+   "type": "ApplicationComponent",
+   "label": "Driver Mobile App",
+   "parent": null
+  },
+  {
+   "id": "n18",
+   "type": "ApplicationComponent",
+   "label": "Customer Tracking Portal",
+   "parent": null
+  },
+  {
+   "id": "n19",
+   "type": "ApplicationService",
+   "label": "Shipment Management Service",
+   "parent": null
+  },
+  {
+   "id": "n20",
+   "type": "ApplicationService",
+   "label": "Warehouse Handling Service",
+   "parent": null
+  },
+  {
+   "id": "n21",
+   "type": "ApplicationService",
+   "label": "Delivery Job Service",
+   "parent": null
+  },
+  {
+   "id": "n22",
+   "type": "ApplicationService",
+   "label": "Tracking Information Service",
+   "parent": null
+  },
+  {
+   "id": "n23",
+   "type": "ApplicationInterface",
+   "label": "Web Tracking Interface",
+   "parent": null
+  },
+  {
+   "id": "n24",
+   "type": "DataObject",
+   "label": "Shipment Data",
+   "parent": null
+  },
+  {
+   "id": "n25",
+   "type": "DataObject",
+   "label": "Invoice Data",
+   "parent": null
+  },
+  {
+   "id": "n26",
+   "type": "Node",
+   "label": "Cloud Hosting Platform",
+   "parent": null
+  },
+  {
+   "id": "n27",
+   "type": "SystemSoftware",
+   "label": "Message Broker",
+   "parent": null
+  },
+  {
+   "id": "n28",
+   "type": "SystemSoftware",
+   "label": "Database Server",
+   "parent": null
+  },
+  {
+   "id": "n29",
+   "type": "Device",
+   "label": "Driver Smartphone",
+   "parent": null
+  },
+  {
+   "id": "n30",
+   "type": "Device",
+   "label": "Warehouse Scanner",
+   "parent": null
+  },
+  {
+   "id": "n31",
+   "type": "CommunicationNetwork",
+   "label": "Mobile Network",
+   "parent": null
+  },
+  {
+   "id": "n32",
+   "type": "TechnologyService",
+   "label": "Messaging Service",
+   "parent": null
+  },
+  {
+   "id": "n33",
+   "type": "TechnologyService",
+   "label": "Hosting Service",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "Assignment",
+   "source": "n2",
+   "target": "n7",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "Assignment",
+   "source": "n3",
+   "target": "n8",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "Assignment",
+   "source": "n4",
+   "target": "n9",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "Assignment",
+   "source": "n5",
+   "target": "n9",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "Assignment",
+   "source": "n6",
+   "target": "n10",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "Triggering",
+   "source": "n7",
+   "target": "n8",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "Triggering",
+   "source": "n8",
+   "target": "n9",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "Triggering",
+   "source": "n9",
+   "target": "n10",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "Realization",
+   "source": "n7",
+   "target": "n11",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "Realization",
+   "source": "n9",
+   "target": "n11",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "Serving",
+   "source": "n11",
+   "target": "n1",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "Serving",
+   "source": "n12",
+   "target": "n1",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "Access",
+   "source": "n7",
+   "target": "n13",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "Access",
+   "source": "n9",
+   "target": "n13",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e15",
+   "type": "Access",
+   "source": "n10",
+   "target": "n14",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e16",
+   "type": "Realization",
+   "source": "n15",
+   "target": "n19",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e17",
+   "type": "Realization",
+   "source": "n16",
+   "target": "n20",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e18",
+   "type": "Realization",
+   "source": "n17",
+   "target": "n21",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e19",
+   "type": "Realization",
+   "source": "n18",
+   "target": "n22",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e20",
+   "type": "Realization",
+   "source": "n22",
+   "target": "n12",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e21",
+   "type": "Serving",
+   "source": "n19",
+   "target": "n7",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e22",
+   "type": "Serving",
+   "source": "n19",
+   "target": "n10",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e23",
+   "type": "Serving",
+   "source": "n20",
+   "target": "n8",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e24",
+   "type": "Serving",
+   "source": "n21",
+   "target": "n9",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e25",
+   "type": "Composition",
+   "source": "n18",
+   "target": "n23",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e26",
+   "type": "Serving",
+   "source": "n23",
+   "target": "n1",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e27",
+   "type": "Access",
+   "source": "n19",
+   "target": "n24",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e28",
+   "type": "Access",
+   "source": "n19",
+   "target": "n25",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e29",
+   "type": "Realization",
+   "source": "n24",
+   "target": "n13",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e30",
+   "type": "Realization",
+   "source": "n25",
+   "target": "n14",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e31",
+   "type": "Composition",
+   "source": "n26",
+   "target": "n27",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e32",
+   "type": "Composition",
+   "source": "n26",
+   "target": "n28",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e33",
+   "type": "Realization",
+   "source": "n26",
+   "target": "n33",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e34",
+   "type": "Realization",
+   "source": "n27",
+   "target": "n32",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e35",
+   "type": "Serving",
+   "source": "n33",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e36",
+   "type": "Serving",
+   "source": "n33",
+   "target": "n16",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e37",
+   "type": "Serving",
+   "source": "n32",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e38",
+   "type": "Serving",
+   "source": "n32",
+   "target": "n18",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e39",
+   "type": "Serving",
+   "source": "n28",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e40",
+   "type": "Serving",
+   "source": "n29",
+   "target": "n17",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e41",
+   "type": "Serving",
+   "source": "n30",
+   "target": "n16",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e42",
+   "type": "Serving",
+   "source": "n17",
+   "target": "n5",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e43",
+   "type": "Association",
+   "source": "n29",
+   "target": "n31",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e44",
+   "type": "Association",
+   "source": "n26",
+   "target": "n31",
+   "label": "",
+   "order": null
+  }
+ ]
+}

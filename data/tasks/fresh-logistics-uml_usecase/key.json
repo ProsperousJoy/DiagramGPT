@@ -1,0 +1,371 @@
+{
+ "diagram_type": "uml_usecase",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "systemBoundary",
+   "label": "Logistics Platform",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "useCase",
+   "label": "Request booking",
+   "parent": "n1"
+  },
+  {
+   "id": "n3",
+   "type": "useCase",
+   "label": "Get quotation",
+   "parent": "n1"
+  },
+  {
+   "id": "n4",
+   "type": "useCase",
+   "label": "Schedule pickup",
+   "parent": "n1"
+  },
+  {
+   "id": "n5",
+   "type": "useCase",
+   "label": "Assign driver and vehicle",
+   "parent": "n1"
+  },
+  {
+   "id": "n6",
+   "type": "useCase",
+   "label": "Receive and weigh cargo",
+   "parent": "n1"
+  },
+  {
+   "id": "n7",
+   "type": "useCase",
+   "label": "Record damage report",
+   "parent": "n1"
+  },
+  {
+   "id": "n8",
+   "type": "useCase",
+   "label": "Create manifest",
+   "parent": "n1"
+  },
+  {
+   "id": "n9",
+   "type": "useCase",
+   "label": "Submit customs declaration",
+   "parent": "n1"
+  },
+  {
+   "id": "n10",
+   "type": "useCase",
+   "label": "Track shipment",
+   "parent": "n1"
+  },
+  {
+   "id": "n11",
+   "type": "useCase",
+   "label": "Deliver shipment",
+   "parent": "n1"
+  },
+  {
+   "id": "n12",
+   "type": "useCase",
+   "label": "Reschedule delivery",
+   "parent": "n1"
+  },
+  {
+   "id": "n13",
+   "type": "useCase",
+   "label": "Capture proof of delivery",
+   "parent": "n1"
+  },
+  {
+   "id": "n14",
+   "type": "useCase",
+   "label": "Issue invoice",
+   "parent": "n1"
+  },
+  {
+   "id": "n15",
+   "type": "useCase",
+   "label": "Process payment",
+   "parent": "n1"
+  },
+  {
+   "id": "n16",
+   "type": "actor",
+   "label": "Customer",
+   "parent": null
+  },
+  {
+   "id": "n17",
+   "type": "actor",
+   "label": "Shipper",
+   "parent": null
+  },
+  {
+   "id": "n18",
+   "type": "actor",
+   "label": "Recipient",
+   "parent": null
+  },
+  {
+   "id": "n19",
+   "type": "actor",
+   "label": "Customer Service",
+   "parent": null
+  },
+  {
+   "id": "n20",
+   "type": "actor",
+   "label": "Warehouse Staff",
+   "parent": null
+  },
+  {
+   "id": "n21",
+   "type": "actor",
+   "label": "Dispatcher",
+   "parent": null
+  },
+  {
+   "id": "n22",
+   "type": "actor",
+   "label": "Driver",
+   "parent": null
+  },
+  {
+   "id": "n23",
+   "type": "actor",
+   "label": "Port Agent",
+   "parent": null
+  },
+  {
+   "id": "n24",
+   "type": "actor",
+   "label": "Finance Officer",
+   "parent": null
+  },
+  {
+   "id": "n25",
+   "type": "actor",
+   "label": "Payment Bank",
+   "parent": null
+  },
+  {
+   "id": "n26",
+   "type": "actor",
+   "label": "INSW Customs System",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "association",
+   "source": "n17",
+   "target": "n2",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "association",
+   "source": "n19",
+   "target": "n2",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "association",
+   "source": "n19",
+   "target": "n3",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "association",
+   "source": "n21",
+   "target": "n4",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "association",
+   "source": "n21",
+   "target": "n5",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "association",
+   "source": "n20",
+   "target": "n6",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "association",
+   "source": "n20",
+   "target": "n7",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "association",
+   "source": "n20",
+   "target": "n8",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "association",
+   "source": "n23",
+   "target": "n9",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "association",
+   "source": "n26",
+   "target": "n9",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "association",
+   "source": "n17",
+   "target": "n10",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "association",
+   "source": "n18",
+   "target": "n10",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "association",
+   "source": "n22",
+   "target": "n11",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "association",
+   "source": "n18",
+   "target": "n11",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e15",
+   "type": "association",
+   "source": "n22",
+   "target": "n13",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e16",
+   "type": "association",
+   "source": "n24",
+   "target": "n14",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e17",
+   "type": "association",
+   "source": "n24",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e18",
+   "type": "association",
+   "source": "n25",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e19",
+   "type": "association",
+   "source": "n17",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e20",
+   "type": "include",
+   "source": "n2",
+   "target": "n3",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e21",
+   "type": "include",
+   "source": "n4",
+   "target": "n5",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e22",
+   "type": "include",
+   "source": "n11",
+   "target": "n13",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e23",
+   "type": "extend",
+   "source": "n7",
+   "target": "n6",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e24",
+   "type": "extend",
+   "source": "n12",
+   "target": "n11",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e25",
+   "type": "generalization",
+   "source": "n17",
+   "target": "n16",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e26",
+   "type": "generalization",
+   "source": "n18",
+   "target": "n16",
+   "label": "",
+   "order": null
+  }
+ ]
+}

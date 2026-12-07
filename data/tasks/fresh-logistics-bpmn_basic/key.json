@@ -1,0 +1,465 @@
+{
+ "diagram_type": "bpmn_basic",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "startEvent",
+   "label": "Booking request received",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "task",
+   "label": "Record booking",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "task",
+   "label": "Prepare quotation",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "exclusiveGateway",
+   "label": "Quote accepted?",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "endEvent",
+   "label": "Booking cancelled",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "task",
+   "label": "Schedule pickup",
+   "parent": null
+  },
+  {
+   "id": "n7",
+   "type": "task",
+   "label": "Collect cargo",
+   "parent": null
+  },
+  {
+   "id": "n8",
+   "type": "task",
+   "label": "Weigh and receive cargo",
+   "parent": null
+  },
+  {
+   "id": "n9",
+   "type": "exclusiveGateway",
+   "label": "Cargo damaged?",
+   "parent": null
+  },
+  {
+   "id": "n10",
+   "type": "task",
+   "label": "Record damage report",
+   "parent": null
+  },
+  {
+   "id": "n11",
+   "type": "task",
+   "label": "Notify shipper",
+   "parent": null
+  },
+  {
+   "id": "n12",
+   "type": "exclusiveGateway",
+   "label": "",
+   "parent": null
+  },
+  {
+   "id": "n13",
+   "type": "task",
+   "label": "Consolidate packages",
+   "parent": null
+  },
+  {
+   "id": "n14",
+   "type": "task",
+   "label": "Create manifest",
+   "parent": null
+  },
+  {
+   "id": "n15",
+   "type": "exclusiveGateway",
+   "label": "Air or sea?",
+   "parent": null
+  },
+  {
+   "id": "n16",
+   "type": "task",
+   "label": "Book air freight",
+   "parent": null
+  },
+  {
+   "id": "n17",
+   "type": "task",
+   "label": "Book sea container",
+   "parent": null
+  },
+  {
+   "id": "n18",
+   "type": "exclusiveGateway",
+   "label": "",
+   "parent": null
+  },
+  {
+   "id": "n19",
+   "type": "exclusiveGateway",
+   "label": "",
+   "parent": null
+  },
+  {
+   "id": "n20",
+   "type": "task",
+   "label": "Submit customs declaration",
+   "parent": null
+  },
+  {
+   "id": "n21",
+   "type": "exclusiveGateway",
+   "label": "Customs cleared?",
+   "parent": null
+  },
+  {
+   "id": "n22",
+   "type": "task",
+   "label": "Resolve customs query",
+   "parent": null
+  },
+  {
+   "id": "n23",
+   "type": "task",
+   "label": "Transport to destination hub",
+   "parent": null
+  },
+  {
+   "id": "n24",
+   "type": "exclusiveGateway",
+   "label": "",
+   "parent": null
+  },
+  {
+   "id": "n25",
+   "type": "task",
+   "label": "Deliver to recipient",
+   "parent": null
+  },
+  {
+   "id": "n26",
+   "type": "exclusiveGateway",
+   "label": "Delivered?",
+   "parent": null
+  },
+  {
+   "id": "n27",
+   "type": "task",
+   "label": "Reschedule delivery",
+   "parent": null
+  },
+  {
+   "id": "n28",
+   "type": "task",
+   "label": "Capture proof of delivery",
+   "parent": null
+  },
+  {
+   "id": "n29",
+   "type": "task",
+   "label": "Issue invoice",
+   "parent": null
+  },
+  {
+   "id": "n30",
+   "type": "task",
+   "label": "Receive payment",
+   "parent": null
+  },
+  {
+   "id": "n31",
+   "type": "endEvent",
+   "label": "Shipment closed",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "sequenceFlow",
+   "source": "n1",
+   "target": "n2",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "sequenceFlow",
+   "source": "n2",
+   "target": "n3",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "sequenceFlow",
+   "source": "n3",
+   "target": "n4",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "sequenceFlow",
+   "source": "n4",
+   "target": "n5",
+   "label": "no",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "sequenceFlow",
+   "source": "n4",
+   "target": "n6",
+   "label": "yes",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "sequenceFlow",
+   "source": "n6",
+   "target": "n7",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "sequenceFlow",
+   "source": "n7",
+   "target": "n8",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "sequenceFlow",
+   "source": "n8",
+   "target": "n9",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "sequenceFlow",
+   "source": "n9",
+   "target": "n10",
+   "label": "yes",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "sequenceFlow",
+   "source": "n9",
+   "target": "n12",
+   "label": "no",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "sequenceFlow",
+   "source": "n10",
+   "target": "n11",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "sequenceFlow",
+   "source": "n11",
+   "target": "n12",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "sequenceFlow",
+   "source": "n12",
+   "target": "n13",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "sequenceFlow",
+   "source": "n13",
+   "target": "n14",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e15",
+   "type": "sequenceFlow",
+   "source": "n14",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e16",
+   "type": "sequenceFlow",
+   "source": "n15",
+   "target": "n16",
+   "label": "air",
+   "order": null
+  },
+  {
+   "id": "e17",
+   "type": "sequenceFlow",
+   "source": "n15",
+   "target": "n17",
+   "label": "sea",
+   "order": null
+  },
+  {
+   "id": "e18",
+   "type": "sequenceFlow",
+   "source": "n16",
+   "target": "n18",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e19",
+   "type": "sequenceFlow",
+   "source": "n17",
+   "target": "n18",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e20",
+   "type": "sequenceFlow",
+   "source": "n18",
+   "target": "n19",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e21",
+   "type": "sequenceFlow",
+   "source": "n19",
+   "target": "n20",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e22",
+   "type": "sequenceFlow",
+   "source": "n20",
+   "target": "n21",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e23",
+   "type": "sequenceFlow",
+   "source": "n21",
+   "target": "n23",
+   "label": "yes",
+   "order": null
+  },
+  {
+   "id": "e24",
+   "type": "sequenceFlow",
+   "source": "n21",
+   "target": "n22",
+   "label": "no",
+   "order": null
+  },
+  {
+   "id": "e25",
+   "type": "sequenceFlow",
+   "source": "n22",
+   "target": "n19",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e26",
+   "type": "sequenceFlow",
+   "source": "n23",
+   "target": "n24",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e27",
+   "type": "sequenceFlow",
+   "source": "n24",
+   "target": "n25",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e28",
+   "type": "sequenceFlow",
+   "source": "n25",
+   "target": "n26",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e29",
+   "type": "sequenceFlow",
+   "source": "n26",
+   "target": "n28",
+   "label": "yes",
+   "order": null
+  },
+  {
+   "id": "e30",
+   "type": "sequenceFlow",
+   "source": "n26",
+   "target": "n27",
+   "label": "no",
+   "order": null
+  },
+  {
+   "id": "e31",
+   "type": "sequenceFlow",
+   "source": "n27",
+   "target": "n24",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e32",
+   "type": "sequenceFlow",
+   "source": "n28",
+   "target": "n29",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e33",
+   "type": "sequenceFlow",
+   "source": "n29",
+   "target": "n30",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e34",
+   "type": "sequenceFlow",
+   "source": "n30",
+   "target": "n31",
+   "label": "",
+   "order": null
+  }
+ ]
+}

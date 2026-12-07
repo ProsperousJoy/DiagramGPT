@@ -1,0 +1,414 @@
+{
+ "diagram_type": "bpmn_advanced",
+ "nodes": [
+  {
+   "id": "sid-46891B57-A9D3-4A8B-AEBF-D4BA5F3961AD",
+   "type": "pool",
+   "label": "Team-Assistant",
+   "label_id": null,
+   "parent": null
+  },
+  {
+   "id": "Process_Engine_1",
+   "type": "pool",
+   "label": "Process Engine - Invoice Receipt",
+   "label_id": null,
+   "parent": null
+  },
+  {
+   "id": "Approver",
+   "type": "lane",
+   "label": "Approver",
+   "label_id": null,
+   "parent": "Process_Engine_1"
+  },
+  {
+   "id": "teamAssistant",
+   "type": "lane",
+   "label": "Team Assistant",
+   "label_id": null,
+   "parent": "Process_Engine_1"
+  },
+  {
+   "id": "Accountant",
+   "type": "lane",
+   "label": "Accountant",
+   "label_id": null,
+   "parent": "Process_Engine_1"
+  },
+  {
+   "id": "sid-36EA43D1-0FE6-4197-AC57-7A43785B784B",
+   "type": "messageStartEvent",
+   "label": "Invoice received",
+   "label_id": null,
+   "parent": "sid-46891B57-A9D3-4A8B-AEBF-D4BA5F3961AD"
+  },
+  {
+   "id": "sid-05039C4F-59F7-4CBD-8C84-D35E27C7B5EF",
+   "type": "task",
+   "label": "Scan Invoice",
+   "label_id": null,
+   "parent": "sid-46891B57-A9D3-4A8B-AEBF-D4BA5F3961AD"
+  },
+  {
+   "id": "sid-CFAC8502-0E69-4F08-BE36-8499B8C0FA44",
+   "type": "task",
+   "label": "Archive original",
+   "label_id": null,
+   "parent": "sid-46891B57-A9D3-4A8B-AEBF-D4BA5F3961AD"
+  },
+  {
+   "id": "sid-BC9AC0B6-1785-4E35-A974-7FEF1A586B9D",
+   "type": "endEvent",
+   "label": "",
+   "label_id": null,
+   "parent": "sid-46891B57-A9D3-4A8B-AEBF-D4BA5F3961AD"
+  },
+  {
+   "id": "sid-40EC6574-E644-425C-8CE7-EE384F0C3520",
+   "type": "messageIntermediateEvent",
+   "label": "Approver to be assigned",
+   "label_id": null,
+   "parent": "sid-46891B57-A9D3-4A8B-AEBF-D4BA5F3961AD"
+  },
+  {
+   "id": "sid-64AFCE49-96A2-4A51-96CB-9DF689C37DAD",
+   "type": "task",
+   "label": "Assign approver",
+   "label_id": null,
+   "parent": "sid-46891B57-A9D3-4A8B-AEBF-D4BA5F3961AD"
+  },
+  {
+   "id": "sid-F0D29912-929D-491C-8D23-73BD80CF980A",
+   "type": "eventBasedGateway",
+   "label": "",
+   "label_id": null,
+   "parent": "sid-46891B57-A9D3-4A8B-AEBF-D4BA5F3961AD"
+  },
+  {
+   "id": "sid-B548B980-12E3-408E-9AC4-7031B85A8F2D",
+   "type": "messageIntermediateEvent",
+   "label": "Invoice review needed",
+   "label_id": null,
+   "parent": "sid-46891B57-A9D3-4A8B-AEBF-D4BA5F3961AD"
+  },
+  {
+   "id": "sid-6FC20E19-AF3A-4A77-8588-2D671C98D93D",
+   "type": "task",
+   "label": "Review and document result",
+   "label_id": null,
+   "parent": "sid-46891B57-A9D3-4A8B-AEBF-D4BA5F3961AD"
+  },
+  {
+   "id": "sid-0E349B8B-14A7-4565-988A-38F3A9B624D2",
+   "type": "timerIntermediateEvent",
+   "label": "7 days",
+   "label_id": null,
+   "parent": "sid-46891B57-A9D3-4A8B-AEBF-D4BA5F3961AD"
+  },
+  {
+   "id": "sid-282524E6-660F-431D-8F19-1C3E9E9DE817",
+   "type": "endEvent",
+   "label": "",
+   "label_id": null,
+   "parent": "sid-46891B57-A9D3-4A8B-AEBF-D4BA5F3961AD"
+  },
+  {
+   "id": "approveInvoice",
+   "type": "userTask",
+   "label": "Approve Invoice",
+   "label_id": null,
+   "parent": "Approver"
+  },
+  {
+   "id": "invoice_approved",
+   "type": "exclusiveGateway",
+   "label": "Invoice approved?",
+   "label_id": null,
+   "parent": "Approver"
+  },
+  {
+   "id": "assignApprover",
+   "type": "userTask",
+   "label": "Assign Approver",
+   "label_id": null,
+   "parent": "teamAssistant"
+  },
+  {
+   "id": "reviewInvoice",
+   "type": "userTask",
+   "label": "Rechnung klären",
+   "label_id": null,
+   "parent": "teamAssistant"
+  },
+  {
+   "id": "reviewSuccessful_gw",
+   "type": "exclusiveGateway",
+   "label": "Review successful?",
+   "label_id": null,
+   "parent": "teamAssistant"
+  },
+  {
+   "id": "invoiceNotProcessed",
+   "type": "endEvent",
+   "label": "Invoice not processed",
+   "label_id": null,
+   "parent": "teamAssistant"
+  },
+  {
+   "id": "StartEvent_1",
+   "type": "messageStartEvent",
+   "label": "Invoice received (2)",
+   "label_id": null,
+   "parent": "teamAssistant"
+  },
+  {
+   "id": "prepareBankTransfer",
+   "type": "userTask",
+   "label": "Prepare Bank Transfer",
+   "label_id": null,
+   "parent": "Accountant"
+  },
+  {
+   "id": "invoiceProcessed",
+   "type": "endEvent",
+   "label": "Invoice processed",
+   "label_id": null,
+   "parent": "Accountant"
+  },
+  {
+   "id": "archiveInvoice",
+   "type": "serviceTask",
+   "label": "Archive Invoice",
+   "label_id": null,
+   "parent": "Accountant"
+  }
+ ],
+ "edges": [
+  {
+   "id": "sid-71EF9530-A32A-49BC-A783-9B98A5801362",
+   "type": "sequenceFlow",
+   "source": "sid-F0D29912-929D-491C-8D23-73BD80CF980A",
+   "target": "sid-0E349B8B-14A7-4565-988A-38F3A9B624D2",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "sid-C0540F47-C3C0-4FA8-B000-6D87640A6178",
+   "type": "sequenceFlow",
+   "source": "sid-CFAC8502-0E69-4F08-BE36-8499B8C0FA44",
+   "target": "sid-40EC6574-E644-425C-8CE7-EE384F0C3520",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "sid-4AD2006C-9290-42B0-A904-DD8076B791C4",
+   "type": "sequenceFlow",
+   "source": "sid-40EC6574-E644-425C-8CE7-EE384F0C3520",
+   "target": "sid-64AFCE49-96A2-4A51-96CB-9DF689C37DAD",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "sid-3E8B2FCF-E408-4A5D-9455-8FDE7BB3EF96",
+   "type": "sequenceFlow",
+   "source": "sid-05039C4F-59F7-4CBD-8C84-D35E27C7B5EF",
+   "target": "sid-CFAC8502-0E69-4F08-BE36-8499B8C0FA44",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "sid-4686AFBC-E33A-4657-95A0-B2E27E704152",
+   "type": "sequenceFlow",
+   "source": "sid-F0D29912-929D-491C-8D23-73BD80CF980A",
+   "target": "sid-B548B980-12E3-408E-9AC4-7031B85A8F2D",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "sid-6CB8539C-E02A-4496-94E7-17FAECB0D4B1",
+   "type": "sequenceFlow",
+   "source": "sid-6FC20E19-AF3A-4A77-8588-2D671C98D93D",
+   "target": "sid-282524E6-660F-431D-8F19-1C3E9E9DE817",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "sid-D03CC374-8575-4F38-98B4-4DFF014C43CB",
+   "type": "sequenceFlow",
+   "source": "sid-B548B980-12E3-408E-9AC4-7031B85A8F2D",
+   "target": "sid-6FC20E19-AF3A-4A77-8588-2D671C98D93D",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "sid-3019478F-48D5-4B85-95B1-E192B9BE4183",
+   "type": "sequenceFlow",
+   "source": "sid-0E349B8B-14A7-4565-988A-38F3A9B624D2",
+   "target": "sid-BC9AC0B6-1785-4E35-A974-7FEF1A586B9D",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "sid-26030150-7369-4B7F-8264-B3ABC62BA735",
+   "type": "sequenceFlow",
+   "source": "sid-64AFCE49-96A2-4A51-96CB-9DF689C37DAD",
+   "target": "sid-F0D29912-929D-491C-8D23-73BD80CF980A",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "sid-7971C38C-2EF5-41F2-A24E-3FFCA069EDBF",
+   "type": "sequenceFlow",
+   "source": "sid-36EA43D1-0FE6-4197-AC57-7A43785B784B",
+   "target": "sid-05039C4F-59F7-4CBD-8C84-D35E27C7B5EF",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "invoiceApproved",
+   "type": "sequenceFlow",
+   "source": "invoice_approved",
+   "target": "prepareBankTransfer",
+   "label": "yes",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "invoiceNotApproved",
+   "type": "sequenceFlow",
+   "source": "invoice_approved",
+   "target": "reviewInvoice",
+   "label": "no",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "reviewSuccessful",
+   "type": "sequenceFlow",
+   "source": "reviewSuccessful_gw",
+   "target": "approveInvoice",
+   "label": "yes",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "reviewNotSuccessful",
+   "type": "sequenceFlow",
+   "source": "reviewSuccessful_gw",
+   "target": "invoiceNotProcessed",
+   "label": "no",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "sequenceFlow_180",
+   "type": "sequenceFlow",
+   "source": "approveInvoice",
+   "target": "invoice_approved",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "sequenceFlow_183",
+   "type": "sequenceFlow",
+   "source": "reviewInvoice",
+   "target": "reviewSuccessful_gw",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "sequenceFlow_178",
+   "type": "sequenceFlow",
+   "source": "assignApprover",
+   "target": "approveInvoice",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "SequenceFlow_2",
+   "type": "sequenceFlow",
+   "source": "prepareBankTransfer",
+   "target": "archiveInvoice",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "SequenceFlow_3",
+   "type": "sequenceFlow",
+   "source": "archiveInvoice",
+   "target": "invoiceProcessed",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "SequenceFlow_1",
+   "type": "sequenceFlow",
+   "source": "StartEvent_1",
+   "target": "assignApprover",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "sid-915AC9A0-CD35-4DF2-93F7-4535397622F8",
+   "type": "messageFlow",
+   "source": "sid-6FC20E19-AF3A-4A77-8588-2D671C98D93D",
+   "target": "reviewInvoice",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "sid-AB6EB7C8-DF5E-42C2-88D0-FA166583AF15",
+   "type": "messageFlow",
+   "source": "sid-64AFCE49-96A2-4A51-96CB-9DF689C37DAD",
+   "target": "assignApprover",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "sid-7A070DED-8B83-48E1-88A1-5543C481E7BC",
+   "type": "messageFlow",
+   "source": "sid-05039C4F-59F7-4CBD-8C84-D35E27C7B5EF",
+   "target": "StartEvent_1",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "sid-90902E27-C1CD-4F90-A8F2-486DA4F42117",
+   "type": "messageFlow",
+   "source": "assignApprover",
+   "target": "sid-40EC6574-E644-425C-8CE7-EE384F0C3520",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "sid-0518A412-1ED3-4CFD-A75C-69FF37EFFC16",
+   "type": "messageFlow",
+   "source": "reviewInvoice",
+   "target": "sid-B548B980-12E3-408E-9AC4-7031B85A8F2D",
+   "label": "",
+   "label_id": null,
+   "order": null
+  }
+ ]
+}

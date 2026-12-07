@@ -1,0 +1,144 @@
+{
+ "diagram_type": "bpmn_advanced",
+ "nodes": [
+  {
+   "id": "_6b5db6a9-037a-49ad-9201-09201e2aaa97",
+   "type": "startEvent",
+   "label": "Start Event",
+   "label_id": null,
+   "parent": null
+  },
+  {
+   "id": "_5a972b87-735d-454a-b31c-f52fb3afc5c7",
+   "type": "task",
+   "label": "Task 1",
+   "label_id": null,
+   "parent": null
+  },
+  {
+   "id": "_258f51eb-b764-4a71-b681-3a01cca14143",
+   "type": "endEvent",
+   "label": "End Event",
+   "label_id": null,
+   "parent": null
+  },
+  {
+   "id": "_4f7d62d7-f0e6-46bc-be00-69e02da38f65",
+   "type": "task",
+   "label": "Task 2",
+   "label_id": null,
+   "parent": null
+  },
+  {
+   "id": "_e6eb725a-34bc-45c7-aed0-9f9596cd7bee",
+   "type": "task",
+   "label": "Task 3",
+   "label_id": null,
+   "parent": null
+  },
+  {
+   "id": "_35fe57a7-1302-44e2-bf58-032f11af7ecb",
+   "type": "exclusiveGateway",
+   "label": "Gateway (Split Flow)",
+   "label_id": null,
+   "parent": null
+  },
+  {
+   "id": "_7d399717-1aba-47ac-8d7d-8aaa033255e0",
+   "type": "task",
+   "label": "Task 4",
+   "label_id": null,
+   "parent": null
+  },
+  {
+   "id": "_33c66216-391c-49c2-aa19-d8f0b7f5f91d",
+   "type": "exclusiveGateway",
+   "label": "Gateway (Merge Flows)",
+   "label_id": null,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "_b50f530c-3450-4e1a-b81f-ea346dc6e1cb",
+   "type": "sequenceFlow",
+   "source": "_6b5db6a9-037a-49ad-9201-09201e2aaa97",
+   "target": "_5a972b87-735d-454a-b31c-f52fb3afc5c7",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "_fe74c141-8843-4b00-a704-5e5e13be53b0",
+   "type": "sequenceFlow",
+   "source": "_5a972b87-735d-454a-b31c-f52fb3afc5c7",
+   "target": "_35fe57a7-1302-44e2-bf58-032f11af7ecb",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "_f1478fb7-98c4-4c01-8c15-68bd04c91535",
+   "type": "sequenceFlow",
+   "source": "_35fe57a7-1302-44e2-bf58-032f11af7ecb",
+   "target": "_4f7d62d7-f0e6-46bc-be00-69e02da38f65",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "_a3d40a56-9b7f-417e-911e-d39e7f18b90c",
+   "type": "sequenceFlow",
+   "source": "_4f7d62d7-f0e6-46bc-be00-69e02da38f65",
+   "target": "_258f51eb-b764-4a71-b681-3a01cca14143",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "_e9ebc7c7-995d-46db-86ce-d823bc2b4687",
+   "type": "sequenceFlow",
+   "source": "_e6eb725a-34bc-45c7-aed0-9f9596cd7bee",
+   "target": "_33c66216-391c-49c2-aa19-d8f0b7f5f91d",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "_698b593f-18eb-42ea-b8cd-bcd51e1514cc",
+   "type": "sequenceFlow",
+   "source": "_7d399717-1aba-47ac-8d7d-8aaa033255e0",
+   "target": "_33c66216-391c-49c2-aa19-d8f0b7f5f91d",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "_d4ce87c6-1373-45d6-a3b4-fbb2a04ee2e5",
+   "type": "sequenceFlow",
+   "source": "_33c66216-391c-49c2-aa19-d8f0b7f5f91d",
+   "target": "_258f51eb-b764-4a71-b681-3a01cca14143",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "_a1570a53-28d2-41b1-a3a2-3e50c00d747e",
+   "type": "sequenceFlow",
+   "source": "_35fe57a7-1302-44e2-bf58-032f11af7ecb",
+   "target": "_e6eb725a-34bc-45c7-aed0-9f9596cd7bee",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "_20ebb3c1-5178-4c7c-a91d-23e58f2aa73b",
+   "type": "sequenceFlow",
+   "source": "_35fe57a7-1302-44e2-bf58-032f11af7ecb",
+   "target": "_7d399717-1aba-47ac-8d7d-8aaa033255e0",
+   "label": "",
+   "label_id": null,
+   "order": null
+  }
+ ]
+}

@@ -1,0 +1,346 @@
+{
+ "diagram_type": "uml_class",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "class",
+   "label": "BillOfMaterial",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "BillOfMaterialsID: int",
+    "StartDate: datetime",
+    "EndDate: datetime",
+    "BOMLevel: smallint",
+    "PerAssemblyQty: decimal(8, 2)",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n2",
+   "type": "class",
+   "label": "Location",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "LocationID: smallint",
+    "Name: Name",
+    "CostRate: smallmoney",
+    "Availability: decimal(8, 2)",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n3",
+   "type": "class",
+   "label": "Product",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "ProductID: int",
+    "Name: Name",
+    "ProductNumber: nvarchar(25)",
+    "MakeFlag: Flag",
+    "FinishedGoodsFlag: Flag",
+    "Color: nvarchar(15)",
+    "SafetyStockLevel: smallint",
+    "ReorderPoint: smallint",
+    "StandardCost: money",
+    "ListPrice: money",
+    "Size: nvarchar(5)",
+    "Weight: decimal(8, 2)",
+    "DaysToManufacture: int",
+    "ProductLine: nchar(2)",
+    "Class: nchar(2)",
+    "Style: nchar(2)",
+    "SellStartDate: datetime",
+    "SellEndDate: datetime",
+    "DiscontinuedDate: datetime",
+    "rowguid: uniqueidentifier ROWGUIDCOL",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n4",
+   "type": "class",
+   "label": "ProductCostHistory",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "StartDate: datetime",
+    "EndDate: datetime",
+    "StandardCost: money",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n5",
+   "type": "class",
+   "label": "ProductInventory",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "Shelf: nvarchar(10)",
+    "Bin: tinyint",
+    "Quantity: smallint",
+    "rowguid: uniqueidentifier ROWGUIDCOL",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n6",
+   "type": "class",
+   "label": "ProductModel",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "ProductModelID: int",
+    "Name: Name",
+    "CatalogDescription: XML(Production.ProductDescriptionSchemaCollection)",
+    "Instructions: XML(Production.ManuInstructionsSchemaCollection)",
+    "rowguid: uniqueidentifier ROWGUIDCOL",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n7",
+   "type": "class",
+   "label": "ProductSubcategory",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "ProductSubcategoryID: int",
+    "Name: Name",
+    "rowguid: uniqueidentifier ROWGUIDCOL",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n8",
+   "type": "class",
+   "label": "ScrapReason",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "ScrapReasonID: smallint",
+    "Name: Name",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n9",
+   "type": "class",
+   "label": "TransactionHistory",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "TransactionID: int",
+    "ReferenceOrderID: int",
+    "ReferenceOrderLineID: int",
+    "TransactionDate: datetime",
+    "TransactionType: nchar(1)",
+    "Quantity: int",
+    "ActualCost: money",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n10",
+   "type": "class",
+   "label": "TransactionHistoryArchive",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "TransactionID: int",
+    "ProductID: int",
+    "ReferenceOrderID: int",
+    "ReferenceOrderLineID: int",
+    "TransactionDate: datetime",
+    "TransactionType: nchar(1)",
+    "Quantity: int",
+    "ActualCost: money",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n11",
+   "type": "class",
+   "label": "UnitMeasure",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "UnitMeasureCode: nchar(3)",
+    "Name: Name",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n12",
+   "type": "class",
+   "label": "WorkOrder",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "WorkOrderID: int",
+    "OrderQty: int",
+    "StockedQty: computed",
+    "ScrappedQty: smallint",
+    "StartDate: datetime",
+    "EndDate: datetime",
+    "DueDate: datetime",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n13",
+   "type": "class",
+   "label": "WorkOrderRouting",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "ProductID: int",
+    "OperationSequence: smallint",
+    "ScheduledStartDate: datetime",
+    "ScheduledEndDate: datetime",
+    "ActualStartDate: datetime",
+    "ActualEndDate: datetime",
+    "ActualResourceHrs: decimal(9, 4)",
+    "PlannedCost: money",
+    "ActualCost: money",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "association",
+   "source": "n1",
+   "target": "n3",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "association",
+   "source": "n1",
+   "target": "n11",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "association",
+   "source": "n3",
+   "target": "n11",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "association",
+   "source": "n3",
+   "target": "n6",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "association",
+   "source": "n3",
+   "target": "n7",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "association",
+   "source": "n4",
+   "target": "n3",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "association",
+   "source": "n5",
+   "target": "n2",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "association",
+   "source": "n5",
+   "target": "n3",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "association",
+   "source": "n9",
+   "target": "n3",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "association",
+   "source": "n12",
+   "target": "n3",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "association",
+   "source": "n12",
+   "target": "n8",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "association",
+   "source": "n13",
+   "target": "n2",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "association",
+   "source": "n13",
+   "target": "n12",
+   "label": "",
+   "label_id": "",
+   "order": null
+  }
+ ]
+}

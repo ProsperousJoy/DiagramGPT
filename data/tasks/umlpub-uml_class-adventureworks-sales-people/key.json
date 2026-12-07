@@ -1,0 +1,414 @@
+{
+ "diagram_type": "uml_class",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "class",
+   "label": "Address",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "AddressID: int",
+    "AddressLine1: nvarchar(60)",
+    "AddressLine2: nvarchar(60)",
+    "City: nvarchar(30)",
+    "PostalCode: nvarchar(15)",
+    "SpatialLocation: geography",
+    "rowguid: uniqueidentifier ROWGUIDCOL",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n2",
+   "type": "class",
+   "label": "BusinessEntity",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "BusinessEntityID: int",
+    "rowguid: uniqueidentifier ROWGUIDCOL",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n3",
+   "type": "class",
+   "label": "CountryRegion",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "CountryRegionCode: nvarchar(3)",
+    "Name: Name",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n4",
+   "type": "class",
+   "label": "Customer",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "CustomerID: int",
+    "AccountNumber: computed",
+    "rowguid: uniqueidentifier ROWGUIDCOL",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n5",
+   "type": "class",
+   "label": "Employee",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "NationalIDNumber: nvarchar(15)",
+    "LoginID: nvarchar(256)",
+    "OrganizationNode: hierarchyid",
+    "OrganizationLevel: computed",
+    "JobTitle: nvarchar(50)",
+    "BirthDate: date",
+    "MaritalStatus: nchar(1)",
+    "Gender: nchar(1)",
+    "HireDate: date",
+    "SalariedFlag: Flag",
+    "VacationHours: smallint",
+    "SickLeaveHours: smallint",
+    "CurrentFlag: Flag",
+    "rowguid: uniqueidentifier ROWGUIDCOL",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n6",
+   "type": "class",
+   "label": "Person",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "PersonType: nchar(2)",
+    "NameStyle: NameStyle",
+    "Title: nvarchar(8)",
+    "FirstName: Name",
+    "MiddleName: Name",
+    "LastName: Name",
+    "Suffix: nvarchar(10)",
+    "EmailPromotion: int",
+    "AdditionalContactInfo: XML(Person.AdditionalContactInfoSchemaCollection)",
+    "Demographics: XML(Person.IndividualSurveySchemaCollection)",
+    "rowguid: uniqueidentifier ROWGUIDCOL",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n7",
+   "type": "class",
+   "label": "SalesOrderHeader",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "SalesOrderID: int",
+    "RevisionNumber: tinyint",
+    "OrderDate: datetime",
+    "DueDate: datetime",
+    "ShipDate: datetime",
+    "Status: tinyint",
+    "OnlineOrderFlag: Flag",
+    "SalesOrderNumber: computed",
+    "PurchaseOrderNumber: OrderNumber",
+    "AccountNumber: AccountNumber",
+    "CreditCardApprovalCode: varchar(15)",
+    "SubTotal: money",
+    "TaxAmt: money",
+    "Freight: money",
+    "TotalDue: computed",
+    "Comment: nvarchar(128)",
+    "rowguid: uniqueidentifier ROWGUIDCOL",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n8",
+   "type": "class",
+   "label": "SalesPerson",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "SalesQuota: money",
+    "Bonus: money",
+    "CommissionPct: smallmoney",
+    "SalesYTD: money",
+    "SalesLastYear: money",
+    "rowguid: uniqueidentifier ROWGUIDCOL",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n9",
+   "type": "class",
+   "label": "SalesPersonQuotaHistory",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "QuotaDate: datetime",
+    "SalesQuota: money",
+    "rowguid: uniqueidentifier ROWGUIDCOL",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n10",
+   "type": "class",
+   "label": "SalesTerritory",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "TerritoryID: int",
+    "Name: Name",
+    "Group: nvarchar(50)",
+    "SalesYTD: money",
+    "SalesLastYear: money",
+    "CostYTD: money",
+    "CostLastYear: money",
+    "rowguid: uniqueidentifier ROWGUIDCOL",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n11",
+   "type": "class",
+   "label": "SalesTerritoryHistory",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "StartDate: datetime",
+    "EndDate: datetime",
+    "rowguid: uniqueidentifier ROWGUIDCOL",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n12",
+   "type": "class",
+   "label": "StateProvince",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "StateProvinceID: int",
+    "StateProvinceCode: nchar(3)",
+    "IsOnlyStateProvinceFlag: Flag",
+    "Name: Name",
+    "rowguid: uniqueidentifier ROWGUIDCOL",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n13",
+   "type": "class",
+   "label": "Store",
+   "label_id": "",
+   "parent": null,
+   "attributes": [
+    "Name: Name",
+    "Demographics: XML(Sales.StoreSurveySchemaCollection)",
+    "rowguid: uniqueidentifier ROWGUIDCOL",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "association",
+   "source": "n1",
+   "target": "n12",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "association",
+   "source": "n4",
+   "target": "n6",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "association",
+   "source": "n4",
+   "target": "n13",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "association",
+   "source": "n4",
+   "target": "n10",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "association",
+   "source": "n5",
+   "target": "n6",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "association",
+   "source": "n6",
+   "target": "n2",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "association",
+   "source": "n7",
+   "target": "n1",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "association",
+   "source": "n7",
+   "target": "n4",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "association",
+   "source": "n7",
+   "target": "n8",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "association",
+   "source": "n7",
+   "target": "n10",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "association",
+   "source": "n8",
+   "target": "n5",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "association",
+   "source": "n8",
+   "target": "n10",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "association",
+   "source": "n9",
+   "target": "n8",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "association",
+   "source": "n10",
+   "target": "n3",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e15",
+   "type": "association",
+   "source": "n11",
+   "target": "n8",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e16",
+   "type": "association",
+   "source": "n11",
+   "target": "n10",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e17",
+   "type": "association",
+   "source": "n12",
+   "target": "n3",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e18",
+   "type": "association",
+   "source": "n12",
+   "target": "n10",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e19",
+   "type": "association",
+   "source": "n13",
+   "target": "n2",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e20",
+   "type": "association",
+   "source": "n13",
+   "target": "n8",
+   "label": "",
+   "label_id": "",
+   "order": null
+  }
+ ]
+}

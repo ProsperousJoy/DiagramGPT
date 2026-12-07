@@ -1,0 +1,282 @@
+{
+ "diagram_type": "bpmn_advanced",
+ "nodes": [
+  {
+   "id": "_046bff4f-cea3-4512-a6b1-30517fb29f2c",
+   "type": "pool",
+   "label": "Pool",
+   "label_id": null,
+   "parent": null
+  },
+  {
+   "id": "_17bebb0f-f31e-475a-b1b1-76fcc2da172b",
+   "type": "lane",
+   "label": "Lane 1",
+   "label_id": null,
+   "parent": null
+  },
+  {
+   "id": "_cc1845d0-ec34-44d3-8ba5-4981040d8dfe",
+   "type": "lane",
+   "label": "Lane 2",
+   "label_id": null,
+   "parent": null
+  },
+  {
+   "id": "_ab851300-b5de-4ad3-bbec-215553757fc8",
+   "type": "task",
+   "label": "Task 1",
+   "label_id": null,
+   "parent": "_046bff4f-cea3-4512-a6b1-30517fb29f2c"
+  },
+  {
+   "id": "_80d1f02b-f39c-45c2-b731-43df75d81779",
+   "type": "task",
+   "label": "Task 2",
+   "label_id": null,
+   "parent": "_046bff4f-cea3-4512-a6b1-30517fb29f2c"
+  },
+  {
+   "id": "_6e79c19f-749d-48c4-8271-d9ca028354fa",
+   "type": "endEvent",
+   "label": "End Event 1",
+   "label_id": null,
+   "parent": "_046bff4f-cea3-4512-a6b1-30517fb29f2c"
+  },
+  {
+   "id": "_c03f2b1f-32dc-41ef-b325-c9811a814fbe",
+   "type": "startEvent",
+   "label": "Start Event 1",
+   "label_id": null,
+   "parent": "_046bff4f-cea3-4512-a6b1-30517fb29f2c"
+  },
+  {
+   "id": "_1c347d0d-750b-4c09-980d-6877caae409b",
+   "type": "task",
+   "label": "Task 5",
+   "label_id": null,
+   "parent": "_17bebb0f-f31e-475a-b1b1-76fcc2da172b"
+  },
+  {
+   "id": "_65d1bebf-e613-4317-acb2-b12b69fc67ff",
+   "type": "startEvent",
+   "label": "Start Event 2",
+   "label_id": null,
+   "parent": "_17bebb0f-f31e-475a-b1b1-76fcc2da172b"
+  },
+  {
+   "id": "_ee35fa2c-dfea-40cf-a469-845b765a7b50",
+   "type": "subProcess",
+   "label": "Expanded Sub-Process 1",
+   "label_id": null,
+   "parent": "_17bebb0f-f31e-475a-b1b1-76fcc2da172b"
+  },
+  {
+   "id": "_1ffaa550-3225-4c6a-a391-3aaf224723af",
+   "type": "startEvent",
+   "label": "Start Event 3",
+   "label_id": null,
+   "parent": "_ee35fa2c-dfea-40cf-a469-845b765a7b50"
+  },
+  {
+   "id": "_09532ad3-e571-4214-b580-7bebf4bb68b1",
+   "type": "task",
+   "label": "Task 4",
+   "label_id": null,
+   "parent": "_ee35fa2c-dfea-40cf-a469-845b765a7b50"
+  },
+  {
+   "id": "_3e5ac6ed-88d6-4f82-a647-6b253b80b004",
+   "type": "endEvent",
+   "label": "End Event 3",
+   "label_id": null,
+   "parent": "_ee35fa2c-dfea-40cf-a469-845b765a7b50"
+  },
+  {
+   "id": "_7c434d45-d319-457b-9fd6-853c218bc3f1",
+   "type": "endEvent",
+   "label": "End Event 2",
+   "label_id": null,
+   "parent": "_17bebb0f-f31e-475a-b1b1-76fcc2da172b"
+  },
+  {
+   "id": "_6fed62c8-8241-4a1d-ae67-266fda7dcead",
+   "type": "task",
+   "label": "Task 3",
+   "label_id": null,
+   "parent": "_17bebb0f-f31e-475a-b1b1-76fcc2da172b"
+  },
+  {
+   "id": "_8e6cecb7-b247-4c43-a6b6-532fb6a89753",
+   "type": "endEvent",
+   "label": "End Event 5",
+   "label_id": null,
+   "parent": "_cc1845d0-ec34-44d3-8ba5-4981040d8dfe"
+  },
+  {
+   "id": "_f52b6ad0-4dcc-4053-b696-b924dda01db5",
+   "type": "subProcess",
+   "label": "Expanded Sub-Process 2",
+   "label_id": null,
+   "parent": "_cc1845d0-ec34-44d3-8ba5-4981040d8dfe"
+  },
+  {
+   "id": "_47bef337-7915-459d-a9cd-e9c87c98f8fa",
+   "type": "startEvent",
+   "label": "Start Event 4",
+   "label_id": null,
+   "parent": "_f52b6ad0-4dcc-4053-b696-b924dda01db5"
+  },
+  {
+   "id": "_15f8f2a4-5e55-4159-b349-403ac4cbdefb",
+   "type": "task",
+   "label": "Task 6",
+   "label_id": null,
+   "parent": "_f52b6ad0-4dcc-4053-b696-b924dda01db5"
+  },
+  {
+   "id": "_bb8b7952-0991-4b7c-a851-97327832d7b8",
+   "type": "endEvent",
+   "label": "End Event 4",
+   "label_id": null,
+   "parent": "_f52b6ad0-4dcc-4053-b696-b924dda01db5"
+  }
+ ],
+ "edges": [
+  {
+   "id": "_44b1d373-57a1-4b8e-ba2e-3204c32519e5",
+   "type": "sequenceFlow",
+   "source": "_c03f2b1f-32dc-41ef-b325-c9811a814fbe",
+   "target": "_ab851300-b5de-4ad3-bbec-215553757fc8",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "_f35e3b07-7b1f-433d-9595-7fdea8996954",
+   "type": "sequenceFlow",
+   "source": "_80d1f02b-f39c-45c2-b731-43df75d81779",
+   "target": "_6e79c19f-749d-48c4-8271-d9ca028354fa",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "_6b7f2411-77f7-4152-be39-d8dbeb8bc460",
+   "type": "sequenceFlow",
+   "source": "_ab851300-b5de-4ad3-bbec-215553757fc8",
+   "target": "_80d1f02b-f39c-45c2-b731-43df75d81779",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "_3580d9ba-4f79-48c1-96da-090bd5e5172d",
+   "type": "sequenceFlow",
+   "source": "_1ffaa550-3225-4c6a-a391-3aaf224723af",
+   "target": "_09532ad3-e571-4214-b580-7bebf4bb68b1",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "_f5e6dc98-8c79-4e6b-aef9-c3f3bdc09136",
+   "type": "sequenceFlow",
+   "source": "_09532ad3-e571-4214-b580-7bebf4bb68b1",
+   "target": "_3e5ac6ed-88d6-4f82-a647-6b253b80b004",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "_807d5f9c-e4e5-49fc-b44a-da9743a94556",
+   "type": "sequenceFlow",
+   "source": "_47bef337-7915-459d-a9cd-e9c87c98f8fa",
+   "target": "_15f8f2a4-5e55-4159-b349-403ac4cbdefb",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "_237d3b22-6012-49f7-90a3-cd259426caf9",
+   "type": "sequenceFlow",
+   "source": "_15f8f2a4-5e55-4159-b349-403ac4cbdefb",
+   "target": "_bb8b7952-0991-4b7c-a851-97327832d7b8",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "_1873ed55-ba18-433f-8d1a-eb84d18da049",
+   "type": "sequenceFlow",
+   "source": "_6fed62c8-8241-4a1d-ae67-266fda7dcead",
+   "target": "_ee35fa2c-dfea-40cf-a469-845b765a7b50",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "_ebbaed22-6fcb-4af7-8b7a-7ebc9cc7f150",
+   "type": "sequenceFlow",
+   "source": "_ee35fa2c-dfea-40cf-a469-845b765a7b50",
+   "target": "_1c347d0d-750b-4c09-980d-6877caae409b",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "_0020ed6a-6dde-499f-9fda-36c8bde20ec6",
+   "type": "sequenceFlow",
+   "source": "_1c347d0d-750b-4c09-980d-6877caae409b",
+   "target": "_7c434d45-d319-457b-9fd6-853c218bc3f1",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "_08d345a0-2bc3-4988-bfb2-7c2576839505",
+   "type": "sequenceFlow",
+   "source": "_6fed62c8-8241-4a1d-ae67-266fda7dcead",
+   "target": "_f52b6ad0-4dcc-4053-b696-b924dda01db5",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "_1f3792a7-da0f-4621-8c10-a04b67e33f5b",
+   "type": "sequenceFlow",
+   "source": "_f52b6ad0-4dcc-4053-b696-b924dda01db5",
+   "target": "_8e6cecb7-b247-4c43-a6b6-532fb6a89753",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "_486d13e4-86ef-49b2-bba9-f03435494f0e",
+   "type": "sequenceFlow",
+   "source": "_65d1bebf-e613-4317-acb2-b12b69fc67ff",
+   "target": "_6fed62c8-8241-4a1d-ae67-266fda7dcead",
+   "label": "",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "_b467921a-ef7b-44c5-bf78-fd624c400d17",
+   "type": "messageFlow",
+   "source": "_ab851300-b5de-4ad3-bbec-215553757fc8",
+   "target": "_6fed62c8-8241-4a1d-ae67-266fda7dcead",
+   "label": "Message Flow 1",
+   "label_id": null,
+   "order": null
+  },
+  {
+   "id": "_c311cc87-677e-47a4-bdb1-8744c4ec3147",
+   "type": "messageFlow",
+   "source": "_1c347d0d-750b-4c09-980d-6877caae409b",
+   "target": "_80d1f02b-f39c-45c2-b731-43df75d81779",
+   "label": "Message Flow 2",
+   "label_id": null,
+   "order": null
+  }
+ ]
+}

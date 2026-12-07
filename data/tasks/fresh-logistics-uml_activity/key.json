@@ -1,0 +1,531 @@
+{
+ "diagram_type": "uml_activity",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "partition",
+   "label": "Customer Service",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "partition",
+   "label": "Warehouse",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "partition",
+   "label": "Dispatch",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "partition",
+   "label": "Port Agent",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "partition",
+   "label": "Finance",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "initialNode",
+   "label": "",
+   "parent": "n1"
+  },
+  {
+   "id": "n7",
+   "type": "action",
+   "label": "Receive booking",
+   "parent": "n1"
+  },
+  {
+   "id": "n8",
+   "type": "action",
+   "label": "Prepare quotation",
+   "parent": "n1"
+  },
+  {
+   "id": "n9",
+   "type": "decision",
+   "label": "",
+   "parent": "n1"
+  },
+  {
+   "id": "n10",
+   "type": "flowFinal",
+   "label": "Booking cancelled",
+   "parent": "n1"
+  },
+  {
+   "id": "n11",
+   "type": "action",
+   "label": "Create shipment",
+   "parent": "n1"
+  },
+  {
+   "id": "n12",
+   "type": "action",
+   "label": "Assign driver and vehicle",
+   "parent": "n3"
+  },
+  {
+   "id": "n13",
+   "type": "action",
+   "label": "Collect cargo",
+   "parent": "n3"
+  },
+  {
+   "id": "n14",
+   "type": "action",
+   "label": "Weigh and receive cargo",
+   "parent": "n2"
+  },
+  {
+   "id": "n15",
+   "type": "decision",
+   "label": "",
+   "parent": "n2"
+  },
+  {
+   "id": "n16",
+   "type": "action",
+   "label": "Record damage report",
+   "parent": "n2"
+  },
+  {
+   "id": "n17",
+   "type": "action",
+   "label": "Notify shipper",
+   "parent": "n1"
+  },
+  {
+   "id": "n18",
+   "type": "merge",
+   "label": "",
+   "parent": "n2"
+  },
+  {
+   "id": "n19",
+   "type": "fork",
+   "label": "",
+   "parent": "n2"
+  },
+  {
+   "id": "n20",
+   "type": "action",
+   "label": "Consolidate packages",
+   "parent": "n2"
+  },
+  {
+   "id": "n21",
+   "type": "action",
+   "label": "Book vessel space",
+   "parent": "n4"
+  },
+  {
+   "id": "n22",
+   "type": "join",
+   "label": "",
+   "parent": "n4"
+  },
+  {
+   "id": "n23",
+   "type": "action",
+   "label": "Create manifest",
+   "parent": "n2"
+  },
+  {
+   "id": "n24",
+   "type": "objectNode",
+   "label": "Manifest",
+   "parent": "n2"
+  },
+  {
+   "id": "n25",
+   "type": "merge",
+   "label": "",
+   "parent": "n4"
+  },
+  {
+   "id": "n26",
+   "type": "action",
+   "label": "Submit customs declaration",
+   "parent": "n4"
+  },
+  {
+   "id": "n27",
+   "type": "decision",
+   "label": "",
+   "parent": "n4"
+  },
+  {
+   "id": "n28",
+   "type": "action",
+   "label": "Ship cargo to destination hub",
+   "parent": "n4"
+  },
+  {
+   "id": "n29",
+   "type": "action",
+   "label": "Resolve customs query",
+   "parent": "n4"
+  },
+  {
+   "id": "n30",
+   "type": "merge",
+   "label": "",
+   "parent": "n3"
+  },
+  {
+   "id": "n31",
+   "type": "action",
+   "label": "Deliver to recipient",
+   "parent": "n3"
+  },
+  {
+   "id": "n32",
+   "type": "decision",
+   "label": "",
+   "parent": "n3"
+  },
+  {
+   "id": "n33",
+   "type": "action",
+   "label": "Capture proof of delivery",
+   "parent": "n3"
+  },
+  {
+   "id": "n34",
+   "type": "action",
+   "label": "Reschedule delivery",
+   "parent": "n3"
+  },
+  {
+   "id": "n35",
+   "type": "objectNode",
+   "label": "Proof of delivery",
+   "parent": "n3"
+  },
+  {
+   "id": "n36",
+   "type": "action",
+   "label": "Issue invoice",
+   "parent": "n5"
+  },
+  {
+   "id": "n37",
+   "type": "action",
+   "label": "Receive payment",
+   "parent": "n5"
+  },
+  {
+   "id": "n38",
+   "type": "activityFinal",
+   "label": "Shipment closed",
+   "parent": "n5"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "controlFlow",
+   "source": "n6",
+   "target": "n7",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "controlFlow",
+   "source": "n7",
+   "target": "n8",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "controlFlow",
+   "source": "n8",
+   "target": "n9",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "controlFlow",
+   "source": "n9",
+   "target": "n10",
+   "label": "rejected",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "controlFlow",
+   "source": "n9",
+   "target": "n11",
+   "label": "accepted",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "controlFlow",
+   "source": "n11",
+   "target": "n12",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "controlFlow",
+   "source": "n12",
+   "target": "n13",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "controlFlow",
+   "source": "n13",
+   "target": "n14",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "controlFlow",
+   "source": "n14",
+   "target": "n15",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "controlFlow",
+   "source": "n15",
+   "target": "n16",
+   "label": "damaged",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "controlFlow",
+   "source": "n15",
+   "target": "n18",
+   "label": "intact",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "controlFlow",
+   "source": "n16",
+   "target": "n17",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "controlFlow",
+   "source": "n17",
+   "target": "n18",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "controlFlow",
+   "source": "n18",
+   "target": "n19",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e15",
+   "type": "controlFlow",
+   "source": "n19",
+   "target": "n20",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e16",
+   "type": "controlFlow",
+   "source": "n19",
+   "target": "n21",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e17",
+   "type": "controlFlow",
+   "source": "n20",
+   "target": "n22",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e18",
+   "type": "controlFlow",
+   "source": "n21",
+   "target": "n22",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e19",
+   "type": "controlFlow",
+   "source": "n22",
+   "target": "n23",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e20",
+   "type": "controlFlow",
+   "source": "n23",
+   "target": "n25",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e21",
+   "type": "objectFlow",
+   "source": "n23",
+   "target": "n24",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e22",
+   "type": "objectFlow",
+   "source": "n24",
+   "target": "n26",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e23",
+   "type": "controlFlow",
+   "source": "n25",
+   "target": "n26",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e24",
+   "type": "controlFlow",
+   "source": "n26",
+   "target": "n27",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e25",
+   "type": "controlFlow",
+   "source": "n27",
+   "target": "n28",
+   "label": "cleared",
+   "order": null
+  },
+  {
+   "id": "e26",
+   "type": "controlFlow",
+   "source": "n27",
+   "target": "n29",
+   "label": "queried",
+   "order": null
+  },
+  {
+   "id": "e27",
+   "type": "controlFlow",
+   "source": "n29",
+   "target": "n25",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e28",
+   "type": "controlFlow",
+   "source": "n28",
+   "target": "n30",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e29",
+   "type": "controlFlow",
+   "source": "n30",
+   "target": "n31",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e30",
+   "type": "controlFlow",
+   "source": "n31",
+   "target": "n32",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e31",
+   "type": "controlFlow",
+   "source": "n32",
+   "target": "n33",
+   "label": "delivered",
+   "order": null
+  },
+  {
+   "id": "e32",
+   "type": "controlFlow",
+   "source": "n32",
+   "target": "n34",
+   "label": "absent",
+   "order": null
+  },
+  {
+   "id": "e33",
+   "type": "controlFlow",
+   "source": "n34",
+   "target": "n30",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e34",
+   "type": "objectFlow",
+   "source": "n33",
+   "target": "n35",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e35",
+   "type": "objectFlow",
+   "source": "n35",
+   "target": "n36",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e36",
+   "type": "controlFlow",
+   "source": "n36",
+   "target": "n37",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e37",
+   "type": "controlFlow",
+   "source": "n37",
+   "target": "n38",
+   "label": "",
+   "order": null
+  }
+ ]
+}
