@@ -5,186 +5,217 @@
    "id": "n1",
    "type": "startEvent",
    "label": "Booking request received",
+   "label_id": "Permintaan pemesanan diterima",
    "parent": null
   },
   {
    "id": "n2",
    "type": "task",
    "label": "Record booking",
+   "label_id": "Catat pemesanan",
    "parent": null
   },
   {
    "id": "n3",
    "type": "task",
    "label": "Prepare quotation",
+   "label_id": "Siapkan penawaran",
    "parent": null
   },
   {
    "id": "n4",
    "type": "exclusiveGateway",
    "label": "Quote accepted?",
+   "label_id": "Penawaran diterima?",
    "parent": null
   },
   {
    "id": "n5",
    "type": "endEvent",
    "label": "Booking cancelled",
+   "label_id": "Pemesanan dibatalkan",
    "parent": null
   },
   {
    "id": "n6",
    "type": "task",
    "label": "Schedule pickup",
+   "label_id": "Jadwalkan penjemputan",
    "parent": null
   },
   {
    "id": "n7",
    "type": "task",
    "label": "Collect cargo",
+   "label_id": "Jemput kargo",
    "parent": null
   },
   {
    "id": "n8",
    "type": "task",
    "label": "Weigh and receive cargo",
+   "label_id": "Timbang dan terima kargo",
    "parent": null
   },
   {
    "id": "n9",
    "type": "exclusiveGateway",
    "label": "Cargo damaged?",
+   "label_id": "Kargo rusak?",
    "parent": null
   },
   {
    "id": "n10",
    "type": "task",
    "label": "Record damage report",
+   "label_id": "Catat laporan kerusakan",
    "parent": null
   },
   {
    "id": "n11",
    "type": "task",
    "label": "Notify shipper",
+   "label_id": "Beri tahu pengirim",
    "parent": null
   },
   {
    "id": "n12",
    "type": "exclusiveGateway",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n13",
    "type": "task",
    "label": "Consolidate packages",
+   "label_id": "Gabungkan paket",
    "parent": null
   },
   {
    "id": "n14",
    "type": "task",
    "label": "Create manifest",
+   "label_id": "Buat manifes",
    "parent": null
   },
   {
    "id": "n15",
    "type": "exclusiveGateway",
    "label": "Air or sea?",
+   "label_id": "Udara atau laut?",
    "parent": null
   },
   {
    "id": "n16",
    "type": "task",
    "label": "Book air freight",
+   "label_id": "Pesan kargo udara",
    "parent": null
   },
   {
    "id": "n17",
    "type": "task",
    "label": "Book sea container",
+   "label_id": "Pesan kontainer laut",
    "parent": null
   },
   {
    "id": "n18",
    "type": "exclusiveGateway",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n19",
    "type": "exclusiveGateway",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n20",
    "type": "task",
    "label": "Submit customs declaration",
+   "label_id": "Ajukan pemberitahuan pabean",
    "parent": null
   },
   {
    "id": "n21",
    "type": "exclusiveGateway",
    "label": "Customs cleared?",
+   "label_id": "Bea cukai lolos?",
    "parent": null
   },
   {
    "id": "n22",
    "type": "task",
    "label": "Resolve customs query",
+   "label_id": "Jawab pertanyaan bea cukai",
    "parent": null
   },
   {
    "id": "n23",
    "type": "task",
    "label": "Transport to destination hub",
+   "label_id": "Angkut ke hub tujuan",
    "parent": null
   },
   {
    "id": "n24",
    "type": "exclusiveGateway",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n25",
    "type": "task",
    "label": "Deliver to recipient",
+   "label_id": "Antar ke penerima",
    "parent": null
   },
   {
    "id": "n26",
    "type": "exclusiveGateway",
    "label": "Delivered?",
+   "label_id": "Terkirim?",
    "parent": null
   },
   {
    "id": "n27",
    "type": "task",
    "label": "Reschedule delivery",
+   "label_id": "Jadwalkan ulang pengiriman",
    "parent": null
   },
   {
    "id": "n28",
    "type": "task",
    "label": "Capture proof of delivery",
+   "label_id": "Rekam bukti pengiriman",
    "parent": null
   },
   {
    "id": "n29",
    "type": "task",
    "label": "Issue invoice",
+   "label_id": "Terbitkan faktur",
    "parent": null
   },
   {
    "id": "n30",
    "type": "task",
    "label": "Receive payment",
+   "label_id": "Terima pembayaran",
    "parent": null
   },
   {
    "id": "n31",
    "type": "endEvent",
    "label": "Shipment closed",
+   "label_id": "Kiriman ditutup",
    "parent": null
   }
  ],
@@ -195,6 +226,7 @@
    "source": "n1",
    "target": "n2",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -203,6 +235,7 @@
    "source": "n2",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -211,6 +244,7 @@
    "source": "n3",
    "target": "n4",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -219,6 +253,7 @@
    "source": "n4",
    "target": "n5",
    "label": "no",
+   "label_id": "tidak",
    "order": null
   },
   {
@@ -227,6 +262,7 @@
    "source": "n4",
    "target": "n6",
    "label": "yes",
+   "label_id": "ya",
    "order": null
   },
   {
@@ -235,6 +271,7 @@
    "source": "n6",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -243,6 +280,7 @@
    "source": "n7",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -251,6 +289,7 @@
    "source": "n8",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -259,6 +298,7 @@
    "source": "n9",
    "target": "n10",
    "label": "yes",
+   "label_id": "ya",
    "order": null
   },
   {
@@ -267,6 +307,7 @@
    "source": "n9",
    "target": "n12",
    "label": "no",
+   "label_id": "tidak",
    "order": null
   },
   {
@@ -275,6 +316,7 @@
    "source": "n10",
    "target": "n11",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -283,6 +325,7 @@
    "source": "n11",
    "target": "n12",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -291,6 +334,7 @@
    "source": "n12",
    "target": "n13",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -299,6 +343,7 @@
    "source": "n13",
    "target": "n14",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -307,6 +352,7 @@
    "source": "n14",
    "target": "n15",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -315,6 +361,7 @@
    "source": "n15",
    "target": "n16",
    "label": "air",
+   "label_id": "udara",
    "order": null
   },
   {
@@ -323,6 +370,7 @@
    "source": "n15",
    "target": "n17",
    "label": "sea",
+   "label_id": "laut",
    "order": null
   },
   {
@@ -331,6 +379,7 @@
    "source": "n16",
    "target": "n18",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -339,6 +388,7 @@
    "source": "n17",
    "target": "n18",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -347,6 +397,7 @@
    "source": "n18",
    "target": "n19",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -355,6 +406,7 @@
    "source": "n19",
    "target": "n20",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -363,6 +415,7 @@
    "source": "n20",
    "target": "n21",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -371,6 +424,7 @@
    "source": "n21",
    "target": "n23",
    "label": "yes",
+   "label_id": "ya",
    "order": null
   },
   {
@@ -379,6 +433,7 @@
    "source": "n21",
    "target": "n22",
    "label": "no",
+   "label_id": "tidak",
    "order": null
   },
   {
@@ -387,6 +442,7 @@
    "source": "n22",
    "target": "n19",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -395,6 +451,7 @@
    "source": "n23",
    "target": "n24",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -403,6 +460,7 @@
    "source": "n24",
    "target": "n25",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -411,6 +469,7 @@
    "source": "n25",
    "target": "n26",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -419,6 +478,7 @@
    "source": "n26",
    "target": "n28",
    "label": "yes",
+   "label_id": "ya",
    "order": null
   },
   {
@@ -427,6 +487,7 @@
    "source": "n26",
    "target": "n27",
    "label": "no",
+   "label_id": "tidak",
    "order": null
   },
   {
@@ -435,6 +496,7 @@
    "source": "n27",
    "target": "n24",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -443,6 +505,7 @@
    "source": "n28",
    "target": "n29",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -451,6 +514,7 @@
    "source": "n29",
    "target": "n30",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -459,6 +523,7 @@
    "source": "n30",
    "target": "n31",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

@@ -5,198 +5,231 @@
    "id": "n1",
    "type": "BusinessActor",
    "label": "Shipper",
+   "label_id": "Pengirim",
    "parent": null
   },
   {
    "id": "n2",
    "type": "BusinessRole",
    "label": "Customer Service",
+   "label_id": "Layanan Pelanggan",
    "parent": null
   },
   {
    "id": "n3",
    "type": "BusinessRole",
    "label": "Warehouse Staff",
+   "label_id": "Petugas Gudang",
    "parent": null
   },
   {
    "id": "n4",
    "type": "BusinessRole",
    "label": "Dispatcher",
+   "label_id": "Dispatcher",
    "parent": null
   },
   {
    "id": "n5",
    "type": "BusinessRole",
    "label": "Driver",
+   "label_id": "Sopir",
    "parent": null
   },
   {
    "id": "n6",
    "type": "BusinessRole",
    "label": "Finance Officer",
+   "label_id": "Petugas Keuangan",
    "parent": null
   },
   {
    "id": "n7",
    "type": "BusinessProcess",
    "label": "Handle booking",
+   "label_id": "Tangani pemesanan",
    "parent": null
   },
   {
    "id": "n8",
    "type": "BusinessProcess",
    "label": "Receive and weigh cargo",
+   "label_id": "Terima dan timbang kargo",
    "parent": null
   },
   {
    "id": "n9",
    "type": "BusinessProcess",
    "label": "Deliver shipment",
+   "label_id": "Antarkan kiriman",
    "parent": null
   },
   {
    "id": "n10",
    "type": "BusinessProcess",
    "label": "Invoice customer",
+   "label_id": "Tagih pelanggan",
    "parent": null
   },
   {
    "id": "n11",
    "type": "BusinessService",
    "label": "Freight Forwarding Service",
+   "label_id": "Layanan Freight Forwarding",
    "parent": null
   },
   {
    "id": "n12",
    "type": "BusinessService",
    "label": "Shipment Tracking Service",
+   "label_id": "Layanan Pelacakan Kiriman",
    "parent": null
   },
   {
    "id": "n13",
    "type": "BusinessObject",
    "label": "Shipment",
+   "label_id": "Kiriman",
    "parent": null
   },
   {
    "id": "n14",
    "type": "BusinessObject",
    "label": "Invoice",
+   "label_id": "Faktur",
    "parent": null
   },
   {
    "id": "n15",
    "type": "ApplicationComponent",
    "label": "Transport Management System",
+   "label_id": "Sistem Manajemen Transportasi",
    "parent": null
   },
   {
    "id": "n16",
    "type": "ApplicationComponent",
    "label": "Warehouse Management System",
+   "label_id": "Sistem Manajemen Gudang",
    "parent": null
   },
   {
    "id": "n17",
    "type": "ApplicationComponent",
    "label": "Driver Mobile App",
+   "label_id": "Aplikasi Mobile Sopir",
    "parent": null
   },
   {
    "id": "n18",
    "type": "ApplicationComponent",
    "label": "Customer Tracking Portal",
+   "label_id": "Portal Pelacakan Pelanggan",
    "parent": null
   },
   {
    "id": "n19",
    "type": "ApplicationService",
    "label": "Shipment Management Service",
+   "label_id": "Layanan Manajemen Kiriman",
    "parent": null
   },
   {
    "id": "n20",
    "type": "ApplicationService",
    "label": "Warehouse Handling Service",
+   "label_id": "Layanan Penanganan Gudang",
    "parent": null
   },
   {
    "id": "n21",
    "type": "ApplicationService",
    "label": "Delivery Job Service",
+   "label_id": "Layanan Tugas Pengiriman",
    "parent": null
   },
   {
    "id": "n22",
    "type": "ApplicationService",
    "label": "Tracking Information Service",
+   "label_id": "Layanan Informasi Pelacakan",
    "parent": null
   },
   {
    "id": "n23",
    "type": "ApplicationInterface",
    "label": "Web Tracking Interface",
+   "label_id": "Antarmuka Pelacakan Web",
    "parent": null
   },
   {
    "id": "n24",
    "type": "DataObject",
    "label": "Shipment Data",
+   "label_id": "Data Kiriman",
    "parent": null
   },
   {
    "id": "n25",
    "type": "DataObject",
    "label": "Invoice Data",
+   "label_id": "Data Faktur",
    "parent": null
   },
   {
    "id": "n26",
    "type": "Node",
    "label": "Cloud Hosting Platform",
+   "label_id": "Platform Hosting Cloud",
    "parent": null
   },
   {
    "id": "n27",
    "type": "SystemSoftware",
    "label": "Message Broker",
+   "label_id": "Message Broker",
    "parent": null
   },
   {
    "id": "n28",
    "type": "SystemSoftware",
    "label": "Database Server",
+   "label_id": "Server Basis Data",
    "parent": null
   },
   {
    "id": "n29",
    "type": "Device",
    "label": "Driver Smartphone",
+   "label_id": "Smartphone Sopir",
    "parent": null
   },
   {
    "id": "n30",
    "type": "Device",
    "label": "Warehouse Scanner",
+   "label_id": "Pemindai Gudang",
    "parent": null
   },
   {
    "id": "n31",
    "type": "CommunicationNetwork",
    "label": "Mobile Network",
+   "label_id": "Jaringan Seluler",
    "parent": null
   },
   {
    "id": "n32",
    "type": "TechnologyService",
    "label": "Messaging Service",
+   "label_id": "Layanan Pesan",
    "parent": null
   },
   {
    "id": "n33",
    "type": "TechnologyService",
    "label": "Hosting Service",
+   "label_id": "Layanan Hosting",
    "parent": null
   }
  ],
@@ -207,6 +240,7 @@
    "source": "n2",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -215,6 +249,7 @@
    "source": "n3",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -223,6 +258,7 @@
    "source": "n4",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -231,6 +267,7 @@
    "source": "n5",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -239,6 +276,7 @@
    "source": "n6",
    "target": "n10",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -247,6 +285,7 @@
    "source": "n7",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -255,6 +294,7 @@
    "source": "n8",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -263,6 +303,7 @@
    "source": "n9",
    "target": "n10",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -271,6 +312,7 @@
    "source": "n7",
    "target": "n11",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -279,6 +321,7 @@
    "source": "n9",
    "target": "n11",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -287,6 +330,7 @@
    "source": "n11",
    "target": "n1",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -295,6 +339,7 @@
    "source": "n12",
    "target": "n1",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -303,6 +348,7 @@
    "source": "n7",
    "target": "n13",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -311,6 +357,7 @@
    "source": "n9",
    "target": "n13",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -319,6 +366,7 @@
    "source": "n10",
    "target": "n14",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -327,6 +375,7 @@
    "source": "n15",
    "target": "n19",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -335,6 +384,7 @@
    "source": "n16",
    "target": "n20",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -343,6 +393,7 @@
    "source": "n17",
    "target": "n21",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -351,6 +402,7 @@
    "source": "n18",
    "target": "n22",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -359,6 +411,7 @@
    "source": "n22",
    "target": "n12",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -367,6 +420,7 @@
    "source": "n19",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -375,6 +429,7 @@
    "source": "n19",
    "target": "n10",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -383,6 +438,7 @@
    "source": "n20",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -391,6 +447,7 @@
    "source": "n21",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -399,6 +456,7 @@
    "source": "n18",
    "target": "n23",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -407,6 +465,7 @@
    "source": "n23",
    "target": "n1",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -415,6 +474,7 @@
    "source": "n19",
    "target": "n24",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -423,6 +483,7 @@
    "source": "n19",
    "target": "n25",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -431,6 +492,7 @@
    "source": "n24",
    "target": "n13",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -439,6 +501,7 @@
    "source": "n25",
    "target": "n14",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -447,6 +510,7 @@
    "source": "n26",
    "target": "n27",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -455,6 +519,7 @@
    "source": "n26",
    "target": "n28",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -463,6 +528,7 @@
    "source": "n26",
    "target": "n33",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -471,6 +537,7 @@
    "source": "n27",
    "target": "n32",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -479,6 +546,7 @@
    "source": "n33",
    "target": "n15",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -487,6 +555,7 @@
    "source": "n33",
    "target": "n16",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -495,6 +564,7 @@
    "source": "n32",
    "target": "n15",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -503,6 +573,7 @@
    "source": "n32",
    "target": "n18",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -511,6 +582,7 @@
    "source": "n28",
    "target": "n15",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -519,6 +591,7 @@
    "source": "n29",
    "target": "n17",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -527,6 +600,7 @@
    "source": "n30",
    "target": "n16",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -535,6 +609,7 @@
    "source": "n17",
    "target": "n5",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -543,6 +618,7 @@
    "source": "n29",
    "target": "n31",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -551,6 +627,7 @@
    "source": "n26",
    "target": "n31",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

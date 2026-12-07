@@ -5,126 +5,147 @@
    "id": "n1",
    "type": "actor",
    "label": "Shipper",
+   "label_id": "Pengirim",
    "parent": null
   },
   {
    "id": "n2",
    "type": "actor",
    "label": "Customer Service",
+   "label_id": "Layanan Pelanggan",
    "parent": null
   },
   {
    "id": "n3",
    "type": "actor",
    "label": "Warehouse Staff",
+   "label_id": "Petugas Gudang",
    "parent": null
   },
   {
    "id": "n4",
    "type": "actor",
    "label": "Dispatcher",
+   "label_id": "Dispatcher",
    "parent": null
   },
   {
    "id": "n5",
    "type": "actor",
    "label": "Driver",
+   "label_id": "Sopir",
    "parent": null
   },
   {
    "id": "n6",
    "type": "actor",
    "label": "Port Agent",
+   "label_id": "Agen Pelabuhan",
    "parent": null
   },
   {
    "id": "n7",
    "type": "actor",
    "label": "Recipient",
+   "label_id": "Penerima",
    "parent": null
   },
   {
    "id": "n8",
    "type": "actor",
    "label": "Finance Officer",
+   "label_id": "Petugas Keuangan",
    "parent": null
   },
   {
    "id": "n9",
    "type": "lifeline",
    "label": "Transport Management System",
+   "label_id": "Sistem Manajemen Transportasi",
    "parent": null
   },
   {
    "id": "n10",
    "type": "lifeline",
    "label": "Warehouse Management System",
+   "label_id": "Sistem Manajemen Gudang",
    "parent": null
   },
   {
    "id": "n11",
    "type": "lifeline",
    "label": "Driver Mobile App",
+   "label_id": "Aplikasi Mobile Sopir",
    "parent": null
   },
   {
    "id": "n12",
    "type": "lifeline",
    "label": "Message Broker",
+   "label_id": "Message Broker",
    "parent": null
   },
   {
    "id": "n13",
    "type": "lifeline",
    "label": "Customer Tracking Portal",
+   "label_id": "Portal Pelacakan Pelanggan",
    "parent": null
   },
   {
    "id": "n14",
    "type": "lifeline",
    "label": "INSW Customs System",
+   "label_id": "Sistem Bea Cukai INSW",
    "parent": null
   },
   {
    "id": "n15",
    "type": "lifeline",
    "label": "Shipping Line",
+   "label_id": "Perusahaan Pelayaran",
    "parent": null
   },
   {
    "id": "n16",
    "type": "lifeline",
    "label": "Payment Bank",
+   "label_id": "Bank Pembayaran",
    "parent": null
   },
   {
    "id": "n17",
    "type": "fragmentAlt",
    "label": "damaged / intact",
+   "label_id": "rusak / utuh",
    "parent": null
   },
   {
    "id": "n18",
    "type": "fragmentLoop",
    "label": "for each package",
+   "label_id": "untuk setiap paket",
    "parent": null
   },
   {
    "id": "n19",
    "type": "fragmentAlt",
    "label": "cleared / queried",
+   "label_id": "lolos / ditanyakan",
    "parent": null
   },
   {
    "id": "n20",
    "type": "fragmentAlt",
    "label": "recipient present / absent",
+   "label_id": "penerima hadir / tidak ada",
    "parent": null
   },
   {
    "id": "n21",
    "type": "fragmentOpt",
    "label": "payment overdue",
+   "label_id": "pembayaran jatuh tempo",
    "parent": null
   }
  ],
@@ -135,6 +156,7 @@
    "source": "n1",
    "target": "n2",
    "label": "Request booking",
+   "label_id": "Minta pemesanan",
    "order": 1
   },
   {
@@ -143,6 +165,7 @@
    "source": "n2",
    "target": "n9",
    "label": "Create shipment",
+   "label_id": "Buat kiriman",
    "order": 2
   },
   {
@@ -151,6 +174,7 @@
    "source": "n9",
    "target": "n2",
    "label": "Shipment number",
+   "label_id": "Nomor kiriman",
    "order": 3
   },
   {
@@ -159,6 +183,7 @@
    "source": "n2",
    "target": "n1",
    "label": "Send quotation",
+   "label_id": "Kirim penawaran",
    "order": 4
   },
   {
@@ -167,6 +192,7 @@
    "source": "n1",
    "target": "n2",
    "label": "Accept quotation",
+   "label_id": "Terima penawaran",
    "order": 5
   },
   {
@@ -175,6 +201,7 @@
    "source": "n4",
    "target": "n9",
    "label": "Assign driver and vehicle",
+   "label_id": "Tugaskan sopir dan kendaraan",
    "order": 6
   },
   {
@@ -183,6 +210,7 @@
    "source": "n9",
    "target": "n12",
    "label": "Publish pickup job",
+   "label_id": "Terbitkan tugas penjemputan",
    "order": 7
   },
   {
@@ -191,6 +219,7 @@
    "source": "n12",
    "target": "n11",
    "label": "Push pickup job",
+   "label_id": "Dorong tugas penjemputan",
    "order": 8
   },
   {
@@ -199,6 +228,7 @@
    "source": "n5",
    "target": "n11",
    "label": "Confirm pickup",
+   "label_id": "Konfirmasi penjemputan",
    "order": 9
   },
   {
@@ -207,6 +237,7 @@
    "source": "n11",
    "target": "n12",
    "label": "Publish tracking event",
+   "label_id": "Terbitkan peristiwa pelacakan",
    "order": 10
   },
   {
@@ -215,6 +246,7 @@
    "source": "n12",
    "target": "n13",
    "label": "Update tracking",
+   "label_id": "Perbarui pelacakan",
    "order": 11
   },
   {
@@ -223,6 +255,7 @@
    "source": "n1",
    "target": "n13",
    "label": "Check status",
+   "label_id": "Periksa status",
    "order": 12
   },
   {
@@ -231,6 +264,7 @@
    "source": "n13",
    "target": "n1",
    "label": "Tracking events",
+   "label_id": "Peristiwa pelacakan",
    "order": 13
   },
   {
@@ -239,6 +273,7 @@
    "source": "n5",
    "target": "n3",
    "label": "Hand over cargo",
+   "label_id": "Serahkan kargo",
    "order": 14
   },
   {
@@ -247,6 +282,7 @@
    "source": "n3",
    "target": "n10",
    "label": "Scan and weigh package",
+   "label_id": "Pindai dan timbang paket",
    "order": 15
   },
   {
@@ -255,6 +291,7 @@
    "source": "n10",
    "target": "n3",
    "label": "Package registered",
+   "label_id": "Paket tercatat",
    "order": 16
   },
   {
@@ -263,6 +300,7 @@
    "source": "n3",
    "target": "n10",
    "label": "Record damage",
+   "label_id": "Catat kerusakan",
    "order": 17
   },
   {
@@ -271,6 +309,7 @@
    "source": "n10",
    "target": "n2",
    "label": "Notify damage",
+   "label_id": "Beri tahu kerusakan",
    "order": 18
   },
   {
@@ -279,6 +318,7 @@
    "source": "n2",
    "target": "n1",
    "label": "Report damage",
+   "label_id": "Laporkan kerusakan",
    "order": 19
   },
   {
@@ -287,6 +327,7 @@
    "source": "n10",
    "target": "n12",
    "label": "Publish received event",
+   "label_id": "Terbitkan peristiwa diterima",
    "order": 20
   },
   {
@@ -295,6 +336,7 @@
    "source": "n3",
    "target": "n10",
    "label": "Create manifest",
+   "label_id": "Buat manifes",
    "order": 21
   },
   {
@@ -303,6 +345,7 @@
    "source": "n10",
    "target": "n9",
    "label": "Send manifest",
+   "label_id": "Kirim manifes",
    "order": 22
   },
   {
@@ -311,6 +354,7 @@
    "source": "n6",
    "target": "n15",
    "label": "Book vessel space",
+   "label_id": "Pesan ruang kapal",
    "order": 23
   },
   {
@@ -319,6 +363,7 @@
    "source": "n15",
    "target": "n6",
    "label": "Booking confirmation",
+   "label_id": "Konfirmasi pemesanan",
    "order": 24
   },
   {
@@ -327,6 +372,7 @@
    "source": "n6",
    "target": "n14",
    "label": "Submit customs declaration",
+   "label_id": "Ajukan pemberitahuan pabean",
    "order": 25
   },
   {
@@ -335,6 +381,7 @@
    "source": "n14",
    "target": "n6",
    "label": "Release approval",
+   "label_id": "Persetujuan pelepasan",
    "order": 26
   },
   {
@@ -343,6 +390,7 @@
    "source": "n6",
    "target": "n14",
    "label": "Answer query",
+   "label_id": "Jawab pertanyaan",
    "order": 27
   },
   {
@@ -351,6 +399,7 @@
    "source": "n6",
    "target": "n9",
    "label": "Update clearance status",
+   "label_id": "Perbarui status pelepasan",
    "order": 28
   },
   {
@@ -359,6 +408,7 @@
    "source": "n9",
    "target": "n12",
    "label": "Publish clearance event",
+   "label_id": "Terbitkan peristiwa pelepasan",
    "order": 29
   },
   {
@@ -367,6 +417,7 @@
    "source": "n4",
    "target": "n9",
    "label": "Plan delivery route",
+   "label_id": "Rencanakan rute pengiriman",
    "order": 30
   },
   {
@@ -375,6 +426,7 @@
    "source": "n9",
    "target": "n11",
    "label": "Send delivery job",
+   "label_id": "Kirim tugas pengiriman",
    "order": 31
   },
   {
@@ -383,6 +435,7 @@
    "source": "n5",
    "target": "n7",
    "label": "Deliver cargo",
+   "label_id": "Antar kargo",
    "order": 32
   },
   {
@@ -391,6 +444,7 @@
    "source": "n7",
    "target": "n5",
    "label": "Sign receipt",
+   "label_id": "Tanda terima",
    "order": 33
   },
   {
@@ -399,6 +453,7 @@
    "source": "n5",
    "target": "n11",
    "label": "Capture proof of delivery",
+   "label_id": "Rekam bukti pengiriman",
    "order": 34
   },
   {
@@ -407,6 +462,7 @@
    "source": "n11",
    "target": "n9",
    "label": "Upload proof of delivery",
+   "label_id": "Unggah bukti pengiriman",
    "order": 35
   },
   {
@@ -415,6 +471,7 @@
    "source": "n5",
    "target": "n4",
    "label": "Report failed delivery",
+   "label_id": "Laporkan pengiriman gagal",
    "order": 36
   },
   {
@@ -423,6 +480,7 @@
    "source": "n8",
    "target": "n9",
    "label": "Issue invoice",
+   "label_id": "Terbitkan faktur",
    "order": 37
   },
   {
@@ -431,6 +489,7 @@
    "source": "n8",
    "target": "n1",
    "label": "Send invoice",
+   "label_id": "Kirim faktur",
    "order": 38
   },
   {
@@ -439,6 +498,7 @@
    "source": "n8",
    "target": "n1",
    "label": "Send reminder",
+   "label_id": "Kirim pengingat",
    "order": 39
   },
   {
@@ -447,6 +507,7 @@
    "source": "n1",
    "target": "n16",
    "label": "Transfer payment",
+   "label_id": "Transfer pembayaran",
    "order": 40
   },
   {
@@ -455,6 +516,7 @@
    "source": "n16",
    "target": "n9",
    "label": "Confirm payment",
+   "label_id": "Konfirmasi pembayaran",
    "order": 41
   }
  ]

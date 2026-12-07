@@ -5,162 +5,189 @@
    "id": "n1",
    "type": "abstractClass",
    "label": "Party",
+   "label_id": "Pihak",
    "parent": null
   },
   {
    "id": "n2",
    "type": "class",
    "label": "Customer",
+   "label_id": "Pelanggan",
    "parent": null
   },
   {
    "id": "n3",
    "type": "class",
    "label": "Employee",
+   "label_id": "Karyawan",
    "parent": null
   },
   {
    "id": "n4",
    "type": "class",
    "label": "Driver",
+   "label_id": "Sopir",
    "parent": null
   },
   {
    "id": "n5",
    "type": "class",
    "label": "Dispatcher",
+   "label_id": "Dispatcher",
    "parent": null
   },
   {
    "id": "n6",
    "type": "class",
    "label": "Warehouse Staff",
+   "label_id": "Petugas Gudang",
    "parent": null
   },
   {
    "id": "n7",
    "type": "class",
    "label": "Port Agent",
+   "label_id": "Agen Pelabuhan",
    "parent": null
   },
   {
    "id": "n8",
    "type": "class",
    "label": "Shipment",
+   "label_id": "Kiriman",
    "parent": null
   },
   {
    "id": "n9",
    "type": "class",
    "label": "Sea Shipment",
+   "label_id": "Kiriman Laut",
    "parent": null
   },
   {
    "id": "n10",
    "type": "class",
    "label": "Air Shipment",
+   "label_id": "Kiriman Udara",
    "parent": null
   },
   {
    "id": "n11",
    "type": "class",
    "label": "Package",
+   "label_id": "Paket",
    "parent": null
   },
   {
    "id": "n12",
    "type": "class",
    "label": "Manifest",
+   "label_id": "Manifes",
    "parent": null
   },
   {
    "id": "n13",
    "type": "class",
    "label": "Vehicle",
+   "label_id": "Kendaraan",
    "parent": null
   },
   {
    "id": "n14",
    "type": "class",
    "label": "Route",
+   "label_id": "Rute",
    "parent": null
   },
   {
    "id": "n15",
    "type": "class",
    "label": "Invoice",
+   "label_id": "Faktur",
    "parent": null
   },
   {
    "id": "n16",
    "type": "class",
    "label": "Invoice Line",
+   "label_id": "Baris Faktur",
    "parent": null
   },
   {
    "id": "n17",
    "type": "class",
    "label": "Tracking Event",
+   "label_id": "Peristiwa Pelacakan",
    "parent": null
   },
   {
    "id": "n18",
    "type": "class",
    "label": "Payment",
+   "label_id": "Pembayaran",
    "parent": null
   },
   {
    "id": "n19",
    "type": "class",
    "label": "Warehouse",
+   "label_id": "Gudang",
    "parent": null
   },
   {
    "id": "n20",
    "type": "class",
    "label": "Customs Declaration",
+   "label_id": "Pemberitahuan Pabean",
    "parent": null
   },
   {
    "id": "n21",
    "type": "class",
    "label": "Quotation",
+   "label_id": "Penawaran",
    "parent": null
   },
   {
    "id": "n22",
    "type": "class",
    "label": "Proof of Delivery",
+   "label_id": "Bukti Pengiriman",
    "parent": null
   },
   {
    "id": "n23",
    "type": "class",
    "label": "Shipping Line",
+   "label_id": "Perusahaan Pelayaran",
    "parent": null
   },
   {
    "id": "n24",
    "type": "class",
    "label": "Partner Courier",
+   "label_id": "Kurir Mitra",
    "parent": null
   },
   {
    "id": "n25",
    "type": "enumeration",
    "label": "Shipment Status",
+   "label_id": "Status Kiriman",
    "parent": null
   },
   {
    "id": "n26",
    "type": "interface",
    "label": "Payment Service",
+   "label_id": "Layanan Pembayaran",
    "parent": null
   },
   {
    "id": "n27",
    "type": "class",
    "label": "Bank Payment Adapter",
+   "label_id": "Adapter Pembayaran Bank",
    "parent": null
   }
  ],
@@ -171,6 +198,7 @@
    "source": "n2",
    "target": "n1",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -179,6 +207,7 @@
    "source": "n3",
    "target": "n1",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -187,6 +216,7 @@
    "source": "n4",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -195,6 +225,7 @@
    "source": "n5",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -203,6 +234,7 @@
    "source": "n6",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -211,6 +243,7 @@
    "source": "n7",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -219,6 +252,7 @@
    "source": "n9",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -227,6 +261,7 @@
    "source": "n10",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -235,6 +270,7 @@
    "source": "n8",
    "target": "n11",
    "label": "contains",
+   "label_id": "berisi",
    "order": null
   },
   {
@@ -243,6 +279,7 @@
    "source": "n8",
    "target": "n17",
    "label": "logs",
+   "label_id": "mencatat",
    "order": null
   },
   {
@@ -251,6 +288,7 @@
    "source": "n15",
    "target": "n16",
    "label": "has",
+   "label_id": "memiliki",
    "order": null
   },
   {
@@ -259,6 +297,7 @@
    "source": "n8",
    "target": "n22",
    "label": "confirmed by",
+   "label_id": "dikonfirmasi oleh",
    "order": null
   },
   {
@@ -267,6 +306,7 @@
    "source": "n12",
    "target": "n8",
    "label": "groups",
+   "label_id": "mengelompokkan",
    "order": null
   },
   {
@@ -275,6 +315,7 @@
    "source": "n19",
    "target": "n6",
    "label": "employs",
+   "label_id": "mempekerjakan",
    "order": null
   },
   {
@@ -283,6 +324,7 @@
    "source": "n2",
    "target": "n8",
    "label": "books",
+   "label_id": "memesan",
    "order": null
   },
   {
@@ -291,6 +333,7 @@
    "source": "n2",
    "target": "n21",
    "label": "requests",
+   "label_id": "meminta",
    "order": null
   },
   {
@@ -299,6 +342,7 @@
    "source": "n21",
    "target": "n8",
    "label": "leads to",
+   "label_id": "mengarah ke",
    "order": null
   },
   {
@@ -307,6 +351,7 @@
    "source": "n8",
    "target": "n15",
    "label": "billed by",
+   "label_id": "ditagih oleh",
    "order": null
   },
   {
@@ -315,6 +360,7 @@
    "source": "n15",
    "target": "n18",
    "label": "settled by",
+   "label_id": "dilunasi oleh",
    "order": null
   },
   {
@@ -323,6 +369,7 @@
    "source": "n12",
    "target": "n13",
    "label": "carried by",
+   "label_id": "diangkut oleh",
    "order": null
   },
   {
@@ -331,6 +378,7 @@
    "source": "n12",
    "target": "n14",
    "label": "follows",
+   "label_id": "mengikuti",
    "order": null
   },
   {
@@ -339,6 +387,7 @@
    "source": "n4",
    "target": "n13",
    "label": "drives",
+   "label_id": "mengemudikan",
    "order": null
   },
   {
@@ -347,6 +396,7 @@
    "source": "n8",
    "target": "n20",
    "label": "cleared by",
+   "label_id": "diloloskan oleh",
    "order": null
   },
   {
@@ -355,6 +405,7 @@
    "source": "n8",
    "target": "n25",
    "label": "has status",
+   "label_id": "berstatus",
    "order": null
   },
   {
@@ -363,6 +414,7 @@
    "source": "n9",
    "target": "n23",
    "label": "sails with",
+   "label_id": "berlayar dengan",
    "order": null
   },
   {
@@ -371,6 +423,7 @@
    "source": "n8",
    "target": "n24",
    "label": "handed to",
+   "label_id": "diserahkan kepada",
    "order": null
   },
   {
@@ -379,6 +432,7 @@
    "source": "n8",
    "target": "n19",
    "label": "received at",
+   "label_id": "diterima di",
    "order": null
   },
   {
@@ -387,6 +441,7 @@
    "source": "n5",
    "target": "n12",
    "label": "plans",
+   "label_id": "merencanakan",
    "order": null
   },
   {
@@ -395,6 +450,7 @@
    "source": "n7",
    "target": "n20",
    "label": "submits",
+   "label_id": "mengajukan",
    "order": null
   },
   {
@@ -403,6 +459,7 @@
    "source": "n27",
    "target": "n26",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -411,6 +468,7 @@
    "source": "n18",
    "target": "n26",
    "label": "uses",
+   "label_id": "menggunakan",
    "order": null
   }
  ]
