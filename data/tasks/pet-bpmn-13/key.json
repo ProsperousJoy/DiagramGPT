@@ -5,7 +5,7 @@
    "id": "n1",
    "type": "startEvent",
    "label": "",
-   "parent": null
+   "parent": "n3"
   },
   {
    "id": "n2",
@@ -59,13 +59,13 @@
    "id": "n10",
    "type": "parallelGateway",
    "label": "While",
-   "parent": null
+   "parent": "n4"
   },
   {
    "id": "n11",
    "type": "task",
    "label": "awaiting approval",
-   "parent": null
+   "parent": "n4"
   },
   {
    "id": "n12",
@@ -107,7 +107,7 @@
    "id": "n18",
    "type": "endEvent",
    "label": "",
-   "parent": null
+   "parent": "n4"
   }
  ],
  "edges": [

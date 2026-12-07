@@ -9,7 +9,7 @@
    "parent": null,
    "attributes": [
     "category_id: smallint",
-    "category_name: computed",
+    "category_name: character varying(15)",
     "description: text",
     "picture: bytea"
    ],
@@ -22,7 +22,7 @@
    "label_id": "",
    "parent": null,
    "attributes": [
-    "customer_type_id: computed",
+    "customer_type_id: character varying(5)",
     "customer_desc: text"
    ],
    "operations": []
@@ -34,17 +34,17 @@
    "label_id": "",
    "parent": null,
    "attributes": [
-    "customer_id: computed",
-    "company_name: computed",
-    "contact_name: computed",
-    "contact_title: computed",
-    "address: computed",
-    "city: computed",
-    "region: computed",
-    "postal_code: computed",
-    "country: computed",
-    "phone: computed",
-    "fax: computed"
+    "customer_id: character varying(5)",
+    "company_name: character varying(40)",
+    "contact_name: character varying(30)",
+    "contact_title: character varying(30)",
+    "address: character varying(60)",
+    "city: character varying(15)",
+    "region: character varying(15)",
+    "postal_code: character varying(10)",
+    "country: character varying(15)",
+    "phone: character varying(24)",
+    "fax: character varying(24)"
    ],
    "operations": []
   },
@@ -56,22 +56,22 @@
    "parent": null,
    "attributes": [
     "employee_id: smallint",
-    "last_name: computed",
-    "first_name: computed",
-    "title: computed",
-    "title_of_courtesy: computed",
+    "last_name: character varying(20)",
+    "first_name: character varying(10)",
+    "title: character varying(30)",
+    "title_of_courtesy: character varying(25)",
     "birth_date: date",
     "hire_date: date",
-    "address: computed",
-    "city: computed",
-    "region: computed",
-    "postal_code: computed",
-    "country: computed",
-    "home_phone: computed",
-    "extension: computed",
+    "address: character varying(60)",
+    "city: character varying(15)",
+    "region: character varying(15)",
+    "postal_code: character varying(10)",
+    "country: character varying(15)",
+    "home_phone: character varying(24)",
+    "extension: character varying(4)",
     "photo: bytea",
     "notes: text",
-    "photo_path: computed"
+    "photo_path: character varying(255)"
    ],
    "operations": []
   },
@@ -100,12 +100,12 @@
     "required_date: date",
     "shipped_date: date",
     "freight: real",
-    "ship_name: computed",
-    "ship_address: computed",
-    "ship_city: computed",
-    "ship_region: computed",
-    "ship_postal_code: computed",
-    "ship_country: computed"
+    "ship_name: character varying(40)",
+    "ship_address: character varying(60)",
+    "ship_city: character varying(15)",
+    "ship_region: character varying(15)",
+    "ship_postal_code: character varying(10)",
+    "ship_country: character varying(15)"
    ],
    "operations": []
   },
@@ -117,8 +117,8 @@
    "parent": null,
    "attributes": [
     "product_id: smallint",
-    "product_name: computed",
-    "quantity_per_unit: computed",
+    "product_name: character varying(40)",
+    "quantity_per_unit: character varying(20)",
     "unit_price: real",
     "units_in_stock: smallint",
     "units_on_order: smallint",
@@ -135,7 +135,7 @@
    "parent": null,
    "attributes": [
     "region_id: smallint",
-    "region_description: computed"
+    "region_description: character varying(60)"
    ],
    "operations": []
   },
@@ -147,8 +147,8 @@
    "parent": null,
    "attributes": [
     "shipper_id: smallint",
-    "company_name: computed",
-    "phone: computed"
+    "company_name: character varying(40)",
+    "phone: character varying(24)"
    ],
    "operations": []
   },
@@ -160,16 +160,16 @@
    "parent": null,
    "attributes": [
     "supplier_id: smallint",
-    "company_name: computed",
-    "contact_name: computed",
-    "contact_title: computed",
-    "address: computed",
-    "city: computed",
-    "region: computed",
-    "postal_code: computed",
-    "country: computed",
-    "phone: computed",
-    "fax: computed",
+    "company_name: character varying(40)",
+    "contact_name: character varying(30)",
+    "contact_title: character varying(30)",
+    "address: character varying(60)",
+    "city: character varying(15)",
+    "region: character varying(15)",
+    "postal_code: character varying(10)",
+    "country: character varying(15)",
+    "phone: character varying(24)",
+    "fax: character varying(24)",
     "homepage: text"
    ],
    "operations": []
@@ -181,8 +181,8 @@
    "label_id": "",
    "parent": null,
    "attributes": [
-    "territory_id: computed",
-    "territory_description: computed"
+    "territory_id: character varying(20)",
+    "territory_description: character varying(60)"
    ],
    "operations": []
   },
@@ -194,9 +194,9 @@
    "parent": null,
    "attributes": [
     "state_id: smallint",
-    "state_name: computed",
-    "state_abbr: computed",
-    "state_region: computed"
+    "state_name: character varying(100)",
+    "state_abbr: character varying(2)",
+    "state_region: character varying(50)"
    ],
    "operations": []
   }

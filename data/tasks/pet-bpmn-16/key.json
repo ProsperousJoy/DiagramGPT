@@ -5,7 +5,7 @@
    "id": "n1",
    "type": "startEvent",
    "label": "",
-   "parent": null
+   "parent": "n6"
   },
   {
    "id": "n2",
@@ -65,13 +65,13 @@
    "id": "n11",
    "type": "task",
    "label": "distributed The mail",
-   "parent": null
+   "parent": "n5"
   },
   {
    "id": "n12",
    "type": "task",
    "label": "received the mail",
-   "parent": null
+   "parent": "n5"
   },
   {
    "id": "n13",
@@ -101,7 +101,7 @@
    "id": "n17",
    "type": "exclusiveGateway",
    "label": "If",
-   "parent": null
+   "parent": "n3"
   },
   {
    "id": "n18",
@@ -149,7 +149,7 @@
    "id": "n25",
    "type": "parallelGateway",
    "label": "Meantime",
-   "parent": null
+   "parent": "n8"
   },
   {
    "id": "n26",
@@ -167,7 +167,7 @@
    "id": "n28",
    "type": "endEvent",
    "label": "",
-   "parent": null
+   "parent": "n3"
   }
  ],
  "edges": [

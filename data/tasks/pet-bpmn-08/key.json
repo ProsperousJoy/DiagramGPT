@@ -5,7 +5,7 @@
    "id": "n1",
    "type": "startEvent",
    "label": "",
-   "parent": null
+   "parent": "n3"
   },
   {
    "id": "n2",
@@ -59,7 +59,7 @@
    "id": "n10",
    "type": "exclusiveGateway",
    "label": "or",
-   "parent": null
+   "parent": "n5"
   },
   {
    "id": "n11",
@@ -71,7 +71,7 @@
    "id": "n12",
    "type": "endEvent",
    "label": "",
-   "parent": null
+   "parent": "n5"
   }
  ],
  "edges": [

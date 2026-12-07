@@ -208,15 +208,36 @@ def convert(doc):
             if k2 not in edges or (label and not edges[k2]):
                 edges[k2] = label
 
-    # a gateway may be linked to a node by the first member only in "flow"; keep text order
+    # remove gateways that neither split nor join (one incoming, one outgoing flow):
+    # splice the flow through them
+    gateway_types = ("exclusiveGateway", "parallelGateway")
+    changed = True
+    while changed:
+        changed = False
+        for g in node_list:
+            if g["type"] not in gateway_types:
+                continue
+            ins = [k for k in edges if k[1] == g["id"]]
+            outs = [k for k in edges if k[0] == g["id"]]
+            if len(ins) == 1 and len(outs) == 1:
+                (a, _), (_, b) = ins[0], outs[0]
+                lab = edges.pop(ins[0]) or edges.pop(outs[0])
+                edges.pop(outs[0], None)
+                if a != b and (a, b) not in edges:
+                    edges[(a, b)] = lab
+                elif a != b and not edges[(a, b)] and lab:
+                    edges[(a, b)] = lab
+                node_list.remove(g)
+                changed = True
+                break
+
     edge_list = []
     for (s_id, t_id), lab in sorted(edges.items(), key=lambda kv: (int(kv[0][0][1:]), int(kv[0][1][1:]))):
         edge_list.append({"id": "", "type": "sequenceFlow", "source": s_id, "target": t_id,
                           "label": lab, "order": None})
 
-    # lanes for advanced
+    # lanes for advanced: one pool, one lane per performer
     nodes_out = []
-    pool_id = None
     lane_ids = {}
     if advanced:
         pool_id = "n0"
@@ -228,23 +249,45 @@ def convert(doc):
     for n in node_list:
         if "_actor" in n:
             n["parent"] = lane_ids[n["_actor"]]
+    if advanced:
+        # every flow node must sit in a lane (no flow may cross pools): gateways, tasks without
+        # performer, start and end events take the lane of a flow neighbour (predecessor first)
+        lane_of = {n["id"]: n["parent"] for n in node_list if n["parent"]}
+        for _ in range(len(node_list) + 1):
+            for n in node_list:
+                if n["id"] in lane_of:
+                    continue
+                preds = [s for (s, t) in edges if t == n["id"] and s in lane_of]
+                succs = [t for (s, t) in edges if s == n["id"] and t in lane_of]
+                if preds:
+                    lane_of[n["id"]] = lane_of[preds[0]]
+                elif succs:
+                    lane_of[n["id"]] = lane_of[succs[0]]
+        first_lane = next(iter(lane_ids.values()))
+        for n in node_list:
+            n["parent"] = lane_of.get(n["id"], first_lane)
     body = [{k: v for k, v in n.items() if not k.startswith("_")} for n in node_list]
     nodes_out.extend(body)
+    lane_by_body = {n["id"]: n["parent"] for n in body}
 
     # start/end events
     has_in = {e["target"] for e in edge_list}
     has_out = {e["source"] for e in edge_list}
     start_id, end_id = "start", "end"
-    start_node = {"id": start_id, "type": "startEvent", "label": "", "parent": None}
-    end_node = {"id": end_id, "type": "endEvent", "label": "", "parent": None}
+    start_lane = None
+    end_lane = None
     for n in node_list:
         if n["id"] not in has_in:
             edge_list.append({"id": "", "type": "sequenceFlow", "source": start_id, "target": n["id"],
                               "label": "", "order": None})
+            start_lane = start_lane or lane_by_body[n["id"]]
     for n in node_list:
         if n["id"] not in has_out:
             edge_list.append({"id": "", "type": "sequenceFlow", "source": n["id"], "target": end_id,
                               "label": "", "order": None})
+            end_lane = end_lane or lane_by_body[n["id"]]
+    start_node = {"id": start_id, "type": "startEvent", "label": "", "parent": start_lane}
+    end_node = {"id": end_id, "type": "endEvent", "label": "", "parent": end_lane}
     nodes_out = [start_node] + nodes_out + [end_node]
 
     # rename ids to n1.. and e1..

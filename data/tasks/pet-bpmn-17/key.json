@@ -5,7 +5,7 @@
    "id": "n1",
    "type": "startEvent",
    "label": "",
-   "parent": null
+   "parent": "n9"
   },
   {
    "id": "n2",
@@ -65,13 +65,13 @@
    "id": "n11",
    "type": "task",
    "label": "determine contact details",
-   "parent": null
+   "parent": "n9"
   },
   {
    "id": "n12",
    "type": "exclusiveGateway",
    "label": "Sometimes",
-   "parent": null
+   "parent": "n9"
   },
   {
    "id": "n13",
@@ -113,7 +113,7 @@
    "id": "n19",
    "type": "exclusiveGateway",
    "label": "If",
-   "parent": null
+   "parent": "n8"
   },
   {
    "id": "n20",
@@ -125,7 +125,7 @@
    "id": "n21",
    "type": "exclusiveGateway",
    "label": "if",
-   "parent": null
+   "parent": "n8"
   },
   {
    "id": "n22",
@@ -137,7 +137,7 @@
    "id": "n23",
    "type": "exclusiveGateway",
    "label": "If (2)",
-   "parent": null
+   "parent": "n8"
   },
   {
    "id": "n24",
@@ -155,7 +155,7 @@
    "id": "n26",
    "type": "exclusiveGateway",
    "label": "If (3)",
-   "parent": null
+   "parent": "n9"
   },
   {
    "id": "n27",
@@ -167,13 +167,13 @@
    "id": "n28",
    "type": "task",
    "label": "creation a quotation",
-   "parent": null
+   "parent": "n9"
   },
   {
    "id": "n29",
    "type": "endEvent",
    "label": "",
-   "parent": null
+   "parent": "n9"
   }
  ],
  "edges": [

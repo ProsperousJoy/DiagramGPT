@@ -51,36 +51,30 @@
   },
   {
    "id": "n9",
-   "type": "exclusiveGateway",
-   "label": "If (2)",
-   "parent": null
-  },
-  {
-   "id": "n10",
    "type": "task",
    "label": "generated a message",
    "parent": null
   },
   {
-   "id": "n11",
+   "id": "n10",
    "type": "task",
    "label": "updated the case details (2)",
    "parent": null
   },
   {
-   "id": "n12",
+   "id": "n11",
    "type": "task",
    "label": "archive a Mortgage offer",
    "parent": null
   },
   {
-   "id": "n13",
+   "id": "n12",
    "type": "task",
    "label": "cancellation a Mortgage offer",
    "parent": null
   },
   {
-   "id": "n14",
+   "id": "n13",
    "type": "endEvent",
    "label": "",
    "parent": null
@@ -123,7 +117,7 @@
    "id": "e5",
    "type": "sequenceFlow",
    "source": "n4",
-   "target": "n11",
+   "target": "n10",
    "label": "no answer is received after 2 weeks",
    "order": null
   },
@@ -148,15 +142,15 @@
    "type": "sequenceFlow",
    "source": "n8",
    "target": "n9",
-   "label": "",
+   "label": "all pre-requisite documents are not provided",
    "order": null
   },
   {
    "id": "e9",
    "type": "sequenceFlow",
-   "source": "n9",
-   "target": "n10",
-   "label": "all pre-requisite documents are not provided",
+   "source": "n10",
+   "target": "n11",
+   "label": "",
    "order": null
   },
   {
@@ -170,40 +164,32 @@
   {
    "id": "e11",
    "type": "sequenceFlow",
-   "source": "n12",
-   "target": "n13",
-   "label": "",
-   "order": null
-  },
-  {
-   "id": "e12",
-   "type": "sequenceFlow",
    "source": "n1",
    "target": "n2",
    "label": "",
    "order": null
   },
   {
-   "id": "e13",
+   "id": "e12",
    "type": "sequenceFlow",
    "source": "n7",
-   "target": "n14",
+   "target": "n13",
+   "label": "",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "sequenceFlow",
+   "source": "n9",
+   "target": "n13",
    "label": "",
    "order": null
   },
   {
    "id": "e14",
    "type": "sequenceFlow",
-   "source": "n10",
-   "target": "n14",
-   "label": "",
-   "order": null
-  },
-  {
-   "id": "e15",
-   "type": "sequenceFlow",
-   "source": "n13",
-   "target": "n14",
+   "source": "n12",
+   "target": "n13",
    "label": "",
    "order": null
   }

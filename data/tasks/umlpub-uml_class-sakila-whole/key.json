@@ -189,7 +189,7 @@
     "email: VARCHAR(50)",
     "active: BOOLEAN",
     "username: VARCHAR(16)",
-    "password: VARCHAR(40)",
+    "password: VARCHAR(40) CHARACTER SET utf8mb4",
     "last_update: TIMESTAMP"
    ],
    "operations": []

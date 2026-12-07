@@ -34,7 +34,7 @@ AUDIT_COLS = {"last_update", "lastupdate", "modifieddate", "rowguid", "created_a
               "last_updated", "modified_at"}
 CONSTRAINT_WORDS = {"NOT", "NULL", "DEFAULT", "PRIMARY", "REFERENCES", "CONSTRAINT", "UNIQUE",
                     "CHECK", "COLLATE", "AUTO_INCREMENT", "COMMENT", "GENERATED", "ON", "IDENTITY",
-                    "CHARACTER", "KEY", "AS", "ENCODE", "SORTKEY", "UNSIGNED"}
+                    "KEY", "AS", "ENCODE", "SORTKEY", "UNSIGNED"}
 IDENT = r'(?:\[[^\]]+\]|`[^`]+`|"[^"]+"|\w+)'
 QNAME = rf'({IDENT}(?:\s*\.\s*{IDENT})*)'
 
