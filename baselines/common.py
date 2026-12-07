@@ -111,6 +111,10 @@ num ::= [0-9]{{1,5}}
 '''
 
 
+class Rejected(RuntimeError):
+    """The server refused a request option (e.g. this form of response_format) without generating."""
+
+
 class Client:
     """Minimal OpenAI-compatible chat client (llama.cpp server, Ollama /v1, LM Studio, vLLM...)."""
 
@@ -128,7 +132,10 @@ class Client:
             with urllib.request.urlopen(req, timeout=self.timeout) as r:
                 d = json.loads(r.read())
         except urllib.error.HTTPError as e:
-            raise RuntimeError(f"HTTP {e.code}: {e.read()[:300]!r}") from e
+            msg = e.read()[:400].decode("utf-8", "replace")
+            if e.code in (400, 422, 500) and ("response_format" in msg or "json_schema" in msg or "schema" in msg):
+                raise Rejected(msg) from e
+            raise RuntimeError(f"HTTP {e.code}: {msg}") from e
         ch = d["choices"][0]
         return ch["message"].get("content") or "", ch.get("finish_reason"), d.get("usage", {})
 

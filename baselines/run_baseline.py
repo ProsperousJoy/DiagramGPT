@@ -71,9 +71,21 @@ def run_one(client, method, dt, prompt, a):
                                   grammar=C.drawio_grammar(dt))
         return C.extract_mxfile(raw), raw, fin
     if method == "json":
-        extra = {} if a.no_schema else {"response_format": {"type": "json_schema", "json_schema": {
-            "name": "diagram", "strict": True, "schema": C.json_schema(dt)}}}
-        raw, fin, _ = client.chat(C.json_system_prompt(dt), prompt, a.temperature, a.seed, a.max_tokens, **extra)
+        # servers differ: llama-server/Ollama/LM Studio take json_schema, llama-cpp-python takes json_object+schema.
+        # A rejected request generates nothing, so trying the next form is still one LLM call.
+        forms = [{}] if a.no_schema else [
+            {"response_format": {"type": "json_schema", "json_schema": {"name": "diagram", "strict": True,
+                                                                         "schema": C.json_schema(dt)}}},
+            {"response_format": {"type": "json_object", "schema": C.json_schema(dt)}},
+            {"response_format": {"type": "json_object"}}, {}]
+        for k, extra in enumerate(forms):
+            try:
+                raw, fin, _ = client.chat(C.json_system_prompt(dt), prompt, a.temperature, a.seed, a.max_tokens,
+                                          **extra)
+                break
+            except C.Rejected:
+                if k == len(forms) - 1:
+                    raise
         try:
             key = json_to_key(C.extract_json(raw), dt)
             # edges whose endpoints are missing are kept out of the file (the model failed to name the node)
@@ -127,9 +139,10 @@ def main(argv=None):
             t0 = C.now()
             try:
                 xml, raw, fin = run_one(client, a.method, dt, prompt, a)
-            except Exception as e:  # noqa: BLE001
+            except Exception:  # noqa: BLE001  server/network error: write nothing, a re-run retries it
                 traceback.print_exc()
-                xml, raw, fin = EMPTY, f"ERROR: {e}", "error"
+                print(f"[{k + 1}/{len(tasks)}] {td.name}.{lang}  ERROR (not saved; re-run to retry)", flush=True)
+                continue
             w.write(td.name, lang, xml, raw, C.now() - t0, 1, fin)
             print(f"[{k + 1}/{len(tasks)}] {td.name}.{lang}  {C.now() - t0:.0f}s  finish={fin}", flush=True)
     print(f"done: {w.dir}\nscore: python3 tools/run_all.py {w.dir} --split {a.split}")
