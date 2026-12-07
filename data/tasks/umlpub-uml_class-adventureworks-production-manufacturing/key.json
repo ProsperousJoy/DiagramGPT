@@ -5,7 +5,7 @@
    "id": "n1",
    "type": "class",
    "label": "BillOfMaterial",
-   "label_id": "",
+   "label_id": "Daftar Material",
    "parent": null,
    "attributes": [
     "BillOfMaterialsID: int",
@@ -21,7 +21,7 @@
    "id": "n2",
    "type": "class",
    "label": "Location",
-   "label_id": "",
+   "label_id": "Lokasi",
    "parent": null,
    "attributes": [
     "LocationID: smallint",
@@ -36,7 +36,7 @@
    "id": "n3",
    "type": "class",
    "label": "Product",
-   "label_id": "",
+   "label_id": "Produk",
    "parent": null,
    "attributes": [
     "ProductID: int",
@@ -67,7 +67,7 @@
    "id": "n4",
    "type": "class",
    "label": "ProductCostHistory",
-   "label_id": "",
+   "label_id": "Riwayat Biaya Produk",
    "parent": null,
    "attributes": [
     "StartDate: datetime",
@@ -81,7 +81,7 @@
    "id": "n5",
    "type": "class",
    "label": "ProductInventory",
-   "label_id": "",
+   "label_id": "Inventaris Produk",
    "parent": null,
    "attributes": [
     "Shelf: nvarchar(10)",
@@ -96,7 +96,7 @@
    "id": "n6",
    "type": "class",
    "label": "ProductModel",
-   "label_id": "",
+   "label_id": "Model Produk",
    "parent": null,
    "attributes": [
     "ProductModelID: int",
@@ -112,7 +112,7 @@
    "id": "n7",
    "type": "class",
    "label": "ProductSubcategory",
-   "label_id": "",
+   "label_id": "Subkategori Produk",
    "parent": null,
    "attributes": [
     "ProductSubcategoryID: int",
@@ -126,7 +126,7 @@
    "id": "n8",
    "type": "class",
    "label": "ScrapReason",
-   "label_id": "",
+   "label_id": "Alasan Pemusnahan",
    "parent": null,
    "attributes": [
     "ScrapReasonID: smallint",
@@ -139,7 +139,7 @@
    "id": "n9",
    "type": "class",
    "label": "TransactionHistory",
-   "label_id": "",
+   "label_id": "Riwayat Transaksi",
    "parent": null,
    "attributes": [
     "TransactionID: int",
@@ -157,7 +157,7 @@
    "id": "n10",
    "type": "class",
    "label": "TransactionHistoryArchive",
-   "label_id": "",
+   "label_id": "Arsip Riwayat Transaksi",
    "parent": null,
    "attributes": [
     "TransactionID: int",
@@ -176,7 +176,7 @@
    "id": "n11",
    "type": "class",
    "label": "UnitMeasure",
-   "label_id": "",
+   "label_id": "Satuan Ukur",
    "parent": null,
    "attributes": [
     "UnitMeasureCode: nchar(3)",
@@ -189,7 +189,7 @@
    "id": "n12",
    "type": "class",
    "label": "WorkOrder",
-   "label_id": "",
+   "label_id": "Pesanan Kerja",
    "parent": null,
    "attributes": [
     "WorkOrderID: int",
@@ -207,7 +207,7 @@
    "id": "n13",
    "type": "class",
    "label": "WorkOrderRouting",
-   "label_id": "",
+   "label_id": "Rute Pesanan Kerja",
    "parent": null,
    "attributes": [
     "ProductID: int",

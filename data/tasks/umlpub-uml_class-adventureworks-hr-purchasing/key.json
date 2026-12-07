@@ -5,7 +5,7 @@
    "id": "n1",
    "type": "class",
    "label": "BusinessEntity",
-   "label_id": "",
+   "label_id": "Entitas Bisnis",
    "parent": null,
    "attributes": [
     "BusinessEntityID: int",
@@ -18,7 +18,7 @@
    "id": "n2",
    "type": "class",
    "label": "Department",
-   "label_id": "",
+   "label_id": "Departemen",
    "parent": null,
    "attributes": [
     "DepartmentID: smallint",
@@ -32,7 +32,7 @@
    "id": "n3",
    "type": "class",
    "label": "Employee",
-   "label_id": "",
+   "label_id": "Karyawan",
    "parent": null,
    "attributes": [
     "NationalIDNumber: nvarchar(15)",
@@ -57,7 +57,7 @@
    "id": "n4",
    "type": "class",
    "label": "EmployeeDepartmentHistory",
-   "label_id": "",
+   "label_id": "Riwayat Departemen Karyawan",
    "parent": null,
    "attributes": [
     "StartDate: date",
@@ -70,7 +70,7 @@
    "id": "n5",
    "type": "class",
    "label": "EmployeePayHistory",
-   "label_id": "",
+   "label_id": "Riwayat Gaji Karyawan",
    "parent": null,
    "attributes": [
     "RateChangeDate: datetime",
@@ -84,7 +84,7 @@
    "id": "n6",
    "type": "class",
    "label": "JobCandidate",
-   "label_id": "",
+   "label_id": "Calon Pekerja",
    "parent": null,
    "attributes": [
     "JobCandidateID: int",
@@ -97,7 +97,7 @@
    "id": "n7",
    "type": "class",
    "label": "Person",
-   "label_id": "",
+   "label_id": "Orang",
    "parent": null,
    "attributes": [
     "PersonType: nchar(2)",
@@ -119,7 +119,7 @@
    "id": "n8",
    "type": "class",
    "label": "Product",
-   "label_id": "",
+   "label_id": "Produk",
    "parent": null,
    "attributes": [
     "ProductID: int",
@@ -150,7 +150,7 @@
    "id": "n9",
    "type": "class",
    "label": "ProductVendor",
-   "label_id": "",
+   "label_id": "Pemasok Produk",
    "parent": null,
    "attributes": [
     "AverageLeadTime: int",
@@ -168,7 +168,7 @@
    "id": "n10",
    "type": "class",
    "label": "PurchaseOrderDetail",
-   "label_id": "",
+   "label_id": "Detail Pesanan Pembelian",
    "parent": null,
    "attributes": [
     "PurchaseOrderDetailID: int",
@@ -187,7 +187,7 @@
    "id": "n11",
    "type": "class",
    "label": "PurchaseOrderHeader",
-   "label_id": "",
+   "label_id": "Header Pesanan Pembelian",
    "parent": null,
    "attributes": [
     "PurchaseOrderID: int",
@@ -207,7 +207,7 @@
    "id": "n12",
    "type": "class",
    "label": "Shift",
-   "label_id": "",
+   "label_id": "Shift",
    "parent": null,
    "attributes": [
     "ShiftID: tinyint",
@@ -222,7 +222,7 @@
    "id": "n13",
    "type": "class",
    "label": "ShipMethod",
-   "label_id": "",
+   "label_id": "Metode Pengiriman",
    "parent": null,
    "attributes": [
     "ShipMethodID: int",
@@ -238,7 +238,7 @@
    "id": "n14",
    "type": "class",
    "label": "UnitMeasure",
-   "label_id": "",
+   "label_id": "Satuan Ukur",
    "parent": null,
    "attributes": [
     "UnitMeasureCode: nchar(3)",
@@ -251,7 +251,7 @@
    "id": "n15",
    "type": "class",
    "label": "Vendor",
-   "label_id": "",
+   "label_id": "Pemasok",
    "parent": null,
    "attributes": [
     "AccountNumber: AccountNumber",

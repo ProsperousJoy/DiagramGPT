@@ -1,0 +1,5 @@
+Universitas Cahaya Nusantara (UCN) menawarkan pendaftaran daring melalui PMB Portal, yang digunakan oleh calon mahasiswa serta staf penerimaan, keuangan, dan BAAK. Buatlah diagram use case UML dari portal, yang menampilkan aktor mana yang terlibat dalam use case mana.
+
+Batas sistem "PMB Portal" berisi dua belas use case. Di luarnya, aktor "Calon mahasiswa" berasosiasi dengan "Daftar secara daring", "Unggah dokumen", "Bayar biaya pendaftaran", dan "Daftar ulang". Aktor "Staf PMB" berasosiasi dengan "Verifikasi dokumen" dan "Umumkan hasil", dan "Dosen penilai" berasosiasi dengan "Nilai calon mahasiswa". Aktor "Petugas keuangan" dan aktor eksternal "Bank" keduanya berasosiasi dengan "Konfirmasi pembayaran". "Petugas BAAK" berasosiasi dengan "Terbitkan NIM", dan aktor eksternal "PDDikti" berasosiasi dengan "Laporkan ke PDDikti".
+
+Beberapa use case saling terhubung. "Bayar biaya pendaftaran" meng-include "Buat rekening virtual". "Terbitkan NIM" meng-include "Laporkan ke PDDikti". "Minta perbaikan" meng-extend "Verifikasi dokumen", sehingga merupakan tambahan opsional pada use case tersebut.

@@ -1,0 +1,3 @@
+Puskesmas Kenanga adalah pusat kesehatan masyarakat fiktif di Yogyakarta. Buatlah diagram aktivitas UML tentang cara kunjungan pasien ditangani, mulai dari meja pendaftaran, dilanjutkan ke dokter, lalu ke apotek.
+
+Diagram dimulai dari initial node tanpa label, yang mengarah ke aksi "Daftarkan pasien". Dari sana alur menuju aksi "Verifikasi kartu BPJS" lalu ke keputusan "BPJS valid?". Jika jawabannya ya, alur langsung menuju merge node tanpa label. Jika jawabannya tidak, alur menuju aksi "Bayar di kasir" lalu juga menuju merge node yang sama. Merge node menggabungkan kedua cabang menjadi satu alur. Dari merge node alur berlanjut ke aksi "Periksa pasien", kemudian "Tulis resep", lalu "Serahkan obat". Aktivitas berakhir pada activity final node tanpa label.

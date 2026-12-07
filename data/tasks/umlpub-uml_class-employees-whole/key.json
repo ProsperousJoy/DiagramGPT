@@ -5,7 +5,7 @@
    "id": "n1",
    "type": "class",
    "label": "Employee",
-   "label_id": "",
+   "label_id": "Karyawan",
    "parent": null,
    "attributes": [
     "emp_no: INT",
@@ -21,7 +21,7 @@
    "id": "n2",
    "type": "class",
    "label": "Department",
-   "label_id": "",
+   "label_id": "Departemen",
    "parent": null,
    "attributes": [
     "dept_no: CHAR(4)",
@@ -33,7 +33,7 @@
    "id": "n3",
    "type": "class",
    "label": "DeptManager",
-   "label_id": "",
+   "label_id": "Manajer Departemen",
    "parent": null,
    "attributes": [
     "from_date: DATE",
@@ -45,7 +45,7 @@
    "id": "n4",
    "type": "class",
    "label": "DeptEmp",
-   "label_id": "",
+   "label_id": "Karyawan Departemen",
    "parent": null,
    "attributes": [
     "from_date: DATE",
@@ -57,7 +57,7 @@
    "id": "n5",
    "type": "class",
    "label": "Title",
-   "label_id": "",
+   "label_id": "Jabatan",
    "parent": null,
    "attributes": [
     "title: VARCHAR(50)",
@@ -70,7 +70,7 @@
    "id": "n6",
    "type": "class",
    "label": "Salary",
-   "label_id": "",
+   "label_id": "Gaji",
    "parent": null,
    "attributes": [
     "salary: INT",

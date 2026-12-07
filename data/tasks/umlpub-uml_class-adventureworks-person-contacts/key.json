@@ -5,7 +5,7 @@
    "id": "n1",
    "type": "class",
    "label": "Address",
-   "label_id": "",
+   "label_id": "Alamat",
    "parent": null,
    "attributes": [
     "AddressID: int",
@@ -23,7 +23,7 @@
    "id": "n2",
    "type": "class",
    "label": "AddressType",
-   "label_id": "",
+   "label_id": "Jenis Alamat",
    "parent": null,
    "attributes": [
     "AddressTypeID: int",
@@ -37,7 +37,7 @@
    "id": "n3",
    "type": "class",
    "label": "BusinessEntity",
-   "label_id": "",
+   "label_id": "Entitas Bisnis",
    "parent": null,
    "attributes": [
     "BusinessEntityID: int",
@@ -50,7 +50,7 @@
    "id": "n4",
    "type": "class",
    "label": "BusinessEntityAddress",
-   "label_id": "",
+   "label_id": "Alamat Entitas Bisnis",
    "parent": null,
    "attributes": [
     "rowguid: uniqueidentifier ROWGUIDCOL",
@@ -62,7 +62,7 @@
    "id": "n5",
    "type": "class",
    "label": "BusinessEntityContact",
-   "label_id": "",
+   "label_id": "Kontak Entitas Bisnis",
    "parent": null,
    "attributes": [
     "rowguid: uniqueidentifier ROWGUIDCOL",
@@ -74,7 +74,7 @@
    "id": "n6",
    "type": "class",
    "label": "ContactType",
-   "label_id": "",
+   "label_id": "Jenis Kontak",
    "parent": null,
    "attributes": [
     "ContactTypeID: int",
@@ -87,7 +87,7 @@
    "id": "n7",
    "type": "class",
    "label": "CountryRegion",
-   "label_id": "",
+   "label_id": "Region Negara",
    "parent": null,
    "attributes": [
     "CountryRegionCode: nvarchar(3)",
@@ -100,7 +100,7 @@
    "id": "n8",
    "type": "class",
    "label": "CreditCard",
-   "label_id": "",
+   "label_id": "Kartu Kredit",
    "parent": null,
    "attributes": [
     "CreditCardID: int",
@@ -116,7 +116,7 @@
    "id": "n9",
    "type": "class",
    "label": "EmailAddress",
-   "label_id": "",
+   "label_id": "Alamat Email",
    "parent": null,
    "attributes": [
     "EmailAddressID: int",
@@ -130,7 +130,7 @@
    "id": "n10",
    "type": "class",
    "label": "Password",
-   "label_id": "",
+   "label_id": "Kata Sandi",
    "parent": null,
    "attributes": [
     "PasswordHash: varchar(128)",
@@ -144,7 +144,7 @@
    "id": "n11",
    "type": "class",
    "label": "Person",
-   "label_id": "",
+   "label_id": "Orang",
    "parent": null,
    "attributes": [
     "PersonType: nchar(2)",
@@ -166,7 +166,7 @@
    "id": "n12",
    "type": "class",
    "label": "PersonPhone",
-   "label_id": "",
+   "label_id": "Telepon Orang",
    "parent": null,
    "attributes": [
     "PhoneNumber: Phone",
@@ -178,7 +178,7 @@
    "id": "n13",
    "type": "class",
    "label": "PhoneNumberType",
-   "label_id": "",
+   "label_id": "Jenis Nomor Telepon",
    "parent": null,
    "attributes": [
     "PhoneNumberTypeID: int",
@@ -191,7 +191,7 @@
    "id": "n14",
    "type": "class",
    "label": "StateProvince",
-   "label_id": "",
+   "label_id": "Provinsi",
    "parent": null,
    "attributes": [
     "StateProvinceID: int",
@@ -301,7 +301,7 @@
    "source": "n11",
    "target": "n8",
    "label": "PersonCreditCard",
-   "label_id": "",
+   "label_id": "Kartu Kredit Orang",
    "order": null
   },
   {

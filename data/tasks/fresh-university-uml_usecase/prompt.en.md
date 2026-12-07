@@ -1,0 +1,5 @@
+Universitas Cahaya Nusantara (UCN) offers online registration through its PMB Portal, which is used by applicants and by admissions, finance and registry staff. Create a UML use case diagram of the portal, showing which actors take part in which use cases.
+
+The system boundary "PMB Portal" contains twelve use cases. Outside it, the actor "Applicant" is associated with "Register online", "Upload documents", "Pay registration fee" and "Re-register". The actor "Admissions Staff" is associated with "Verify documents" and "Announce result", and "Faculty Reviewer" is associated with "Score applicant". The actor "Finance Officer" and the external actor "Bank" are both associated with "Confirm payment". The "Registry Officer" is associated with "Issue NIM", and the external actor "PDDikti" is associated with "Report to PDDikti".
+
+Several use cases are linked to each other. "Pay registration fee" includes "Generate virtual account". "Issue NIM" includes "Report to PDDikti". "Request correction" extends "Verify documents", so it is an optional addition to that use case.

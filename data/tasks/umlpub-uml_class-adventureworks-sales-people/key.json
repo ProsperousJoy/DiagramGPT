@@ -5,7 +5,7 @@
    "id": "n1",
    "type": "class",
    "label": "Address",
-   "label_id": "",
+   "label_id": "Alamat",
    "parent": null,
    "attributes": [
     "AddressID: int",
@@ -23,7 +23,7 @@
    "id": "n2",
    "type": "class",
    "label": "BusinessEntity",
-   "label_id": "",
+   "label_id": "Entitas Bisnis",
    "parent": null,
    "attributes": [
     "BusinessEntityID: int",
@@ -36,7 +36,7 @@
    "id": "n3",
    "type": "class",
    "label": "CountryRegion",
-   "label_id": "",
+   "label_id": "Region Negara",
    "parent": null,
    "attributes": [
     "CountryRegionCode: nvarchar(3)",
@@ -49,7 +49,7 @@
    "id": "n4",
    "type": "class",
    "label": "Customer",
-   "label_id": "",
+   "label_id": "Pelanggan",
    "parent": null,
    "attributes": [
     "CustomerID: int",
@@ -63,7 +63,7 @@
    "id": "n5",
    "type": "class",
    "label": "Employee",
-   "label_id": "",
+   "label_id": "Karyawan",
    "parent": null,
    "attributes": [
     "NationalIDNumber: nvarchar(15)",
@@ -88,7 +88,7 @@
    "id": "n6",
    "type": "class",
    "label": "Person",
-   "label_id": "",
+   "label_id": "Orang",
    "parent": null,
    "attributes": [
     "PersonType: nchar(2)",
@@ -110,7 +110,7 @@
    "id": "n7",
    "type": "class",
    "label": "SalesOrderHeader",
-   "label_id": "",
+   "label_id": "Header Pesanan Penjualan",
    "parent": null,
    "attributes": [
     "SalesOrderID: int",
@@ -138,7 +138,7 @@
    "id": "n8",
    "type": "class",
    "label": "SalesPerson",
-   "label_id": "",
+   "label_id": "Tenaga Penjual",
    "parent": null,
    "attributes": [
     "SalesQuota: money",
@@ -155,7 +155,7 @@
    "id": "n9",
    "type": "class",
    "label": "SalesPersonQuotaHistory",
-   "label_id": "",
+   "label_id": "Riwayat Kuota Tenaga Penjual",
    "parent": null,
    "attributes": [
     "QuotaDate: datetime",
@@ -169,7 +169,7 @@
    "id": "n10",
    "type": "class",
    "label": "SalesTerritory",
-   "label_id": "",
+   "label_id": "Wilayah Penjualan",
    "parent": null,
    "attributes": [
     "TerritoryID: int",
@@ -188,7 +188,7 @@
    "id": "n11",
    "type": "class",
    "label": "SalesTerritoryHistory",
-   "label_id": "",
+   "label_id": "Riwayat Wilayah Penjualan",
    "parent": null,
    "attributes": [
     "StartDate: datetime",
@@ -202,7 +202,7 @@
    "id": "n12",
    "type": "class",
    "label": "StateProvince",
-   "label_id": "",
+   "label_id": "Provinsi",
    "parent": null,
    "attributes": [
     "StateProvinceID: int",
@@ -218,7 +218,7 @@
    "id": "n13",
    "type": "class",
    "label": "Store",
-   "label_id": "",
+   "label_id": "Toko",
    "parent": null,
    "attributes": [
     "Name: Name",

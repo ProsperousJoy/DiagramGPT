@@ -5,7 +5,7 @@
    "id": "n1",
    "type": "class",
    "label": "Actor",
-   "label_id": "",
+   "label_id": "Aktor",
    "parent": null,
    "attributes": [
     "actor_id: SMALLINT",
@@ -19,7 +19,7 @@
    "id": "n2",
    "type": "class",
    "label": "Address",
-   "label_id": "",
+   "label_id": "Alamat",
    "parent": null,
    "attributes": [
     "address_id: SMALLINT",
@@ -36,7 +36,7 @@
    "id": "n3",
    "type": "class",
    "label": "Category",
-   "label_id": "",
+   "label_id": "Kategori",
    "parent": null,
    "attributes": [
     "category_id: TINYINT",
@@ -49,7 +49,7 @@
    "id": "n4",
    "type": "class",
    "label": "City",
-   "label_id": "",
+   "label_id": "Kota",
    "parent": null,
    "attributes": [
     "city_id: SMALLINT",
@@ -62,7 +62,7 @@
    "id": "n5",
    "type": "class",
    "label": "Country",
-   "label_id": "",
+   "label_id": "Negara",
    "parent": null,
    "attributes": [
     "country_id: SMALLINT",
@@ -75,7 +75,7 @@
    "id": "n6",
    "type": "class",
    "label": "Customer",
-   "label_id": "",
+   "label_id": "Pelanggan",
    "parent": null,
    "attributes": [
     "customer_id: SMALLINT",
@@ -92,7 +92,7 @@
    "id": "n7",
    "type": "class",
    "label": "Film",
-   "label_id": "",
+   "label_id": "Film",
    "parent": null,
    "attributes": [
     "film_id: SMALLINT",
@@ -113,7 +113,7 @@
    "id": "n8",
    "type": "class",
    "label": "FilmText",
-   "label_id": "",
+   "label_id": "Teks Film",
    "parent": null,
    "attributes": [
     "film_id: SMALLINT",
@@ -126,7 +126,7 @@
    "id": "n9",
    "type": "class",
    "label": "Inventory",
-   "label_id": "",
+   "label_id": "Inventaris",
    "parent": null,
    "attributes": [
     "inventory_id: MEDIUMINT",
@@ -138,7 +138,7 @@
    "id": "n10",
    "type": "class",
    "label": "Language",
-   "label_id": "",
+   "label_id": "Bahasa",
    "parent": null,
    "attributes": [
     "language_id: TINYINT",
@@ -151,7 +151,7 @@
    "id": "n11",
    "type": "class",
    "label": "Payment",
-   "label_id": "",
+   "label_id": "Pembayaran",
    "parent": null,
    "attributes": [
     "payment_id: SMALLINT",
@@ -165,7 +165,7 @@
    "id": "n12",
    "type": "class",
    "label": "Rental",
-   "label_id": "",
+   "label_id": "Penyewaan",
    "parent": null,
    "attributes": [
     "rental_id: INT",
@@ -179,7 +179,7 @@
    "id": "n13",
    "type": "class",
    "label": "Staff",
-   "label_id": "",
+   "label_id": "Staf",
    "parent": null,
    "attributes": [
     "staff_id: TINYINT",
@@ -198,7 +198,7 @@
    "id": "n14",
    "type": "class",
    "label": "Store",
-   "label_id": "",
+   "label_id": "Toko",
    "parent": null,
    "attributes": [
     "store_id: TINYINT",
@@ -259,7 +259,7 @@
    "source": "n1",
    "target": "n7",
    "label": "film_actor",
-   "label_id": "",
+   "label_id": "film_aktor",
    "order": null
   },
   {
@@ -268,7 +268,7 @@
    "source": "n7",
    "target": "n3",
    "label": "film_category",
-   "label_id": "",
+   "label_id": "film_kategori",
    "order": null
   },
   {

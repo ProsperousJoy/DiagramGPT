@@ -5,186 +5,217 @@
    "id": "n1",
    "type": "BusinessActor",
    "label": "Customer",
+   "label_id": "Nasabah",
    "parent": null
   },
   {
    "id": "n2",
    "type": "BusinessActor",
    "label": "Bank Branch",
+   "label_id": "Kantor Cabang Bank",
    "parent": null
   },
   {
    "id": "n3",
    "type": "BusinessRole",
    "label": "Customer Service",
+   "label_id": "Layanan Nasabah",
    "parent": null
   },
   {
    "id": "n4",
    "type": "BusinessRole",
    "label": "Account Officer",
+   "label_id": "Account Officer",
    "parent": null
   },
   {
    "id": "n5",
    "type": "BusinessRole",
    "label": "Credit Analyst",
+   "label_id": "Analis Kredit",
    "parent": null
   },
   {
    "id": "n6",
    "type": "BusinessRole",
    "label": "Branch Manager",
+   "label_id": "Kepala Cabang",
    "parent": null
   },
   {
    "id": "n7",
    "type": "BusinessRole",
    "label": "Loan Administration",
+   "label_id": "Administrasi Kredit",
    "parent": null
   },
   {
    "id": "n8",
    "type": "BusinessProcess",
    "label": "Receive Application",
+   "label_id": "Terima Permohonan",
    "parent": null
   },
   {
    "id": "n9",
    "type": "BusinessProcess",
    "label": "Analyse Credit",
+   "label_id": "Analisis Kredit",
    "parent": null
   },
   {
    "id": "n10",
    "type": "BusinessProcess",
    "label": "Approve Loan",
+   "label_id": "Setujui Kredit",
    "parent": null
   },
   {
    "id": "n11",
    "type": "BusinessProcess",
    "label": "Disburse Loan",
+   "label_id": "Cairkan Kredit",
    "parent": null
   },
   {
    "id": "n12",
    "type": "BusinessService",
    "label": "Small Business Loan",
+   "label_id": "Kredit Usaha Kecil",
    "parent": null
   },
   {
    "id": "n13",
    "type": "BusinessObject",
    "label": "Loan Application",
+   "label_id": "Permohonan Kredit",
    "parent": null
   },
   {
    "id": "n14",
    "type": "Contract",
    "label": "Loan Contract",
+   "label_id": "Perjanjian Kredit",
    "parent": null
   },
   {
    "id": "n15",
    "type": "ApplicationComponent",
    "label": "Loan Origination System",
+   "label_id": "Sistem Pengajuan Kredit",
    "parent": null
   },
   {
    "id": "n16",
    "type": "ApplicationComponent",
    "label": "Core Banking System",
+   "label_id": "Sistem Inti Perbankan",
    "parent": null
   },
   {
    "id": "n17",
    "type": "ApplicationComponent",
    "label": "Mobile Banking App",
+   "label_id": "Aplikasi Mobile Banking",
    "parent": null
   },
   {
    "id": "n18",
    "type": "ApplicationComponent",
    "label": "ESB API Gateway",
+   "label_id": "ESB API Gateway",
    "parent": null
   },
   {
    "id": "n19",
    "type": "ApplicationService",
    "label": "Loan Origination Service",
+   "label_id": "Layanan Pengajuan Kredit",
    "parent": null
   },
   {
    "id": "n20",
    "type": "ApplicationService",
    "label": "Account Management Service",
+   "label_id": "Layanan Manajemen Rekening",
    "parent": null
   },
   {
    "id": "n21",
    "type": "ApplicationInterface",
    "label": "Mobile Banking UI",
+   "label_id": "Antarmuka Mobile Banking",
    "parent": null
   },
   {
    "id": "n22",
    "type": "DataObject",
    "label": "Loan Record",
+   "label_id": "Catatan Kredit",
    "parent": null
   },
   {
    "id": "n23",
    "type": "DataObject",
    "label": "Customer Record",
+   "label_id": "Catatan Nasabah",
    "parent": null
   },
   {
    "id": "n24",
    "type": "Node",
    "label": "Primary Data Centre",
+   "label_id": "Pusat Data Utama",
    "parent": null
   },
   {
    "id": "n25",
    "type": "Node",
    "label": "DR Site",
+   "label_id": "Situs DR",
    "parent": null
   },
   {
    "id": "n26",
    "type": "Node",
    "label": "Application Server",
+   "label_id": "Server Aplikasi",
    "parent": null
   },
   {
    "id": "n27",
    "type": "SystemSoftware",
    "label": "Database Management System",
+   "label_id": "Sistem Manajemen Basis Data",
    "parent": null
   },
   {
    "id": "n28",
    "type": "Device",
    "label": "Teller Workstation",
+   "label_id": "Workstation Teller",
    "parent": null
   },
   {
    "id": "n29",
    "type": "CommunicationNetwork",
    "label": "Bank WAN",
+   "label_id": "WAN Bank",
    "parent": null
   },
   {
    "id": "n30",
    "type": "TechnologyService",
    "label": "Hosting Service",
+   "label_id": "Layanan Hosting",
    "parent": null
   },
   {
    "id": "n31",
    "type": "TechnologyService",
    "label": "Data Replication Service",
+   "label_id": "Layanan Replikasi Data",
    "parent": null
   }
  ],
@@ -195,6 +226,7 @@
    "source": "n2",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -203,6 +235,7 @@
    "source": "n2",
    "target": "n4",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -211,6 +244,7 @@
    "source": "n2",
    "target": "n5",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -219,6 +253,7 @@
    "source": "n2",
    "target": "n6",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -227,6 +262,7 @@
    "source": "n2",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -235,6 +271,7 @@
    "source": "n3",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -243,6 +280,7 @@
    "source": "n4",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -251,6 +289,7 @@
    "source": "n5",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -259,6 +298,7 @@
    "source": "n6",
    "target": "n10",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -267,6 +307,7 @@
    "source": "n7",
    "target": "n11",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -275,6 +316,7 @@
    "source": "n8",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -283,6 +325,7 @@
    "source": "n9",
    "target": "n10",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -291,6 +334,7 @@
    "source": "n10",
    "target": "n11",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -299,6 +343,7 @@
    "source": "n8",
    "target": "n12",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -307,6 +352,7 @@
    "source": "n11",
    "target": "n12",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -315,6 +361,7 @@
    "source": "n12",
    "target": "n1",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -323,6 +370,7 @@
    "source": "n8",
    "target": "n13",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -331,6 +379,7 @@
    "source": "n9",
    "target": "n13",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -339,6 +388,7 @@
    "source": "n10",
    "target": "n13",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -347,6 +397,7 @@
    "source": "n11",
    "target": "n14",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -355,6 +406,7 @@
    "source": "n19",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -363,6 +415,7 @@
    "source": "n19",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -371,6 +424,7 @@
    "source": "n19",
    "target": "n10",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -379,6 +433,7 @@
    "source": "n20",
    "target": "n11",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -387,6 +442,7 @@
    "source": "n15",
    "target": "n19",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -395,6 +451,7 @@
    "source": "n16",
    "target": "n20",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -403,6 +460,7 @@
    "source": "n19",
    "target": "n22",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -411,6 +469,7 @@
    "source": "n20",
    "target": "n23",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -419,6 +478,7 @@
    "source": "n22",
    "target": "n13",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -427,6 +487,7 @@
    "source": "n17",
    "target": "n21",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -435,6 +496,7 @@
    "source": "n21",
    "target": "n1",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -443,6 +505,7 @@
    "source": "n17",
    "target": "n18",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -451,6 +514,7 @@
    "source": "n18",
    "target": "n15",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -459,6 +523,7 @@
    "source": "n15",
    "target": "n16",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -467,6 +532,7 @@
    "source": "n24",
    "target": "n30",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -475,6 +541,7 @@
    "source": "n30",
    "target": "n15",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -483,6 +550,7 @@
    "source": "n30",
    "target": "n16",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -491,6 +559,7 @@
    "source": "n25",
    "target": "n31",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -499,6 +568,7 @@
    "source": "n31",
    "target": "n16",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -507,6 +577,7 @@
    "source": "n24",
    "target": "n26",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -515,6 +586,7 @@
    "source": "n26",
    "target": "n27",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -523,6 +595,7 @@
    "source": "n24",
    "target": "n25",
    "label": "replication",
+   "label_id": "replikasi",
    "order": null
   },
   {
@@ -531,6 +604,7 @@
    "source": "n24",
    "target": "n29",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -539,6 +613,7 @@
    "source": "n25",
    "target": "n29",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -547,6 +622,7 @@
    "source": "n28",
    "target": "n29",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -555,6 +631,7 @@
    "source": "n28",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

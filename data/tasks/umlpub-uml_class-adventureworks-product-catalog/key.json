@@ -5,7 +5,7 @@
    "id": "n1",
    "type": "class",
    "label": "Culture",
-   "label_id": "",
+   "label_id": "Kultur",
    "parent": null,
    "attributes": [
     "CultureID: nchar(6)",
@@ -18,7 +18,7 @@
    "id": "n2",
    "type": "class",
    "label": "Document",
-   "label_id": "",
+   "label_id": "Dokumen",
    "parent": null,
    "attributes": [
     "DocumentNode: hierarchyid",
@@ -41,7 +41,7 @@
    "id": "n3",
    "type": "class",
    "label": "Illustration",
-   "label_id": "",
+   "label_id": "Ilustrasi",
    "parent": null,
    "attributes": [
     "IllustrationID: int",
@@ -54,7 +54,7 @@
    "id": "n4",
    "type": "class",
    "label": "Product",
-   "label_id": "",
+   "label_id": "Produk",
    "parent": null,
    "attributes": [
     "ProductID: int",
@@ -85,7 +85,7 @@
    "id": "n5",
    "type": "class",
    "label": "ProductCategory",
-   "label_id": "",
+   "label_id": "Kategori Produk",
    "parent": null,
    "attributes": [
     "ProductCategoryID: int",
@@ -99,7 +99,7 @@
    "id": "n6",
    "type": "class",
    "label": "ProductCostHistory",
-   "label_id": "",
+   "label_id": "Riwayat Biaya Produk",
    "parent": null,
    "attributes": [
     "StartDate: datetime",
@@ -113,7 +113,7 @@
    "id": "n7",
    "type": "class",
    "label": "ProductDescription",
-   "label_id": "",
+   "label_id": "Deskripsi Produk",
    "parent": null,
    "attributes": [
     "ProductDescriptionID: int",
@@ -127,7 +127,7 @@
    "id": "n8",
    "type": "class",
    "label": "ProductListPriceHistory",
-   "label_id": "",
+   "label_id": "Riwayat Harga Jual Produk",
    "parent": null,
    "attributes": [
     "StartDate: datetime",
@@ -141,7 +141,7 @@
    "id": "n9",
    "type": "class",
    "label": "ProductModel",
-   "label_id": "",
+   "label_id": "Model Produk",
    "parent": null,
    "attributes": [
     "ProductModelID: int",
@@ -157,7 +157,7 @@
    "id": "n10",
    "type": "class",
    "label": "ProductModelProductDescriptionCulture",
-   "label_id": "",
+   "label_id": "Relasi Model Produk Deskripsi Kultur",
    "parent": null,
    "attributes": [
     "ModifiedDate: datetime"
@@ -168,7 +168,7 @@
    "id": "n11",
    "type": "class",
    "label": "ProductPhoto",
-   "label_id": "",
+   "label_id": "Foto Produk",
    "parent": null,
    "attributes": [
     "ProductPhotoID: int",
@@ -184,7 +184,7 @@
    "id": "n12",
    "type": "class",
    "label": "ProductProductPhoto",
-   "label_id": "",
+   "label_id": "Relasi Foto Produk",
    "parent": null,
    "attributes": [
     "Primary: Flag",
@@ -196,7 +196,7 @@
    "id": "n13",
    "type": "class",
    "label": "ProductReview",
-   "label_id": "",
+   "label_id": "Ulasan Produk",
    "parent": null,
    "attributes": [
     "ProductReviewID: int",
@@ -213,7 +213,7 @@
    "id": "n14",
    "type": "class",
    "label": "ProductSubcategory",
-   "label_id": "",
+   "label_id": "Subkategori Produk",
    "parent": null,
    "attributes": [
     "ProductSubcategoryID: int",
@@ -227,7 +227,7 @@
    "id": "n15",
    "type": "class",
    "label": "UnitMeasure",
-   "label_id": "",
+   "label_id": "Satuan Ukur",
    "parent": null,
    "attributes": [
     "UnitMeasureCode: nchar(3)",
@@ -280,7 +280,7 @@
    "source": "n4",
    "target": "n2",
    "label": "ProductDocument",
-   "label_id": "",
+   "label_id": "Dokumen Produk",
    "order": null
   },
   {
@@ -298,7 +298,7 @@
    "source": "n9",
    "target": "n3",
    "label": "ProductModelIllustration",
-   "label_id": "",
+   "label_id": "Ilustrasi Model Produk",
    "order": null
   },
   {

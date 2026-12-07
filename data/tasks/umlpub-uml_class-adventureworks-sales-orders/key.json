@@ -5,7 +5,7 @@
    "id": "n1",
    "type": "class",
    "label": "CreditCard",
-   "label_id": "",
+   "label_id": "Kartu Kredit",
    "parent": null,
    "attributes": [
     "CreditCardID: int",
@@ -21,7 +21,7 @@
    "id": "n2",
    "type": "class",
    "label": "Currency",
-   "label_id": "",
+   "label_id": "Mata Uang",
    "parent": null,
    "attributes": [
     "CurrencyCode: nchar(3)",
@@ -34,7 +34,7 @@
    "id": "n3",
    "type": "class",
    "label": "CurrencyRate",
-   "label_id": "",
+   "label_id": "Kurs Mata Uang",
    "parent": null,
    "attributes": [
     "CurrencyRateID: int",
@@ -49,7 +49,7 @@
    "id": "n4",
    "type": "class",
    "label": "Customer",
-   "label_id": "",
+   "label_id": "Pelanggan",
    "parent": null,
    "attributes": [
     "CustomerID: int",
@@ -63,7 +63,7 @@
    "id": "n5",
    "type": "class",
    "label": "Product",
-   "label_id": "",
+   "label_id": "Produk",
    "parent": null,
    "attributes": [
     "ProductID: int",
@@ -94,7 +94,7 @@
    "id": "n6",
    "type": "class",
    "label": "SalesOrderDetail",
-   "label_id": "",
+   "label_id": "Detail Pesanan Penjualan",
    "parent": null,
    "attributes": [
     "SalesOrderDetailID: int",
@@ -112,7 +112,7 @@
    "id": "n7",
    "type": "class",
    "label": "SalesOrderHeader",
-   "label_id": "",
+   "label_id": "Header Pesanan Penjualan",
    "parent": null,
    "attributes": [
     "SalesOrderID: int",
@@ -140,7 +140,7 @@
    "id": "n8",
    "type": "class",
    "label": "SalesReason",
-   "label_id": "",
+   "label_id": "Alasan Penjualan",
    "parent": null,
    "attributes": [
     "SalesReasonID: int",
@@ -154,7 +154,7 @@
    "id": "n9",
    "type": "class",
    "label": "SalesTaxRate",
-   "label_id": "",
+   "label_id": "Tarif Pajak Penjualan",
    "parent": null,
    "attributes": [
     "SalesTaxRateID: int",
@@ -170,7 +170,7 @@
    "id": "n10",
    "type": "class",
    "label": "SalesTerritory",
-   "label_id": "",
+   "label_id": "Wilayah Penjualan",
    "parent": null,
    "attributes": [
     "TerritoryID: int",
@@ -189,7 +189,7 @@
    "id": "n11",
    "type": "class",
    "label": "ShoppingCartItem",
-   "label_id": "",
+   "label_id": "Item Keranjang Belanja",
    "parent": null,
    "attributes": [
     "ShoppingCartItemID: int",
@@ -204,7 +204,7 @@
    "id": "n12",
    "type": "class",
    "label": "SpecialOffer",
-   "label_id": "",
+   "label_id": "Penawaran Khusus",
    "parent": null,
    "attributes": [
     "SpecialOfferID: int",
@@ -225,7 +225,7 @@
    "id": "n13",
    "type": "class",
    "label": "SpecialOfferProduct",
-   "label_id": "",
+   "label_id": "Produk Penawaran Khusus",
    "parent": null,
    "attributes": [
     "rowguid: uniqueidentifier ROWGUIDCOL",
@@ -237,7 +237,7 @@
    "id": "n14",
    "type": "class",
    "label": "Store",
-   "label_id": "",
+   "label_id": "Toko",
    "parent": null,
    "attributes": [
     "Name: Name",
@@ -336,7 +336,7 @@
    "source": "n8",
    "target": "n7",
    "label": "SalesOrderHeaderSalesReason",
-   "label_id": "",
+   "label_id": "Alasan Header Pesanan Penjualan",
    "order": null
   },
   {

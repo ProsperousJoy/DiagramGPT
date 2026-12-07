@@ -5,7 +5,7 @@
    "id": "n1",
    "type": "class",
    "label": "BillOfMaterial",
-   "label_id": "",
+   "label_id": "Daftar Material",
    "parent": null,
    "attributes": [
     "BillOfMaterialsID: int",
@@ -21,7 +21,7 @@
    "id": "n2",
    "type": "class",
    "label": "Culture",
-   "label_id": "",
+   "label_id": "Kultur",
    "parent": null,
    "attributes": [
     "CultureID: nchar(6)",
@@ -34,7 +34,7 @@
    "id": "n3",
    "type": "class",
    "label": "Document",
-   "label_id": "",
+   "label_id": "Dokumen",
    "parent": null,
    "attributes": [
     "DocumentNode: hierarchyid",
@@ -57,7 +57,7 @@
    "id": "n4",
    "type": "class",
    "label": "Illustration",
-   "label_id": "",
+   "label_id": "Ilustrasi",
    "parent": null,
    "attributes": [
     "IllustrationID: int",
@@ -70,7 +70,7 @@
    "id": "n5",
    "type": "class",
    "label": "Location",
-   "label_id": "",
+   "label_id": "Lokasi",
    "parent": null,
    "attributes": [
     "LocationID: smallint",
@@ -85,7 +85,7 @@
    "id": "n6",
    "type": "class",
    "label": "Product",
-   "label_id": "",
+   "label_id": "Produk",
    "parent": null,
    "attributes": [
     "ProductID: int",
@@ -116,7 +116,7 @@
    "id": "n7",
    "type": "class",
    "label": "ProductCategory",
-   "label_id": "",
+   "label_id": "Kategori Produk",
    "parent": null,
    "attributes": [
     "ProductCategoryID: int",
@@ -130,7 +130,7 @@
    "id": "n8",
    "type": "class",
    "label": "ProductCostHistory",
-   "label_id": "",
+   "label_id": "Riwayat Biaya Produk",
    "parent": null,
    "attributes": [
     "StartDate: datetime",
@@ -144,7 +144,7 @@
    "id": "n9",
    "type": "class",
    "label": "ProductDescription",
-   "label_id": "",
+   "label_id": "Deskripsi Produk",
    "parent": null,
    "attributes": [
     "ProductDescriptionID: int",
@@ -158,7 +158,7 @@
    "id": "n10",
    "type": "class",
    "label": "ProductInventory",
-   "label_id": "",
+   "label_id": "Inventaris Produk",
    "parent": null,
    "attributes": [
     "Shelf: nvarchar(10)",
@@ -173,7 +173,7 @@
    "id": "n11",
    "type": "class",
    "label": "ProductListPriceHistory",
-   "label_id": "",
+   "label_id": "Riwayat Harga Jual Produk",
    "parent": null,
    "attributes": [
     "StartDate: datetime",
@@ -187,7 +187,7 @@
    "id": "n12",
    "type": "class",
    "label": "ProductModel",
-   "label_id": "",
+   "label_id": "Model Produk",
    "parent": null,
    "attributes": [
     "ProductModelID: int",
@@ -203,7 +203,7 @@
    "id": "n13",
    "type": "class",
    "label": "ProductModelProductDescriptionCulture",
-   "label_id": "",
+   "label_id": "Relasi Model Produk Deskripsi Kultur",
    "parent": null,
    "attributes": [
     "ModifiedDate: datetime"
@@ -214,7 +214,7 @@
    "id": "n14",
    "type": "class",
    "label": "ProductPhoto",
-   "label_id": "",
+   "label_id": "Foto Produk",
    "parent": null,
    "attributes": [
     "ProductPhotoID: int",
@@ -230,7 +230,7 @@
    "id": "n15",
    "type": "class",
    "label": "ProductProductPhoto",
-   "label_id": "",
+   "label_id": "Relasi Foto Produk",
    "parent": null,
    "attributes": [
     "Primary: Flag",
@@ -242,7 +242,7 @@
    "id": "n16",
    "type": "class",
    "label": "ProductReview",
-   "label_id": "",
+   "label_id": "Ulasan Produk",
    "parent": null,
    "attributes": [
     "ProductReviewID: int",
@@ -259,7 +259,7 @@
    "id": "n17",
    "type": "class",
    "label": "ProductSubcategory",
-   "label_id": "",
+   "label_id": "Subkategori Produk",
    "parent": null,
    "attributes": [
     "ProductSubcategoryID: int",
@@ -273,7 +273,7 @@
    "id": "n18",
    "type": "class",
    "label": "ProductVendor",
-   "label_id": "",
+   "label_id": "Pemasok Produk",
    "parent": null,
    "attributes": [
     "AverageLeadTime: int",
@@ -291,7 +291,7 @@
    "id": "n19",
    "type": "class",
    "label": "PurchaseOrderDetail",
-   "label_id": "",
+   "label_id": "Detail Pesanan Pembelian",
    "parent": null,
    "attributes": [
     "PurchaseOrderDetailID: int",
@@ -310,7 +310,7 @@
    "id": "n20",
    "type": "class",
    "label": "PurchaseOrderHeader",
-   "label_id": "",
+   "label_id": "Header Pesanan Pembelian",
    "parent": null,
    "attributes": [
     "PurchaseOrderID: int",
@@ -330,7 +330,7 @@
    "id": "n21",
    "type": "class",
    "label": "ScrapReason",
-   "label_id": "",
+   "label_id": "Alasan Pemusnahan",
    "parent": null,
    "attributes": [
     "ScrapReasonID: smallint",
@@ -343,7 +343,7 @@
    "id": "n22",
    "type": "class",
    "label": "ShipMethod",
-   "label_id": "",
+   "label_id": "Metode Pengiriman",
    "parent": null,
    "attributes": [
     "ShipMethodID: int",
@@ -359,7 +359,7 @@
    "id": "n23",
    "type": "class",
    "label": "TransactionHistory",
-   "label_id": "",
+   "label_id": "Riwayat Transaksi",
    "parent": null,
    "attributes": [
     "TransactionID: int",
@@ -377,7 +377,7 @@
    "id": "n24",
    "type": "class",
    "label": "TransactionHistoryArchive",
-   "label_id": "",
+   "label_id": "Arsip Riwayat Transaksi",
    "parent": null,
    "attributes": [
     "TransactionID: int",
@@ -396,7 +396,7 @@
    "id": "n25",
    "type": "class",
    "label": "UnitMeasure",
-   "label_id": "",
+   "label_id": "Satuan Ukur",
    "parent": null,
    "attributes": [
     "UnitMeasureCode: nchar(3)",
@@ -409,7 +409,7 @@
    "id": "n26",
    "type": "class",
    "label": "Vendor",
-   "label_id": "",
+   "label_id": "Pemasok",
    "parent": null,
    "attributes": [
     "AccountNumber: AccountNumber",
@@ -426,7 +426,7 @@
    "id": "n27",
    "type": "class",
    "label": "WorkOrder",
-   "label_id": "",
+   "label_id": "Pesanan Kerja",
    "parent": null,
    "attributes": [
     "WorkOrderID: int",
@@ -444,7 +444,7 @@
    "id": "n28",
    "type": "class",
    "label": "WorkOrderRouting",
-   "label_id": "",
+   "label_id": "Rute Pesanan Kerja",
    "parent": null,
    "attributes": [
     "ProductID: int",
@@ -522,7 +522,7 @@
    "source": "n6",
    "target": "n3",
    "label": "ProductDocument",
-   "label_id": "",
+   "label_id": "Dokumen Produk",
    "order": null
   },
   {
@@ -558,7 +558,7 @@
    "source": "n12",
    "target": "n4",
    "label": "ProductModelIllustration",
-   "label_id": "",
+   "label_id": "Ilustrasi Model Produk",
    "order": null
   },
   {

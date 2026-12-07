@@ -5,7 +5,7 @@
    "id": "n1",
    "type": "class",
    "label": "Region",
-   "label_id": "",
+   "label_id": "Region",
    "parent": null,
    "attributes": [
     "region_id: NUMBER",
@@ -17,7 +17,7 @@
    "id": "n2",
    "type": "class",
    "label": "Country",
-   "label_id": "",
+   "label_id": "Negara",
    "parent": null,
    "attributes": [
     "country_id: CHAR(2)",
@@ -29,7 +29,7 @@
    "id": "n3",
    "type": "class",
    "label": "Location",
-   "label_id": "",
+   "label_id": "Lokasi",
    "parent": null,
    "attributes": [
     "location_id: NUMBER(4)",
@@ -44,7 +44,7 @@
    "id": "n4",
    "type": "class",
    "label": "Department",
-   "label_id": "",
+   "label_id": "Departemen",
    "parent": null,
    "attributes": [
     "department_id: NUMBER(4)",
@@ -56,7 +56,7 @@
    "id": "n5",
    "type": "class",
    "label": "Job",
-   "label_id": "",
+   "label_id": "Pekerjaan",
    "parent": null,
    "attributes": [
     "job_id: VARCHAR2(10)",
@@ -70,7 +70,7 @@
    "id": "n6",
    "type": "class",
    "label": "Employee",
-   "label_id": "",
+   "label_id": "Karyawan",
    "parent": null,
    "attributes": [
     "employee_id: NUMBER(6)",
@@ -88,7 +88,7 @@
    "id": "n7",
    "type": "class",
    "label": "JobHistory",
-   "label_id": "",
+   "label_id": "Riwayat Pekerjaan",
    "parent": null,
    "attributes": [
     "start_date: DATE",

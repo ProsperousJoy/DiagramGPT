@@ -5,7 +5,7 @@
    "id": "n1",
    "type": "class",
    "label": "Category",
-   "label_id": "",
+   "label_id": "Kategori",
    "parent": null,
    "attributes": [
     "category_id: smallint",
@@ -19,7 +19,7 @@
    "id": "n2",
    "type": "class",
    "label": "CustomerDemographic",
-   "label_id": "",
+   "label_id": "Demografi Pelanggan",
    "parent": null,
    "attributes": [
     "customer_type_id: character varying(5)",
@@ -31,7 +31,7 @@
    "id": "n3",
    "type": "class",
    "label": "Customer",
-   "label_id": "",
+   "label_id": "Pelanggan",
    "parent": null,
    "attributes": [
     "customer_id: character varying(5)",
@@ -52,7 +52,7 @@
    "id": "n4",
    "type": "class",
    "label": "Employee",
-   "label_id": "",
+   "label_id": "Karyawan",
    "parent": null,
    "attributes": [
     "employee_id: smallint",
@@ -79,7 +79,7 @@
    "id": "n5",
    "type": "class",
    "label": "OrderDetail",
-   "label_id": "",
+   "label_id": "Detail Pesanan",
    "parent": null,
    "attributes": [
     "unit_price: real",
@@ -92,7 +92,7 @@
    "id": "n6",
    "type": "class",
    "label": "Order",
-   "label_id": "",
+   "label_id": "Pesanan",
    "parent": null,
    "attributes": [
     "order_id: smallint",
@@ -113,7 +113,7 @@
    "id": "n7",
    "type": "class",
    "label": "Product",
-   "label_id": "",
+   "label_id": "Produk",
    "parent": null,
    "attributes": [
     "product_id: smallint",
@@ -131,7 +131,7 @@
    "id": "n8",
    "type": "class",
    "label": "Region",
-   "label_id": "",
+   "label_id": "Region",
    "parent": null,
    "attributes": [
     "region_id: smallint",
@@ -143,7 +143,7 @@
    "id": "n9",
    "type": "class",
    "label": "Shipper",
-   "label_id": "",
+   "label_id": "Jasa Pengiriman",
    "parent": null,
    "attributes": [
     "shipper_id: smallint",
@@ -156,7 +156,7 @@
    "id": "n10",
    "type": "class",
    "label": "Supplier",
-   "label_id": "",
+   "label_id": "Pemasok",
    "parent": null,
    "attributes": [
     "supplier_id: smallint",
@@ -178,7 +178,7 @@
    "id": "n11",
    "type": "class",
    "label": "Territory",
-   "label_id": "",
+   "label_id": "Wilayah",
    "parent": null,
    "attributes": [
     "territory_id: character varying(20)",
@@ -190,7 +190,7 @@
    "id": "n12",
    "type": "class",
    "label": "UsState",
-   "label_id": "",
+   "label_id": "Negara Bagian AS",
    "parent": null,
    "attributes": [
     "state_id: smallint",
@@ -208,7 +208,7 @@
    "source": "n2",
    "target": "n3",
    "label": "customer_customer_demo",
-   "label_id": "",
+   "label_id": "pelanggan_demografi_pelanggan",
    "order": null
   },
   {
@@ -226,7 +226,7 @@
    "source": "n11",
    "target": "n4",
    "label": "employee_territories",
-   "label_id": "",
+   "label_id": "karyawan_wilayah",
    "order": null
   },
   {

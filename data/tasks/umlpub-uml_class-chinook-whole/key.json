@@ -5,7 +5,7 @@
    "id": "n1",
    "type": "class",
    "label": "Album",
-   "label_id": "",
+   "label_id": "Album",
    "parent": null,
    "attributes": [
     "AlbumId: INT",
@@ -17,7 +17,7 @@
    "id": "n2",
    "type": "class",
    "label": "Artist",
-   "label_id": "",
+   "label_id": "Artis",
    "parent": null,
    "attributes": [
     "ArtistId: INT",
@@ -29,7 +29,7 @@
    "id": "n3",
    "type": "class",
    "label": "Customer",
-   "label_id": "",
+   "label_id": "Pelanggan",
    "parent": null,
    "attributes": [
     "CustomerId: INT",
@@ -51,7 +51,7 @@
    "id": "n4",
    "type": "class",
    "label": "Employee",
-   "label_id": "",
+   "label_id": "Karyawan",
    "parent": null,
    "attributes": [
     "EmployeeId: INT",
@@ -75,7 +75,7 @@
    "id": "n5",
    "type": "class",
    "label": "Genre",
-   "label_id": "",
+   "label_id": "Genre",
    "parent": null,
    "attributes": [
     "GenreId: INT",
@@ -87,7 +87,7 @@
    "id": "n6",
    "type": "class",
    "label": "Invoice",
-   "label_id": "",
+   "label_id": "Faktur",
    "parent": null,
    "attributes": [
     "InvoiceId: INT",
@@ -105,7 +105,7 @@
    "id": "n7",
    "type": "class",
    "label": "InvoiceLine",
-   "label_id": "",
+   "label_id": "Baris Faktur",
    "parent": null,
    "attributes": [
     "InvoiceLineId: INT",
@@ -118,7 +118,7 @@
    "id": "n8",
    "type": "class",
    "label": "MediaType",
-   "label_id": "",
+   "label_id": "Jenis Media",
    "parent": null,
    "attributes": [
     "MediaTypeId: INT",
@@ -130,7 +130,7 @@
    "id": "n9",
    "type": "class",
    "label": "Playlist",
-   "label_id": "",
+   "label_id": "Daftar Putar",
    "parent": null,
    "attributes": [
     "PlaylistId: INT",
@@ -142,7 +142,7 @@
    "id": "n10",
    "type": "class",
    "label": "Track",
-   "label_id": "",
+   "label_id": "Lagu",
    "parent": null,
    "attributes": [
     "TrackId: INT",
@@ -216,7 +216,7 @@
    "source": "n9",
    "target": "n10",
    "label": "PlaylistTrack",
-   "label_id": "",
+   "label_id": "Daftar Putar Lagu",
    "order": null
   },
   {
