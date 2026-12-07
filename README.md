@@ -51,8 +51,46 @@ python3 tools/drawio_to_graph.py runs/<run_id>/out/<file>.drawio
 The first checks valid XML, link integrity, `dgType` and cutoff. The second converts your output to the
 `key.json` format so you can compare it with `data/dev/<task_id>/key.json`.
 
-Full scoring (node/edge F1, render to PNG, layout score, CSV report) comes with the Day 2 harness.
-Outputs saved in the format above can be scored as soon as it lands; no need to re-run.
+### 5. Score a run (all 6 metrics)
+```bash
+pip install rapidfuzz scipy fastembed playwright pillow numpy
+playwright install chromium          # skip if you have the draw.io desktop app on PATH
+python3 tools/run_all.py runs/<run_id> --split dev
+python3 tools/leaderboard.py --split dev
+```
+Writes `runs/<run_id>/scores.dev.csv` (one row per prompt), `summary.dev.json` and `report.dev.md`
+(means overall and by language, diagram type, source, difficulty). Use `--no-render` to skip the PNG step.
+The first run downloads a small multilingual embedding model (~240 MB) and the draw.io viewer (5 MB)
+to `~/.cache/diagramgpt/`.
+
+| Metric | How |
+| --- | --- |
+| valid | parses and passes `schema/drawio.xsd` |
+| link_integrity | every edge's source/target is a vertex in the file |
+| cutoff (lower is better) | truncated file, placeholder text ("...", "rest omitted"), or `finish_reason: length` |
+| node_f1, edge_f1 | nodes matched one-to-one within the same `dgType` by label (fuzzy + multilingual embedding, threshold 0.7; unlabelled gateways/events by their neighbours); edges by type + matched endpoints |
+| render | draw.io CLI, or draw.io's own viewer in headless Chromium, gives a non-blank PNG |
+| layout 0-100 | penalties: overlapping boxes 25, edges through boxes 20, crossings 20, wasted space 15, labels wider than their box 20 (uses the routed edges from the render) |
+
+A missing output scores 0. More than 5 LLM calls on one prompt is a failure (0 on everything).
+
+### 6. Control baselines
+Three fixed approaches every idea should beat, all one LLM call per prompt, run against any
+local OpenAI-compatible server (llama.cpp `llama-server`, Ollama, LM Studio):
+
+| `--method` | What it does |
+| --- | --- |
+| `plain` | task prompt + output-format rules, no examples or checks; the model writes the XML |
+| `constrained` | same, but a GBNF grammar forces well-formed draw.io XML (llama.cpp server only) |
+| `json` | the model lists nodes and edges as JSON (schema-constrained); code builds the XML and lays it out |
+
+```bash
+llama-server -m <model>.gguf -c 16384 --port 8080
+python3 baselines/run_baseline.py --method plain --model <name> --person A --profile gpu --split dev
+python3 tools/run_all.py runs/A-<name>-plain-greedy --split dev
+```
+Ollama: add `--endpoint http://localhost:11434/v1` (plain and json only). Re-running resumes.
+`tools/key_to_drawio.py` turns a key into a perfect output; use it to see what a correct file looks like.
 
 ## Rules
 - Do not edit `data/`, `schema/`, `spec/` or `tools/`. Found a problem in a task or key? Report it in the group.
