@@ -37,20 +37,19 @@ def json_to_key(d, dt):
         ids.add(nid)
         nodes.append({"id": nid, "type": str(n.get("type") or ""), "label": str(n.get("label") or ""),
                       "parent": n.get("parent")})
+    no_containers = dt in ("uml_class", "uml_sequence")  # parent cannot mean containment here
     for n in nodes:  # drop parents that do not exist or point at themselves
-        if n["parent"] not in ids or n["parent"] == n["id"]:
+        if no_containers or n["parent"] not in ids or n["parent"] == n["id"]:
             n["parent"] = None
-    seen = set()  # break parent cycles
-    for n in nodes:
+    byid = {x["id"]: x for x in nodes}
+    for n in nodes:  # break parent cycles
         chain, p = {n["id"]}, n["parent"]
-        byid = {x["id"]: x for x in nodes}
         while p is not None:
             if p in chain:
                 n["parent"] = None
                 break
             chain.add(p)
             p = byid[p]["parent"]
-        seen.add(n["id"])
     edges = []
     for i, e in enumerate(d.get("edges") or []):
         if not isinstance(e, dict):
