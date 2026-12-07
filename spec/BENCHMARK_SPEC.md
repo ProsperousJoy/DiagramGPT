@@ -2,6 +2,8 @@
 
 Plan doc: https://claude.ai/artifact/Lt3m4SYbft4Hjdrc1oKZju
 
+Test set: 107 tasks x EN/ID = 214 prompts (`data/tasks`). Dev set: 20 tasks x EN/ID = 40 prompts (`data/dev`).
+
 ## 1. Task layout
 
 ```
@@ -53,7 +55,7 @@ Rules:
 - `label_id` (Indonesian) is filled in when the Indonesian prompt is written.
 - `attributes`/`operations` only for class/interface/enumeration; optional and not scored in the MVP.
 - Labels: short, as a person would write them on the diagram ("Verify BPJS card", not a sentence).
-- No two nodes in one key may share the same type and label (empty-label gateways/forks are fine).
+- No two nodes in one key may share the same type and label, nor the same type and label_id (empty-label gateways/forks are fine).
 
 ### Edge direction (source -> target), used by keys AND outputs
 | Diagram | Edge type | source | target |
@@ -117,10 +119,30 @@ Plus `runs/<run_id>/log.jsonl`: one line per prompt `{"task_id","lang","seconds"
 - Tune only on `data/dev`. Never put test prompts or keys into few-shot, RAG or training data.
 - Auto-layout allowed; set `layout` in run.json.
 
-## 5. Metrics (computed by the shared harness)
-1. Valid XML: parses + passes `schema/drawio.xsd`.
+## 5. Metrics (computed by the shared harness: `python3 tools/run_all.py runs/<run_id> --split test|dev`)
+1. Valid XML: parses + passes `schema/drawio.xsd`. (`tools/validate_drawio.py`)
 2. Link integrity: every edge's source/target exists among the file's vertices.
 3. Cutoff: finish_reason = length, or unclosed root, or placeholder text ("...", "rest omitted"). Lower is better.
-4. Node/edge F1 vs key.json: same-type nodes matched one-to-one by label similarity (fuzzy + multilingual embedding); edges scored on matched endpoints and type.
-5. Render: draw.io CLI exports a non-blank PNG.
-6. Layout 0-100: penalties for overlapping boxes, edges through boxes, edge crossings, wasted space, labels wider than their box.
+4. Node/edge F1 vs key.json (`tools/score_graph.py`): same-type nodes matched one-to-one (Hungarian) by label
+   similarity = max(fuzzy ratio, multilingual embedding cosine `paraphrase-multilingual-MiniLM-L12-v2`) against both
+   `label` and `label_id`; a pair counts at >= 0.7. Near-ties are broken by neighbour agreement; unlabelled key nodes
+   (gateways, start/end events, forks) are matched by their already-matched neighbours. Edges match on type + matched
+   endpoints (association/Association in either direction), one-to-one.
+5. Render (`tools/render.py`): draw.io CLI if on PATH, else draw.io's viewer in headless Chromium; the PNG must
+   have >= 0.1% non-background pixels.
+6. Layout 0-100 (`tools/layout_score.py`): 100 minus penalties, using the rendered (routed) edge paths:
+   overlapping leaf boxes 25 x share of nodes, edges through boxes 20 x share of edges, crossings 20 x min(1, crossings/edges),
+   wasted space 15 x max(0, 1 - leaf area/bounding box / 0.10), labels wider than their box 20 x share of nodes
+   (7 px/char, 16 px/line). uml_sequence: lifelines are exempt from "through" and crossings are not counted.
+
+A missing output scores 0 on everything; more than 5 LLM calls on a prompt is a failure (0 on everything).
+`tools/leaderboard.py` ranks runs within each profile by (node F1 + edge F1) / 2 and averages seed runs.
+Harness check: `tools/key_to_drawio.py` (key -> perfect output) scores 1.0 on metrics 1, 2, 4, 5 and 0 cutoff on all
+254 prompts; `tools/tests/test_harness.py` checks damaged outputs lose the right amount.
+
+## 6. Control baselines (`baselines/run_baseline.py`, one LLM call per prompt)
+| method | what it does |
+| --- | --- |
+| plain | task prompt + output-format rules (types, direction table), no examples or checks |
+| constrained | same prompt; a GBNF grammar forces well-formed draw.io XML with allowed dgTypes (llama.cpp server) |
+| json | model lists nodes/edges as schema-constrained JSON; `tools/key_to_drawio.py` builds and lays out the XML |
