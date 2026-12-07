@@ -5,96 +5,112 @@
    "id": "n1",
    "type": "initialNode",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n2",
    "type": "merge",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n3",
    "type": "action",
    "label": "Enter destination",
+   "label_id": "Masukkan tujuan",
    "parent": null
   },
   {
    "id": "n4",
    "type": "action",
    "label": "Show fare estimate",
+   "label_id": "Tampilkan estimasi tarif",
    "parent": null
   },
   {
    "id": "n5",
    "type": "decision",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n6",
    "type": "action",
    "label": "Request ride",
+   "label_id": "Pesan ojek",
    "parent": null
   },
   {
    "id": "n7",
    "type": "action",
    "label": "Match driver",
+   "label_id": "Cocokkan pengemudi",
    "parent": null
   },
   {
    "id": "n8",
    "type": "fork",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n9",
    "type": "action",
    "label": "Drive to pickup",
+   "label_id": "Berkendara ke titik jemput",
    "parent": null
   },
   {
    "id": "n10",
    "type": "action",
    "label": "Track driver on map",
+   "label_id": "Lacak pengemudi di peta",
    "parent": null
   },
   {
    "id": "n11",
    "type": "join",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n12",
    "type": "action",
    "label": "Ride to destination",
+   "label_id": "Berkendara ke tujuan",
    "parent": null
   },
   {
    "id": "n13",
    "type": "action",
    "label": "Pay fare",
+   "label_id": "Bayar tarif",
    "parent": null
   },
   {
    "id": "n14",
    "type": "objectNode",
    "label": "Receipt",
+   "label_id": "Struk",
    "parent": null
   },
   {
    "id": "n15",
    "type": "action",
    "label": "Rate driver",
+   "label_id": "Beri nilai pengemudi",
    "parent": null
   },
   {
    "id": "n16",
    "type": "activityFinal",
    "label": "",
+   "label_id": "",
    "parent": null
   }
  ],
@@ -105,6 +121,7 @@
    "source": "n1",
    "target": "n2",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -113,6 +130,7 @@
    "source": "n2",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -121,6 +139,7 @@
    "source": "n3",
    "target": "n4",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -129,6 +148,7 @@
    "source": "n4",
    "target": "n5",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -137,6 +157,7 @@
    "source": "n5",
    "target": "n6",
    "label": "[fare accepted]",
+   "label_id": "[tarif diterima]",
    "order": null
   },
   {
@@ -145,6 +166,7 @@
    "source": "n5",
    "target": "n2",
    "label": "[fare rejected]",
+   "label_id": "[tarif ditolak]",
    "order": null
   },
   {
@@ -153,6 +175,7 @@
    "source": "n6",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -161,6 +184,7 @@
    "source": "n7",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -169,6 +193,7 @@
    "source": "n8",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -177,6 +202,7 @@
    "source": "n8",
    "target": "n10",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -185,6 +211,7 @@
    "source": "n9",
    "target": "n11",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -193,6 +220,7 @@
    "source": "n10",
    "target": "n11",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -201,6 +229,7 @@
    "source": "n11",
    "target": "n12",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -209,6 +238,7 @@
    "source": "n12",
    "target": "n13",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -217,6 +247,7 @@
    "source": "n13",
    "target": "n14",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -225,6 +256,7 @@
    "source": "n14",
    "target": "n15",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -233,6 +265,7 @@
    "source": "n15",
    "target": "n16",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

@@ -5,66 +5,77 @@
    "id": "n1",
    "type": "abstractClass",
    "label": "Person",
+   "label_id": "Orang",
    "parent": null
   },
   {
    "id": "n2",
    "type": "class",
    "label": "Player",
+   "label_id": "Pemain",
    "parent": null
   },
   {
    "id": "n3",
    "type": "class",
    "label": "Coach",
+   "label_id": "Pelatih",
    "parent": null
   },
   {
    "id": "n4",
    "type": "class",
    "label": "Team",
+   "label_id": "Tim",
    "parent": null
   },
   {
    "id": "n5",
    "type": "class",
    "label": "Club",
+   "label_id": "Klub",
    "parent": null
   },
   {
    "id": "n6",
    "type": "class",
    "label": "Match",
+   "label_id": "Pertandingan",
    "parent": null
   },
   {
    "id": "n7",
    "type": "class",
    "label": "Court",
+   "label_id": "Lapangan",
    "parent": null
   },
   {
    "id": "n8",
    "type": "class",
    "label": "Booking",
+   "label_id": "Pemesanan",
    "parent": null
   },
   {
    "id": "n9",
    "type": "class",
    "label": "MembershipFee",
+   "label_id": "Iuran keanggotaan",
    "parent": null
   },
   {
    "id": "n10",
    "type": "enumeration",
    "label": "Position",
+   "label_id": "Posisi",
    "parent": null
   },
   {
    "id": "n11",
    "type": "class",
    "label": "Goal",
+   "label_id": "Gol",
    "parent": null
   }
  ],
@@ -75,6 +86,7 @@
    "source": "n2",
    "target": "n1",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -83,6 +95,7 @@
    "source": "n3",
    "target": "n1",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -91,6 +104,7 @@
    "source": "n5",
    "target": "n4",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -99,6 +113,7 @@
    "source": "n4",
    "target": "n2",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -107,6 +122,7 @@
    "source": "n3",
    "target": "n4",
    "label": "leads",
+   "label_id": "memimpin",
    "order": null
   },
   {
@@ -115,6 +131,7 @@
    "source": "n6",
    "target": "n4",
    "label": "played by",
+   "label_id": "dimainkan oleh",
    "order": null
   },
   {
@@ -123,6 +140,7 @@
    "source": "n6",
    "target": "n7",
    "label": "held at",
+   "label_id": "diadakan di",
    "order": null
   },
   {
@@ -131,6 +149,7 @@
    "source": "n8",
    "target": "n7",
    "label": "reserves",
+   "label_id": "memesan",
    "order": null
   },
   {
@@ -139,6 +158,7 @@
    "source": "n8",
    "target": "n4",
    "label": "made by",
+   "label_id": "dibuat oleh",
    "order": null
   },
   {
@@ -147,6 +167,7 @@
    "source": "n2",
    "target": "n9",
    "label": "pays",
+   "label_id": "membayar",
    "order": null
   },
   {
@@ -155,6 +176,7 @@
    "source": "n2",
    "target": "n10",
    "label": "plays as",
+   "label_id": "bermain sebagai",
    "order": null
   },
   {
@@ -163,6 +185,7 @@
    "source": "n6",
    "target": "n11",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -171,6 +194,7 @@
    "source": "n11",
    "target": "n2",
    "label": "scored by",
+   "label_id": "dicetak oleh",
    "order": null
   }
  ]

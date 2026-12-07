@@ -5,78 +5,91 @@
    "id": "n1",
    "type": "BusinessActor",
    "label": "Host",
+   "label_id": "Tuan rumah",
    "parent": null
   },
   {
    "id": "n2",
    "type": "BusinessRole",
    "label": "Booking Manager",
+   "label_id": "Pengelola pemesanan",
    "parent": null
   },
   {
    "id": "n3",
    "type": "BusinessProcess",
    "label": "Handle Booking",
+   "label_id": "Tangani pemesanan",
    "parent": null
   },
   {
    "id": "n4",
    "type": "BusinessService",
    "label": "Room Reservation",
+   "label_id": "Reservasi kamar",
    "parent": null
   },
   {
    "id": "n5",
    "type": "BusinessObject",
    "label": "Booking",
+   "label_id": "Pemesanan",
    "parent": null
   },
   {
    "id": "n6",
    "type": "ApplicationComponent",
    "label": "Booking App",
+   "label_id": "Aplikasi pemesanan",
    "parent": null
   },
   {
    "id": "n7",
    "type": "ApplicationFunction",
    "label": "Process Booking",
+   "label_id": "Proses pemesanan",
    "parent": null
   },
   {
    "id": "n8",
    "type": "ApplicationService",
    "label": "Booking Service",
+   "label_id": "Layanan pemesanan",
    "parent": null
   },
   {
    "id": "n9",
    "type": "DataObject",
    "label": "Booking Record",
+   "label_id": "Catatan pemesanan",
    "parent": null
   },
   {
    "id": "n10",
    "type": "Node",
    "label": "Cloud Server",
+   "label_id": "Server awan",
    "parent": null
   },
   {
    "id": "n11",
    "type": "SystemSoftware",
    "label": "Database",
+   "label_id": "Basis data",
    "parent": null
   },
   {
    "id": "n12",
    "type": "Artifact",
    "label": "Booking Package",
+   "label_id": "Paket pemesanan",
    "parent": null
   },
   {
    "id": "n13",
    "type": "TechnologyService",
    "label": "Hosting Service",
+   "label_id": "Layanan hosting",
    "parent": null
   }
  ],
@@ -87,6 +100,7 @@
    "source": "n1",
    "target": "n2",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -95,6 +109,7 @@
    "source": "n2",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -103,6 +118,7 @@
    "source": "n3",
    "target": "n4",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -111,6 +127,7 @@
    "source": "n3",
    "target": "n5",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -119,6 +136,7 @@
    "source": "n8",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -127,6 +145,7 @@
    "source": "n6",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -135,6 +154,7 @@
    "source": "n7",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -143,6 +163,7 @@
    "source": "n7",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -151,6 +172,7 @@
    "source": "n9",
    "target": "n5",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -159,6 +181,7 @@
    "source": "n10",
    "target": "n11",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -167,6 +190,7 @@
    "source": "n10",
    "target": "n12",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -175,6 +199,7 @@
    "source": "n12",
    "target": "n6",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -183,6 +208,7 @@
    "source": "n10",
    "target": "n13",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -191,6 +217,7 @@
    "source": "n13",
    "target": "n6",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

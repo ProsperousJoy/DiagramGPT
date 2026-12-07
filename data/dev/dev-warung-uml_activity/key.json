@@ -5,78 +5,91 @@
    "id": "n1",
    "type": "initialNode",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n2",
    "type": "action",
    "label": "Receive order ticket",
+   "label_id": "Terima tiket pesanan",
    "parent": null
   },
   {
    "id": "n3",
    "type": "action",
    "label": "Check ingredients",
+   "label_id": "Periksa bahan",
    "parent": null
   },
   {
    "id": "n4",
    "type": "decision",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n5",
    "type": "action",
    "label": "Buy missing ingredients",
+   "label_id": "Beli bahan yang kurang",
    "parent": null
   },
   {
    "id": "n6",
    "type": "merge",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n7",
    "type": "fork",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n8",
    "type": "action",
    "label": "Cook main dish",
+   "label_id": "Masak hidangan utama",
    "parent": null
   },
   {
    "id": "n9",
    "type": "action",
    "label": "Prepare drink",
+   "label_id": "Siapkan minuman",
    "parent": null
   },
   {
    "id": "n10",
    "type": "join",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n11",
    "type": "action",
    "label": "Plate meal",
+   "label_id": "Tata hidangan",
    "parent": null
   },
   {
    "id": "n12",
    "type": "action",
    "label": "Call waiter",
+   "label_id": "Panggil pelayan",
    "parent": null
   },
   {
    "id": "n13",
    "type": "activityFinal",
    "label": "",
+   "label_id": "",
    "parent": null
   }
  ],
@@ -87,6 +100,7 @@
    "source": "n1",
    "target": "n2",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -95,6 +109,7 @@
    "source": "n2",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -103,6 +118,7 @@
    "source": "n3",
    "target": "n4",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -111,6 +127,7 @@
    "source": "n4",
    "target": "n6",
    "label": "[enough]",
+   "label_id": "[cukup]",
    "order": null
   },
   {
@@ -119,6 +136,7 @@
    "source": "n4",
    "target": "n5",
    "label": "[not enough]",
+   "label_id": "[tidak cukup]",
    "order": null
   },
   {
@@ -127,6 +145,7 @@
    "source": "n5",
    "target": "n6",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -135,6 +154,7 @@
    "source": "n6",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -143,6 +163,7 @@
    "source": "n7",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -151,6 +172,7 @@
    "source": "n7",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -159,6 +181,7 @@
    "source": "n8",
    "target": "n10",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -167,6 +190,7 @@
    "source": "n9",
    "target": "n10",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -175,6 +199,7 @@
    "source": "n10",
    "target": "n11",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -183,6 +208,7 @@
    "source": "n11",
    "target": "n12",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -191,6 +217,7 @@
    "source": "n12",
    "target": "n13",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

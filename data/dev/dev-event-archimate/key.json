@@ -5,156 +5,182 @@
    "id": "n1",
    "type": "BusinessActor",
    "label": "Attendee",
+   "label_id": "Pengunjung",
    "parent": null
   },
   {
    "id": "n2",
    "type": "BusinessRole",
    "label": "Box Office Staff",
+   "label_id": "Petugas loket",
    "parent": null
   },
   {
    "id": "n3",
    "type": "BusinessRole",
    "label": "Gate Staff",
+   "label_id": "Petugas gerbang",
    "parent": null
   },
   {
    "id": "n4",
    "type": "BusinessProcess",
    "label": "Sell Ticket",
+   "label_id": "Jual tiket",
    "parent": null
   },
   {
    "id": "n5",
    "type": "BusinessProcess",
    "label": "Check Ticket",
+   "label_id": "Periksa tiket",
    "parent": null
   },
   {
    "id": "n6",
    "type": "BusinessService",
    "label": "Ticketing Service",
+   "label_id": "Layanan penjualan tiket",
    "parent": null
   },
   {
    "id": "n7",
    "type": "BusinessService",
    "label": "Entry Service",
+   "label_id": "Layanan masuk",
    "parent": null
   },
   {
    "id": "n8",
    "type": "BusinessObject",
    "label": "Ticket",
+   "label_id": "Tiket",
    "parent": null
   },
   {
    "id": "n9",
    "type": "BusinessObject",
    "label": "Order",
+   "label_id": "Pesanan",
    "parent": null
   },
   {
    "id": "n10",
    "type": "Product",
    "label": "Event Pass",
+   "label_id": "Paket acara",
    "parent": null
   },
   {
    "id": "n11",
    "type": "ApplicationComponent",
    "label": "Ticketing App",
+   "label_id": "Aplikasi tiket",
    "parent": null
   },
   {
    "id": "n12",
    "type": "ApplicationComponent",
    "label": "Gate Scanner App",
+   "label_id": "Aplikasi pemindai gerbang",
    "parent": null
   },
   {
    "id": "n13",
    "type": "ApplicationComponent",
    "label": "Payment Gateway",
+   "label_id": "Gerbang pembayaran",
    "parent": null
   },
   {
    "id": "n14",
    "type": "ApplicationFunction",
    "label": "Order Handling",
+   "label_id": "Penanganan pesanan",
    "parent": null
   },
   {
    "id": "n15",
    "type": "ApplicationFunction",
    "label": "Ticket Validation",
+   "label_id": "Validasi tiket",
    "parent": null
   },
   {
    "id": "n16",
    "type": "ApplicationService",
    "label": "Ticket Issuing Service",
+   "label_id": "Layanan penerbitan tiket",
    "parent": null
   },
   {
    "id": "n17",
    "type": "ApplicationService",
    "label": "Validation Service",
+   "label_id": "Layanan validasi",
    "parent": null
   },
   {
    "id": "n18",
    "type": "DataObject",
    "label": "Order Record",
+   "label_id": "Catatan pesanan",
    "parent": null
   },
   {
    "id": "n19",
    "type": "DataObject",
    "label": "Ticket Record",
+   "label_id": "Catatan tiket",
    "parent": null
   },
   {
    "id": "n20",
    "type": "Node",
    "label": "Web Server",
+   "label_id": "Server web",
    "parent": null
   },
   {
    "id": "n21",
    "type": "Node",
    "label": "Database Server",
+   "label_id": "Server basis data",
    "parent": null
   },
   {
    "id": "n22",
    "type": "Device",
    "label": "Mobile Scanner",
+   "label_id": "Pemindai seluler",
    "parent": null
   },
   {
    "id": "n23",
    "type": "SystemSoftware",
    "label": "Database",
+   "label_id": "Basis data",
    "parent": null
   },
   {
    "id": "n24",
    "type": "Artifact",
    "label": "Ticketing Package",
+   "label_id": "Paket tiket",
    "parent": null
   },
   {
    "id": "n25",
    "type": "TechnologyService",
    "label": "Hosting Service",
+   "label_id": "Layanan hosting",
    "parent": null
   },
   {
    "id": "n26",
    "type": "CommunicationNetwork",
    "label": "Mobile Network",
+   "label_id": "Jaringan seluler",
    "parent": null
   }
  ],
@@ -165,6 +191,7 @@
    "source": "n2",
    "target": "n4",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -173,6 +200,7 @@
    "source": "n3",
    "target": "n5",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -181,6 +209,7 @@
    "source": "n4",
    "target": "n6",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -189,6 +218,7 @@
    "source": "n5",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -197,6 +227,7 @@
    "source": "n6",
    "target": "n1",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -205,6 +236,7 @@
    "source": "n7",
    "target": "n1",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -213,6 +245,7 @@
    "source": "n4",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -221,6 +254,7 @@
    "source": "n5",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -229,6 +263,7 @@
    "source": "n10",
    "target": "n6",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -237,6 +272,7 @@
    "source": "n10",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -245,6 +281,7 @@
    "source": "n11",
    "target": "n14",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -253,6 +290,7 @@
    "source": "n12",
    "target": "n15",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -261,6 +299,7 @@
    "source": "n14",
    "target": "n16",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -269,6 +308,7 @@
    "source": "n15",
    "target": "n17",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -277,6 +317,7 @@
    "source": "n16",
    "target": "n4",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -285,6 +326,7 @@
    "source": "n17",
    "target": "n5",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -293,6 +335,7 @@
    "source": "n14",
    "target": "n18",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -301,6 +344,7 @@
    "source": "n15",
    "target": "n19",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -309,6 +353,7 @@
    "source": "n18",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -317,6 +362,7 @@
    "source": "n19",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -325,6 +371,7 @@
    "source": "n13",
    "target": "n11",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -333,6 +380,7 @@
    "source": "n20",
    "target": "n24",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -341,6 +389,7 @@
    "source": "n24",
    "target": "n11",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -349,6 +398,7 @@
    "source": "n21",
    "target": "n23",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -357,6 +407,7 @@
    "source": "n20",
    "target": "n25",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -365,6 +416,7 @@
    "source": "n25",
    "target": "n11",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -373,6 +425,7 @@
    "source": "n22",
    "target": "n12",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -381,6 +434,7 @@
    "source": "n22",
    "target": "n26",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -389,6 +443,7 @@
    "source": "n20",
    "target": "n26",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -397,6 +452,7 @@
    "source": "n23",
    "target": "n20",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

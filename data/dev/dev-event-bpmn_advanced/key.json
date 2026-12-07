@@ -5,132 +5,154 @@
    "id": "n1",
    "type": "pool",
    "label": "Attendee",
+   "label_id": "Pengunjung",
    "parent": null
   },
   {
    "id": "n2",
    "type": "startEvent",
    "label": "Wants a ticket",
+   "label_id": "Ingin tiket",
    "parent": "n1"
   },
   {
    "id": "n3",
    "type": "task",
    "label": "Choose ticket",
+   "label_id": "Pilih tiket",
    "parent": "n1"
   },
   {
    "id": "n4",
    "type": "task",
    "label": "Pay via e-wallet",
+   "label_id": "Bayar lewat e-wallet",
    "parent": "n1"
   },
   {
    "id": "n5",
    "type": "receiveTask",
    "label": "Receive e-ticket",
+   "label_id": "Terima e-tiket",
    "parent": "n1"
   },
   {
    "id": "n6",
    "type": "task",
    "label": "Show QR at gate",
+   "label_id": "Tunjukkan QR di gerbang",
    "parent": "n1"
   },
   {
    "id": "n7",
    "type": "endEvent",
    "label": "Attends event",
+   "label_id": "Menghadiri acara",
    "parent": "n1"
   },
   {
    "id": "n8",
    "type": "pool",
    "label": "Organizer",
+   "label_id": "Penyelenggara",
    "parent": null
   },
   {
    "id": "n9",
    "type": "lane",
    "label": "Box Office",
+   "label_id": "Loket",
    "parent": "n8"
   },
   {
    "id": "n10",
    "type": "lane",
    "label": "Gate Staff",
+   "label_id": "Petugas gerbang",
    "parent": "n8"
   },
   {
    "id": "n11",
    "type": "messageStartEvent",
    "label": "Order received",
+   "label_id": "Pesanan diterima",
    "parent": "n9"
   },
   {
    "id": "n12",
    "type": "task",
    "label": "Reserve seat",
+   "label_id": "Pesan kursi",
    "parent": "n9"
   },
   {
    "id": "n13",
    "type": "receiveTask",
    "label": "Receive payment",
+   "label_id": "Terima pembayaran",
    "parent": "n9"
   },
   {
    "id": "n14",
    "type": "parallelGateway",
    "label": "",
+   "label_id": "",
    "parent": "n9"
   },
   {
    "id": "n15",
    "type": "task",
    "label": "Generate QR code",
+   "label_id": "Buat kode QR",
    "parent": "n9"
   },
   {
    "id": "n16",
    "type": "task",
    "label": "Update seat map",
+   "label_id": "Perbarui denah kursi",
    "parent": "n9"
   },
   {
    "id": "n17",
    "type": "parallelGateway",
    "label": "",
+   "label_id": "",
    "parent": "n9"
   },
   {
    "id": "n18",
    "type": "sendTask",
    "label": "Send e-ticket",
+   "label_id": "Kirim e-tiket",
    "parent": "n9"
   },
   {
    "id": "n19",
    "type": "endEvent",
    "label": "Ticket sent",
+   "label_id": "Tiket terkirim",
    "parent": "n9"
   },
   {
    "id": "n20",
    "type": "messageStartEvent",
    "label": "QR presented",
+   "label_id": "QR ditunjukkan",
    "parent": "n10"
   },
   {
    "id": "n21",
    "type": "task",
    "label": "Scan ticket",
+   "label_id": "Pindai tiket",
    "parent": "n10"
   },
   {
    "id": "n22",
    "type": "endEvent",
    "label": "Attendee admitted",
+   "label_id": "Pengunjung diizinkan masuk",
    "parent": "n10"
   }
  ],
@@ -141,6 +163,7 @@
    "source": "n2",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -149,6 +172,7 @@
    "source": "n3",
    "target": "n4",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -157,6 +181,7 @@
    "source": "n4",
    "target": "n5",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -165,6 +190,7 @@
    "source": "n5",
    "target": "n6",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -173,6 +199,7 @@
    "source": "n6",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -181,6 +208,7 @@
    "source": "n11",
    "target": "n12",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -189,6 +217,7 @@
    "source": "n12",
    "target": "n13",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -197,6 +226,7 @@
    "source": "n13",
    "target": "n14",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -205,6 +235,7 @@
    "source": "n14",
    "target": "n15",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -213,6 +244,7 @@
    "source": "n14",
    "target": "n16",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -221,6 +253,7 @@
    "source": "n15",
    "target": "n17",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -229,6 +262,7 @@
    "source": "n16",
    "target": "n17",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -237,6 +271,7 @@
    "source": "n17",
    "target": "n18",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -245,6 +280,7 @@
    "source": "n18",
    "target": "n19",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -253,6 +289,7 @@
    "source": "n20",
    "target": "n21",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -261,6 +298,7 @@
    "source": "n21",
    "target": "n22",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -269,6 +307,7 @@
    "source": "n3",
    "target": "n11",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -277,6 +316,7 @@
    "source": "n4",
    "target": "n13",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -285,6 +325,7 @@
    "source": "n18",
    "target": "n5",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -293,6 +334,7 @@
    "source": "n6",
    "target": "n20",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

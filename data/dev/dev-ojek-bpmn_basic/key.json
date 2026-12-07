@@ -5,60 +5,70 @@
    "id": "n1",
    "type": "startEvent",
    "label": "Ride offer received",
+   "label_id": "Tawaran perjalanan diterima",
    "parent": null
   },
   {
    "id": "n2",
    "type": "task",
    "label": "Review pickup and fare",
+   "label_id": "Tinjau titik jemput dan tarif",
    "parent": null
   },
   {
    "id": "n3",
    "type": "exclusiveGateway",
    "label": "Accept offer?",
+   "label_id": "Terima tawaran?",
    "parent": null
   },
   {
    "id": "n4",
    "type": "task",
    "label": "Decline offer",
+   "label_id": "Tolak tawaran",
    "parent": null
   },
   {
    "id": "n5",
    "type": "task",
    "label": "Go to pickup",
+   "label_id": "Menuju titik jemput",
    "parent": null
   },
   {
    "id": "n6",
    "type": "task",
    "label": "Carry passenger",
+   "label_id": "Antar penumpang",
    "parent": null
   },
   {
    "id": "n7",
    "type": "task",
    "label": "Confirm drop-off",
+   "label_id": "Konfirmasi tiba di tujuan",
    "parent": null
   },
   {
    "id": "n8",
    "type": "exclusiveGateway",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n9",
    "type": "task",
    "label": "Update availability",
+   "label_id": "Perbarui status ketersediaan",
    "parent": null
   },
   {
    "id": "n10",
    "type": "endEvent",
    "label": "Driver available",
+   "label_id": "Pengemudi tersedia",
    "parent": null
   }
  ],
@@ -69,6 +79,7 @@
    "source": "n1",
    "target": "n2",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -77,6 +88,7 @@
    "source": "n2",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -85,6 +97,7 @@
    "source": "n3",
    "target": "n5",
    "label": "yes",
+   "label_id": "ya",
    "order": null
   },
   {
@@ -93,6 +106,7 @@
    "source": "n3",
    "target": "n4",
    "label": "no",
+   "label_id": "tidak",
    "order": null
   },
   {
@@ -101,6 +115,7 @@
    "source": "n5",
    "target": "n6",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -109,6 +124,7 @@
    "source": "n6",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -117,6 +133,7 @@
    "source": "n7",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -125,6 +142,7 @@
    "source": "n4",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -133,6 +151,7 @@
    "source": "n8",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -141,6 +160,7 @@
    "source": "n9",
    "target": "n10",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

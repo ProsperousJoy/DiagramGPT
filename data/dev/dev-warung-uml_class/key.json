@@ -5,72 +5,84 @@
    "id": "n1",
    "type": "class",
    "label": "Customer",
+   "label_id": "Pelanggan",
    "parent": null
   },
   {
    "id": "n2",
    "type": "class",
    "label": "Table",
+   "label_id": "Meja",
    "parent": null
   },
   {
    "id": "n3",
    "type": "class",
    "label": "Order",
+   "label_id": "Pesanan",
    "parent": null
   },
   {
    "id": "n4",
    "type": "class",
    "label": "OrderItem",
+   "label_id": "Item pesanan",
    "parent": null
   },
   {
    "id": "n5",
    "type": "class",
    "label": "MenuItem",
+   "label_id": "Item menu",
    "parent": null
   },
   {
    "id": "n6",
    "type": "class",
    "label": "Bill",
+   "label_id": "Tagihan",
    "parent": null
   },
   {
    "id": "n7",
    "type": "abstractClass",
    "label": "Payment",
+   "label_id": "Pembayaran",
    "parent": null
   },
   {
    "id": "n8",
    "type": "class",
    "label": "CashPayment",
+   "label_id": "Pembayaran tunai",
    "parent": null
   },
   {
    "id": "n9",
    "type": "class",
    "label": "QrisPayment",
+   "label_id": "Pembayaran QRIS",
    "parent": null
   },
   {
    "id": "n10",
    "type": "class",
    "label": "Waiter",
+   "label_id": "Pelayan",
    "parent": null
   },
   {
    "id": "n11",
    "type": "enumeration",
    "label": "OrderStatus",
+   "label_id": "Status pesanan",
    "parent": null
   },
   {
    "id": "n12",
    "type": "class",
    "label": "Ingredient",
+   "label_id": "Bahan",
    "parent": null
   }
  ],
@@ -81,6 +93,7 @@
    "source": "n1",
    "target": "n3",
    "label": "places",
+   "label_id": "memesan",
    "order": null
   },
   {
@@ -89,6 +102,7 @@
    "source": "n3",
    "target": "n2",
    "label": "served at",
+   "label_id": "disajikan di",
    "order": null
   },
   {
@@ -97,6 +111,7 @@
    "source": "n3",
    "target": "n4",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -105,6 +120,7 @@
    "source": "n4",
    "target": "n5",
    "label": "refers to",
+   "label_id": "merujuk ke",
    "order": null
   },
   {
@@ -113,6 +129,7 @@
    "source": "n5",
    "target": "n12",
    "label": "uses",
+   "label_id": "menggunakan",
    "order": null
   },
   {
@@ -121,6 +138,7 @@
    "source": "n6",
    "target": "n3",
    "label": "for",
+   "label_id": "untuk",
    "order": null
   },
   {
@@ -129,6 +147,7 @@
    "source": "n7",
    "target": "n6",
    "label": "settles",
+   "label_id": "melunasi",
    "order": null
   },
   {
@@ -137,6 +156,7 @@
    "source": "n8",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -145,6 +165,7 @@
    "source": "n9",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -153,6 +174,7 @@
    "source": "n10",
    "target": "n3",
    "label": "takes",
+   "label_id": "mencatat",
    "order": null
   },
   {
@@ -161,6 +183,7 @@
    "source": "n3",
    "target": "n11",
    "label": "status",
+   "label_id": "status",
    "order": null
   }
  ]

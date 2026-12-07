@@ -5,78 +5,91 @@
    "id": "n1",
    "type": "component",
    "label": "Passenger App",
+   "label_id": "Aplikasi penumpang",
    "parent": null
   },
   {
    "id": "n2",
    "type": "component",
    "label": "Ride Service",
+   "label_id": "Layanan perjalanan",
    "parent": null
   },
   {
    "id": "n3",
    "type": "component",
    "label": "Matching Service",
+   "label_id": "Layanan pencocokan",
    "parent": null
   },
   {
    "id": "n4",
    "type": "component",
    "label": "Payment Service",
+   "label_id": "Layanan pembayaran",
    "parent": null
   },
   {
    "id": "n5",
    "type": "component",
    "label": "Maps Adapter",
+   "label_id": "Adaptor peta",
    "parent": null
   },
   {
    "id": "n6",
    "type": "providedInterface",
    "label": "IRideRequest",
+   "label_id": "IRideRequest",
    "parent": null
   },
   {
    "id": "n7",
    "type": "providedInterface",
    "label": "IMatching",
+   "label_id": "IMatching",
    "parent": null
   },
   {
    "id": "n8",
    "type": "providedInterface",
    "label": "IPayment",
+   "label_id": "IPayment",
    "parent": null
   },
   {
    "id": "n9",
    "type": "providedInterface",
    "label": "IMap",
+   "label_id": "IMap",
    "parent": null
   },
   {
    "id": "n10",
    "type": "requiredInterface",
    "label": "IRideRequest",
+   "label_id": "IRideRequest",
    "parent": null
   },
   {
    "id": "n11",
    "type": "requiredInterface",
    "label": "IMatching",
+   "label_id": "IMatching",
    "parent": null
   },
   {
    "id": "n12",
    "type": "requiredInterface",
    "label": "IPayment",
+   "label_id": "IPayment",
    "parent": null
   },
   {
    "id": "n13",
    "type": "requiredInterface",
    "label": "IMap",
+   "label_id": "IMap",
    "parent": null
   }
  ],
@@ -87,6 +100,7 @@
    "source": "n2",
    "target": "n6",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -95,6 +109,7 @@
    "source": "n3",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -103,6 +118,7 @@
    "source": "n4",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -111,6 +127,7 @@
    "source": "n5",
    "target": "n9",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -119,6 +136,7 @@
    "source": "n1",
    "target": "n10",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -127,6 +145,7 @@
    "source": "n2",
    "target": "n11",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -135,6 +154,7 @@
    "source": "n2",
    "target": "n12",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -143,6 +163,7 @@
    "source": "n3",
    "target": "n13",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -151,6 +172,7 @@
    "source": "n1",
    "target": "n2",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -159,6 +181,7 @@
    "source": "n2",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -167,6 +190,7 @@
    "source": "n2",
    "target": "n4",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -175,6 +199,7 @@
    "source": "n3",
    "target": "n5",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]
