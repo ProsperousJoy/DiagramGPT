@@ -61,6 +61,13 @@ def check(task_dir: Path):
             errs.append(f"node {n.get('id')}: parent '{n['parent']}' missing")
         if "label_id" not in n:
             warns.append(f"node {n.get('id')}: no label_id yet")
+    for fld in ("label", "label_id"):
+        seen = {}
+        for n in nodes:
+            lab = str(n.get(fld) or "").strip().lower()
+            if lab and (n.get("type"), lab) in seen:
+                errs.append(f"nodes {seen[(n.get('type'), lab)]} and {n.get('id')} share type and {fld} '{lab}'")
+            seen[(n.get("type"), lab)] = n.get("id")
     for e in edges:
         if e.get("type") not in v["edges"]:
             errs.append(f"edge {e.get('id')}: type '{e.get('type')}' not allowed for {dt}")
