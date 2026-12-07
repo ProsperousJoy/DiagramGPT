@@ -1,0 +1,10 @@
+# Spec PDFs and textbooks: licenses forbid posting them on networked computers.
+# Run tools/get_books.sh to download your own copy into books/.
+books/*.pdf
+books/*.epub
+books/private/
+scratch/
+__pycache__/
+*.pyc
+.venv/
+runs/**/raw/

@@ -1,0 +1,67 @@
+# Allowed node and edge types per diagram type.
+# Used in answer keys (key.json) AND in model outputs (dgType= in the draw.io style string).
+# Node/edge F1 only matches items of the same type.
+# Sources: BPMN 2.0.2, UML 2.5.1, ArchiMate 3.2 (exchange-format type names).
+
+bpmn_basic: &bpmn
+  family: bpmn
+  nodes: [startEvent, endEvent, intermediateEvent, task, userTask, serviceTask, manualTask,
+          subProcess, exclusiveGateway, parallelGateway, inclusiveGateway, eventBasedGateway,
+          dataObject, dataStore, pool, lane]
+  edges: [sequenceFlow, messageFlow, association]
+
+bpmn_advanced:
+  <<: *bpmn
+  nodes: [startEvent, messageStartEvent, timerStartEvent, endEvent, messageEndEvent, errorEndEvent,
+          terminateEndEvent, intermediateEvent, messageIntermediateEvent, timerIntermediateEvent,
+          boundaryEvent, task, userTask, serviceTask, manualTask, sendTask, receiveTask, scriptTask,
+          businessRuleTask, subProcess, callActivity, exclusiveGateway, parallelGateway,
+          inclusiveGateway, eventBasedGateway, dataObject, dataStore, pool, lane]
+
+uml_class:
+  family: uml
+  nodes: [class, abstractClass, interface, enumeration]
+  edges: [association, aggregation, composition, generalization, realization, dependency]
+
+uml_sequence:
+  family: uml
+  nodes: [actor, lifeline, fragmentAlt, fragmentOpt, fragmentLoop, fragmentPar]
+  edges: [syncMessage, asyncMessage, replyMessage, createMessage]   # every message edge needs "order"
+
+uml_activity:
+  family: uml
+  nodes: [initialNode, activityFinal, flowFinal, action, decision, merge, fork, join, partition, objectNode]
+  edges: [controlFlow, objectFlow]
+
+uml_usecase:
+  family: uml
+  nodes: [actor, useCase, systemBoundary]
+  edges: [association, include, extend, generalization]
+
+uml_state:
+  family: uml
+  nodes: [initialState, finalState, state, compositeState, choice, junction, history]
+  edges: [transition]
+
+uml_component:
+  family: uml
+  nodes: [component, providedInterface, requiredInterface, port, artifact]
+  edges: [dependency, provides, requires, assembly, realization]
+
+archimate:
+  family: archimate
+  nodes: [Stakeholder, Driver, Assessment, Goal, Outcome, Principle, Requirement, Constraint, Meaning, Value,
+          Resource, Capability, ValueStream, CourseOfAction,
+          BusinessActor, BusinessRole, BusinessCollaboration, BusinessInterface, BusinessProcess,
+          BusinessFunction, BusinessInteraction, BusinessEvent, BusinessService, BusinessObject,
+          Contract, Representation, Product,
+          ApplicationComponent, ApplicationCollaboration, ApplicationInterface, ApplicationFunction,
+          ApplicationInteraction, ApplicationProcess, ApplicationEvent, ApplicationService, DataObject,
+          Node, Device, SystemSoftware, TechnologyCollaboration, TechnologyInterface, Path,
+          CommunicationNetwork, TechnologyFunction, TechnologyProcess, TechnologyInteraction,
+          TechnologyEvent, TechnologyService, Artifact,
+          Equipment, Facility, DistributionNetwork, Material,
+          WorkPackage, Deliverable, ImplementationEvent, Plateau, Gap,
+          Location, Grouping, Junction]
+  edges: [Composition, Aggregation, Assignment, Realization, Serving, Access, Influence,
+          Triggering, Flow, Specialization, Association]
