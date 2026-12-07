@@ -5,56 +5,56 @@
    "id": "_To9ZojOCEeSknpIVFCxNIQ",
    "type": "startEvent",
    "label": "Start Event",
-   "label_id": null,
+   "label_id": "Event Mulai",
    "parent": null
   },
   {
    "id": "_To9ZpzOCEeSknpIVFCxNIQ",
    "type": "task",
    "label": "Task 1",
-   "label_id": null,
+   "label_id": "Tugas 1",
    "parent": null
   },
   {
    "id": "_To9ZsTOCEeSknpIVFCxNIQ",
    "type": "endEvent",
    "label": "End Event",
-   "label_id": null,
+   "label_id": "Event Selesai",
    "parent": null
   },
   {
    "id": "_To9ZtjOCEeSknpIVFCxNIQ",
    "type": "task",
    "label": "Task 2",
-   "label_id": null,
+   "label_id": "Tugas 2",
    "parent": null
   },
   {
    "id": "_To9ZwDOCEeSknpIVFCxNIQ",
    "type": "task",
    "label": "Task 3",
-   "label_id": null,
+   "label_id": "Tugas 3",
    "parent": null
   },
   {
    "id": "_To9ZyjOCEeSknpIVFCxNIQ",
    "type": "exclusiveGateway",
    "label": "Gateway (Split Flow)",
-   "label_id": null,
+   "label_id": "Gateway (Pemisahan Alur)",
    "parent": null
   },
   {
    "id": "_To9ZzzOCEeSknpIVFCxNIQ",
    "type": "task",
    "label": "Task 4",
-   "label_id": null,
+   "label_id": "Tugas 4",
    "parent": null
   },
   {
    "id": "_To9Z2TOCEeSknpIVFCxNIQ",
    "type": "exclusiveGateway",
    "label": "Gateway (Merge Flows)",
-   "label_id": null,
+   "label_id": "Gateway (Penggabungan Alur)",
    "parent": null
   }
  ],
@@ -65,7 +65,7 @@
    "source": "_To9ZojOCEeSknpIVFCxNIQ",
    "target": "_To9ZpzOCEeSknpIVFCxNIQ",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -74,7 +74,7 @@
    "source": "_To9ZpzOCEeSknpIVFCxNIQ",
    "target": "_To9ZyjOCEeSknpIVFCxNIQ",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -83,7 +83,7 @@
    "source": "_To9ZyjOCEeSknpIVFCxNIQ",
    "target": "_To9ZtjOCEeSknpIVFCxNIQ",
    "label": "Default",
-   "label_id": null,
+   "label_id": "Bawaan",
    "order": null
   },
   {
@@ -92,7 +92,7 @@
    "source": "_To9ZtjOCEeSknpIVFCxNIQ",
    "target": "_To9ZsTOCEeSknpIVFCxNIQ",
    "label": "Condition",
-   "label_id": null,
+   "label_id": "Kondisi",
    "order": null
   },
   {
@@ -101,7 +101,7 @@
    "source": "_To9ZwDOCEeSknpIVFCxNIQ",
    "target": "_To9Z2TOCEeSknpIVFCxNIQ",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -110,7 +110,7 @@
    "source": "_To9ZzzOCEeSknpIVFCxNIQ",
    "target": "_To9Z2TOCEeSknpIVFCxNIQ",
    "label": "condition",
-   "label_id": null,
+   "label_id": "kondisi",
    "order": null
   },
   {
@@ -119,7 +119,7 @@
    "source": "_To9Z2TOCEeSknpIVFCxNIQ",
    "target": "_To9ZsTOCEeSknpIVFCxNIQ",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -128,7 +128,7 @@
    "source": "_To9ZyjOCEeSknpIVFCxNIQ",
    "target": "_To9ZwDOCEeSknpIVFCxNIQ",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -137,7 +137,7 @@
    "source": "_To9ZyjOCEeSknpIVFCxNIQ",
    "target": "_To9ZzzOCEeSknpIVFCxNIQ",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -146,7 +146,7 @@
    "source": "_To9ZtjOCEeSknpIVFCxNIQ",
    "target": "_To9ZwDOCEeSknpIVFCxNIQ",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -155,7 +155,7 @@
    "source": "_To9ZzzOCEeSknpIVFCxNIQ",
    "target": "_To9ZwDOCEeSknpIVFCxNIQ",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   }
  ]

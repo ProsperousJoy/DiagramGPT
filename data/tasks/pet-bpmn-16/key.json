@@ -5,169 +5,197 @@
    "id": "n1",
    "type": "startEvent",
    "label": "",
-   "parent": "n6"
+   "parent": "n6",
+   "label_id": ""
   },
   {
    "id": "n2",
    "type": "pool",
    "label": "Process",
-   "parent": null
+   "parent": null,
+   "label_id": "Proses"
   },
   {
    "id": "n3",
    "type": "lane",
    "label": "Assistant Registry Manager",
-   "parent": "n2"
+   "parent": "n2",
+   "label_id": "Asisten Manajer Registri"
   },
   {
    "id": "n4",
    "type": "lane",
    "label": "Cashier",
-   "parent": "n2"
+   "parent": "n2",
+   "label_id": "Kasir"
   },
   {
    "id": "n5",
    "type": "lane",
    "label": "Mail Clerk",
-   "parent": "n2"
+   "parent": "n2",
+   "label_id": "Petugas surat"
   },
   {
    "id": "n6",
    "type": "lane",
    "label": "Mail Processing Unit",
-   "parent": "n2"
+   "parent": "n2",
+   "label_id": "Unit pemrosesan surat"
   },
   {
    "id": "n7",
    "type": "lane",
    "label": "Registry",
-   "parent": "n2"
+   "parent": "n2",
+   "label_id": "Registri"
   },
   {
    "id": "n8",
    "type": "lane",
    "label": "Who",
-   "parent": "n2"
+   "parent": "n2",
+   "label_id": "Siapa"
   },
   {
    "id": "n9",
    "type": "task",
    "label": "collected Mail from the party",
-   "parent": "n6"
+   "parent": "n6",
+   "label_id": "mengumpulkan surat dari pihak"
   },
   {
    "id": "n10",
    "type": "task",
    "label": "sorts the unopened mail",
-   "parent": "n5"
+   "parent": "n5",
+   "label_id": "memilah surat yang belum dibuka"
   },
   {
    "id": "n11",
    "type": "task",
    "label": "distributed The mail",
-   "parent": "n5"
+   "parent": "n5",
+   "label_id": "mendistribusikan surat"
   },
   {
    "id": "n12",
    "type": "task",
    "label": "received the mail",
-   "parent": "n5"
+   "parent": "n5",
+   "label_id": "menerima surat"
   },
   {
    "id": "n13",
    "type": "task",
    "label": "opened it",
-   "parent": "n7"
+   "parent": "n7",
+   "label_id": "membukanya"
   },
   {
    "id": "n14",
    "type": "task",
    "label": "sorted it",
-   "parent": "n7"
+   "parent": "n7",
+   "label_id": "memilahnya"
   },
   {
    "id": "n15",
    "type": "task",
    "label": "registered it",
-   "parent": "n7"
+   "parent": "n7",
+   "label_id": "mencatatnya"
   },
   {
    "id": "n16",
    "type": "task",
    "label": "performs a quality check",
-   "parent": "n3"
+   "parent": "n3",
+   "label_id": "melakukan pemeriksaan kualitas"
   },
   {
    "id": "n17",
    "type": "exclusiveGateway",
    "label": "",
-   "parent": "n3"
+   "parent": "n3",
+   "label_id": ""
   },
   {
    "id": "n18",
    "type": "task",
    "label": "compiled a list of requisition",
-   "parent": "n3"
+   "parent": "n3",
+   "label_id": "menyusun daftar permintaan"
   },
   {
    "id": "n19",
    "type": "task",
    "label": "sent back a list of requisition",
-   "parent": "n3"
+   "parent": "n3",
+   "label_id": "mengembalikan daftar permintaan"
   },
   {
    "id": "n20",
    "type": "task",
    "label": "captured the matter details",
-   "parent": "n3"
+   "parent": "n3",
+   "label_id": "mencatat detail perkara"
   },
   {
    "id": "n21",
    "type": "task",
    "label": "provided the matter details",
-   "parent": "n3"
+   "parent": "n3",
+   "label_id": "menyerahkan detail perkara"
   },
   {
    "id": "n22",
    "type": "task",
    "label": "takes the applicable fees",
-   "parent": "n8"
+   "parent": "n8",
+   "label_id": "memungut biaya yang berlaku"
   },
   {
    "id": "n23",
    "type": "task",
    "label": "puts the receipt and copied documents",
-   "parent": "n3"
+   "parent": "n3",
+   "label_id": "memasukkan kuitansi dan dokumen salinan"
   },
   {
    "id": "n24",
    "type": "task",
    "label": "posts it",
-   "parent": "n3"
+   "parent": "n3",
+   "label_id": "mengirimkannya melalui pos"
   },
   {
    "id": "n25",
    "type": "parallelGateway",
    "label": "",
-   "parent": "n8"
+   "parent": "n8",
+   "label_id": ""
   },
   {
    "id": "n26",
    "type": "task",
    "label": "captures the Party Details",
-   "parent": "n4"
+   "parent": "n4",
+   "label_id": "mencatat detail pihak"
   },
   {
    "id": "n27",
    "type": "task",
    "label": "prints the Physical Court File",
-   "parent": "n4"
+   "parent": "n4",
+   "label_id": "mencetak berkas perkara fisik"
   },
   {
    "id": "n28",
    "type": "endEvent",
    "label": "",
-   "parent": "n3"
+   "parent": "n3",
+   "label_id": ""
   }
  ],
  "edges": [
@@ -177,7 +205,8 @@
    "source": "n9",
    "target": "n10",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e2",
@@ -185,7 +214,8 @@
    "source": "n10",
    "target": "n11",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e3",
@@ -193,7 +223,8 @@
    "source": "n11",
    "target": "n12",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e4",
@@ -201,7 +232,8 @@
    "source": "n12",
    "target": "n13",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e5",
@@ -209,7 +241,8 @@
    "source": "n13",
    "target": "n14",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e6",
@@ -217,7 +250,8 @@
    "source": "n14",
    "target": "n15",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e7",
@@ -225,7 +259,8 @@
    "source": "n15",
    "target": "n16",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e8",
@@ -233,7 +268,8 @@
    "source": "n16",
    "target": "n17",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e9",
@@ -241,7 +277,8 @@
    "source": "n17",
    "target": "n18",
    "label": "the mail is not compliant",
-   "order": null
+   "order": null,
+   "label_id": "surat tidak memenuhi syarat"
   },
   {
    "id": "e10",
@@ -249,7 +286,8 @@
    "source": "n17",
    "target": "n20",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e11",
@@ -257,7 +295,8 @@
    "source": "n18",
    "target": "n19",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e12",
@@ -265,7 +304,8 @@
    "source": "n20",
    "target": "n21",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e13",
@@ -273,7 +313,8 @@
    "source": "n21",
    "target": "n22",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e14",
@@ -281,7 +322,8 @@
    "source": "n22",
    "target": "n25",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e15",
@@ -289,7 +331,8 @@
    "source": "n23",
    "target": "n24",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e16",
@@ -297,7 +340,8 @@
    "source": "n25",
    "target": "n23",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e17",
@@ -305,7 +349,8 @@
    "source": "n25",
    "target": "n26",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e18",
@@ -313,7 +358,8 @@
    "source": "n26",
    "target": "n27",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e19",
@@ -321,7 +367,8 @@
    "source": "n1",
    "target": "n9",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e20",
@@ -329,7 +376,8 @@
    "source": "n19",
    "target": "n28",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e21",
@@ -337,7 +385,8 @@
    "source": "n24",
    "target": "n28",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e22",
@@ -345,7 +394,8 @@
    "source": "n27",
    "target": "n28",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   }
  ]
 }

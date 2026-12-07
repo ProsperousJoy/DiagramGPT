@@ -5,154 +5,154 @@
    "id": "sid-66751F1E-EEB9-4BA7-9FDA-7965A1CA9CD1",
    "type": "pool",
    "label": "Pool 1",
-   "label_id": null,
+   "label_id": "Kolam 1",
    "parent": null
   },
   {
    "id": "sid-7E61DCD0-0700-4828-8A28-CD65132273D7",
    "type": "pool",
    "label": "Pool 2",
-   "label_id": null,
+   "label_id": "Kolam 2",
    "parent": null
   },
   {
    "id": "sid-4F568BD0-1CB0-4F1C-8729-9DD775B5B37D",
    "type": "lane",
    "label": "Lane 1",
-   "label_id": null,
+   "label_id": "Lajur 1",
    "parent": "sid-66751F1E-EEB9-4BA7-9FDA-7965A1CA9CD1"
   },
   {
    "id": "sid-FBA8B122-2EFC-4DD5-B714-A13CD36AAA6E",
    "type": "lane",
    "label": "Lane 2",
-   "label_id": null,
+   "label_id": "Lajur 2",
    "parent": "sid-7E61DCD0-0700-4828-8A28-CD65132273D7"
   },
   {
    "id": "sid-FC452F0B-05C5-4BB2-AA79-F9195F47BD11",
    "type": "lane",
    "label": "Lane 3",
-   "label_id": null,
+   "label_id": "Lajur 3",
    "parent": "sid-7E61DCD0-0700-4828-8A28-CD65132273D7"
   },
   {
    "id": "sid-5F0F3508-96EF-4F9B-9182-64AD17334E23",
    "type": "endEvent",
    "label": "End Event 1",
-   "label_id": null,
+   "label_id": "Event Selesai 1",
    "parent": "sid-4F568BD0-1CB0-4F1C-8729-9DD775B5B37D"
   },
   {
    "id": "sid-70D2F83B-77E6-4301-835C-AFF6357344F8",
    "type": "startEvent",
    "label": "Start Event 1",
-   "label_id": null,
+   "label_id": "Event Mulai 1",
    "parent": "sid-4F568BD0-1CB0-4F1C-8729-9DD775B5B37D"
   },
   {
    "id": "sid-3D477D07-D669-4A26-9454-12AD775FDE70",
    "type": "task",
    "label": "Task 1",
-   "label_id": null,
+   "label_id": "Tugas 1",
    "parent": "sid-4F568BD0-1CB0-4F1C-8729-9DD775B5B37D"
   },
   {
    "id": "sid-1208A5BA-9E1C-49D2-82E3-5DB2C0E9887D",
    "type": "task",
    "label": "Task 2",
-   "label_id": null,
+   "label_id": "Tugas 2",
    "parent": "sid-4F568BD0-1CB0-4F1C-8729-9DD775B5B37D"
   },
   {
    "id": "sid-78073B2D-35BB-45D5-9CF1-D446602F8E59",
    "type": "endEvent",
    "label": "End Event 2",
-   "label_id": null,
+   "label_id": "Event Selesai 2",
    "parent": "sid-FBA8B122-2EFC-4DD5-B714-A13CD36AAA6E"
   },
   {
    "id": "sid-34E8C3A5-5C2A-4593-AC67-038B737814D7",
    "type": "task",
    "label": "Task 3",
-   "label_id": null,
+   "label_id": "Tugas 3",
    "parent": "sid-FBA8B122-2EFC-4DD5-B714-A13CD36AAA6E"
   },
   {
    "id": "sid-00A82BF4-1D0A-48DC-8389-C8AAF3E7F754",
    "type": "subProcess",
    "label": "Expanded Sub-Process 1",
-   "label_id": null,
+   "label_id": "Sub-Proses Terbuka 1",
    "parent": "sid-FBA8B122-2EFC-4DD5-B714-A13CD36AAA6E"
   },
   {
    "id": "sid-A9E08E89-FC9E-4519-9A6B-D9347C6AAAAE",
    "type": "startEvent",
    "label": "Start Event 3",
-   "label_id": null,
+   "label_id": "Event Mulai 3",
    "parent": "sid-00A82BF4-1D0A-48DC-8389-C8AAF3E7F754"
   },
   {
    "id": "sid-A52AFB6A-43EE-47FE-A95F-057845582F1D",
    "type": "task",
    "label": "Task 4",
-   "label_id": null,
+   "label_id": "Tugas 4",
    "parent": "sid-00A82BF4-1D0A-48DC-8389-C8AAF3E7F754"
   },
   {
    "id": "sid-E0D38B39-5E32-4FFA-ADC3-5E26F70C7380",
    "type": "endEvent",
    "label": "End Event 3",
-   "label_id": null,
+   "label_id": "Event Selesai 3",
    "parent": "sid-00A82BF4-1D0A-48DC-8389-C8AAF3E7F754"
   },
   {
    "id": "sid-485E1184-9951-4B41-9794-A9AFD42A3249",
    "type": "task",
    "label": "Task 5",
-   "label_id": null,
+   "label_id": "Tugas 5",
    "parent": "sid-FBA8B122-2EFC-4DD5-B714-A13CD36AAA6E"
   },
   {
    "id": "sid-C189128A-82D2-4E5F-8FB4-F6E21FF27E83",
    "type": "startEvent",
    "label": "Start Event 2",
-   "label_id": null,
+   "label_id": "Event Mulai 2",
    "parent": "sid-FBA8B122-2EFC-4DD5-B714-A13CD36AAA6E"
   },
   {
    "id": "sid-93C83C6A-1122-4E0F-9F47-4027C9080456",
    "type": "endEvent",
    "label": "End Event 5",
-   "label_id": null,
+   "label_id": "Event Selesai 5",
    "parent": "sid-FC452F0B-05C5-4BB2-AA79-F9195F47BD11"
   },
   {
    "id": "sid-645780CC-D61F-4715-8B58-71679305245F",
    "type": "subProcess",
    "label": "Expanded Sub-Process 2",
-   "label_id": null,
+   "label_id": "Sub-Proses Terbuka 2",
    "parent": "sid-FC452F0B-05C5-4BB2-AA79-F9195F47BD11"
   },
   {
    "id": "sid-1F026F68-099F-44C9-A40E-38A6C9F83D99",
    "type": "startEvent",
    "label": "Start Event 4",
-   "label_id": null,
+   "label_id": "Event Mulai 4",
    "parent": "sid-645780CC-D61F-4715-8B58-71679305245F"
   },
   {
    "id": "sid-B414AE83-11A2-4968-B4E4-45833D641928",
    "type": "task",
    "label": "Task 6",
-   "label_id": null,
+   "label_id": "Tugas 6",
    "parent": "sid-645780CC-D61F-4715-8B58-71679305245F"
   },
   {
    "id": "sid-46E6675F-8040-45FE-B5C3-B904596F3D4F",
    "type": "endEvent",
    "label": "End Event 4",
-   "label_id": null,
+   "label_id": "Event Selesai 4",
    "parent": "sid-645780CC-D61F-4715-8B58-71679305245F"
   }
  ],
@@ -163,7 +163,7 @@
    "source": "sid-70D2F83B-77E6-4301-835C-AFF6357344F8",
    "target": "sid-3D477D07-D669-4A26-9454-12AD775FDE70",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -172,7 +172,7 @@
    "source": "sid-3D477D07-D669-4A26-9454-12AD775FDE70",
    "target": "sid-1208A5BA-9E1C-49D2-82E3-5DB2C0E9887D",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -181,7 +181,7 @@
    "source": "sid-1208A5BA-9E1C-49D2-82E3-5DB2C0E9887D",
    "target": "sid-5F0F3508-96EF-4F9B-9182-64AD17334E23",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -190,7 +190,7 @@
    "source": "sid-A9E08E89-FC9E-4519-9A6B-D9347C6AAAAE",
    "target": "sid-A52AFB6A-43EE-47FE-A95F-057845582F1D",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -199,7 +199,7 @@
    "source": "sid-A52AFB6A-43EE-47FE-A95F-057845582F1D",
    "target": "sid-E0D38B39-5E32-4FFA-ADC3-5E26F70C7380",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -208,7 +208,7 @@
    "source": "sid-1F026F68-099F-44C9-A40E-38A6C9F83D99",
    "target": "sid-B414AE83-11A2-4968-B4E4-45833D641928",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -217,7 +217,7 @@
    "source": "sid-B414AE83-11A2-4968-B4E4-45833D641928",
    "target": "sid-46E6675F-8040-45FE-B5C3-B904596F3D4F",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -226,7 +226,7 @@
    "source": "sid-645780CC-D61F-4715-8B58-71679305245F",
    "target": "sid-93C83C6A-1122-4E0F-9F47-4027C9080456",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -235,7 +235,7 @@
    "source": "sid-00A82BF4-1D0A-48DC-8389-C8AAF3E7F754",
    "target": "sid-485E1184-9951-4B41-9794-A9AFD42A3249",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -244,7 +244,7 @@
    "source": "sid-34E8C3A5-5C2A-4593-AC67-038B737814D7",
    "target": "sid-645780CC-D61F-4715-8B58-71679305245F",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -253,7 +253,7 @@
    "source": "sid-C189128A-82D2-4E5F-8FB4-F6E21FF27E83",
    "target": "sid-34E8C3A5-5C2A-4593-AC67-038B737814D7",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -262,7 +262,7 @@
    "source": "sid-34E8C3A5-5C2A-4593-AC67-038B737814D7",
    "target": "sid-00A82BF4-1D0A-48DC-8389-C8AAF3E7F754",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -271,7 +271,7 @@
    "source": "sid-485E1184-9951-4B41-9794-A9AFD42A3249",
    "target": "sid-78073B2D-35BB-45D5-9CF1-D446602F8E59",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -280,7 +280,7 @@
    "source": "sid-485E1184-9951-4B41-9794-A9AFD42A3249",
    "target": "sid-1208A5BA-9E1C-49D2-82E3-5DB2C0E9887D",
    "label": "Message Flow 2",
-   "label_id": null,
+   "label_id": "Alur Pesan 2",
    "order": null
   },
   {
@@ -289,7 +289,7 @@
    "source": "sid-3D477D07-D669-4A26-9454-12AD775FDE70",
    "target": "sid-34E8C3A5-5C2A-4593-AC67-038B737814D7",
    "label": "Message Flow 1",
-   "label_id": null,
+   "label_id": "Alur Pesan 1",
    "order": null
   }
  ]

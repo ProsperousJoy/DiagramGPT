@@ -5,6 +5,7 @@
    "id": "n1",
    "type": "abstractClass",
    "label": "Customer",
+   "label_id": "Nasabah",
    "parent": null,
    "attributes": [
     "nik: String",
@@ -16,6 +17,7 @@
    "id": "n2",
    "type": "class",
    "label": "Individual Customer",
+   "label_id": "Nasabah Perorangan",
    "parent": null,
    "attributes": [
     "birthDate: Date"
@@ -26,6 +28,7 @@
    "id": "n3",
    "type": "class",
    "label": "Micro Business Owner",
+   "label_id": "Pemilik Usaha Mikro",
    "parent": null,
    "attributes": [
     "businessName: String"
@@ -36,6 +39,7 @@
    "id": "n4",
    "type": "class",
    "label": "Savings Account",
+   "label_id": "Rekening Tabungan",
    "parent": null,
    "attributes": [
     "accountNo: String",
@@ -49,6 +53,7 @@
    "id": "n5",
    "type": "class",
    "label": "Loan Application",
+   "label_id": "Permohonan Kredit",
    "parent": null,
    "attributes": [
     "applicationId: String",
@@ -63,6 +68,7 @@
    "id": "n6",
    "type": "enumeration",
    "label": "Loan Status",
+   "label_id": "Status Kredit",
    "parent": null,
    "attributes": [
     "DRAFT",
@@ -77,6 +83,7 @@
    "id": "n7",
    "type": "class",
    "label": "Collateral",
+   "label_id": "Agunan",
    "parent": null,
    "attributes": [
     "type: String",
@@ -88,6 +95,7 @@
    "id": "n8",
    "type": "class",
    "label": "Credit Score",
+   "label_id": "Skor Kredit",
    "parent": null,
    "attributes": [
     "score: Integer"
@@ -98,6 +106,7 @@
    "id": "n9",
    "type": "class",
    "label": "Approval Decision",
+   "label_id": "Keputusan Persetujuan",
    "parent": null,
    "attributes": [
     "approved: Boolean",
@@ -109,6 +118,7 @@
    "id": "n10",
    "type": "class",
    "label": "Loan Contract",
+   "label_id": "Perjanjian Kredit",
    "parent": null,
    "attributes": [
     "contractNo: String",
@@ -122,6 +132,7 @@
    "id": "n11",
    "type": "class",
    "label": "Repayment Schedule",
+   "label_id": "Jadwal Angsuran",
    "parent": null,
    "attributes": [
     "tenorMonths: Integer"
@@ -132,6 +143,7 @@
    "id": "n12",
    "type": "class",
    "label": "Installment",
+   "label_id": "Angsuran",
    "parent": null,
    "attributes": [
     "dueDate: Date",
@@ -145,6 +157,7 @@
    "id": "n13",
    "type": "class",
    "label": "Disbursement",
+   "label_id": "Pencairan",
    "parent": null,
    "attributes": [
     "amount: Decimal",
@@ -156,6 +169,7 @@
    "id": "n14",
    "type": "class",
    "label": "Insurance Policy",
+   "label_id": "Polis Asuransi",
    "parent": null,
    "attributes": [
     "policyNo: String"
@@ -166,6 +180,7 @@
    "id": "n15",
    "type": "abstractClass",
    "label": "Bank Employee",
+   "label_id": "Pegawai Bank",
    "parent": null,
    "attributes": [
     "employeeId: String"
@@ -176,6 +191,7 @@
    "id": "n16",
    "type": "class",
    "label": "Customer Service",
+   "label_id": "Layanan Nasabah",
    "parent": null,
    "attributes": [],
    "operations": []
@@ -184,6 +200,7 @@
    "id": "n17",
    "type": "class",
    "label": "Account Officer",
+   "label_id": "Account Officer",
    "parent": null,
    "attributes": [],
    "operations": [
@@ -194,6 +211,7 @@
    "id": "n18",
    "type": "class",
    "label": "Credit Analyst",
+   "label_id": "Analis Kredit",
    "parent": null,
    "attributes": [],
    "operations": [
@@ -204,6 +222,7 @@
    "id": "n19",
    "type": "class",
    "label": "Branch Manager",
+   "label_id": "Kepala Cabang",
    "parent": null,
    "attributes": [
     "approvalLimit: Decimal"
@@ -214,6 +233,7 @@
    "id": "n20",
    "type": "class",
    "label": "Branch",
+   "label_id": "Cabang",
    "parent": null,
    "attributes": [
     "branchCode: String"
@@ -224,6 +244,7 @@
    "id": "n21",
    "type": "class",
    "label": "Credit Committee",
+   "label_id": "Komite Kredit",
    "parent": null,
    "attributes": [],
    "operations": []
@@ -232,6 +253,7 @@
    "id": "n22",
    "type": "interface",
    "label": "Credit Bureau Service",
+   "label_id": "Layanan Biro Kredit",
    "parent": null,
    "operations": [
     "queryHistory(nik)"
@@ -241,12 +263,14 @@
    "id": "n23",
    "type": "class",
    "label": "SLIK Adapter",
+   "label_id": "Adapter SLIK",
    "parent": null
   },
   {
    "id": "n24",
    "type": "interface",
    "label": "Identity Verification Service",
+   "label_id": "Layanan Verifikasi Identitas",
    "parent": null,
    "operations": [
     "verifyEKtp(nik)"
@@ -256,6 +280,7 @@
    "id": "n25",
    "type": "class",
    "label": "Dukcapil Adapter",
+   "label_id": "Adapter Dukcapil",
    "parent": null
   }
  ],
@@ -266,6 +291,7 @@
    "source": "n2",
    "target": "n1",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -274,6 +300,7 @@
    "source": "n3",
    "target": "n1",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -282,6 +309,7 @@
    "source": "n16",
    "target": "n15",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -290,6 +318,7 @@
    "source": "n17",
    "target": "n15",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -298,6 +327,7 @@
    "source": "n18",
    "target": "n15",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -306,6 +336,7 @@
    "source": "n19",
    "target": "n15",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -314,6 +345,7 @@
    "source": "n23",
    "target": "n22",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -322,6 +354,7 @@
    "source": "n25",
    "target": "n24",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -330,6 +363,7 @@
    "source": "n10",
    "target": "n11",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -338,6 +372,7 @@
    "source": "n11",
    "target": "n12",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -346,6 +381,7 @@
    "source": "n5",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -354,6 +390,7 @@
    "source": "n20",
    "target": "n15",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -362,6 +399,7 @@
    "source": "n5",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -370,6 +408,7 @@
    "source": "n21",
    "target": "n19",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -378,6 +417,7 @@
    "source": "n1",
    "target": "n4",
    "label": "owns",
+   "label_id": "memiliki",
    "order": null
   },
   {
@@ -386,6 +426,7 @@
    "source": "n1",
    "target": "n5",
    "label": "submits",
+   "label_id": "mengajukan",
    "order": null
   },
   {
@@ -394,6 +435,7 @@
    "source": "n17",
    "target": "n5",
    "label": "surveys",
+   "label_id": "mensurvei",
    "order": null
   },
   {
@@ -402,6 +444,7 @@
    "source": "n18",
    "target": "n5",
    "label": "analyses",
+   "label_id": "menganalisis",
    "order": null
   },
   {
@@ -410,6 +453,7 @@
    "source": "n5",
    "target": "n10",
    "label": "leads to",
+   "label_id": "mengarah ke",
    "order": null
   },
   {
@@ -418,6 +462,7 @@
    "source": "n5",
    "target": "n6",
    "label": "has status",
+   "label_id": "berstatus",
    "order": null
   },
   {
@@ -426,6 +471,7 @@
    "source": "n10",
    "target": "n13",
    "label": "paid out by",
+   "label_id": "dicairkan oleh",
    "order": null
   },
   {
@@ -434,6 +480,7 @@
    "source": "n13",
    "target": "n4",
    "label": "credits",
+   "label_id": "dikreditkan kepada",
    "order": null
   },
   {
@@ -442,6 +489,7 @@
    "source": "n10",
    "target": "n14",
    "label": "covered by",
+   "label_id": "ditanggung oleh",
    "order": null
   },
   {
@@ -450,6 +498,7 @@
    "source": "n21",
    "target": "n9",
    "label": "issues",
+   "label_id": "menerbitkan",
    "order": null
   },
   {
@@ -458,6 +507,7 @@
    "source": "n9",
    "target": "n5",
    "label": "decides",
+   "label_id": "memutuskan",
    "order": null
   },
   {
@@ -466,6 +516,7 @@
    "source": "n16",
    "target": "n24",
    "label": "uses",
+   "label_id": "menggunakan",
    "order": null
   },
   {
@@ -474,6 +525,7 @@
    "source": "n18",
    "target": "n22",
    "label": "queries",
+   "label_id": "menanyakan",
    "order": null
   }
  ]

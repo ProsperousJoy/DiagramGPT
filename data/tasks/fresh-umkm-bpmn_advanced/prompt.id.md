@@ -1,0 +1,5 @@
+Kenanga Batik adalah toko daring fiktif kecil di Surakarta. Buatlah diagram kolaborasi BPMN tentang cara pesanan dikemas oleh toko dan diserahkan kepada kurir, dengan toko dan kurir sebagai peserta yang terpisah.
+
+Diagram memiliki dua pool. Pool "Toko" berisi dua lane, "Admin" di atas dan "Pengemas" di bawahnya. Pool "Kurir" adalah peserta terpisah di bagian bawah, yang berisi langkah-langkahnya sendiri.
+
+Di lane "Admin", event awal "Pembayaran dikonfirmasi" menuju gateway paralel tanpa label, yang memecah alur menjadi dua. Satu cabang menuju tugas "Perbarui stok" di lane yang sama. Cabang lainnya turun ke lane "Pengemas", menuju tugas "Kemas pesanan". Kedua cabang bertemu kembali di gateway paralel kedua tanpa label, yang berada di lane "Pengemas". Dari sana alur menuju tugas kirim "Serahkan paket", juga di lane "Pengemas", lalu ke event akhir "Pesanan diserahkan" di lane tersebut. Tugas kirim itu mengirim alur pesan ke event awal pesan "Paket diterima" di pool "Kurir". Event itu menuju tugas "Antar paket" lalu ke event akhir "Paket terkirim", keduanya berada di dalam pool Kurir.

@@ -1,0 +1,5 @@
+The Investment and One-Stop Integrated Service Office (DPMPTSP) of Sleman Regency runs the Permit Portal, which exchanges data with several other systems. Create a UML component diagram of how the portal is wired to those systems.
+
+The components are "Permit Portal", "Document Management System", "E-Signature Service", "OSS System", "Regional Bank" and "Permit Database". Each provided interface is drawn as a lollipop on its component, each required interface as a socket, and each assembly connects a required interface to a provided one.
+
+The "Permit Portal" provides the "Application Intake API", which the "OSS System" requires, so the OSS System is assembled to the portal. The portal requires four interfaces. The "Document Storage API" is provided by the "Document Management System", the "Signing API" by the "E-Signature Service", and the "Payment API" by the "Regional Bank". The "Permit Status API" is provided by the "OSS System", so the portal is assembled to it. Finally, the "Permit Data API" is provided by the "Permit Database", which is assembled to the portal.

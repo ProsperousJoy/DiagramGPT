@@ -5,133 +5,155 @@
    "id": "n1",
    "type": "startEvent",
    "label": "",
-   "parent": "n4"
+   "parent": "n4",
+   "label_id": ""
   },
   {
    "id": "n2",
    "type": "pool",
    "label": "Process",
-   "parent": null
+   "parent": null,
+   "label_id": "Proses"
   },
   {
    "id": "n3",
    "type": "lane",
    "label": "Engineering department",
-   "parent": "n2"
+   "parent": "n2",
+   "label_id": "Departemen teknik"
   },
   {
    "id": "n4",
    "type": "lane",
    "label": "Member of the sales department",
-   "parent": "n2"
+   "parent": "n2",
+   "label_id": "Anggota departemen penjualan"
   },
   {
    "id": "n5",
    "type": "lane",
    "label": "Sales department",
-   "parent": "n2"
+   "parent": "n2",
+   "label_id": "Departemen penjualan"
   },
   {
    "id": "n6",
    "type": "lane",
    "label": "Storehouse",
-   "parent": "n2"
+   "parent": "n2",
+   "label_id": "Gudang"
   },
   {
    "id": "n7",
    "type": "task",
    "label": "receives an order",
-   "parent": "n4"
+   "parent": "n4",
+   "label_id": "menerima pesanan"
   },
   {
    "id": "n8",
    "type": "task",
    "label": "reject the order",
-   "parent": "n4"
+   "parent": "n4",
+   "label_id": "menolak pesanan"
   },
   {
    "id": "n9",
    "type": "exclusiveGateway",
    "label": "",
-   "parent": "n4"
+   "parent": "n4",
+   "label_id": ""
   },
   {
    "id": "n10",
    "type": "task",
    "label": "accept the order",
-   "parent": "n4"
+   "parent": "n4",
+   "label_id": "menyetujui pesanan"
   },
   {
    "id": "n11",
    "type": "task",
    "label": "informed",
-   "parent": "n4"
+   "parent": "n4",
+   "label_id": "memberitahukan"
   },
   {
    "id": "n12",
    "type": "task",
    "label": "processes the part list of the order",
-   "parent": "n6"
+   "parent": "n6",
+   "label_id": "memproses daftar suku cadang pesanan"
   },
   {
    "id": "n13",
    "type": "task",
    "label": "checks the required quantity of each part",
-   "parent": "n6"
+   "parent": "n6",
+   "label_id": "memeriksa jumlah yang dibutuhkan untuk setiap suku cadang"
   },
   {
    "id": "n14",
    "type": "exclusiveGateway",
    "label": "",
-   "parent": "n6"
+   "parent": "n6",
+   "label_id": ""
   },
   {
    "id": "n15",
    "type": "task",
    "label": "reserved it",
-   "parent": "n6"
+   "parent": "n6",
+   "label_id": "mencadangkannya"
   },
   {
    "id": "n16",
    "type": "task",
    "label": "back-ordered it",
-   "parent": "n6"
+   "parent": "n6",
+   "label_id": "memasukkannya ke pesanan tertunda"
   },
   {
    "id": "n17",
    "type": "parallelGateway",
    "label": "",
-   "parent": "n4"
+   "parent": "n4",
+   "label_id": ""
   },
   {
    "id": "n18",
    "type": "task",
    "label": "prepares everything",
-   "parent": "n3"
+   "parent": "n3",
+   "label_id": "menyiapkan semuanya"
   },
   {
    "id": "n19",
    "type": "exclusiveGateway",
    "label": "",
-   "parent": "n6"
+   "parent": "n6",
+   "label_id": ""
   },
   {
    "id": "n20",
    "type": "task",
    "label": "assembles the bicycle",
-   "parent": "n3"
+   "parent": "n3",
+   "label_id": "merakit sepeda"
   },
   {
    "id": "n21",
    "type": "task",
    "label": "ships the bicycle",
-   "parent": "n5"
+   "parent": "n5",
+   "label_id": "mengirimkan sepeda"
   },
   {
    "id": "n22",
    "type": "endEvent",
    "label": "",
-   "parent": "n4"
+   "parent": "n4",
+   "label_id": ""
   }
  ],
  "edges": [
@@ -141,7 +163,8 @@
    "source": "n7",
    "target": "n9",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e2",
@@ -149,7 +172,8 @@
    "source": "n9",
    "target": "n8",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e3",
@@ -157,7 +181,8 @@
    "source": "n9",
    "target": "n10",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e4",
@@ -165,7 +190,8 @@
    "source": "n10",
    "target": "n11",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e5",
@@ -173,7 +199,8 @@
    "source": "n11",
    "target": "n17",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e6",
@@ -181,7 +208,8 @@
    "source": "n12",
    "target": "n13",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e7",
@@ -189,7 +217,8 @@
    "source": "n13",
    "target": "n14",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e8",
@@ -197,7 +226,8 @@
    "source": "n14",
    "target": "n15",
    "label": "the part is available in-house",
-   "order": null
+   "order": null,
+   "label_id": "suku cadang tersedia di dalam perusahaan"
   },
   {
    "id": "e9",
@@ -205,7 +235,8 @@
    "source": "n14",
    "target": "n16",
    "label": "it is not available",
-   "order": null
+   "order": null,
+   "label_id": "tidak tersedia"
   },
   {
    "id": "e10",
@@ -213,7 +244,8 @@
    "source": "n15",
    "target": "n19",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e11",
@@ -221,7 +253,8 @@
    "source": "n16",
    "target": "n19",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e12",
@@ -229,7 +262,8 @@
    "source": "n17",
    "target": "n12",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e13",
@@ -237,7 +271,8 @@
    "source": "n17",
    "target": "n18",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e14",
@@ -245,7 +280,8 @@
    "source": "n18",
    "target": "n19",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e15",
@@ -253,7 +289,8 @@
    "source": "n19",
    "target": "n20",
    "label": "the storehouse has successfully reserved or back-ordered every item of the part list",
-   "order": null
+   "order": null,
+   "label_id": "gudang telah berhasil mencadangkan atau memesan ulang setiap item dalam daftar suku cadang"
   },
   {
    "id": "e16",
@@ -261,7 +298,8 @@
    "source": "n20",
    "target": "n21",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e17",
@@ -269,7 +307,8 @@
    "source": "n1",
    "target": "n7",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e18",
@@ -277,7 +316,8 @@
    "source": "n8",
    "target": "n22",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e19",
@@ -285,7 +325,8 @@
    "source": "n21",
    "target": "n22",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   }
  ]
 }

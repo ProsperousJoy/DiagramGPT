@@ -5,114 +5,133 @@
    "id": "n1",
    "type": "actor",
    "label": "Customer",
+   "label_id": "Nasabah",
    "parent": null
   },
   {
    "id": "n2",
    "type": "lifeline",
    "label": "Customer Service",
+   "label_id": "Layanan Nasabah",
    "parent": null
   },
   {
    "id": "n3",
    "type": "lifeline",
    "label": "Loan Origination System",
+   "label_id": "Sistem Pengajuan Kredit",
    "parent": null
   },
   {
    "id": "n4",
    "type": "lifeline",
    "label": "Dukcapil",
+   "label_id": "Dukcapil",
    "parent": null
   },
   {
    "id": "n5",
    "type": "lifeline",
    "label": "SLIK OJK",
+   "label_id": "SLIK OJK",
    "parent": null
   },
   {
    "id": "n6",
    "type": "lifeline",
    "label": "Account Officer",
+   "label_id": "Account Officer",
    "parent": null
   },
   {
    "id": "n7",
    "type": "lifeline",
    "label": "Credit Analyst",
+   "label_id": "Analis Kredit",
    "parent": null
   },
   {
    "id": "n8",
    "type": "lifeline",
    "label": "Branch Manager",
+   "label_id": "Kepala Cabang",
    "parent": null
   },
   {
    "id": "n9",
    "type": "lifeline",
    "label": "Credit Committee",
+   "label_id": "Komite Kredit",
    "parent": null
   },
   {
    "id": "n10",
    "type": "lifeline",
    "label": "Loan Administration",
+   "label_id": "Administrasi Kredit",
    "parent": null
   },
   {
    "id": "n11",
    "type": "lifeline",
    "label": "Notary",
+   "label_id": "Notaris",
    "parent": null
   },
   {
    "id": "n12",
    "type": "lifeline",
    "label": "Insurance Company",
+   "label_id": "Perusahaan Asuransi",
    "parent": null
   },
   {
    "id": "n13",
    "type": "lifeline",
    "label": "Core Banking System",
+   "label_id": "Sistem Inti Perbankan",
    "parent": null
   },
   {
    "id": "n14",
    "type": "lifeline",
    "label": "Mobile Banking App",
+   "label_id": "Aplikasi Mobile Banking",
    "parent": null
   },
   {
    "id": "n15",
    "type": "lifeline",
    "label": "Teller",
+   "label_id": "Teller",
    "parent": null
   },
   {
    "id": "n16",
    "type": "fragmentLoop",
    "label": "until documents complete",
+   "label_id": "sampai dokumen lengkap",
    "parent": null
   },
   {
    "id": "n17",
    "type": "fragmentOpt",
    "label": "amount above Rp 50 million",
+   "label_id": "jumlah di atas Rp 50 juta",
    "parent": null
   },
   {
    "id": "n18",
    "type": "fragmentAlt",
    "label": "approved / rejected",
+   "label_id": "disetujui / ditolak",
    "parent": null
   },
   {
    "id": "n19",
    "type": "fragmentLoop",
    "label": "each installment due",
+   "label_id": "setiap angsuran jatuh tempo",
    "parent": null
   }
  ],
@@ -123,6 +142,7 @@
    "source": "n1",
    "target": "n2",
    "label": "Submit application",
+   "label_id": "Ajukan permohonan",
    "order": 1
   },
   {
@@ -131,6 +151,7 @@
    "source": "n2",
    "target": "n3",
    "label": "Register application",
+   "label_id": "Daftarkan permohonan",
    "order": 2
   },
   {
@@ -139,6 +160,7 @@
    "source": "n3",
    "target": "n2",
    "label": "Application ID",
+   "label_id": "ID permohonan",
    "order": 3
   },
   {
@@ -147,6 +169,7 @@
    "source": "n2",
    "target": "n1",
    "label": "Request missing documents",
+   "label_id": "Minta dokumen yang kurang",
    "order": 4
   },
   {
@@ -155,6 +178,7 @@
    "source": "n1",
    "target": "n2",
    "label": "Provide documents",
+   "label_id": "Serahkan dokumen",
    "order": 5
   },
   {
@@ -163,6 +187,7 @@
    "source": "n2",
    "target": "n4",
    "label": "Verify e-KTP",
+   "label_id": "Verifikasi e-KTP",
    "order": 6
   },
   {
@@ -171,6 +196,7 @@
    "source": "n4",
    "target": "n2",
    "label": "e-KTP valid",
+   "label_id": "e-KTP valid",
    "order": 7
   },
   {
@@ -179,6 +205,7 @@
    "source": "n2",
    "target": "n5",
    "label": "Request SLIK report",
+   "label_id": "Minta laporan SLIK",
    "order": 8
   },
   {
@@ -187,6 +214,7 @@
    "source": "n5",
    "target": "n2",
    "label": "SLIK report",
+   "label_id": "laporan SLIK",
    "order": 9
   },
   {
@@ -195,6 +223,7 @@
    "source": "n2",
    "target": "n6",
    "label": "Assign survey",
+   "label_id": "Tugaskan survei",
    "order": 10
   },
   {
@@ -203,6 +232,7 @@
    "source": "n6",
    "target": "n3",
    "label": "Save survey result",
+   "label_id": "Simpan hasil survei",
    "order": 11
   },
   {
@@ -211,6 +241,7 @@
    "source": "n3",
    "target": "n6",
    "label": "Saved",
+   "label_id": "Tersimpan",
    "order": 12
   },
   {
@@ -219,6 +250,7 @@
    "source": "n6",
    "target": "n7",
    "label": "Send file for analysis",
+   "label_id": "Kirim berkas untuk analisis",
    "order": 13
   },
   {
@@ -227,6 +259,7 @@
    "source": "n7",
    "target": "n3",
    "label": "Save credit score",
+   "label_id": "Simpan skor kredit",
    "order": 14
   },
   {
@@ -235,6 +268,7 @@
    "source": "n3",
    "target": "n7",
    "label": "Score saved",
+   "label_id": "Skor tersimpan",
    "order": 15
   },
   {
@@ -243,6 +277,7 @@
    "source": "n7",
    "target": "n8",
    "label": "Submit recommendation",
+   "label_id": "Ajukan rekomendasi",
    "order": 16
   },
   {
@@ -251,6 +286,7 @@
    "source": "n8",
    "target": "n9",
    "label": "Request committee approval",
+   "label_id": "Minta persetujuan komite",
    "order": 17
   },
   {
@@ -259,6 +295,7 @@
    "source": "n9",
    "target": "n8",
    "label": "Committee decision",
+   "label_id": "Keputusan komite",
    "order": 18
   },
   {
@@ -267,6 +304,7 @@
    "source": "n8",
    "target": "n3",
    "label": "Record approval",
+   "label_id": "Catat persetujuan",
    "order": 19
   },
   {
@@ -275,6 +313,7 @@
    "source": "n2",
    "target": "n1",
    "label": "Offer loan contract",
+   "label_id": "Tawarkan perjanjian kredit",
    "order": 20
   },
   {
@@ -283,6 +322,7 @@
    "source": "n1",
    "target": "n2",
    "label": "Sign contract",
+   "label_id": "Tandatangani perjanjian",
    "order": 21
   },
   {
@@ -291,6 +331,7 @@
    "source": "n2",
    "target": "n10",
    "label": "Hand over contract",
+   "label_id": "Serahkan perjanjian",
    "order": 22
   },
   {
@@ -299,6 +340,7 @@
    "source": "n10",
    "target": "n11",
    "label": "Bind collateral",
+   "label_id": "Ikat agunan",
    "order": 23
   },
   {
@@ -307,6 +349,7 @@
    "source": "n11",
    "target": "n10",
    "label": "Deed signed",
+   "label_id": "Akta ditandatangani",
    "order": 24
   },
   {
@@ -315,6 +358,7 @@
    "source": "n10",
    "target": "n12",
    "label": "Register credit life insurance",
+   "label_id": "Daftarkan asuransi jiwa kredit",
    "order": 25
   },
   {
@@ -323,6 +367,7 @@
    "source": "n12",
    "target": "n10",
    "label": "Policy issued",
+   "label_id": "Polis diterbitkan",
    "order": 26
   },
   {
@@ -331,6 +376,7 @@
    "source": "n10",
    "target": "n13",
    "label": "Disburse loan",
+   "label_id": "Cairkan kredit",
    "order": 27
   },
   {
@@ -339,6 +385,7 @@
    "source": "n13",
    "target": "n10",
    "label": "Loan disbursed",
+   "label_id": "Kredit dicairkan",
    "order": 28
   },
   {
@@ -347,6 +394,7 @@
    "source": "n13",
    "target": "n14",
    "label": "Send notification",
+   "label_id": "Kirim notifikasi",
    "order": 29
   },
   {
@@ -355,6 +403,7 @@
    "source": "n14",
    "target": "n1",
    "label": "Notify disbursement",
+   "label_id": "Beri tahu pencairan",
    "order": 30
   },
   {
@@ -363,6 +412,7 @@
    "source": "n2",
    "target": "n1",
    "label": "Notify rejection",
+   "label_id": "Beri tahu penolakan",
    "order": 31
   },
   {
@@ -371,6 +421,7 @@
    "source": "n1",
    "target": "n15",
    "label": "Pay installment",
+   "label_id": "Bayar angsuran",
    "order": 32
   },
   {
@@ -379,6 +430,7 @@
    "source": "n15",
    "target": "n13",
    "label": "Post payment",
+   "label_id": "Catat pembayaran",
    "order": 33
   },
   {
@@ -387,6 +439,7 @@
    "source": "n13",
    "target": "n15",
    "label": "Payment posted",
+   "label_id": "Pembayaran tercatat",
    "order": 34
   },
   {
@@ -395,6 +448,7 @@
    "source": "n15",
    "target": "n1",
    "label": "Receipt",
+   "label_id": "Bukti bayar",
    "order": 35
   }
  ]

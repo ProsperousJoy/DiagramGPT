@@ -1,0 +1,5 @@
+Kenanga Batik is a small fictional online shop in Surakarta. Create a UML sequence diagram of what happens in the system when a customer places an order and receives a tracking number.
+
+The diagram has one actor and four lifelines. The actor "Customer" stands at the left. The lifelines, from left to right after the customer, are "Web Shop", "Inventory App", "Payment Gateway" and "Courier".
+
+The messages happen in this order. 1. The "Customer" sends "Place order" to the "Web Shop" as a synchronous message. 2. The "Web Shop" sends "Reserve stock" to the "Inventory App". 3. The "Inventory App" returns a reply "Stock reserved" to the "Web Shop", drawn as a dashed arrow. 4. The "Web Shop" sends "Create payment" to the "Payment Gateway". 5. The "Payment Gateway" sends "Payment confirmed" back to the "Web Shop" as an asynchronous message, drawn with an open arrowhead. 6. The "Web Shop" sends "Request pickup" to the "Courier". 7. The "Courier" returns a reply "Tracking number" to the "Web Shop". 8. The "Web Shop" sends "Send tracking" to the "Customer" as an asynchronous message.

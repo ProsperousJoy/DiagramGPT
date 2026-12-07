@@ -5,70 +5,70 @@
    "id": "_1ac4b759-40e3-4dfb-b0e3-ad1d201d6c3d",
    "type": "startEvent",
    "label": "Start Event",
-   "label_id": null,
+   "label_id": "Event Mulai",
    "parent": null
   },
   {
    "id": "_65f5459f-44ae-436d-a089-a91d6d78075b",
    "type": "task",
    "label": "Task 1",
-   "label_id": null,
+   "label_id": "Tugas 1",
    "parent": null
   },
   {
    "id": "_1ae31d1b-2559-4f78-a3ec-47986a49db48",
    "type": "subProcess",
    "label": "Collapsed Sub-Process",
-   "label_id": null,
+   "label_id": "Sub-Proses Tertutup",
    "parent": null
   },
   {
    "id": "_428dcbf5-8e5e-48e0-9c0c-d93003fa8c82",
    "type": "boundaryEvent",
    "label": "Boundary Intermediate Event Non-Interrupting Message",
-   "label_id": null,
+   "label_id": "Event Menengah Batas Pesan Tidak Menginterupsi",
    "parent": "_1ae31d1b-2559-4f78-a3ec-47986a49db48"
   },
   {
    "id": "_178e16eb-4c9e-4ea0-9644-7c5fb2b71825",
    "type": "boundaryEvent",
    "label": "Boundary Intermediate Event Interrupting Escalation",
-   "label_id": null,
+   "label_id": "Event Menengah Batas Eskalasi Menginterupsi",
    "parent": "_1ae31d1b-2559-4f78-a3ec-47986a49db48"
   },
   {
    "id": "_9fad8da5-a28c-4b6b-bb71-fbd5c65b9681",
    "type": "task",
    "label": "Task 4",
-   "label_id": null,
+   "label_id": "Tugas 4",
    "parent": null
   },
   {
    "id": "_ce253897-4300-4b24-b71f-4c9535698c70",
    "type": "endEvent",
    "label": "End Event 1",
-   "label_id": null,
+   "label_id": "Event Selesai 1",
    "parent": null
   },
   {
    "id": "_72204cd7-709c-4656-9554-3ae29b3844ce",
    "type": "task",
    "label": "Task 3",
-   "label_id": null,
+   "label_id": "Tugas 3",
    "parent": null
   },
   {
    "id": "_2d2d0d29-896f-49f9-8109-77a7304309c5",
    "type": "task",
    "label": "Task 2",
-   "label_id": null,
+   "label_id": "Tugas 2",
    "parent": null
   },
   {
    "id": "_10ce0b26-1b3e-46a2-85a5-62538ed2da13",
    "type": "endEvent",
    "label": "End Event 2",
-   "label_id": null,
+   "label_id": "Event Selesai 2",
    "parent": null
   }
  ],
@@ -79,7 +79,7 @@
    "source": "_1ac4b759-40e3-4dfb-b0e3-ad1d201d6c3d",
    "target": "_65f5459f-44ae-436d-a089-a91d6d78075b",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -88,7 +88,7 @@
    "source": "_65f5459f-44ae-436d-a089-a91d6d78075b",
    "target": "_1ae31d1b-2559-4f78-a3ec-47986a49db48",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -97,7 +97,7 @@
    "source": "_178e16eb-4c9e-4ea0-9644-7c5fb2b71825",
    "target": "_9fad8da5-a28c-4b6b-bb71-fbd5c65b9681",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -106,7 +106,7 @@
    "source": "_428dcbf5-8e5e-48e0-9c0c-d93003fa8c82",
    "target": "_72204cd7-709c-4656-9554-3ae29b3844ce",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -115,7 +115,7 @@
    "source": "_1ae31d1b-2559-4f78-a3ec-47986a49db48",
    "target": "_2d2d0d29-896f-49f9-8109-77a7304309c5",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -124,7 +124,7 @@
    "source": "_2d2d0d29-896f-49f9-8109-77a7304309c5",
    "target": "_ce253897-4300-4b24-b71f-4c9535698c70",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -133,7 +133,7 @@
    "source": "_72204cd7-709c-4656-9554-3ae29b3844ce",
    "target": "_ce253897-4300-4b24-b71f-4c9535698c70",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -142,7 +142,7 @@
    "source": "_9fad8da5-a28c-4b6b-bb71-fbd5c65b9681",
    "target": "_10ce0b26-1b3e-46a2-85a5-62538ed2da13",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   }
  ]

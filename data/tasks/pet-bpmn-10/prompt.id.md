@@ -1,0 +1,3 @@
+Buatlah diagram proses BPMN dari deskripsi proses berikut.
+
+Customer Service Representative mengirimkan penawaran KPR kepada pelanggan dan menunggu balasan. Jika pelanggan menelepon atau menulis kembali untuk menolak KPR, detail kasus diperbarui dan berkas kemudian diarsipkan sebelum dibatalkan. Jika pelanggan mengirim kembali dokumen penawaran yang telah dilengkapi dan melampirkan semua dokumen prasyarat, maka kasus dipindahkan ke administrasi untuk diselesaikan. Jika semua dokumen prasyarat tidak diberikan, sebuah pesan dibuat kepada pelanggan untuk meminta dokumen yang masih kurang. Jika tidak ada jawaban yang diterima setelah 2 minggu, detail kasus diperbarui sebelum diarsipkan dan dibatalkan.

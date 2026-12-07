@@ -1,0 +1,9 @@
+Buatlah diagram kelas UML untuk sisi pesanan penjualan dari sebuah perusahaan sepeda dan perlengkapan luar ruangan. Perusahaan ini menerima pesanan dalam beberapa mata uang dan menjalankan penawaran khusus untuk produknya.
+
+Setiap "Header Pesanan Penjualan" adalah satu pesanan pelanggan dengan tanggal pesan, tanggal jatuh tempo, tanggal kirim, status, dan total. Setiap "Header Pesanan Penjualan" mengacu pada satu "Pelanggan", satu "Kartu Kredit" yang digunakan untuk pembayaran, satu "Wilayah Penjualan", dan satu "Kurs Mata Uang". Setiap "Detail Pesanan Penjualan" adalah satu baris pesanan: ia mengacu pada satu "Header Pesanan Penjualan" dan satu "Produk Penawaran Khusus", serta menyimpan jumlah, harga satuan, diskon, dan total baris. Relasi "Alasan Header Pesanan Penjualan" menghubungkan setiap "Alasan Penjualan" dengan banyak pesanan, dan setiap pesanan dapat memiliki beberapa alasan; "Alasan Penjualan" memiliki nama dan jenis alasan.
+
+Setiap "Pelanggan" termasuk dalam satu "Wilayah Penjualan" dan dapat dihubungkan dengan satu "Toko". Setiap "Toko" memiliki nama dan deskripsi demografi. Setiap "Wilayah Penjualan" memiliki nama, grup, dan angka penjualan sejak awal tahun berjalan.
+
+Setiap "Kurs Mata Uang" memberikan kurs rata-rata dan kurs akhir hari dari satu mata uang ke mata uang lain pada suatu tanggal, dan mengacu pada satu "Mata Uang", yang memiliki kode dan nama. Setiap "Kartu Kredit" memiliki jenis kartu, nomor kartu, dan tanggal kedaluwarsa.
+
+Setiap "Produk Penawaran Khusus" memasangkan satu "Penawaran Khusus" dengan satu "Produk". "Penawaran Khusus" memiliki deskripsi, persentase diskon, jenis, kategori, tanggal mulai dan berakhir, serta jumlah minimum dan maksimum. Setiap "Item Keranjang Belanja" mengacu pada satu "Produk" dan memiliki jumlah serta tanggal ditambahkan. Setiap "Tarif Pajak Penjualan" memiliki jenis pajak, tarif, dan nama; ia tidak memiliki relasi ke kelas lain.

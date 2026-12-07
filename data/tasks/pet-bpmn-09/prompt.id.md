@@ -1,0 +1,3 @@
+Buatlah diagram proses BPMN dari deskripsi proses berikut.
+
+Ketika sebuah klaim diterima, pertama-tama diperiksa apakah pengaju klaim diasuransikan oleh organisasi. Jika tidak, pengaju klaim diberitahu bahwa klaim harus ditolak. Jika ya, tingkat keparahan klaim dievaluasi. Berdasarkan hasilnya (klaim sederhana atau kompleks), formulir yang relevan dikirimkan kepada pengaju klaim. Setelah formulir dikembalikan, formulir diperiksa kelengkapannya. Jika formulir memuat semua detail yang relevan, klaim dicatat dalam sistem Claims Management, yang mengakhiri proses Claims Notification. Jika tidak, pengaju klaim diberitahu untuk memperbarui formulir. Setelah formulir yang diperbarui diterima, formulir tersebut diperiksa kembali.

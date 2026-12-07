@@ -1,0 +1,5 @@
+Warung Bu Sari adalah tempat makan milik keluarga dengan sekitar dua belas meja. Di dapur, juru masak menerima tiket pesanan dan memeriksa apakah bahan-bahannya cukup, membeli bahan yang kurang dari pasar terdekat bila diperlukan. Hidangan utama dan minuman disiapkan bersamaan sebelum hidangan ditata.
+
+Buatlah diagram aktivitas UML tentang aktivitas dapur untuk satu pesanan.
+
+Diagram dimulai dari simpul awal yang mengarah ke "Terima tiket pesanan", lalu "Periksa bahan", diikuti keputusan tanpa label. Jika bahan cukup, alur yang diberi tanda "[cukup]" menuju titik penggabungan tanpa label. Jika tidak cukup, alur yang diberi tanda "[tidak cukup]" menuju "Beli bahan yang kurang", yang kemudian juga mencapai titik penggabungan tersebut. Dari titik penggabungan, percabangan tanpa label memecah alur menjadi dua aktivitas paralel: "Masak hidangan utama" dan "Siapkan minuman". Keduanya bertemu di penggabungan tanpa label, dan alur berlanjut ke "Tata hidangan", lalu "Panggil pelayan", dan diagram berakhir pada simpul akhir aktivitas.

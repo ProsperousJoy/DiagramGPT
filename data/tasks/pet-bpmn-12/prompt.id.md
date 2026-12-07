@@ -1,0 +1,3 @@
+Buatlah diagram proses BPMN dari deskripsi proses berikut.
+
+Proses dimulai ketika seorang pelanggan mengajukan klaim dengan mengirimkan dokumentasi yang relevan. Departemen Notifikasi pada perusahaan asuransi mobil memeriksa kelengkapan dokumen dan mencatat klaim. Kemudian, Departemen Penanganan mengambil alih klaim dan memeriksa asuransinya. Lalu, sebuah penilaian dilakukan. Jika penilaiannya positif, sebuah bengkel dihubungi melalui telepon untuk menyetujui perbaikan, dan pembayaran dijadwalkan (dengan urutan ini). Jika tidak, klaim ditolak. Dalam keadaan apa pun (baik hasilnya positif maupun negatif), sebuah surat dikirimkan kepada pelanggan dan proses dianggap selesai.

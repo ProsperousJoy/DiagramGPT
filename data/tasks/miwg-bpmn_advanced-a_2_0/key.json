@@ -5,56 +5,56 @@
    "id": "_6b5db6a9-037a-49ad-9201-09201e2aaa97",
    "type": "startEvent",
    "label": "Start Event",
-   "label_id": null,
+   "label_id": "Event Mulai",
    "parent": null
   },
   {
    "id": "_5a972b87-735d-454a-b31c-f52fb3afc5c7",
    "type": "task",
    "label": "Task 1",
-   "label_id": null,
+   "label_id": "Tugas 1",
    "parent": null
   },
   {
    "id": "_258f51eb-b764-4a71-b681-3a01cca14143",
    "type": "endEvent",
    "label": "End Event",
-   "label_id": null,
+   "label_id": "Event Selesai",
    "parent": null
   },
   {
    "id": "_4f7d62d7-f0e6-46bc-be00-69e02da38f65",
    "type": "task",
    "label": "Task 2",
-   "label_id": null,
+   "label_id": "Tugas 2",
    "parent": null
   },
   {
    "id": "_e6eb725a-34bc-45c7-aed0-9f9596cd7bee",
    "type": "task",
    "label": "Task 3",
-   "label_id": null,
+   "label_id": "Tugas 3",
    "parent": null
   },
   {
    "id": "_35fe57a7-1302-44e2-bf58-032f11af7ecb",
    "type": "exclusiveGateway",
    "label": "Gateway (Split Flow)",
-   "label_id": null,
+   "label_id": "Gateway (Pemisahan Alur)",
    "parent": null
   },
   {
    "id": "_7d399717-1aba-47ac-8d7d-8aaa033255e0",
    "type": "task",
    "label": "Task 4",
-   "label_id": null,
+   "label_id": "Tugas 4",
    "parent": null
   },
   {
    "id": "_33c66216-391c-49c2-aa19-d8f0b7f5f91d",
    "type": "exclusiveGateway",
    "label": "Gateway (Merge Flows)",
-   "label_id": null,
+   "label_id": "Gateway (Penggabungan Alur)",
    "parent": null
   }
  ],
@@ -65,7 +65,7 @@
    "source": "_6b5db6a9-037a-49ad-9201-09201e2aaa97",
    "target": "_5a972b87-735d-454a-b31c-f52fb3afc5c7",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -74,7 +74,7 @@
    "source": "_5a972b87-735d-454a-b31c-f52fb3afc5c7",
    "target": "_35fe57a7-1302-44e2-bf58-032f11af7ecb",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -83,7 +83,7 @@
    "source": "_35fe57a7-1302-44e2-bf58-032f11af7ecb",
    "target": "_4f7d62d7-f0e6-46bc-be00-69e02da38f65",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -92,7 +92,7 @@
    "source": "_4f7d62d7-f0e6-46bc-be00-69e02da38f65",
    "target": "_258f51eb-b764-4a71-b681-3a01cca14143",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -101,7 +101,7 @@
    "source": "_e6eb725a-34bc-45c7-aed0-9f9596cd7bee",
    "target": "_33c66216-391c-49c2-aa19-d8f0b7f5f91d",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -110,7 +110,7 @@
    "source": "_7d399717-1aba-47ac-8d7d-8aaa033255e0",
    "target": "_33c66216-391c-49c2-aa19-d8f0b7f5f91d",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -119,7 +119,7 @@
    "source": "_33c66216-391c-49c2-aa19-d8f0b7f5f91d",
    "target": "_258f51eb-b764-4a71-b681-3a01cca14143",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -128,7 +128,7 @@
    "source": "_35fe57a7-1302-44e2-bf58-032f11af7ecb",
    "target": "_e6eb725a-34bc-45c7-aed0-9f9596cd7bee",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   },
   {
@@ -137,7 +137,7 @@
    "source": "_35fe57a7-1302-44e2-bf58-032f11af7ecb",
    "target": "_7d399717-1aba-47ac-8d7d-8aaa033255e0",
    "label": "",
-   "label_id": null,
+   "label_id": "",
    "order": null
   }
  ]

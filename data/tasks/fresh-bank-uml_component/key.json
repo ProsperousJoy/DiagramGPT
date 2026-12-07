@@ -5,180 +5,210 @@
    "id": "n1",
    "type": "component",
    "label": "Mobile Banking App",
+   "label_id": "Aplikasi Mobile Banking",
    "parent": null
   },
   {
    "id": "n2",
    "type": "component",
    "label": "ESB API Gateway",
+   "label_id": "ESB API Gateway",
    "parent": null
   },
   {
    "id": "n3",
    "type": "component",
    "label": "Loan Origination System",
+   "label_id": "Sistem Pengajuan Kredit",
    "parent": null
   },
   {
    "id": "n4",
    "type": "component",
    "label": "Core Banking System",
+   "label_id": "Sistem Inti Perbankan",
    "parent": null
   },
   {
    "id": "n5",
    "type": "component",
    "label": "SLIK Connector",
+   "label_id": "Konektor SLIK",
    "parent": null
   },
   {
    "id": "n6",
    "type": "component",
    "label": "Dukcapil Connector",
+   "label_id": "Konektor Dukcapil",
    "parent": null
   },
   {
    "id": "n7",
    "type": "component",
    "label": "Credit Scoring Module",
+   "label_id": "Modul Penilaian Kredit",
    "parent": null
   },
   {
    "id": "n8",
    "type": "component",
    "label": "Notification Service",
+   "label_id": "Layanan Notifikasi",
    "parent": null
   },
   {
    "id": "n9",
    "type": "component",
    "label": "Teller Application",
+   "label_id": "Aplikasi Teller",
    "parent": null
   },
   {
    "id": "n10",
    "type": "component",
    "label": "Insurance Connector",
+   "label_id": "Konektor Asuransi",
    "parent": null
   },
   {
    "id": "n11",
    "type": "providedInterface",
    "label": "Mobile API",
+   "label_id": "API Mobile",
    "parent": null
   },
   {
    "id": "n12",
    "type": "requiredInterface",
    "label": "Mobile API",
+   "label_id": "API Mobile",
    "parent": null
   },
   {
    "id": "n13",
    "type": "providedInterface",
    "label": "Loan Application API",
+   "label_id": "API Permohonan Kredit",
    "parent": null
   },
   {
    "id": "n14",
    "type": "requiredInterface",
    "label": "Loan Application API",
+   "label_id": "API Permohonan Kredit",
    "parent": null
   },
   {
    "id": "n15",
    "type": "providedInterface",
    "label": "Account API",
+   "label_id": "API Rekening",
    "parent": null
   },
   {
    "id": "n16",
    "type": "requiredInterface",
    "label": "Account API",
+   "label_id": "API Rekening",
    "parent": null
   },
   {
    "id": "n17",
    "type": "providedInterface",
    "label": "Credit History Query",
+   "label_id": "Kueri Riwayat Kredit",
    "parent": null
   },
   {
    "id": "n18",
    "type": "requiredInterface",
    "label": "Credit History Query",
+   "label_id": "Kueri Riwayat Kredit",
    "parent": null
   },
   {
    "id": "n19",
    "type": "providedInterface",
    "label": "Identity Check",
+   "label_id": "Pemeriksaan Identitas",
    "parent": null
   },
   {
    "id": "n20",
    "type": "requiredInterface",
    "label": "Identity Check",
+   "label_id": "Pemeriksaan Identitas",
    "parent": null
   },
   {
    "id": "n21",
    "type": "providedInterface",
    "label": "Scoring API",
+   "label_id": "API Penilaian",
    "parent": null
   },
   {
    "id": "n22",
    "type": "requiredInterface",
    "label": "Scoring API",
+   "label_id": "API Penilaian",
    "parent": null
   },
   {
    "id": "n23",
    "type": "providedInterface",
    "label": "Notify API",
+   "label_id": "API Notifikasi",
    "parent": null
   },
   {
    "id": "n24",
    "type": "requiredInterface",
    "label": "Notify API",
+   "label_id": "API Notifikasi",
    "parent": null
   },
   {
    "id": "n25",
    "type": "providedInterface",
    "label": "Payment Posting",
+   "label_id": "Pencatatan Pembayaran",
    "parent": null
   },
   {
    "id": "n26",
    "type": "requiredInterface",
    "label": "Payment Posting",
+   "label_id": "Pencatatan Pembayaran",
    "parent": null
   },
   {
    "id": "n27",
    "type": "providedInterface",
    "label": "Payment Alert",
+   "label_id": "Peringatan Pembayaran",
    "parent": null
   },
   {
    "id": "n28",
    "type": "requiredInterface",
    "label": "Payment Alert",
+   "label_id": "Peringatan Pembayaran",
    "parent": null
   },
   {
    "id": "n29",
    "type": "providedInterface",
    "label": "Policy API",
+   "label_id": "API Polis",
    "parent": null
   },
   {
    "id": "n30",
    "type": "requiredInterface",
    "label": "Policy API",
+   "label_id": "API Polis",
    "parent": null
   }
  ],
@@ -189,6 +219,7 @@
    "source": "n2",
    "target": "n11",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -197,6 +228,7 @@
    "source": "n1",
    "target": "n12",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -205,6 +237,7 @@
    "source": "n1",
    "target": "n2",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -213,6 +246,7 @@
    "source": "n3",
    "target": "n13",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -221,6 +255,7 @@
    "source": "n2",
    "target": "n14",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -229,6 +264,7 @@
    "source": "n2",
    "target": "n3",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -237,6 +273,7 @@
    "source": "n4",
    "target": "n15",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -245,6 +282,7 @@
    "source": "n3",
    "target": "n16",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -253,6 +291,7 @@
    "source": "n3",
    "target": "n4",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -261,6 +300,7 @@
    "source": "n5",
    "target": "n17",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -269,6 +309,7 @@
    "source": "n3",
    "target": "n18",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -277,6 +318,7 @@
    "source": "n3",
    "target": "n5",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -285,6 +327,7 @@
    "source": "n6",
    "target": "n19",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -293,6 +336,7 @@
    "source": "n3",
    "target": "n20",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -301,6 +345,7 @@
    "source": "n3",
    "target": "n6",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -309,6 +354,7 @@
    "source": "n7",
    "target": "n21",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -317,6 +363,7 @@
    "source": "n3",
    "target": "n22",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -325,6 +372,7 @@
    "source": "n3",
    "target": "n7",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -333,6 +381,7 @@
    "source": "n8",
    "target": "n23",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -341,6 +390,7 @@
    "source": "n3",
    "target": "n24",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -349,6 +399,7 @@
    "source": "n3",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -357,6 +408,7 @@
    "source": "n4",
    "target": "n25",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -365,6 +417,7 @@
    "source": "n9",
    "target": "n26",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -373,6 +426,7 @@
    "source": "n9",
    "target": "n4",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -381,6 +435,7 @@
    "source": "n8",
    "target": "n27",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -389,6 +444,7 @@
    "source": "n4",
    "target": "n28",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -397,6 +453,7 @@
    "source": "n4",
    "target": "n8",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -405,6 +462,7 @@
    "source": "n10",
    "target": "n29",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -413,6 +471,7 @@
    "source": "n3",
    "target": "n30",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -421,6 +480,7 @@
    "source": "n3",
    "target": "n10",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]

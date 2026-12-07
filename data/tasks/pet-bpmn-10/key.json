@@ -5,79 +5,92 @@
    "id": "n1",
    "type": "startEvent",
    "label": "",
-   "parent": null
+   "parent": null,
+   "label_id": ""
   },
   {
    "id": "n2",
    "type": "task",
    "label": "sends a Mortgage offer",
-   "parent": null
+   "parent": null,
+   "label_id": "mengirimkan penawaran KPR"
   },
   {
    "id": "n3",
    "type": "task",
    "label": "waits for a reply",
-   "parent": null
+   "parent": null,
+   "label_id": "menunggu balasan"
   },
   {
    "id": "n4",
    "type": "exclusiveGateway",
    "label": "",
-   "parent": null
+   "parent": null,
+   "label_id": ""
   },
   {
    "id": "n5",
    "type": "task",
    "label": "updated the case details",
-   "parent": null
+   "parent": null,
+   "label_id": "memperbarui detail kasus"
   },
   {
    "id": "n6",
    "type": "task",
    "label": "archived the work",
-   "parent": null
+   "parent": null,
+   "label_id": "mengarsipkan berkas kerja"
   },
   {
    "id": "n7",
    "type": "task",
    "label": "cancellation the work",
-   "parent": null
+   "parent": null,
+   "label_id": "membatalkan pekerjaan"
   },
   {
    "id": "n8",
    "type": "task",
    "label": "moved the case",
-   "parent": null
+   "parent": null,
+   "label_id": "memindahkan kasus"
   },
   {
    "id": "n9",
    "type": "task",
    "label": "generated a message",
-   "parent": null
+   "parent": null,
+   "label_id": "membuat pesan"
   },
   {
    "id": "n10",
    "type": "task",
    "label": "updated the case details (2)",
-   "parent": null
+   "parent": null,
+   "label_id": "memperbarui detail kasus (2)"
   },
   {
    "id": "n11",
    "type": "task",
    "label": "archive a Mortgage offer",
-   "parent": null
+   "parent": null,
+   "label_id": "mengarsipkan penawaran KPR"
   },
   {
    "id": "n12",
    "type": "task",
    "label": "cancellation a Mortgage offer",
-   "parent": null
+   "parent": null,
+   "label_id": "membatalkan penawaran KPR"
   },
   {
    "id": "n13",
    "type": "endEvent",
    "label": "",
-   "parent": null
+   "parent": null,
+   "label_id": ""
   }
  ],
  "edges": [
@@ -87,7 +100,8 @@
    "source": "n2",
    "target": "n3",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e2",
@@ -95,7 +109,8 @@
    "source": "n3",
    "target": "n4",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e3",
@@ -103,7 +118,8 @@
    "source": "n4",
    "target": "n5",
    "label": "the customer calls or writes back declining the mortgage",
-   "order": null
+   "order": null,
+   "label_id": "pelanggan menelepon atau menulis kembali menolak KPR"
   },
   {
    "id": "e4",
@@ -111,7 +127,8 @@
    "source": "n4",
    "target": "n8",
    "label": "the customer sends back the completed offer documents and attaches all prerequisite documents",
-   "order": null
+   "order": null,
+   "label_id": "pelanggan mengirim kembali dokumen penawaran yang telah dilengkapi dan melampirkan semua dokumen prasyarat"
   },
   {
    "id": "e5",
@@ -119,7 +136,8 @@
    "source": "n4",
    "target": "n10",
    "label": "no answer is received after 2 weeks",
-   "order": null
+   "order": null,
+   "label_id": "tidak ada jawaban setelah 2 minggu"
   },
   {
    "id": "e6",
@@ -127,7 +145,8 @@
    "source": "n5",
    "target": "n6",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e7",
@@ -135,7 +154,8 @@
    "source": "n6",
    "target": "n7",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e8",
@@ -143,7 +163,8 @@
    "source": "n8",
    "target": "n9",
    "label": "all pre-requisite documents are not provided",
-   "order": null
+   "order": null,
+   "label_id": "semua dokumen prasyarat tidak diberikan"
   },
   {
    "id": "e9",
@@ -151,7 +172,8 @@
    "source": "n10",
    "target": "n11",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e10",
@@ -159,7 +181,8 @@
    "source": "n11",
    "target": "n12",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e11",
@@ -167,7 +190,8 @@
    "source": "n1",
    "target": "n2",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e12",
@@ -175,7 +199,8 @@
    "source": "n7",
    "target": "n13",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e13",
@@ -183,7 +208,8 @@
    "source": "n9",
    "target": "n13",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e14",
@@ -191,7 +217,8 @@
    "source": "n12",
    "target": "n13",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   }
  ]
 }

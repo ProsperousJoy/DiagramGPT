@@ -5,61 +5,71 @@
    "id": "n1",
    "type": "startEvent",
    "label": "",
-   "parent": null
+   "parent": null,
+   "label_id": ""
   },
   {
    "id": "n2",
    "type": "task",
    "label": "checked the files which have yet to be processed",
-   "parent": null
+   "parent": null,
+   "label_id": "memeriksa berkas yang belum diproses"
   },
   {
    "id": "n3",
    "type": "exclusiveGateway",
    "label": "",
-   "parent": null
+   "parent": null,
+   "label_id": ""
   },
   {
    "id": "n4",
    "type": "task",
    "label": "initiated a search",
-   "parent": null
+   "parent": null,
+   "label_id": "memulai pencarian"
   },
   {
    "id": "n5",
    "type": "task",
    "label": "tracked the files",
-   "parent": null
+   "parent": null,
+   "label_id": "melacak berkas"
   },
   {
    "id": "n6",
    "type": "task",
    "label": "handed these",
-   "parent": null
+   "parent": null,
+   "label_id": "menyerahkan berkas tersebut"
   },
   {
    "id": "n7",
    "type": "parallelGateway",
    "label": "",
-   "parent": null
+   "parent": null,
+   "label_id": ""
   },
   {
    "id": "n8",
    "type": "task",
    "label": "distributed the Judgeis Lawlist",
-   "parent": null
+   "parent": null,
+   "label_id": "mendistribusikan Judgeis Lawlist"
   },
   {
    "id": "n9",
    "type": "task",
    "label": "conducted the directions hearings",
-   "parent": null
+   "parent": null,
+   "label_id": "melaksanakan sidang pengarahan"
   },
   {
    "id": "n10",
    "type": "endEvent",
    "label": "",
-   "parent": null
+   "parent": null,
+   "label_id": ""
   }
  ],
  "edges": [
@@ -69,7 +79,8 @@
    "source": "n2",
    "target": "n3",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e2",
@@ -77,7 +88,8 @@
    "source": "n3",
    "target": "n4",
    "label": "some files are missing",
-   "order": null
+   "order": null,
+   "label_id": "beberapa berkas hilang"
   },
   {
    "id": "e3",
@@ -85,7 +97,8 @@
    "source": "n3",
    "target": "n5",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e4",
@@ -93,7 +106,8 @@
    "source": "n4",
    "target": "n7",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e5",
@@ -101,7 +115,8 @@
    "source": "n5",
    "target": "n7",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e6",
@@ -109,7 +124,8 @@
    "source": "n6",
    "target": "n9",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e7",
@@ -117,7 +133,8 @@
    "source": "n7",
    "target": "n6",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e8",
@@ -125,7 +142,8 @@
    "source": "n7",
    "target": "n8",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e9",
@@ -133,7 +151,8 @@
    "source": "n8",
    "target": "n9",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e10",
@@ -141,7 +160,8 @@
    "source": "n1",
    "target": "n2",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   },
   {
    "id": "e11",
@@ -149,7 +169,8 @@
    "source": "n9",
    "target": "n10",
    "label": "",
-   "order": null
+   "order": null,
+   "label_id": ""
   }
  ]
 }

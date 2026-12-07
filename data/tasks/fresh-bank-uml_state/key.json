@@ -5,132 +5,154 @@
    "id": "n1",
    "type": "initialState",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n2",
    "type": "state",
    "label": "Draft",
+   "label_id": "Draf",
    "parent": null
   },
   {
    "id": "n3",
    "type": "state",
    "label": "Submitted",
+   "label_id": "Diajukan",
    "parent": null
   },
   {
    "id": "n4",
    "type": "compositeState",
    "label": "Under Review",
+   "label_id": "Sedang Ditinjau",
    "parent": null
   },
   {
    "id": "n5",
    "type": "initialState",
    "label": "",
+   "label_id": "",
    "parent": "n4"
   },
   {
    "id": "n6",
    "type": "state",
    "label": "KYC Check",
+   "label_id": "Pemeriksaan KYC",
    "parent": "n4"
   },
   {
    "id": "n7",
    "type": "state",
    "label": "SLIK Check",
+   "label_id": "Pemeriksaan SLIK",
    "parent": "n4"
   },
   {
    "id": "n8",
    "type": "state",
    "label": "Collateral Survey",
+   "label_id": "Survei Agunan",
    "parent": "n4"
   },
   {
    "id": "n9",
    "type": "state",
    "label": "Credit Analysis",
+   "label_id": "Analisis Kredit",
    "parent": "n4"
   },
   {
    "id": "n10",
    "type": "state",
    "label": "Awaiting Approval",
+   "label_id": "Menunggu Persetujuan",
    "parent": null
   },
   {
    "id": "n11",
    "type": "choice",
    "label": "Decision",
+   "label_id": "Keputusan",
    "parent": null
   },
   {
    "id": "n12",
    "type": "state",
    "label": "Approved",
+   "label_id": "Disetujui",
    "parent": null
   },
   {
    "id": "n13",
    "type": "state",
    "label": "Rejected",
+   "label_id": "Ditolak",
    "parent": null
   },
   {
    "id": "n14",
    "type": "state",
    "label": "Cancelled",
+   "label_id": "Dibatalkan",
    "parent": null
   },
   {
    "id": "n15",
    "type": "state",
    "label": "Contract Signed",
+   "label_id": "Perjanjian Ditandatangani",
    "parent": null
   },
   {
    "id": "n16",
    "type": "compositeState",
    "label": "Active Loan",
+   "label_id": "Kredit Aktif",
    "parent": null
   },
   {
    "id": "n17",
    "type": "initialState",
    "label": "",
+   "label_id": "",
    "parent": "n16"
   },
   {
    "id": "n18",
    "type": "state",
    "label": "Current",
+   "label_id": "Lancar",
    "parent": "n16"
   },
   {
    "id": "n19",
    "type": "state",
    "label": "Overdue",
+   "label_id": "Menunggak",
    "parent": "n16"
   },
   {
    "id": "n20",
    "type": "state",
    "label": "Closed",
+   "label_id": "Lunas",
    "parent": null
   },
   {
    "id": "n21",
    "type": "finalState",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n22",
    "type": "finalState",
    "label": "",
+   "label_id": "",
    "parent": null
   }
  ],
@@ -141,6 +163,7 @@
    "source": "n1",
    "target": "n2",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -149,6 +172,7 @@
    "source": "n2",
    "target": "n3",
    "label": "submit [documents complete] / register in LOS",
+   "label_id": "ajukan [dokumen lengkap] / daftarkan di LOS",
    "order": null
   },
   {
@@ -157,6 +181,7 @@
    "source": "n2",
    "target": "n14",
    "label": "withdraw",
+   "label_id": "tarik kembali",
    "order": null
   },
   {
@@ -165,6 +190,7 @@
    "source": "n3",
    "target": "n4",
    "label": "start review",
+   "label_id": "mulai tinjau",
    "order": null
   },
   {
@@ -173,6 +199,7 @@
    "source": "n5",
    "target": "n6",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -181,6 +208,7 @@
    "source": "n6",
    "target": "n7",
    "label": "e-KTP verified / request SLIK report",
+   "label_id": "e-KTP terverifikasi / minta laporan SLIK",
    "order": null
   },
   {
@@ -189,6 +217,7 @@
    "source": "n7",
    "target": "n8",
    "label": "SLIK acceptable",
+   "label_id": "SLIK dapat diterima",
    "order": null
   },
   {
@@ -197,6 +226,7 @@
    "source": "n8",
    "target": "n9",
    "label": "collateral sufficient / calculate credit score",
+   "label_id": "agunan memadai / hitung skor kredit",
    "order": null
   },
   {
@@ -205,6 +235,7 @@
    "source": "n4",
    "target": "n13",
    "label": "check failed / notify customer",
+   "label_id": "pemeriksaan gagal / beri tahu nasabah",
    "order": null
   },
   {
@@ -213,6 +244,7 @@
    "source": "n4",
    "target": "n10",
    "label": "analysis done / send recommendation",
+   "label_id": "analisis selesai / kirim rekomendasi",
    "order": null
   },
   {
@@ -221,6 +253,7 @@
    "source": "n10",
    "target": "n11",
    "label": "decision made",
+   "label_id": "keputusan dibuat",
    "order": null
   },
   {
@@ -229,6 +262,7 @@
    "source": "n11",
    "target": "n12",
    "label": "[approved] / notify customer",
+   "label_id": "[disetujui] / beri tahu nasabah",
    "order": null
   },
   {
@@ -237,6 +271,7 @@
    "source": "n11",
    "target": "n13",
    "label": "[rejected] / notify customer",
+   "label_id": "[ditolak] / beri tahu nasabah",
    "order": null
   },
   {
@@ -245,6 +280,7 @@
    "source": "n12",
    "target": "n15",
    "label": "customer signs / bind collateral",
+   "label_id": "nasabah menandatangani / ikat agunan",
    "order": null
   },
   {
@@ -253,6 +289,7 @@
    "source": "n12",
    "target": "n14",
    "label": "offer expired",
+   "label_id": "penawaran kedaluwarsa",
    "order": null
   },
   {
@@ -261,6 +298,7 @@
    "source": "n15",
    "target": "n16",
    "label": "disburse / generate repayment schedule",
+   "label_id": "cairkan / buat jadwal angsuran",
    "order": null
   },
   {
@@ -269,6 +307,7 @@
    "source": "n17",
    "target": "n18",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -277,6 +316,7 @@
    "source": "n18",
    "target": "n19",
    "label": "installment missed [due date passed]",
+   "label_id": "angsuran terlewat [jatuh tempo lewat]",
    "order": null
   },
   {
@@ -285,6 +325,7 @@
    "source": "n19",
    "target": "n18",
    "label": "pay installment [arrears paid]",
+   "label_id": "bayar angsuran [tunggakan lunas]",
    "order": null
   },
   {
@@ -293,6 +334,7 @@
    "source": "n16",
    "target": "n20",
    "label": "last installment paid",
+   "label_id": "angsuran terakhir lunas",
    "order": null
   },
   {
@@ -301,6 +343,7 @@
    "source": "n20",
    "target": "n21",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -309,6 +352,7 @@
    "source": "n13",
    "target": "n22",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -317,6 +361,7 @@
    "source": "n14",
    "target": "n22",
    "label": "",
+   "label_id": "",
    "order": null
   }
  ]
