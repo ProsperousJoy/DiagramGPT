@@ -20,7 +20,6 @@ Full rules: [`spec/BENCHMARK_SPEC.md`](spec/BENCHMARK_SPEC.md).
 ```bash
 git clone https://github.com/ProsperousJoy/DiagramGPT.git
 cd DiagramGPT
-git checkout claude/jolly-johnson-rc435m
 git checkout -b <yourname>
 pip install lxml pyyaml
 ```
