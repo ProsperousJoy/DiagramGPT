@@ -5,210 +5,210 @@
    "id": "id-1220",
    "type": "BusinessService",
    "label": "Customer data mutation Service",
-   "label_id": "",
+   "label_id": "Layanan Mutasi Data Nasabah",
    "parent": null
   },
   {
    "id": "id-1196",
    "type": "BusinessService",
    "label": "Insurance Application Service",
-   "label_id": "",
+   "label_id": "Layanan Aplikasi Asuransi",
    "parent": null
   },
   {
    "id": "id-1208",
    "type": "BusinessService",
    "label": "Premium Payment Service",
-   "label_id": "",
+   "label_id": "Layanan Pembayaran Premi",
    "parent": null
   },
   {
    "id": "id-1455",
    "type": "TechnologyService",
    "label": "Claim Files Service",
-   "label_id": "",
+   "label_id": "Layanan Berkas Klaim",
    "parent": null
   },
   {
    "id": "id-1462",
    "type": "TechnologyService",
    "label": "Customer File Service",
-   "label_id": "",
+   "label_id": "Layanan Berkas Nasabah",
    "parent": null
   },
   {
    "id": "id-1226",
    "type": "BusinessService",
    "label": "Claims Payment Service",
-   "label_id": "",
+   "label_id": "Layanan Pembayaran Klaim",
    "parent": null
   },
   {
    "id": "id-1202",
    "type": "BusinessService",
    "label": "Claim Registration Service",
-   "label_id": "",
+   "label_id": "Layanan Pendaftaran Klaim",
    "parent": null
   },
   {
    "id": "id-1214",
    "type": "BusinessService",
    "label": "Customer Information Service",
-   "label_id": "",
+   "label_id": "Layanan Informasi Nasabah",
    "parent": null
   },
   {
    "id": "id-986",
    "type": "Node",
    "label": "Mainframe",
-   "label_id": "",
+   "label_id": "Mainframe",
    "parent": null
   },
   {
    "id": "id-1022",
    "type": "SystemSoftware",
    "label": "CICS",
-   "label_id": "",
+   "label_id": "CICS",
    "parent": "id-986"
   },
   {
    "id": "id-1016",
    "type": "SystemSoftware",
    "label": "DBMS",
-   "label_id": "",
+   "label_id": "DBMS",
    "parent": "id-986"
   },
   {
    "id": "id-1010",
    "type": "SystemSoftware",
    "label": "Message Queing",
-   "label_id": "",
+   "label_id": "Antrean Pesan",
    "parent": "id-986"
   },
   {
    "id": "id-1065",
    "type": "Device",
    "label": "NAS File Server",
-   "label_id": "",
+   "label_id": "NAS File Server",
    "parent": null
   },
   {
    "id": "id-992",
    "type": "Node",
    "label": "Unix Server Farm",
-   "label_id": "",
+   "label_id": "Server Farm Unix",
    "parent": null
   },
   {
    "id": "id-1053",
    "type": "Device",
    "label": "Unix Server",
-   "label_id": "",
+   "label_id": "Server Unix",
    "parent": "id-992"
   },
   {
    "id": "id-1059",
    "type": "Device",
    "label": "Unix Server (2)",
-   "label_id": "",
+   "label_id": "Server Unix (2)",
    "parent": "id-992"
   },
   {
    "id": "id-1414",
    "type": "ApplicationService",
    "label": "Claim InfoServ",
-   "label_id": "",
+   "label_id": "Claim InfoServ",
    "parent": null
   },
   {
    "id": "id-1399",
    "type": "ApplicationComponent",
    "label": "Financial Application",
-   "label_id": "",
+   "label_id": "Aplikasi Keuangan",
    "parent": null
   },
   {
    "id": "id-1393",
    "type": "ApplicationComponent",
    "label": "CRM System",
-   "label_id": "",
+   "label_id": "Sistem CRM",
    "parent": null
   },
   {
    "id": "id-861",
    "type": "ApplicationComponent",
    "label": "Policy Data Management",
-   "label_id": "",
+   "label_id": "Manajemen Data Polis",
    "parent": null
   },
   {
    "id": "id-1407",
    "type": "ApplicationService",
    "label": "CIS",
-   "label_id": "",
+   "label_id": "CIS",
    "parent": null
   },
   {
    "id": "id-514",
    "type": "BusinessRole",
    "label": "Insurer",
-   "label_id": "",
+   "label_id": "Perusahaan Asuransi",
    "parent": null
   },
   {
    "id": "id-556",
    "type": "BusinessProcess",
    "label": "Handle Claim",
-   "label_id": "",
+   "label_id": "Tangani Klaim",
    "parent": null
   },
   {
    "id": "id-580",
    "type": "BusinessProcess",
    "label": "Valuate",
-   "label_id": "",
+   "label_id": "Nilai",
    "parent": "id-556"
   },
   {
    "id": "id-588",
    "type": "BusinessProcess",
    "label": "Pay",
-   "label_id": "",
+   "label_id": "Bayar",
    "parent": "id-556"
   },
   {
    "id": "id-564",
    "type": "BusinessProcess",
    "label": "Register",
-   "label_id": "",
+   "label_id": "Daftarkan",
    "parent": "id-556"
   },
   {
    "id": "id-572",
    "type": "BusinessProcess",
    "label": "Accept",
-   "label_id": "",
+   "label_id": "Terima",
    "parent": "id-556"
   },
   {
    "id": "id-275",
    "type": "BusinessActor",
    "label": "Archisurance",
-   "label_id": "",
+   "label_id": "Archisurance",
    "parent": null
   },
   {
    "id": "id-1368",
    "type": "BusinessRole",
    "label": "Insurant",
-   "label_id": "",
+   "label_id": "Tertanggung",
    "parent": null
   },
   {
    "id": "id-1337",
    "type": "BusinessActor",
    "label": "Client",
-   "label_id": "",
+   "label_id": "Klien",
    "parent": null
   }
  ],

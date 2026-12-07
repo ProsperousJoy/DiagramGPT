@@ -5,140 +5,140 @@
    "id": "id-521",
    "type": "BusinessRole",
    "label": "Customer",
-   "label_id": "",
+   "label_id": "Nasabah",
    "parent": null
   },
   {
    "id": "id-651",
    "type": "BusinessEvent",
    "label": "Damage Occured",
-   "label_id": "",
+   "label_id": "Kerusakan Terjadi",
    "parent": null
   },
   {
    "id": "id-674",
    "type": "BusinessObject",
    "label": "Customer File",
-   "label_id": "",
+   "label_id": "Berkas Nasabah",
    "parent": null
   },
   {
    "id": "id-673",
    "type": "BusinessObject",
    "label": "Damage Claim",
-   "label_id": "",
+   "label_id": "Klaim Kerusakan",
    "parent": null
   },
   {
    "id": "id-740",
    "type": "BusinessCollaboration",
    "label": "Contracting",
-   "label_id": "",
+   "label_id": "Pengikatan Kontrak",
    "parent": null
   },
   {
    "id": "id-556",
    "type": "BusinessProcess",
    "label": "Handle Claim",
-   "label_id": "",
+   "label_id": "Tangani Klaim",
    "parent": null
   },
   {
    "id": "id-572",
    "type": "BusinessProcess",
    "label": "Accept",
-   "label_id": "",
+   "label_id": "Terima",
    "parent": "id-556"
   },
   {
    "id": "id-564",
    "type": "BusinessProcess",
    "label": "Register",
-   "label_id": "",
+   "label_id": "Daftarkan",
    "parent": "id-556"
   },
   {
    "id": "id-580",
    "type": "BusinessProcess",
    "label": "Valuate",
-   "label_id": "",
+   "label_id": "Nilai",
    "parent": "id-556"
   },
   {
    "id": "id-588",
    "type": "BusinessProcess",
    "label": "Pay",
-   "label_id": "",
+   "label_id": "Bayar",
    "parent": "id-556"
   },
   {
    "id": "id-514",
    "type": "BusinessRole",
    "label": "Insurer",
-   "label_id": "",
+   "label_id": "Perusahaan Asuransi",
    "parent": null
   },
   {
    "id": "id-507",
    "type": "BusinessRole",
    "label": "Intermediary",
-   "label_id": "",
+   "label_id": "Perantara",
    "parent": null
   },
   {
    "id": "id-650",
    "type": "BusinessEvent",
    "label": "Request for Insurance",
-   "label_id": "",
+   "label_id": "Permintaan Asuransi",
    "parent": null
   },
   {
    "id": "id-676",
    "type": "Representation",
    "label": "Claim Form",
-   "label_id": "",
+   "label_id": "Formulir Klaim",
    "parent": null
   },
   {
    "id": "id-596",
    "type": "BusinessProcess",
    "label": "Close Contract",
-   "label_id": "",
+   "label_id": "Tutup Kontrak",
    "parent": null
   },
   {
    "id": "id-612",
    "type": "BusinessProcess",
    "label": "Create Contract",
-   "label_id": "",
+   "label_id": "Buat Kontrak",
    "parent": "id-596"
   },
   {
    "id": "id-722",
    "type": "BusinessInteraction",
    "label": "Check and Sign Contract",
-   "label_id": "",
+   "label_id": "Periksa dan Tandatangani Kontrak",
    "parent": "id-596"
   },
   {
    "id": "id-721",
    "type": "BusinessInteraction",
    "label": "Formalise Request",
-   "label_id": "",
+   "label_id": "Formalkan Permintaan",
    "parent": "id-596"
   },
   {
    "id": "id-675",
    "type": "BusinessObject",
    "label": "Insurance Policy",
-   "label_id": "",
+   "label_id": "Polis Asuransi",
    "parent": null
   },
   {
    "id": "id-733",
    "type": "BusinessCollaboration",
    "label": "Negotiation",
-   "label_id": "",
+   "label_id": "Negosiasi",
    "parent": null
   }
  ],
@@ -203,7 +203,7 @@
    "source": "id-572",
    "target": "id-674",
    "label": "read",
-   "label_id": "",
+   "label_id": "baca",
    "order": null
   },
   {
@@ -212,7 +212,7 @@
    "source": "id-572",
    "target": "id-673",
    "label": "read",
-   "label_id": "",
+   "label_id": "baca",
    "order": null
   },
   {
@@ -221,7 +221,7 @@
    "source": "id-572",
    "target": "id-675",
    "label": "read",
-   "label_id": "",
+   "label_id": "baca",
    "order": null
   },
   {
@@ -239,7 +239,7 @@
    "source": "id-564",
    "target": "id-674",
    "label": "create/ update",
-   "label_id": "",
+   "label_id": "buat/ perbarui",
    "order": null
   },
   {
@@ -257,7 +257,7 @@
    "source": "id-564",
    "target": "id-673",
    "label": "create/ update",
-   "label_id": "",
+   "label_id": "buat/ perbarui",
    "order": null
   },
   {
@@ -266,7 +266,7 @@
    "source": "id-580",
    "target": "id-673",
    "label": "crud",
-   "label_id": "",
+   "label_id": "crud",
    "order": null
   },
   {
@@ -284,7 +284,7 @@
    "source": "id-588",
    "target": "id-674",
    "label": "update",
-   "label_id": "",
+   "label_id": "perbarui",
    "order": null
   },
   {

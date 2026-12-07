@@ -1,0 +1,9 @@
+Create a UML class diagram for the human resources and purchasing side of a bicycle manufacturer. The company employs staff in departments and shifts, and buys parts from outside vendors through purchase orders.
+
+Each "Employee" refers to one "Person", and each "Person" refers to one "BusinessEntity". An "Employee" has a national ID number, login ID, job title, birth date, gender, marital status, hire date and vacation hours. Each "EmployeeDepartmentHistory" record covers a period in which one "Employee" worked in a "Department" on a "Shift", with a start date and an end date. Each "Department" has a name and a group name. Each "Shift" has a name, start time and end time. Each "EmployeePayHistory" records a pay rate, pay frequency and change date for one "Employee". Each "JobCandidate" is a job applicant's resume and refers to one "Employee" record.
+
+Each "Vendor" refers to one "BusinessEntity" and has an account number, name, credit rating and status flags. Each "ProductVendor" record says that a "Vendor" supplies one "Product": it refers to one "Product", one "Vendor" and one "UnitMeasure", and stores the lead time, standard price, last receipt cost and order quantity limits. Each "UnitMeasure" has a code and a name, and each "Product" is measured in one "UnitMeasure".
+
+Each "PurchaseOrderHeader" is an order sent to one "Vendor", placed by one "Employee" and shipped by one "ShipMethod"; it has an order date, ship date, status and totals. Each "PurchaseOrderDetail" is one line of a purchase order: it refers to one "PurchaseOrderHeader" and one "Product", and stores the order quantity, unit price, received and rejected quantities.
+
+Each "Product" has a name, product number, colour, safety stock level, reorder point, standard cost and list price. Each "ShipMethod" has a name and shipping base and rate charges.

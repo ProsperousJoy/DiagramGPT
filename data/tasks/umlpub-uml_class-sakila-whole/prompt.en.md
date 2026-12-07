@@ -1,0 +1,7 @@
+Create a UML class diagram for a chain of DVD rental stores. Each store has a manager, and the chain keeps one catalogue of films shared by all stores.
+
+Each "Store" has one manager who is a "Staff" member, and is located at one "Address". Each "Staff" member works at one "Store", has one "Address", and has a first name, last name, email, username and an active flag. Each "Address" belongs to one "City", and each "City" is in one "Country". An "Address" has street lines, a district and a postal code.
+
+Each "Film" has a title, description, release year, rental rate, length and rating, and is spoken in one "Language" (its "Language" record has a name). Films and actors are linked by the "film_actor" association: each "Actor" can appear in many "Film" records and each "Film" has many actors. Films are also grouped by the "film_category" association, so each "Film" can belong to several "Category" records, and each "Category" has a name. A "FilmText" record keeps a searchable copy of the title and description of one film; it has no other links.
+
+Each "Inventory" item is one physical copy of a "Film" held at one "Store". Each "Customer" has one "Address", has a name and email, and is registered at one "Store". Each "Rental" records when a copy was taken out and returned: it refers to one "Inventory" item, one "Customer" and one "Staff" member. Each "Payment" records an amount and a payment date, and refers to one "Rental", one "Customer" and one "Staff" member.

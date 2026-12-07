@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the 12 umlpub-uml_class task folders from downloaded public sample-database schemas.
 
-Usage: python3 data/sources/uml_public/make_tasks.py DOWNLOAD_DIR
+Usage: python3 data/sources/uml_public/make_tasks.py DOWNLOAD_DIR [--summary]
   DOWNLOAD_DIR holds the files fetched by the URLs in data/sources/uml_public/README.md
   (sakila-db/sakila-schema.sql, northwind.sql, chinook_mysql.sql, hr_create.sql, employees.sql,
   aw_instawdb.sql).
@@ -34,7 +34,6 @@ LIC = {
                        "https://raw.githubusercontent.com/microsoft/sql-server-samples/master/samples/databases/adventure-works/oltp-install-script/instawdb.sql"),
 }
 
-SAKILA_ALL = None
 AW_PRODUCTION_SCHEMA = ["BillOfMaterials", "Culture", "Document", "Illustration", "Location", "Product",
                         "ProductCategory", "ProductCostHistory", "ProductDescription", "ProductInventory",
                         "ProductListPriceHistory", "ProductModel", "ProductModelIllustration",
@@ -80,10 +79,6 @@ TASKS = [
     ("production-purchasing", "adventureworks", "aw_instawdb.sql", AW_PRODUCTION_SCHEMA),
 ]
 
-URL_BASE = {
-    "sakila": "https://downloads.mysql.com/docs/sakila-db.zip",
-}
-
 
 def task_id(schema, part):
     return f"umlpub-uml_class-{schema}-{part}".lower()
@@ -102,9 +97,8 @@ def build(dl: Path):
         parsed = cache[rel]
         key, junction = s.build_key(parsed, tables)
         lic, url = LIC[schema]
-        short = schema
         subset = "all tables" if tables is None else "tables: " + ", ".join(tables)
-        tid = task_id(short, part)
+        tid = task_id(schema, part)
         folder = ROOT / "data" / "tasks" / tid
         folder.mkdir(parents=True, exist_ok=True)
         n = len(key["nodes"])
@@ -136,7 +130,7 @@ if __name__ == "__main__":
     if len(sys.argv) < 2:
         sys.exit(__doc__)
     dl = Path(sys.argv[1])
-    if sys.argv[-1] == "--summary" or "--summary" in sys.argv:
+    if "--summary" in sys.argv:
         summary(dl)
     else:
         for row in build(dl):

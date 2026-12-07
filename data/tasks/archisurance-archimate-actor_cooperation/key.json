@@ -5,147 +5,147 @@
    "id": "id-507",
    "type": "BusinessRole",
    "label": "Intermediary",
-   "label_id": "",
+   "label_id": "Perantara",
    "parent": null
   },
   {
    "id": "id-1546",
    "type": "BusinessCollaboration",
    "label": "collaboration",
-   "label_id": "",
+   "label_id": "kolaborasi",
    "parent": null
   },
   {
    "id": "id-528",
    "type": "BusinessRole",
    "label": "Customer's Bank",
-   "label_id": "",
+   "label_id": "Bank Nasabah",
    "parent": null
   },
   {
    "id": "id-1544",
    "type": "BusinessInterface",
    "label": "mail",
-   "label_id": "",
+   "label_id": "surat",
    "parent": null
   },
   {
    "id": "id-521",
    "type": "BusinessRole",
    "label": "Customer",
-   "label_id": "",
+   "label_id": "Nasabah",
    "parent": null
   },
   {
    "id": "id-1540",
    "type": "BusinessInterface",
    "label": "phone",
-   "label_id": "",
+   "label_id": "telepon",
    "parent": null
   },
   {
    "id": "id-1542",
    "type": "BusinessInterface",
    "label": "GIM",
-   "label_id": "",
+   "label_id": "GIM",
    "parent": null
   },
   {
    "id": "id-275",
    "type": "BusinessActor",
    "label": "Archisurance",
-   "label_id": "",
+   "label_id": "Archisurance",
    "parent": null
   },
   {
    "id": "id-345",
    "type": "BusinessActor",
    "label": "HRM",
-   "label_id": "",
+   "label_id": "HRM",
    "parent": "id-275"
   },
   {
    "id": "id-338",
    "type": "BusinessActor",
    "label": "Product Development",
-   "label_id": "",
+   "label_id": "Pengembangan Produk",
    "parent": "id-275"
   },
   {
    "id": "id-331",
    "type": "BusinessActor",
    "label": "Finance",
-   "label_id": "",
+   "label_id": "Keuangan",
    "parent": "id-275"
   },
   {
    "id": "id-352",
    "type": "BusinessActor",
    "label": "Document Processing SSC",
-   "label_id": "",
+   "label_id": "SSC Pemrosesan Dokumen",
    "parent": "id-275"
   },
   {
    "id": "id-296",
    "type": "BusinessActor",
    "label": "Front Office",
-   "label_id": "",
+   "label_id": "Front office",
    "parent": "id-275"
   },
   {
    "id": "id-282",
    "type": "BusinessActor",
    "label": "Customer Relations",
-   "label_id": "",
+   "label_id": "Hubungan Nasabah",
    "parent": "id-296"
   },
   {
    "id": "id-289",
    "type": "BusinessActor",
    "label": "Intermediary Relations",
-   "label_id": "",
+   "label_id": "Hubungan Perantara",
    "parent": "id-296"
   },
   {
    "id": "id-324",
    "type": "BusinessActor",
    "label": "Back Office",
-   "label_id": "",
+   "label_id": "Back office",
    "parent": "id-275"
   },
   {
    "id": "id-317",
    "type": "BusinessActor",
    "label": "Legal Aid",
-   "label_id": "",
+   "label_id": "Bantuan Hukum",
    "parent": "id-324"
   },
   {
    "id": "id-310",
    "type": "BusinessActor",
    "label": "Car",
-   "label_id": "",
+   "label_id": "Mobil",
    "parent": "id-324"
   },
   {
    "id": "id-303",
    "type": "BusinessActor",
    "label": "Home & Away",
-   "label_id": "",
+   "label_id": "Home & Away",
    "parent": "id-324"
   },
   {
    "id": "id-1538",
    "type": "BusinessInterface",
    "label": "e-mail",
-   "label_id": "",
+   "label_id": "surel",
    "parent": null
   },
   {
    "id": "id-1536",
    "type": "BusinessInterface",
    "label": "phone (2)",
-   "label_id": "",
+   "label_id": "telepon (2)",
    "parent": null
   }
  ],
@@ -174,7 +174,7 @@
    "source": "id-528",
    "target": "id-331",
    "label": "confirmation",
-   "label_id": "",
+   "label_id": "konfirmasi",
    "order": null
   },
   {
@@ -183,7 +183,7 @@
    "source": "id-1544",
    "target": "id-521",
    "label": "write",
-   "label_id": "",
+   "label_id": "tulis",
    "order": null
   },
   {
@@ -255,7 +255,7 @@
    "source": "id-331",
    "target": "id-324",
    "label": "confirm",
-   "label_id": "",
+   "label_id": "konfirmasi",
    "order": null
   },
   {
@@ -264,7 +264,7 @@
    "source": "id-331",
    "target": "id-528",
    "label": "payment",
-   "label_id": "",
+   "label_id": "pembayaran",
    "order": null
   },
   {
@@ -273,7 +273,7 @@
    "source": "id-352",
    "target": "id-282",
    "label": "Claim form (electronic)",
-   "label_id": "",
+   "label_id": "Formulir klaim (elektronik)",
    "order": null
   },
   {
@@ -282,7 +282,7 @@
    "source": "id-352",
    "target": "id-324",
    "label": "electronic contracts",
-   "label_id": "",
+   "label_id": "kontrak elektronik",
    "order": null
   },
   {
@@ -291,7 +291,7 @@
    "source": "id-352",
    "target": "id-289",
    "label": "Electronic Contracts",
-   "label_id": "",
+   "label_id": "Kontrak Elektronik",
    "order": null
   },
   {
@@ -300,7 +300,7 @@
    "source": "id-282",
    "target": "id-352",
    "label": "claim form (paper)",
-   "label_id": "",
+   "label_id": "formulir klaim (kertas)",
    "order": null
   },
   {
@@ -318,7 +318,7 @@
    "source": "id-289",
    "target": "id-352",
    "label": "Intermediary Contracts",
-   "label_id": "",
+   "label_id": "Kontrak Perantara",
    "order": null
   },
   {
@@ -336,7 +336,7 @@
    "source": "id-324",
    "target": "id-331",
    "label": "payment order",
-   "label_id": "",
+   "label_id": "perintah pembayaran",
    "order": null
   },
   {
@@ -354,7 +354,7 @@
    "source": "id-324",
    "target": "id-352",
    "label": "paper contracts",
-   "label_id": "",
+   "label_id": "kontrak kertas",
    "order": null
   },
   {
@@ -363,7 +363,7 @@
    "source": "id-1538",
    "target": "id-521",
    "label": "write",
-   "label_id": "",
+   "label_id": "tulis",
    "order": null
   },
   {
@@ -381,7 +381,7 @@
    "source": "id-1536",
    "target": "id-521",
    "label": "call",
-   "label_id": "",
+   "label_id": "panggilan",
    "order": null
   }
  ]

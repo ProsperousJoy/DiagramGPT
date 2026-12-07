@@ -5,119 +5,119 @@
    "id": "id-1407",
    "type": "ApplicationService",
    "label": "CIS",
-   "label_id": "",
+   "label_id": "CIS",
    "parent": null
   },
   {
    "id": "id-1196",
    "type": "BusinessService",
    "label": "Insurance Application Service",
-   "label_id": "",
+   "label_id": "Layanan Aplikasi Asuransi",
    "parent": null
   },
   {
    "id": "id-1226",
    "type": "BusinessService",
    "label": "Claims Payment Service",
-   "label_id": "",
+   "label_id": "Layanan Pembayaran Klaim",
    "parent": null
   },
   {
    "id": "id-1414",
    "type": "ApplicationService",
    "label": "Claim InfoServ",
-   "label_id": "",
+   "label_id": "Claim InfoServ",
    "parent": null
   },
   {
    "id": "id-556",
    "type": "BusinessProcess",
    "label": "Handle Claim",
-   "label_id": "",
+   "label_id": "Tangani Klaim",
    "parent": null
   },
   {
    "id": "id-564",
    "type": "BusinessProcess",
    "label": "Register",
-   "label_id": "",
+   "label_id": "Daftarkan",
    "parent": "id-556"
   },
   {
    "id": "id-588",
    "type": "BusinessProcess",
    "label": "Pay",
-   "label_id": "",
+   "label_id": "Bayar",
    "parent": "id-556"
   },
   {
    "id": "id-572",
    "type": "BusinessProcess",
    "label": "Accept",
-   "label_id": "",
+   "label_id": "Terima",
    "parent": "id-556"
   },
   {
    "id": "id-580",
    "type": "BusinessProcess",
    "label": "Valuate",
-   "label_id": "",
+   "label_id": "Nilai",
    "parent": "id-556"
   },
   {
    "id": "id-1202",
    "type": "BusinessService",
    "label": "Claim Registration Service",
-   "label_id": "",
+   "label_id": "Layanan Pendaftaran Klaim",
    "parent": null
   },
   {
    "id": "id-521",
    "type": "BusinessRole",
    "label": "Customer",
-   "label_id": "",
+   "label_id": "Nasabah",
    "parent": null
   },
   {
    "id": "id-1214",
    "type": "BusinessService",
    "label": "Customer Information Service",
-   "label_id": "",
+   "label_id": "Layanan Informasi Nasabah",
    "parent": null
   },
   {
    "id": "id-935",
    "type": "ApplicationService",
    "label": "Policy Creation Service",
-   "label_id": "",
+   "label_id": "Layanan Pembuatan Polis",
    "parent": null
   },
   {
    "id": "id-596",
    "type": "BusinessProcess",
    "label": "Close Contract",
-   "label_id": "",
+   "label_id": "Tutup Kontrak",
    "parent": null
   },
   {
    "id": "id-721",
    "type": "BusinessInteraction",
    "label": "Formalise Request",
-   "label_id": "",
+   "label_id": "Formalkan Permintaan",
    "parent": "id-596"
   },
   {
    "id": "id-612",
    "type": "BusinessProcess",
    "label": "Create Contract",
-   "label_id": "",
+   "label_id": "Buat Kontrak",
    "parent": "id-596"
   },
   {
    "id": "id-722",
    "type": "BusinessInteraction",
    "label": "Check and Sign Contract",
-   "label_id": "",
+   "label_id": "Periksa dan Tandatangani Kontrak",
    "parent": "id-596"
   }
  ],

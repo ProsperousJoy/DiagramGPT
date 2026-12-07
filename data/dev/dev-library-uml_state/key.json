@@ -5,42 +5,49 @@
    "id": "n1",
    "type": "initialState",
    "label": "",
+   "label_id": "",
    "parent": null
   },
   {
    "id": "n2",
    "type": "state",
    "label": "Available",
+   "label_id": "Tersedia",
    "parent": null
   },
   {
    "id": "n3",
    "type": "state",
    "label": "Borrowed",
+   "label_id": "Dipinjam",
    "parent": null
   },
   {
    "id": "n4",
    "type": "state",
    "label": "Reserved",
+   "label_id": "Dipesan",
    "parent": null
   },
   {
    "id": "n5",
    "type": "state",
    "label": "Overdue",
+   "label_id": "Terlambat",
    "parent": null
   },
   {
    "id": "n6",
    "type": "state",
    "label": "Lost",
+   "label_id": "Hilang",
    "parent": null
   },
   {
    "id": "n7",
    "type": "finalState",
    "label": "",
+   "label_id": "",
    "parent": null
   }
  ],
@@ -51,6 +58,7 @@
    "source": "n1",
    "target": "n2",
    "label": "",
+   "label_id": "",
    "order": null
   },
   {
@@ -59,6 +67,7 @@
    "source": "n2",
    "target": "n3",
    "label": "borrow [member valid] / create loan",
+   "label_id": "pinjam [anggota valid] / buat peminjaman",
    "order": null
   },
   {
@@ -67,6 +76,7 @@
    "source": "n3",
    "target": "n2",
    "label": "return",
+   "label_id": "kembalikan",
    "order": null
   },
   {
@@ -75,6 +85,7 @@
    "source": "n3",
    "target": "n5",
    "label": "dueDatePassed",
+   "label_id": "jatuh tempo terlewati",
    "order": null
   },
   {
@@ -83,6 +94,7 @@
    "source": "n5",
    "target": "n2",
    "label": "return / charge fine",
+   "label_id": "kembalikan / kenakan denda",
    "order": null
   },
   {
@@ -91,6 +103,7 @@
    "source": "n2",
    "target": "n4",
    "label": "reserve",
+   "label_id": "pesan",
    "order": null
   },
   {
@@ -99,6 +112,7 @@
    "source": "n4",
    "target": "n3",
    "label": "pickUp / create loan",
+   "label_id": "ambil / buat peminjaman",
    "order": null
   },
   {
@@ -107,6 +121,7 @@
    "source": "n4",
    "target": "n2",
    "label": "holdExpired",
+   "label_id": "masa tahan habis",
    "order": null
   },
   {
@@ -115,6 +130,7 @@
    "source": "n5",
    "target": "n6",
    "label": "60 days passed [not returned]",
+   "label_id": "60 hari berlalu [tidak dikembalikan]",
    "order": null
   },
   {
@@ -123,6 +139,7 @@
    "source": "n6",
    "target": "n7",
    "label": "write off",
+   "label_id": "hapus sebagai hilang",
    "order": null
   }
  ]
