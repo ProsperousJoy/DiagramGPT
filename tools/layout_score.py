@@ -7,7 +7,8 @@ Penalties (weights sum to 100):
   crossings 20  edge crossings per edge (capped at 1)
   space     15  wasted space: leaf-node area / bounding-box area below 10% is penalised
   labels    20  share of nodes whose label does not fit its box (approx. 7 px per char, 16 px per line)
-Edges are approximated by the polyline source centre -> waypoints -> target centre.
+Edges use the routed points from the renderer when given (render.py states); otherwise the
+polyline source centre -> waypoints -> target centre.
 uml_sequence: lifelines/actors are exempt from 'through', and crossings are not counted
 (messages run across lifelines by design). A file without usable geometry scores 0.
 
@@ -77,7 +78,8 @@ def _label_fits(label, w, h, wrap):
     return lines * LINE_H <= h + 4
 
 
-def layout_score(path, diagram_type=None):
+def layout_score(path, diagram_type=None, states=None):
+    """states: optional render geometry from render.py (routed edge points, absolute boxes)."""
     res = {"layout": 0.0, "pen": {}, "n_nodes": 0, "n_edges": 0, "error": None}
     try:
         root = etree.parse(str(path)).getroot()
@@ -117,12 +119,15 @@ def layout_score(path, diagram_type=None):
         st = style_dict(c.get("style"))
         t = st.get("dgType", "")
         raw = w.get("label") if w is not None and w.get("label") is not None else c.get("value")
-        nodes[cid] = {"r": absolute(cid), "type": t, "label": clean_label(raw),
-                      "wrap": st.get("whiteSpace") == "wrap", "container": t in CONTAINERS or "swimlane" in (c.get("style") or "")}
+        r = tuple(states["vertices"][cid]) if states and cid in states.get("vertices", {}) else absolute(cid)
+        nodes[cid] = {"r": r, "type": t, "label": clean_label(raw),
+                      "wrap": st.get("whiteSpace") == "wrap", "container": t in CONTAINERS}
     if not nodes or all(n["r"][2] <= 0 or n["r"][3] <= 0 for n in nodes.values()):
         res["error"] = "no geometry"
         return res
     parents = {byid[cid][0].get("parent") for cid in nodes}
+    for cid in nodes:
+        nodes[cid]["container"] = nodes[cid]["container"] or cid in parents
     leaves = {cid: n for cid, n in nodes.items() if not n["container"] and cid not in parents}
     seq = diagram_type == "uml_sequence"
 
@@ -132,9 +137,7 @@ def layout_score(path, diagram_type=None):
     for i in range(len(ids)):
         for j in range(i + 1, len(ids)):
             a, b = leaves[ids[i]]["r"], leaves[ids[j]]["r"]
-            if _overlap(a, b) and not _contains(a, b) and not _contains(b, a):
-                over.update((ids[i], ids[j]))
-            elif _overlap(a, b):
+            if _overlap(a, b):
                 over.update((ids[i], ids[j]))
     p_over = len(over) / max(1, len(leaves))
 
@@ -163,6 +166,8 @@ def layout_score(path, diagram_type=None):
             if arr is not None:
                 pts = [(_f(p.get("x")), _f(p.get("y"))) for p in arr.iter("mxPoint")]
         poly = [sp if (seq and sp) else centre(nodes[s]["r"])] + pts + [tp if (seq and tp) else centre(nodes[t]["r"])]
+        if states and len(states.get("edges", {}).get(cid, [])) >= 2:
+            poly = [tuple(p) for p in states["edges"][cid]]
         edges.append((s, t, poly))
 
     def segs(poly):
