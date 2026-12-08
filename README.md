@@ -21,7 +21,7 @@ Full rules: [`spec/BENCHMARK_SPEC.md`](spec/BENCHMARK_SPEC.md).
 git clone https://github.com/ProsperousJoy/DiagramGPT.git
 cd DiagramGPT
 git checkout -b <yourname>
-pip install lxml pyyaml
+pip install -r requirements.txt
 ```
 
 ### 2. Get the books (all go in `books/`)
@@ -53,7 +53,7 @@ The first checks valid XML, link integrity, `dgType` and cutoff. The second conv
 
 ### 5. Score a run (all 6 metrics)
 ```bash
-pip install rapidfuzz scipy fastembed playwright pillow numpy
+pip install -r requirements.txt
 playwright install chromium          # skip if you have the draw.io desktop app on PATH
 python3 tools/run_all.py runs/<run_id> --split dev
 python3 tools/leaderboard.py --split dev
@@ -91,6 +91,12 @@ python3 tools/run_all.py runs/A-<name>-plain-greedy --split dev
 ```
 Ollama: add `--endpoint http://localhost:11434/v1` (plain and json only). Re-running resumes.
 `tools/key_to_drawio.py` turns a key into a perfect output; use it to see what a correct file looks like.
+
+### 7. Live leaderboard
+Push your run folder (`runs/<run_id>/` with `out/`, `run.json`, `log.jsonl`; `raw/` and `png/` stay local) to your branch.
+A GitHub Action scores it with `main`'s harness and answer keys, then updates
+[`LEADERBOARD.md`](LEADERBOARD.md) and the leaderboard web page (GitHub Pages) within a few minutes.
+Your branch needs `.github/workflows/leaderboard.yml`, so merge `main` into it first.
 
 ## Rules
 - Do not edit `data/`, `schema/`, `spec/` or `tools/`. Found a problem in a task or key? Report it in the group.

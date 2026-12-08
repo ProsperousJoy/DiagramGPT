@@ -19,14 +19,9 @@ def fmt(v, m):
     return "-" if v is None else (f"{v:.1f}" if m == "layout" else f"{v:.3f}")
 
 
-def main(argv=None):
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--split", default="test", choices=["test", "dev"])
-    ap.add_argument("--runs", default=str(ROOT / "runs"))
-    ap.add_argument("-o", "--out")
-    a = ap.parse_args(argv)
+def collect(split, runs_dir):
     rows = []
-    for f in sorted(Path(a.runs).glob(f"*/summary.{a.split}.json")):
+    for f in sorted(Path(runs_dir).glob(f"*/summary.{split}.json")):
         s = json.loads(f.read_text())
         run = s.get("run", {})
         o = s["overall"]
@@ -34,6 +29,9 @@ def main(argv=None):
                      "profile": run.get("profile", "?"), "model": run.get("model", "?"),
                      "approach": run.get("approach", "?"), "temperature": run.get("temperature"),
                      "seed": run.get("seed"), "n": o["n"], "failed": o["failed"], "sec": o.get("seconds"),
+                     "branch": s.get("branch", ""), "scored_at": s.get("scored_at", ""),
+                     "peak_mem_gb": run.get("peak_mem_gb"), "by_type": s.get("by_diagram_type", {}),
+                     "by_lang": s.get("by_lang", {}),
                      "render_checked": s.get("render_checked", True), **{m: o[m] for m in METRICS},
                      "_group": json.dumps({k: v for k, v in run.items() if k not in ("run_id", "seed", "temperature",
                                                                                   "peak_mem_gb")}, sort_keys=True)})
@@ -49,11 +47,15 @@ def main(argv=None):
                 vals = [x[m] for x in g if x[m] is not None]
                 avg[m] = statistics.mean(vals) if vals else None
             rows.append(avg)
-    lines = [f"# Leaderboard ({a.split} split)", "",
+    return sorted(rows, key=lambda r: -((r["node_f1"] or 0) + (r["edge_f1"] or 0)) / 2)
+
+
+def build(split, runs_dir):
+    rows = collect(split, runs_dir)
+    lines = [f"# Leaderboard ({split} split)", "",
              "Compared only within a hardware profile. Sorted by (node F1 + edge F1) / 2. Cutoff: lower is better.", ""]
     for prof in sorted({r["profile"] for r in rows}):
-        rs = sorted([r for r in rows if r["profile"] == prof],
-                    key=lambda r: -((r["node_f1"] or 0) + (r["edge_f1"] or 0)) / 2)
+        rs = [r for r in rows if r["profile"] == prof]
         lines += [f"## Profile: {prof}", "",
                   "| # | run | person | model | approach | n | failed | " + " | ".join(METRICS) + " | sec |",
                   "|" + "---|" * (len(METRICS) + 8)]
@@ -62,7 +64,16 @@ def main(argv=None):
                          f"{r['failed']} | " + " | ".join(fmt(r[m], m) if (m != 'render' or r['render_checked'])
                                                          else "n/c" for m in METRICS) + f" | {fmt(r['sec'], 'layout')} |")
         lines.append("")
-    text = "\n".join(lines)
+    return "\n".join(lines)
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--split", default="test", choices=["test", "dev"])
+    ap.add_argument("--runs", default=str(ROOT / "runs"))
+    ap.add_argument("-o", "--out")
+    a = ap.parse_args(argv)
+    text = build(a.split, a.runs)
     if a.out:
         Path(a.out).write_text(text)
     print(text)
