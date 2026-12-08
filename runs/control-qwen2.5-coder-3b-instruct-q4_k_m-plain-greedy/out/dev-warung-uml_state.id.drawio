@@ -1,0 +1,15 @@
+<mxfile><diagram name="Page-1"><mxGraphModel><root>
+<mxCell id="0" value="Awal" style="uml_state;dgType=initialState;" vertex="1" parent="0"/>
+<mxCell id="1" value="Dipesan" style="uml_state;dgType=state;" vertex="1" parent="0"/>
+<mxCell id="2" value="Dimasak" style="uml_state;dgType=state;" vertex="1" parent="0"/>
+<mxCell id="3" value="Siap" style="uml_state;dgType=state;" vertex="1" parent="0"/>
+<mxCell id="4" value="Disajikan" style="uml_state;dgType=state;" vertex="1" parent="0"/>
+<mxCell id="5" value="Dibayar" style="uml_state;dgType=finalState;" vertex="1" parent="0"/>
+<mxCell id="6" value="Dibatalkan" style="uml_state;dgType=finalState;" vertex="1" parent="0"/>
+<mxCell id="7" value="pelanggan membatalkan" style="uml_transition;dgType=transition;" edge="1" parent="1" source="1" target="6"/>
+<mxCell id="8" value="dapur menerima" style="uml_transition;dgType=transition;" edge="1" parent="1" source="1" target="2"/>
+<mxCell id="9" value="hidangan selesai" style="uml_transition;dgType=transition;" edge="1" parent="1" source="2" target="3"/>
+<mxCell id="10" value="pelayan mengantar" style="uml_transition;dgType=transition;" edge="1" parent="1" source="3" target="4"/>
+<mxCell id="11" value="bayar tagihan [jumlah benar] / cetak struk" style="uml_transition;dgType=transition;" edge="1" parent="1" source="4" target="5"/>
+<mxCell id="12" value="bayar tagihan [jumlah benar] / cetak struk" style="uml_transition;dgType=transition;" edge="1" parent="1" source="4" target="5"/>
+</root></mxGraphModel></diagram></mxfile>

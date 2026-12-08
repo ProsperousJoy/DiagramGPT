@@ -1,0 +1,26 @@
+<mxfile host="DiagramGPT-oracle"><diagram id="d1" name="Page-1"><mxGraphModel><root>
+<mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="n1" value="Tuan rumah" style="rounded=1;whiteSpace=wrap;html=1;dgType=BusinessActor;" vertex="1" parent="1"><mxGeometry x="63" y="20" width="240" height="260" as="geometry"/></mxCell>
+<mxCell id="n2" value="Tangani pemesanan" style="rounded=1;whiteSpace=wrap;html=1;dgType=BusinessProcess;" vertex="1" parent="n1"><mxGeometry x="20" y="50" width="200" height="190" as="geometry"/></mxCell>
+<mxCell id="n3" value="Reservasi kamar" style="rounded=1;whiteSpace=wrap;html=1;dgType=BusinessService;" vertex="1" parent="n2"><mxGeometry x="20" y="50" width="160" height="120" as="geometry"/></mxCell>
+<mxCell id="n4" value="Pemesanan" style="rounded=1;whiteSpace=wrap;html=1;dgType=BusinessObject;" vertex="1" parent="n3"><mxGeometry x="20" y="50" width="103" height="50" as="geometry"/></mxCell>
+<mxCell id="n5" value="Aplikasi pemesanan" style="rounded=1;whiteSpace=wrap;html=1;dgType=ApplicationComponent;" vertex="1" parent="1"><mxGeometry x="43.5" y="320" width="279" height="260" as="geometry"/></mxCell>
+<mxCell id="n6" value="Layanan pemesanan" style="rounded=1;whiteSpace=wrap;html=1;dgType=ApplicationService;" vertex="1" parent="n5"><mxGeometry x="20" y="50" width="239" height="190" as="geometry"/></mxCell>
+<mxCell id="n7" value="Tangani pemesanan" style="rounded=1;whiteSpace=wrap;html=1;dgType=ApplicationFunction;" vertex="1" parent="n6"><mxGeometry x="20" y="50" width="199" height="120" as="geometry"/></mxCell>
+<mxCell id="n8" value="Catatan pemesanan" style="rounded=1;whiteSpace=wrap;html=1;dgType=DataObject;" vertex="1" parent="n7"><mxGeometry x="20" y="50" width="159" height="50" as="geometry"/></mxCell>
+<mxCell id="n9" value="Server awan" style="rounded=1;whiteSpace=wrap;html=1;dgType=TechnologyCollaboration;" vertex="1" parent="1"><mxGeometry x="20" y="620" width="326" height="330" as="geometry"/></mxCell>
+<mxCell id="n10" value="Basis data" style="rounded=1;whiteSpace=wrap;html=1;dgType=TechnologyInterface;" vertex="1" parent="n9"><mxGeometry x="20" y="50" width="286" height="260" as="geometry"/></mxCell>
+<mxCell id="n11" value="Paket pemesanan" style="rounded=1;whiteSpace=wrap;html=1;dgType=TechnologyFunction;" vertex="1" parent="n10"><mxGeometry x="20" y="50" width="246" height="190" as="geometry"/></mxCell>
+<mxCell id="n12" value="Layanan hosting" style="rounded=1;whiteSpace=wrap;html=1;dgType=TechnologyProcess;" vertex="1" parent="n11"><mxGeometry x="20" y="50" width="206" height="120" as="geometry"/></mxCell>
+<mxCell id="n13" value="Aplikasi pemesanan" style="rounded=1;whiteSpace=wrap;html=1;dgType=TechnologyInterface;" vertex="1" parent="n12"><mxGeometry x="20" y="50" width="166" height="50" as="geometry"/></mxCell>
+<mxCell id="e_1" value="Pengelola pemesanan" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=Assignment;" edge="1" parent="1" source="n1" target="n2"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_2" value="Layanan bisnis" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;endArrow=block;endFill=0;dgType=Realization;" edge="1" parent="1" source="n2" target="n3"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_3" value="Objek bisnis" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=Assignment;" edge="1" parent="1" source="n3" target="n4"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_4" value="Fungsi aplikasi" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=Assignment;" edge="1" parent="1" source="n5" target="n6"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_5" value="Layanan aplikasi" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;endArrow=block;endFill=0;dgType=Realization;" edge="1" parent="1" source="n6" target="n7"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_6" value="Objek data" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=Assignment;" edge="1" parent="1" source="n7" target="n8"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_7" value="Perangkat lunak sistem" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=Assignment;" edge="1" parent="1" source="n9" target="n10"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_8" value="Layanan hosting" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;endArrow=block;endFill=0;dgType=Realization;" edge="1" parent="1" source="n10" target="n11"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_9" value="Aplikasi pemesanan" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=Assignment;" edge="1" parent="1" source="n11" target="n12"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_10" value="Layanan hosting" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;endArrow=block;endFill=0;dgType=Realization;" edge="1" parent="1" source="n12" target="n13"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+</root></mxGraphModel></diagram></mxfile>

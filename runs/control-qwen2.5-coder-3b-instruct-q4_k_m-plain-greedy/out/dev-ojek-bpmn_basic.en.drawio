@@ -1,0 +1,37 @@
+<mxfile><diagram name="Page-1"><mxGraphModel><root>
+<mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="2" parent="1" vertex="1" style="shape=rectangle;fillColor=white;strokeColor=black;strokeWidth=1;rounded=1;whiteSpace=wrap;html=1;" geometry="x=100,y=100,width=200,height=100;as=geometry">
+<mxText label="Ride offer received" fontColor="black" fontSize="12" as="label"/>
+</mxCell>
+<mxCell id="3" parent="1" vertex="1" style="shape=rectangle;fillColor=white;strokeColor=black;strokeWidth=1;rounded=1;whiteSpace=wrap;html=1;" geometry="x=100,y=250,width=200,height=100;as=geometry">
+<mxText label="Review pickup and fare" fontColor="black" fontSize="12" as="label"/>
+</mxCell>
+<mxCell id="4" parent="1" vertex="1" style="shape=rectangle;fillColor=white;strokeColor=black;strokeWidth=1;rounded=1;whiteSpace=wrap;html=1;" geometry="x=100,y=400,width=200,height=100;as=geometry">
+<mxText label="Accept offer?" fontColor="black" fontSize="12" as="label"/>
+</mxCell>
+<mxCell id="5" parent="1" vertex="1" style="shape=rectangle;fillColor=white;strokeColor=black;strokeWidth=1;rounded=1;whiteSpace=wrap;html=1;" geometry="x=100,y=550,width=200,height=100;as=geometry">
+<mxText label="Go to pickup" fontColor="black" fontSize="12" as="label"/>
+</mxCell>
+<mxCell id="6" parent="1" vertex="1" style="shape=rectangle;fillColor=white;strokeColor=black;strokeWidth=1;rounded=1;whiteSpace=wrap;html=1;" geometry="x=100,y=700,width=200,height=100;as=geometry">
+<mxText label="Carry passenger" fontColor="black" fontSize="12" as="label"/>
+</mxCell>
+<mxCell id="7" parent="1" vertex="1" style="shape=rectangle;fillColor=white;strokeColor=black;strokeWidth=1;rounded=1;whiteSpace=wrap;html=1;" geometry="x=100,y=850,width=200,height=100;as=geometry">
+<mxText label="Confirm drop-off" fontColor="black" fontSize="12" as="label"/>
+</mxCell>
+<mxCell id="8" parent="1" vertex="1" style="shape=rectangle;fillColor=white;strokeColor=black;strokeWidth=1;rounded=1;whiteSpace=wrap;html=1;" geometry="x=100,y=1000,width=200,height=100;as=geometry">
+<mxText label="Decline offer" fontColor="black" fontSize="12" as="label"/>
+</mxCell>
+<mxCell id="9" parent="1" vertex="1" style="shape=rectangle;fillColor=white;strokeColor=black;strokeWidth=1;rounded=1;whiteSpace=wrap;html=1;" geometry="x=100,y=1150,width=200,height=100;as=geometry">
+<mxText label="Update availability" fontColor="black" fontSize="12" as="label"/>
+</mxCell>
+<mxCell id="10" parent="1" vertex="1" style="shape=rectangle;fillColor=white;strokeColor=black;strokeWidth=1;rounded=1;whiteSpace=wrap;html=1;" geometry="x=100,y=1300,width=200,height=100;as=geometry">
+<mxText label="Driver available" fontColor="black" fontSize="12" as="label"/>
+</mxCell>
+<mxCell id="11" parent="1" edge="1" style="strokeColor=black;strokeWidth=1;rounded=1;whiteSpace=wrap;html=1;" geometry="x=250,y=250,width=100,height=100;as=geometry" source="3" target="4"/>
+<mxCell id="12" parent="1" edge="1" style="strokeColor=black;strokeWidth=1;rounded=1;whiteSpace=wrap;html=1;" geometry="x=250,y=350,width=100,height=100;as=geometry" source="4" target="5"/>
+<mxCell id="13" parent="1" edge="1" style="strokeColor=black;strokeWidth=1;rounded=1;whiteSpace=wrap;html=1;" geometry="x=250,y=450,width=100,height=100;as=geometry" source="5" target="6"/>
+<mxCell id="14" parent="1" edge="1" style="strokeColor=black;strokeWidth=1;rounded=1;whiteSpace=wrap;html=1;" geometry="x=250,y=550,width=100,height=100;as=geometry" source="6" target="7"/>
+<mxCell id="15" parent="1" edge="1" style="strokeColor=black;strokeWidth=1;rounded=1;whiteSpace=wrap;html=1;" geometry="x=250,y=650,width=100,height=100;as=geometry" source="7" target="8"/>
+<mxCell id="16" parent="1" edge="1" style="strokeColor=black;strokeWidth=1;rounded=1;whiteSpace=wrap;html=1;" geometry="x=250,y=750,width=100,height=100;as=geometry" source="4" target="9"/>
+<mxCell id="17" parent="1" edge="1" style="strokeColor=black;strokeWidth=1;rounded=1;whiteSpace=wrap;html=1;" geometry="x=250,y=850,width=100,height=100;as=geometry" source="9" target="10"/>
+</root></mxGraphModel></diagram></mxfile>

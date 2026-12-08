@@ -1,0 +1,18 @@
+<mxfile host="DiagramGPT-oracle"><diagram id="d1" name="Page-1"><mxGraphModel><root>
+<mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="n1" value="Tamu" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;whiteSpace=wrap;html=1;dgType=actor;" vertex="1" parent="1"><mxGeometry x="20" y="20" width="40" height="70" as="geometry"/></mxCell>
+<mxCell id="n2" value="Tuan rumah" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;whiteSpace=wrap;html=1;dgType=actor;" vertex="1" parent="1"><mxGeometry x="20" y="130" width="40" height="70" as="geometry"/></mxCell>
+<mxCell id="n3" value="Petugas kebersihan" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;whiteSpace=wrap;html=1;dgType=actor;" vertex="1" parent="1"><mxGeometry x="20" y="240" width="40" height="70" as="geometry"/></mxCell>
+<mxCell id="n4" value="Gerbang pembayaran" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;whiteSpace=wrap;html=1;dgType=actor;" vertex="1" parent="1"><mxGeometry x="20" y="350" width="40" height="70" as="geometry"/></mxCell>
+<mxCell id="n5" value="Sistem Pemesanan Homestay" style="swimlane;horizontal=1;whiteSpace=wrap;html=1;dgType=systemBoundary;" vertex="1" parent="1"><mxGeometry x="100" y="20" width="215" height="50" as="geometry"/></mxCell>
+<mxCell id="e_1" value="Cari kamar" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;endArrow=open;dgType=include;" edge="1" parent="1" source="n1" target="n5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_2" value="Pesan kamar" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;endArrow=open;dgType=include;" edge="1" parent="1" source="n1" target="n5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_3" value="Batalkan pemesanan" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;endArrow=open;dgType=include;" edge="1" parent="1" source="n1" target="n5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_4" value="Check-in" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;endArrow=open;dgType=include;" edge="1" parent="1" source="n1" target="n5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_5" value="Beri nilai menginap" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;endArrow=open;dgType=include;" edge="1" parent="1" source="n1" target="n5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_6" value="Konfirmasi pemesanan" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;endArrow=open;dgType=include;" edge="1" parent="1" source="n2" target="n5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_7" value="Kelola harga kamar" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;endArrow=open;dgType=include;" edge="1" parent="1" source="n2" target="n5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_8" value="Tandai kamar bersih" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;endArrow=open;dgType=include;" edge="1" parent="1" source="n3" target="n5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_9" value="Bayar uang muka" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;endArrow=open;dgType=include;" edge="1" parent="1" source="n4" target="n5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_10" value="Terapkan biaya pembatalan" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;endArrow=open;dgType=extend;" edge="1" parent="1" source="n1" target="n5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+</root></mxGraphModel></diagram></mxfile>

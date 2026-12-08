@@ -1,0 +1,20 @@
+<mxfile host="DiagramGPT-oracle"><diagram id="d1" name="Page-1"><mxGraphModel><root>
+<mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="n1" value="Homestay Booking System" style="swimlane;horizontal=1;whiteSpace=wrap;html=1;dgType=systemBoundary;" vertex="1" parent="1"><mxGeometry x="20" y="20" width="160" height="470" as="geometry"/></mxCell>
+<mxCell id="n2" value="Guest" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;whiteSpace=wrap;html=1;dgType=actor;" vertex="1" parent="n1"><mxGeometry x="20" y="50" width="40" height="70" as="geometry"/></mxCell>
+<mxCell id="n3" value="Host" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;whiteSpace=wrap;html=1;dgType=actor;" vertex="1" parent="n1"><mxGeometry x="20" y="160" width="40" height="70" as="geometry"/></mxCell>
+<mxCell id="n4" value="Cleaner" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;whiteSpace=wrap;html=1;dgType=actor;" vertex="1" parent="n1"><mxGeometry x="20" y="270" width="40" height="70" as="geometry"/></mxCell>
+<mxCell id="n5" value="Payment Gateway" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;whiteSpace=wrap;html=1;dgType=actor;" vertex="1" parent="n1"><mxGeometry x="20" y="380" width="40" height="70" as="geometry"/></mxCell>
+<mxCell id="e_1" value="Search rooms" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n2" target="n2"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_2" value="Book room" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n2" target="n3"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_3" value="Cancel booking" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n2" target="n3"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_4" value="Check in" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n2" target="n4"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_5" value="Rate stay" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n2" target="n5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_6" value="Confirm booking" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n3" target="n3"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_7" value="Manage room prices" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n3" target="n3"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_8" value="Assign cleaning" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n3" target="n4"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_9" value="Mark room clean" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n4" target="n4"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_10" value="Pay deposit" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n5" target="n5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_11" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;endArrow=open;dgType=include;" edge="1" parent="1" source="n2" target="n5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_12" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;endArrow=open;dgType=extend;" edge="1" parent="1" source="n2" target="n3"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+</root></mxGraphModel></diagram></mxfile>

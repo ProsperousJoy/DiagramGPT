@@ -1,0 +1,28 @@
+<mxfile host="DiagramGPT-oracle"><diagram id="d1" name="Page-1"><mxGraphModel><root>
+<mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="n1" value="Person" style="swimlane;fontStyle=3;whiteSpace=wrap;html=1;dgType=abstractClass;" vertex="1" parent="1"><mxGeometry x="467" y="20" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="n2" value="Member" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="322" y="20" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="n3" value="Librarian" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="27" y="20" width="103" height="40" as="geometry"/></mxCell>
+<mxCell id="n4" value="Book" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="467" y="100" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="n5" value="Author" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="607" y="20" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="n6" value="Category" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="607" y="100" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="n7" value="BookCopy" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="322" y="100" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="n8" value="Branch" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="28.5" y="100" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="n9" value="Loan" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="177" y="20" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="n10" value="Reservation" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="20" y="180" width="117" height="40" as="geometry"/></mxCell>
+<mxCell id="n11" value="Fine" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="28.5" y="260" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="n12" value="LoanStatus" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=enumeration;" vertex="1" parent="1"><mxGeometry x="317" y="180" width="110" height="40" as="geometry"/></mxCell>
+<mxCell id="e_1" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;dgType=generalization;" edge="1" parent="1" source="n2" target="n1"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_2" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;dgType=generalization;" edge="1" parent="1" source="n3" target="n1"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_3" value="written by" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n4" target="n5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_4" value="belongs to" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n4" target="n6"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_5" value="copy of" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n7" target="n4"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_6" value="holds" style="edgeStyle=orthogonalEdgeStyle;html=1;startArrow=diamondThin;startFill=0;endArrow=none;dgType=aggregation;" edge="1" parent="1" source="n8" target="n7"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_7" value="borrowed by" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n9" target="n2"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_8" value="covers" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n9" target="n7"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_9" value="made by" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n10" target="n2"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_10" value="for" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n10" target="n4"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_11" value="charged for" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n11" target="n9"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_12" value="processes" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n12" target="n9"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_13" value="status" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n9" target="n12"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+</root></mxGraphModel></diagram></mxfile>

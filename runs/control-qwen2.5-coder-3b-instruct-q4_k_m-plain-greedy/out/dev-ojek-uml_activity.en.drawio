@@ -1,0 +1,63 @@
+<mxfile><diagram name="Page-1"><mxGraphModel><root>
+<mxCell id="0" parent="0"/>
+<mxCell id="1" value="Initial Node" style="uml_activity;dgType=initialNode;" vertex="1" parent="0">
+<mxGeometry x="100" y="100" width="100" height="100" as="geometry"/>
+</mxCell>
+<mxCell id="2" value="Merge Point" style="uml_activity;dgType=merge;" vertex="1" parent="0">
+<mxGeometry x="300" y="100" width="100" height="100" as="geometry"/>
+</mxCell>
+<mxCell id="3" value="Enter destination" style="uml_activity;dgType=action;" vertex="1" parent="2">
+<mxGeometry x="100" y="200" width="100" height="100" as="geometry"/>
+</mxCell>
+<mxCell id="4" value="Show fare estimate" style="uml_activity;dgType=action;" vertex="1" parent="2">
+<mxGeometry x="300" y="200" width="100" height="100" as="geometry"/>
+</mxCell>
+<mxCell id="5" value="Decision" style="uml_activity;dgType=decision;" vertex="1" parent="2">
+<mxGeometry x="500" y="200" width="100" height="100" as="geometry"/>
+</mxCell>
+<mxCell id="6" value="[fare accepted]" style="uml_activity;dgType=action;" vertex="1" parent="5">
+<mxGeometry x="100" y="300" width="100" height="100" as="geometry"/>
+</mxCell>
+<mxCell id="7" value="Request ride" style="uml_activity;dgType=action;" vertex="1" parent="6">
+<mxGeometry x="300" y="300" width="100" height="100" as="geometry"/>
+</mxCell>
+<mxCell id="8" value="Match driver" style="uml_activity;dgType=action;" vertex="1" parent="6">
+<mxGeometry x="500" y="300" width="100" height="100" as="geometry"/>
+</mxCell>
+<mxCell id="9" value="Fork" style="uml_activity;dgType=fork;" vertex="1" parent="6">
+<mxGeometry x="700" y="300" width="100" height="100" as="geometry"/>
+</mxCell>
+<mxCell id="10" value="Drive to pickup" style="uml_activity;dgType=action;" vertex="1" parent="9">
+<mxGeometry x="100" y="400" width="100" height="100" as="geometry"/>
+</mxCell>
+<mxCell id="11" value="Track driver on map" style="uml_activity;dgType=action;" vertex="1" parent="9">
+<mxGeometry x="300" y="400" width="100" height="100" as="geometry"/>
+</mxCell>
+<mxCell id="12" value="Join" style="uml_activity;dgType=join;" vertex="1" parent="9">
+<mxGeometry x="500" y="400" width="100" height="100" as="geometry"/>
+</mxCell>
+<mxCell id="13" value="Ride to destination" style="uml_activity;dgType=action;" vertex="1" parent="12">
+<mxGeometry x="100" y="500" width="100" height="100" as="geometry"/>
+</mxCell>
+<mxCell id="14" value="Pay fare" style="uml_activity;dgType=action;" vertex="1" parent="13">
+<mxGeometry x="300" y="500" width="100" height="100" as="geometry"/>
+</mxCell>
+<mxCell id="15" value="Receipt" style="uml_activity;dgType=objectNode;" vertex="1" parent="14">
+<mxGeometry x="500" y="500" width="100" height="100" as="geometry"/>
+</mxCell>
+<mxCell id="16" value="Rate driver" style="uml_activity;dgType=action;" vertex="1" parent="15">
+<mxGeometry x="700" y="500" width="100" height="100" as="geometry"/>
+</mxCell>
+<mxCell id="17" value="Activity Final" style="uml_activity;dgType=activityFinal;" vertex="1" parent="16">
+<mxGeometry x="900" y="500" width="100" height="100" as="geometry"/>
+</mxCell>
+<mxCell id="18" value="[fare rejected]" style="uml_activity;dgType=action;" vertex="1" parent="5">
+<mxGeometry x="100" y="300" width="100" height="100" as="geometry"/>
+</mxCell>
+<mxCell id="19" value="Merge Point" style="uml_activity;dgType=merge;" vertex="1" parent="18">
+<mxGeometry x="300" y="300" width="100" height="100" as="geometry"/>
+</mxCell>
+<mxCell id="20" value="Enter destination" style="uml_activity;dgType=action;" vertex="1" parent="19">
+<mxGeometry x="100" y="400" width="100" height="100" as="geometry"/>
+</mxCell>
+</root></mxGraphModel></diagram></mxfile>

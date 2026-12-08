@@ -1,0 +1,16 @@
+<mxfile><diagram name="Page-1"><mxGraphModel><root>
+<mxCell id="0" value="Tersedia" style="uml_state;dgType=state;" vertex="1" parent="0"/>
+<mxCell id="1" value="Dipinjam" style="uml_state;dgType=state;" vertex="1" parent="0"/>
+<mxCell id="2" value="Terlambat" style="uml_state;dgType=state;" vertex="1" parent="0"/>
+<mxCell id="3" value="Hilang" style="uml_state;dgType=state;" vertex="1" parent="0"/>
+<mxCell id="4" value="Dipesan" style="uml_state;dgType=state;" vertex="1" parent="0"/>
+<mxCell id="5" value="pinjam [anggota valid] / buat peminjaman" style="uml_transition;dgType=transition;" edge="1" parent="0" source="0" target="1"/>
+<mxCell id="6" value="kembalikan" style="uml_transition;dgType=transition;" edge="1" parent="0" source="1" target="0"/>
+<mxCell id="7" value="jatuh tempo terlewati" style="uml_transition;dgType=transition;" edge="1" parent="0" source="1" target="2"/>
+<mxCell id="8" value="kembalikan / kenakan denda" style="uml_transition;dgType=transition;" edge="1" parent="0" source="2" target="0"/>
+<mxCell id="9" value="60 hari berlalu [tidak dikembalikan]" style="uml_transition;dgType=transition;" edge="1" parent="0" source="2" target="3"/>
+<mxCell id="10" value="hapus sebagai hilang" style="uml_transition;dgType=transition;" edge="1" parent="0" source="3" target="0"/>
+<mxCell id="11" value="pesan" style="uml_transition;dgType=transition;" edge="1" parent="0" source="0" target="4"/>
+<mxCell id="12" value="ambil / buat peminjaman" style="uml_transition;dgType=transition;" edge="1" parent="0" source="4" target="1"/>
+<mxCell id="13" value="masa tahan habis" style="uml_transition;dgType=transition;" edge="1" parent="0" source="4" target="0"/>
+</root></mxGraphModel></diagram></mxfile>

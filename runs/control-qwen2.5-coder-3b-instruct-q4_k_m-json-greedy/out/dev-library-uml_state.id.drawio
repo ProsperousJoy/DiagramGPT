@@ -1,0 +1,17 @@
+<mxfile host="DiagramGPT-oracle"><diagram id="d1" name="Page-1"><mxGraphModel><root>
+<mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="n1" value="Tersedia" style="rounded=1;whiteSpace=wrap;html=1;dgType=state;" vertex="1" parent="1"><mxGeometry x="20" y="20" width="240" height="350" as="geometry"/></mxCell>
+<mxCell id="n2" value="Dipinjam" style="rounded=1;whiteSpace=wrap;html=1;dgType=state;" vertex="1" parent="n1"><mxGeometry x="20" y="50" width="200" height="190" as="geometry"/></mxCell>
+<mxCell id="n3" value="Terlambat" style="rounded=1;whiteSpace=wrap;html=1;dgType=state;" vertex="1" parent="n2"><mxGeometry x="20" y="50" width="160" height="120" as="geometry"/></mxCell>
+<mxCell id="n4" value="Hilang" style="rounded=1;whiteSpace=wrap;html=1;dgType=state;" vertex="1" parent="n3"><mxGeometry x="20" y="50" width="100" height="50" as="geometry"/></mxCell>
+<mxCell id="n5" value="Dipesan" style="rounded=1;whiteSpace=wrap;html=1;dgType=state;" vertex="1" parent="n1"><mxGeometry x="70" y="280" width="100" height="50" as="geometry"/></mxCell>
+<mxCell id="e_1" value="pinjam [anggota valid] / buat peminjaman" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n1" target="n2"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_2" value="kembalikan" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n2" target="n1"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_3" value="jatuh tempo terlewati" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n2" target="n3"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_4" value="kembalikan / kenakan denda" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n3" target="n1"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_5" value="60 hari berlalu [tidak dikembalikan]" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n3" target="n4"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_6" value="hapus sebagai hilang" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n4" target="n1"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_7" value="pesan" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n1" target="n5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_8" value="ambil / buat peminjaman" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n5" target="n2"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_9" value="masa tahan habis" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n5" target="n1"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+</root></mxGraphModel></diagram></mxfile>

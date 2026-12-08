@@ -1,0 +1,149 @@
+<mxfile><diagram name="Page-1"><mxGraphModel><root>
+<mxCell id="0" parent="1"/>
+<mxCell id="1" parent="0"/>
+<mxCell id="2" value="Warung Bu Sari" style="shape=rectangle;fillColor=white;strokeColor=black;strokeWidth=1;as=container" vertex="1" parent="0"/>
+<mxCell id="3" value="Pelanggan" style="shape=rectangle;fillColor=white;strokeColor=black;strokeWidth=1;as=class" vertex="1" parent="0"/>
+<mxCell id="4" value="Pelayan" style="shape=rectangle;fillColor=white;strokeColor=black;strokeWidth=1;as=class" vertex="1" parent="0"/>
+<mxCell id="5" value="Meja" style="shape=rectangle;fillColor=white;strokeColor=black;strokeWidth=1;as=class" vertex="1" parent="0"/>
+<mxCell id="6" value="Pesanan" style="shape=rectangle;fillColor=white;strokeColor=black;strokeWidth=1;as=class" vertex="1" parent="0"/>
+<mxCell id="7" value="Item pesanan" style="shape=rectangle;fillColor=white;strokeColor=black;strokeWidth=1;as=class" vertex="1" parent="0"/>
+<mxCell id="8" value="Item menu" style="shape=rectangle;fillColor=white;strokeColor=black;strokeWidth=1;as=class" vertex="1" parent="0"/>
+<mxCell id="9" value="Bahan" style="shape=rectangle;fillColor=white;strokeColor=black;strokeWidth=1;as=class" vertex="1" parent="0"/>
+<mxCell id="10" value="Tagihan" style="shape=rectangle;fillColor=white;strokeColor=black;strokeWidth=1;as=class" vertex="1" parent="0"/>
+<mxCell id="11" value="Pembayaran" style="shape=rectangle;fillColor=white;strokeColor=black;strokeWidth=1;as=class" vertex="1" parent="0"/>
+<mxCell id="12" value="Pembayaran tunai" style="shape=rectangle;fillColor=white;strokeColor=black;strokeWidth=1;as=class" vertex="1" parent="0"/>
+<mxCell id="13" value="Pembayaran QRIS" style="shape=rectangle;fillColor=white;strokeColor=black;strokeWidth=1;as=class" vertex="1" parent="0"/>
+<mxCell id="14" value="Status pesanan" style="shape=rectangle;fillColor=white;strokeColor=black;strokeWidth=1;as=enumeration" vertex="1" parent="0"/>
+<mxCell id="15" value="memesan" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="3" target="6"/>
+<mxCell id="16" value="mencatat" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="4" target="6"/>
+<mxCell id="17" value="disajikan di" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="6" target="5"/>
+<mxCell id="18" value="merujuk ke" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="7" target="8"/>
+<mxCell id="19" value="menggunakan" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="8" target="9"/>
+<mxCell id="20" value="untuk" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="6" target="10"/>
+<mxCell id="21" value="melunasi" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="10" target="11"/>
+<mxCell id="22" value="generalisasi" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=generalization" edge="1" parent="0" source="11" target="12"/>
+<mxCell id="23" value="generalisasi" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=generalization" edge="1" parent="0" source="11" target="13"/>
+<mxCell id="24" value="status" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="6" target="14"/>
+<mxCell id="25" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="7" target="7"/>
+<mxCell id="26" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="8" target="8"/>
+<mxCell id="27" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="9" target="9"/>
+<mxCell id="28" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="10" target="10"/>
+<mxCell id="29" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="11" target="11"/>
+<mxCell id="30" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="12" target="12"/>
+<mxCell id="31" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="13" target="13"/>
+<mxCell id="32" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="14" target="14"/>
+<mxCell id="33" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="15" target="15"/>
+<mxCell id="34" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="16" target="16"/>
+<mxCell id="35" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="17" target="17"/>
+<mxCell id="36" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="18" target="18"/>
+<mxCell id="37" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="19" target="19"/>
+<mxCell id="38" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="20" target="20"/>
+<mxCell id="39" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="21" target="21"/>
+<mxCell id="40" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="22" target="22"/>
+<mxCell id="41" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="23" target="23"/>
+<mxCell id="42" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="24" target="24"/>
+<mxCell id="43" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="25" target="25"/>
+<mxCell id="44" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="26" target="26"/>
+<mxCell id="45" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="27" target="27"/>
+<mxCell id="46" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="28" target="28"/>
+<mxCell id="47" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="29" target="29"/>
+<mxCell id="48" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="30" target="30"/>
+<mxCell id="49" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="31" target="31"/>
+<mxCell id="50" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="32" target="32"/>
+<mxCell id="51" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="33" target="33"/>
+<mxCell id="52" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="34" target="34"/>
+<mxCell id="53" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="35" target="35"/>
+<mxCell id="54" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="36" target="36"/>
+<mxCell id="55" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="37" target="37"/>
+<mxCell id="56" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="38" target="38"/>
+<mxCell id="57" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="39" target="39"/>
+<mxCell id="58" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="40" target="40"/>
+<mxCell id="59" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="41" target="41"/>
+<mxCell id="60" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="42" target="42"/>
+<mxCell id="61" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="43" target="43"/>
+<mxCell id="62" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="44" target="44"/>
+<mxCell id="63" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="45" target="45"/>
+<mxCell id="64" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="46" target="46"/>
+<mxCell id="65" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="47" target="47"/>
+<mxCell id="66" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="48" target="48"/>
+<mxCell id="67" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="49" target="49"/>
+<mxCell id="68" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="50" target="50"/>
+<mxCell id="69" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="51" target="51"/>
+<mxCell id="70" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="52" target="52"/>
+<mxCell id="71" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="53" target="53"/>
+<mxCell id="72" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="54" target="54"/>
+<mxCell id="73" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="55" target="55"/>
+<mxCell id="74" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="56" target="56"/>
+<mxCell id="75" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="57" target="57"/>
+<mxCell id="76" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="58" target="58"/>
+<mxCell id="77" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="59" target="59"/>
+<mxCell id="78" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="60" target="60"/>
+<mxCell id="79" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="61" target="61"/>
+<mxCell id="80" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="62" target="62"/>
+<mxCell id="81" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="63" target="63"/>
+<mxCell id="82" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="64" target="64"/>
+<mxCell id="83" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="65" target="65"/>
+<mxCell id="84" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="66" target="66"/>
+<mxCell id="85" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="67" target="67"/>
+<mxCell id="86" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="68" target="68"/>
+<mxCell id="87" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="69" target="69"/>
+<mxCell id="88" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="70" target="70"/>
+<mxCell id="89" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="71" target="71"/>
+<mxCell id="90" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="72" target="72"/>
+<mxCell id="91" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="73" target="73"/>
+<mxCell id="92" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="74" target="74"/>
+<mxCell id="93" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="75" target="75"/>
+<mxCell id="94" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="76" target="76"/>
+<mxCell id="95" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="77" target="77"/>
+<mxCell id="96" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="78" target="78"/>
+<mxCell id="97" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="79" target="79"/>
+<mxCell id="98" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="80" target="80"/>
+<mxCell id="99" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="81" target="81"/>
+<mxCell id="100" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="82" target="82"/>
+<mxCell id="101" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="83" target="83"/>
+<mxCell id="102" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="84" target="84"/>
+<mxCell id="103" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="85" target="85"/>
+<mxCell id="104" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="86" target="86"/>
+<mxCell id="105" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="87" target="87"/>
+<mxCell id="106" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="88" target="88"/>
+<mxCell id="107" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="89" target="89"/>
+<mxCell id="108" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="90" target="90"/>
+<mxCell id="109" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="91" target="91"/>
+<mxCell id="110" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="92" target="92"/>
+<mxCell id="111" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="93" target="93"/>
+<mxCell id="112" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="94" target="94"/>
+<mxCell id="113" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="95" target="95"/>
+<mxCell id="114" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="96" target="96"/>
+<mxCell id="115" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="97" target="97"/>
+<mxCell id="116" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="98" target="98"/>
+<mxCell id="117" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="99" target="99"/>
+<mxCell id="118" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="100" target="100"/>
+<mxCell id="119" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="101" target="101"/>
+<mxCell id="120" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="102" target="102"/>
+<mxCell id="121" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="103" target="103"/>
+<mxCell id="122" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="104" target="104"/>
+<mxCell id="123" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="105" target="105"/>
+<mxCell id="124" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="106" target="106"/>
+<mxCell id="125" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="107" target="107"/>
+<mxCell id="126" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="108" target="108"/>
+<mxCell id="127" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="109" target="109"/>
+<mxCell id="128" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="110" target="110"/>
+<mxCell id="129" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="111" target="111"/>
+<mxCell id="130" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="112" target="112"/>
+<mxCell id="131" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="113" target="113"/>
+<mxCell id="132" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="114" target="114"/>
+<mxCell id="133" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="115" target="115"/>
+<mxCell id="134" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="116" target="116"/>
+<mxCell id="135" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="117" target="117"/>
+<mxCell id="136" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="118" target="118"/>
+<mxCell id="137" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="119" target="119"/>
+<mxCell id="138" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="120" target="120"/>
+<mxCell id="139" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="121" target="121"/>
+<mxCell id="140" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="122" target="122"/>
+<mxCell id="141" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="123" target="123"/>
+<mxCell id="142" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="124" target="124"/>
+<mxCell id="143" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="125" target="125"/>
+<mxCell id="144" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="126" target="126"/>
+<mxCell id="145" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="127" target="127"/>
+<mxCell id="146" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="128" target="128"/>
+<mxCell id="147" value="panah" style="shape=ellipse;fillColor=white;strokeColor=black;strokeWidth=1;as=association" edge="1" parent="0" source="129" target="129"/>

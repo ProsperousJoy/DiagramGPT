@@ -1,0 +1,61 @@
+<mxfile host="DiagramGPT-oracle"><diagram id="d1" name="Page-1"><mxGraphModel><root>
+<mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="n1" value="Guest" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;dgType=pool;" vertex="1" parent="1"><mxGeometry x="69.5" y="20" width="851" height="480" as="geometry"/></mxCell>
+<mxCell id="n3" value="Need a room" style="ellipse;whiteSpace=wrap;html=1;dgType=startEvent;" vertex="1" parent="n1"><mxGeometry x="20" y="50" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="n4" value="Request booking" style="rounded=1;whiteSpace=wrap;html=1;dgType=task;" vertex="1" parent="n1"><mxGeometry x="100" y="50" width="160" height="110" as="geometry"/></mxCell>
+<mxCell id="n29" value="Request booking" style="ellipse;whiteSpace=wrap;html=1;dgType=messageEndEvent;" vertex="1" parent="n4"><mxGeometry x="20" y="50" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="n5" value="Receive quote" style="rounded=1;whiteSpace=wrap;html=1;dgType=receiveTask;" vertex="1" parent="n1"><mxGeometry x="300" y="50" width="131" height="50" as="geometry"/></mxCell>
+<mxCell id="n6" value="Accept quote?" style="rhombus;whiteSpace=wrap;html=1;dgType=exclusiveGateway;" vertex="1" parent="n1"><mxGeometry x="471" y="50" width="360" height="410" as="geometry"/></mxCell>
+<mxCell id="n7" value="Pay deposit" style="rounded=1;whiteSpace=wrap;html=1;dgType=task;" vertex="1" parent="n6"><mxGeometry x="20" y="50" width="320" height="250" as="geometry"/></mxCell>
+<mxCell id="n8" value="Receive confirmation" style="rounded=1;whiteSpace=wrap;html=1;dgType=receiveTask;" vertex="1" parent="n7"><mxGeometry x="100" y="50" width="200" height="180" as="geometry"/></mxCell>
+<mxCell id="n9" value="Check in" style="rounded=1;whiteSpace=wrap;html=1;dgType=task;" vertex="1" parent="n8"><mxGeometry x="20" y="50" width="160" height="110" as="geometry"/></mxCell>
+<mxCell id="n10" value="Stay started" style="ellipse;whiteSpace=wrap;html=1;dgType=endEvent;" vertex="1" parent="n9"><mxGeometry x="20" y="50" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="n31" value="Pay deposit" style="ellipse;whiteSpace=wrap;html=1;dgType=messageEndEvent;" vertex="1" parent="n7"><mxGeometry x="20" y="50" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="n11" value="Booking cancelled" style="rounded=1;whiteSpace=wrap;html=1;dgType=task;" vertex="1" parent="n6"><mxGeometry x="100.5" y="340" width="159" height="50" as="geometry"/></mxCell>
+<mxCell id="n2" value="Homestay" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;dgType=pool;" vertex="1" parent="1"><mxGeometry x="20" y="540" width="950" height="860" as="geometry"/></mxCell>
+<mxCell id="n12" value="Host" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;dgType=lane;" vertex="1" parent="n2"><mxGeometry x="30" y="30" width="920" height="620" as="geometry"/></mxCell>
+<mxCell id="n14" value="Booking request received" style="ellipse;whiteSpace=wrap;html=1;dgType=messageStartEvent;" vertex="1" parent="n12"><mxGeometry x="20" y="50" width="480" height="550" as="geometry"/></mxCell>
+<mxCell id="n15" value="Room free?" style="rhombus;whiteSpace=wrap;html=1;dgType=exclusiveGateway;" vertex="1" parent="n14"><mxGeometry x="20" y="50" width="440" height="480" as="geometry"/></mxCell>
+<mxCell id="n16" value="Request declined" style="ellipse;whiteSpace=wrap;html=1;dgType=endEvent;" vertex="1" parent="n15"><mxGeometry x="200" y="50" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="n17" value="Send quote" style="rounded=1;whiteSpace=wrap;html=1;dgType=sendTask;" vertex="1" parent="n15"><mxGeometry x="20" y="130" width="400" height="330" as="geometry"/></mxCell>
+<mxCell id="n18" value="Receive deposit" style="rounded=1;whiteSpace=wrap;html=1;dgType=receiveTask;" vertex="1" parent="n17"><mxGeometry x="20" y="50" width="280" height="260" as="geometry"/></mxCell>
+<mxCell id="n19" value="48 hours" style="ellipse;whiteSpace=wrap;html=1;dgType=boundaryEvent;" vertex="1" parent="n18"><mxGeometry x="20" y="50" width="160" height="190" as="geometry"/></mxCell>
+<mxCell id="n20" value="Release room" style="ellipse;whiteSpace=wrap;html=1;dgType=endEvent;" vertex="1" parent="n19"><mxGeometry x="20" y="50" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="n21" value="Booking expired" style="ellipse;whiteSpace=wrap;html=1;dgType=endEvent;" vertex="1" parent="n19"><mxGeometry x="20" y="130" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="n22" value="" style="rhombus;whiteSpace=wrap;html=1;dgType=parallelGateway;" vertex="1" parent="n18"><mxGeometry x="220" y="50" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="n30" value="Send quote" style="ellipse;whiteSpace=wrap;html=1;dgType=messageEndEvent;" vertex="1" parent="n17"><mxGeometry x="340" y="50" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="n23" value="Send confirmation" style="rounded=1;whiteSpace=wrap;html=1;dgType=sendTask;" vertex="1" parent="n12"><mxGeometry x="540" y="50" width="160" height="110" as="geometry"/></mxCell>
+<mxCell id="n32" value="Send confirmation" style="ellipse;whiteSpace=wrap;html=1;dgType=messageEndEvent;" vertex="1" parent="n23"><mxGeometry x="20" y="50" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="n26" value="" style="rhombus;whiteSpace=wrap;html=1;dgType=parallelGateway;" vertex="1" parent="n12"><mxGeometry x="600" y="200" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="n27" value="Welcome guest" style="rounded=1;whiteSpace=wrap;html=1;dgType=task;" vertex="1" parent="n12"><mxGeometry x="740" y="50" width="160" height="110" as="geometry"/></mxCell>
+<mxCell id="n28" value="Guest welcomed" style="ellipse;whiteSpace=wrap;html=1;dgType=endEvent;" vertex="1" parent="n27"><mxGeometry x="20" y="50" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="n13" value="Cleaner" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;dgType=lane;" vertex="1" parent="n2"><mxGeometry x="30" y="650" width="920" height="210" as="geometry"/></mxCell>
+<mxCell id="n24" value="Clean room" style="rounded=1;whiteSpace=wrap;html=1;dgType=task;" vertex="1" parent="n13"><mxGeometry x="51.5" y="50" width="110" height="50" as="geometry"/></mxCell>
+<mxCell id="n25" value="Prepare welcome kit" style="rounded=1;whiteSpace=wrap;html=1;dgType=task;" vertex="1" parent="n13"><mxGeometry x="20" y="140" width="173" height="50" as="geometry"/></mxCell>
+<mxCell id="e_1" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n3" target="n4"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_2" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n4" target="n5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_3" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n5" target="n6"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_4" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n6" target="n7"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_5" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n7" target="n8"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_6" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n8" target="n9"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_7" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n9" target="n10"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_8" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n6" target="n11"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_9" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n14" target="n15"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_10" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n15" target="n16"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_11" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n15" target="n17"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_12" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n17" target="n18"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_13" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n18" target="n22"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_14" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n18" target="n23"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_15" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n18" target="n24"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_16" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n18" target="n25"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_17" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n18" target="n26"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_18" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n26" target="n27"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_19" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n27" target="n28"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_20" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n14" target="n19"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_21" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n19" target="n20"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_22" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n19" target="n21"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_23" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n18" target="n29"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_24" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n18" target="n30"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_25" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n18" target="n31"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_26" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n18" target="n32"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+</root></mxGraphModel></diagram></mxfile>

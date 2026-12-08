@@ -1,0 +1,26 @@
+<mxfile><diagram name="Page-1"><mxGraphModel><root>
+<mxCell id="0" parent="1"/>
+<mxCell id="1" parent="0"/>
+<mxCell id="2" value="Ticket Portal" style="uml_component;dgType=component;" vertex="1" parent="1"><mxGeometry x="100" y="100" width="200" height="100" as="geometry"/></mxCell>
+<mxCell id="3" value="Order Service" style="uml_component;dgType=component;" vertex="1" parent="1"><mxGeometry x="300" y="100" width="200" height="100" as="geometry"/></mxCell>
+<mxCell id="4" value="Payment Adapter" style="uml_component;dgType=component;" vertex="1" parent="1"><mxGeometry x="500" y="100" width="200" height="100" as="geometry"/></mxCell>
+<mxCell id="5" value="Ticket Generator" style="uml_component;dgType=component;" vertex="1" parent="1"><mxGeometry x="700" y="100" width="200" height="100" as="geometry"/></mxCell>
+<mxCell id="6" value="Notification Service" style="uml_component;dgType=component;" vertex="1" parent="1"><mxGeometry x="900" y="100" width="200" height="100" as="geometry"/></mxCell>
+<mxCell id="7" value="Gate Scanner" style="uml_component;dgType=component;" vertex="1" parent="1"><mxGeometry x="1100" y="100" width="200" height="100" as="geometry"/></mxCell>
+<mxCell id="8" value="IOrder" style="uml_interface;dgType=providedInterface;" vertex="1" parent="1"><mxGeometry x="100" y="300" width="100" height="50" as="geometry"/></mxCell>
+<mxCell id="9" value="IPayment" style="uml_interface;dgType=providedInterface;" vertex="1" parent="1"><mxGeometry x="300" y="300" width="100" height="50" as="geometry"/></mxCell>
+<mxCell id="10" value="ITicket" style="uml_interface;dgType=providedInterface;" vertex="1" parent="1"><mxGeometry x="500" y="300" width="100" height="50" as="geometry"/></mxCell>
+<mxCell id="11" value="IValidate" style="uml_interface;dgType=providedInterface;" vertex="1" parent="1"><mxGeometry x="700" y="300" width="100" height="50" as="geometry"/></mxCell>
+<mxCell id="12" value="INotify" style="uml_interface;dgType=providedInterface;" vertex="1" parent="1"><mxGeometry x="900" y="300" width="100" height="50" as="geometry"/></mxCell>
+<mxCell id="13" value="Order Service -> Payment Adapter" style="uml_assembly;dgType=assembly;" edge="1" parent="1" source="3" target="4"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="14" value="Order Service -> Ticket Generator" style="uml_assembly;dgType=assembly;" edge="1" parent="1" source="3" target="5"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="15" value="Ticket Generator -> Notification Service" style="uml_assembly;dgType=assembly;" edge="1" parent="1" source="5" target="6"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="16" value="Ticket Portal -> Order Service" style="uml_assembly;dgType=assembly;" edge="1" parent="1" source="2" target="3"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="17" value="Ticket Generator -> Ticket Portal" style="uml_assembly;dgType=assembly;" edge="1" parent="1" source="5" target="2"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="18" value="Gate Scanner -> Ticket Generator" style="uml_assembly;dgType=assembly;" edge="1" parent="1" source="7" target="5"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="19" value="Ticket Portal -> IOrder" style="uml_dependency;dgType=dependency;" edge="1" parent="1" source="2" target="8"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="20" value="Order Service -> IPayment" style="uml_dependency;dgType=dependency;" edge="1" parent="1" source="3" target="9"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="21" value="Order Service -> ITicket" style="uml_dependency;dgType=dependency;" edge="1" parent="1" source="3" target="10"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="22" value="Ticket Generator -> INotify" style="uml_dependency;dgType=dependency;" edge="1" parent="1" source="5" target="12"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="23" value="Gate Scanner -> IValidate" style="uml_dependency;dgType=dependency;" edge="1" parent="1" source="7" target="11"><mxGeometry relative="1" as="geometry"/></mxCell>
+</root></mxGraphModel></diagram></mxfile>

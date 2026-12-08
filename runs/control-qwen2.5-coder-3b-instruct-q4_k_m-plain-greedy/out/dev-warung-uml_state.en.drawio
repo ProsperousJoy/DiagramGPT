@@ -1,0 +1,15 @@
+<mxfile><diagram name="Page-1"><mxGraphModel><root>
+<mxCell id="0"/>
+<mxCell id="1" parent="0"/>
+<mxCell id="2" parent="1" vertex="1" style="initialState;fillColor=#f0f0f0;strokeColor=#000000;strokeWidth=1;as=geometry" value="Placed"/>
+<mxCell id="3" parent="1" vertex="1" style="state;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;as=geometry" value="Cooking"/>
+<mxCell id="4" parent="1" vertex="1" style="state;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;as=geometry" value="Ready"/>
+<mxCell id="5" parent="1" vertex="1" style="state;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;as=geometry" value="Served"/>
+<mxCell id="6" parent="1" vertex="1" style="finalState;fillColor=#f0f0f0;strokeColor=#000000;strokeWidth=1;as=geometry" value="Paid"/>
+<mxCell id="7" parent="1" vertex="1" style="finalState;fillColor=#f0f0f0;strokeColor=#000000;strokeWidth=1;as=geometry" value="Cancelled"/>
+<mxCell id="8" parent="1" edge="1" style="transition;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;as=geometry" value="kitchenAccepts / mealDone" source="2" target="3"/>
+<mxCell id="9" parent="1" edge="1" style="transition;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;as=geometry" value="customerCancels / cancelled" source="2" target="7"/>
+<mxCell id="10" parent="1" edge="1" style="transition;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;as=geometry" value="mealDone / ready" source="3" target="4"/>
+<mxCell id="11" parent="1" edge="1" style="transition;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;as=geometry" value="ready / served" source="4" target="5"/>
+<mxCell id="12" parent="1" edge="1" style="transition;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;as=geometry" value="served / payBill [amount correct] / print receipt" source="5" target="6"/>
+</root></mxGraphModel></diagram></mxfile>
