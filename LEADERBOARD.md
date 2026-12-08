@@ -3,6 +3,14 @@
 
 Compared only within a hardware profile. Sorted by (node F1 + edge F1) / 2. Cutoff: lower is better.
 
+## Profile: cpu
+
+| # | run | person | model | approach | n | failed | valid | link_integrity | cutoff | node_f1 | edge_f1 | render | layout | sec |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | control-gemma-4-12b-it-qat-q4_0-json-greedy | control | gemma-4-12b-it-qat-q4_0 | control: JSON + auto-layout | 40 | 0 | 1.000 | 1.000 | 0.000 | 0.935 | 0.873 | 1.000 | 91.9 | 423.3 |
+| 2 | control-gemma-4-12b-it-qat-q4_0-constrained-greedy | control | gemma-4-12b-it-qat-q4_0 | control: GBNF-constrained XML | 40 | 29 | 0.125 | 0.125 | 0.875 | 0.118 | 0.123 | 0.125 | 11.5 | 1085.7 |
+| 3 | control-gemma-4-12b-it-qat-q4_0-plain-greedy | control | gemma-4-12b-it-qat-q4_0 | control: plain prompt | 40 | 3 | 0.500 | 0.500 | 0.325 | 0.004 | 0.000 | 0.525 | 47.8 | 785.5 |
+
 ## Profile: gpu
 
 | # | run | person | model | approach | n | failed | valid | link_integrity | cutoff | node_f1 | edge_f1 | render | layout | sec |
