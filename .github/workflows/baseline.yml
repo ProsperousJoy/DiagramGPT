@@ -119,6 +119,11 @@ jobs:
         with:
           path: shards
 
+      - uses: actions/upload-artifact@v4
+        with:
+          name: merged
+          path: shards
+
       - name: Merge shards into runs/
         run: |
           python - <<'EOF'
@@ -145,6 +150,8 @@ jobs:
           EOF
 
       - name: Commit to main and trigger leaderboard
+        # smoke tests (a tasks filter) stay as artifacts only
+        if: inputs.tasks == '*'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
