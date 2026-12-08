@@ -1,5 +1,0 @@
-The Investment and One-Stop Integrated Service Office (DPMPTSP) of Sleman Regency issues building approval permits (PBG). Create a BPMN process diagram of how a permit application is checked, verified and either approved or rejected.
-
-The process starts when the application is submitted ("Application submitted") and passes an unlabelled merge gateway. The "Check documents" task is followed by the gateway "Documents complete?". If "yes", the flow goes to "Verify technical plan"; if "no", it goes to "Request revision", which returns to the merge gateway.
-
-After verification, "Site visit needed?" decides whether to "Inspect site". If yes, the inspection flows into an unlabelled merge gateway; if no, the flow goes directly to that merge gateway. From there the process reaches "Technically compliant?". If "no", the task "Send rejection notice" ends with "Application rejected". If "yes", the flow goes to "Issue payment bill", then "Confirm payment", "Sign permit", and "Issue permit", which ends with "Permit issued".

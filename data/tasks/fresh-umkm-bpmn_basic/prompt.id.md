@@ -1,3 +1,0 @@
-Kenanga Batik adalah toko daring fiktif kecil di Surakarta. Buatlah diagram proses BPMN tentang cara Admin menangani pesanan baru sebelum dikemas dan dikirim.
-
-Proses dimulai dari event awal dengan label "Pesanan diterima". Alur menuju tugas "Periksa stok", lalu ke gateway keputusan eksklusif yang menanyakan "Stok tersedia?". Jika jawabannya ya, alur menuju tugas "Cadangkan stok". Jika jawabannya tidak, alur menuju tugas "Isi ulang barang". Kedua cabang bertemu di gateway eksklusif tanpa label. Dari sana alur berlanjut ke tugas "Verifikasi pembayaran", lalu "Kemas pesanan", kemudian "Kirim pesanan". Proses berakhir pada event akhir dengan label "Pesanan dikirim". Semua langkah berada dalam satu proses, tanpa pool maupun lane.

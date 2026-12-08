@@ -1,5 +1,0 @@
-Warung Bu Sari is a family-run eating place with about twelve tables. In the kitchen the cook receives the order ticket and checks that the ingredients are enough, buying missing ones from the nearby market if needed. The main dish and the drinks are prepared at the same time before the meal is plated.
-
-Create a UML activity diagram of the kitchen activity for one order.
-
-The diagram starts from an initial node that leads to "Receive order ticket", then "Check ingredients", followed by an unlabelled decision. If the ingredients are enough, the flow marked "[enough]" goes to an unlabelled merge point. If they are not enough, the flow marked "[not enough]" goes to "Buy missing ingredients", which then also reaches that merge point. From the merge point an unlabelled fork splits the flow into two parallel activities: "Cook main dish" and "Prepare drink". Both meet at an unlabelled join, and the flow continues to "Plate meal", then "Call waiter", and the diagram ends at an activity final node.

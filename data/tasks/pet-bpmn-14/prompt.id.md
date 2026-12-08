@@ -1,3 +1,0 @@
-Buatlah diagram proses BPMN dari deskripsi proses berikut.
-
-MPOO membatalkan pendaftarannya di GO. GO memverifikasi pembatalan pendaftaran tersebut. GO menolak pembatalan pendaftaran MPOO atau GO secara sementara mengonfirmasi pembatalan pendaftaran MPOO. GO menyiapkan pendaftaran ulang titik pengukuran. Secara opsional, GO dapat mewajibkan MPOO untuk melanjutkan operasi. Jika GO mewajibkan MPOO untuk melanjutkan operasi, MPOO mengonfirmasi kelanjutan tersebut kepada MPOO. GO melakukan akuisisi dan/atau perubahan peralatan. GO menugaskan GO sebagai MPO. GO memberitahukan MPOO tentang berakhirnya penugasan MPOO dan dimulainya penugasan GO. GO memberitahukan MSPO tentang penugasan GO. GO memberitahukan SP tentang penugasan GO.

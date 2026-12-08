@@ -1,22 +1,23 @@
 #!/usr/bin/env python3
-"""Convert a BPMN 2.0 XML file (OMG BPMN MIWG reference model) into a benchmark answer key (key.json).
+"""Convert a BPMN 2.0.2 XML file (OMG BPMN MIWG reference model) into an answer key (key.json), faithfully.
 
 Usage:
     python3 -I data/sources/miwg/convert_miwg.py <reference.bpmn> <out/key.json>
 
-Mapping (see data/sources/miwg/README.md for details):
-  participant                 -> pool (label = participant name)
-  lane (laneSet, nested ok)   -> lane (parent = pool; nested lane -> enclosing lane)
-  flow nodes                  -> vocab type; events refined by eventDefinition
-  boundaryEvent               -> boundaryEvent (parent = attachedToRef)
-  nodes inside a subProcess   -> parent = that subProcess
-  other flow nodes            -> parent = innermost lane, else pool of their process
-  dataObjectReference         -> dataObject ; dataStoreReference -> dataStore
-  sequenceFlow / messageFlow  -> sequenceFlow / messageFlow (label = name)
-  association, dataInput/OutputAssociation -> association, always oriented data -> activity
-Node ids and edge ids are the BPMN element ids. Unnamed tasks, lanes, pools and data nodes are
-skipped (with their edges); unnamed events and gateways are kept with an empty label.
-Duplicate type+label pairs get a " (2)", " (3)" ... suffix.
+Every node and edge type is the BPMN 2.0.2 XML element name (Semantic.xsd), nothing renamed:
+  participant, lane, task, userTask, ..., startEvent, intermediateCatchEvent, boundaryEvent, ...,
+  exclusiveGateway, ..., dataObjectReference, dataStoreReference, textAnnotation, group
+  sequenceFlow, messageFlow, association, dataInputAssociation, dataOutputAssociation
+Extra fields, copied from the file:
+  event_definitions  the eventDefinition child elements of an event, e.g. ["messageEventDefinition"]
+  attached_to        a boundaryEvent's attachedToRef
+  bounds             [x, y, width, height] of the shape in the file's BPMN DI (the real diagram)
+  waypoints          [[x, y], ...] of the edge in the file's BPMN DI
+  parent             containment as drawn: lane -> participant (or enclosing lane); flow node -> innermost
+                     lane, else its participant; node inside a subProcess -> that subProcess
+Labels are the element's name attribute (a textAnnotation's text). A data reference without a name
+takes the name of the dataObject/dataStore it references (that is what modelling tools display).
+Nothing is skipped, renamed or re-oriented. Ids are the BPMN element ids.
 """
 import json
 import sys
@@ -25,31 +26,21 @@ from pathlib import Path
 from lxml import etree
 
 NS = "http://www.omg.org/spec/BPMN/20100524/MODEL"
-DIAGRAM_TYPE = "bpmn_advanced"
+DI = "http://www.omg.org/spec/BPMN/20100524/DI"
+DC = "http://www.omg.org/spec/DD/20100524/DC"
+DIW = "http://www.omg.org/spec/DD/20100524/DI"
+DIAGRAM_TYPE = "bpmn"
 
-TASK_TYPES = {
-    "task": "task", "userTask": "userTask", "serviceTask": "serviceTask", "sendTask": "sendTask",
-    "receiveTask": "receiveTask", "manualTask": "manualTask", "scriptTask": "scriptTask",
-    "businessRuleTask": "businessRuleTask", "callActivity": "callActivity",
-    "subProcess": "subProcess", "transaction": "subProcess", "adHocSubProcess": "subProcess",
-}
-SUBPROCESS_TAGS = {"subProcess", "transaction", "adHocSubProcess"}
-GATEWAYS = {
-    "exclusiveGateway": "exclusiveGateway", "parallelGateway": "parallelGateway",
-    "inclusiveGateway": "inclusiveGateway", "eventBasedGateway": "eventBasedGateway",
-}
-EVENT_TAGS = {"startEvent", "endEvent", "intermediateCatchEvent", "intermediateThrowEvent", "boundaryEvent"}
-ACTIVITY_TYPES = set(TASK_TYPES.values())
-DATA_TYPES = {"dataObject", "dataStore"}
-EVENT_TYPES = {"startEvent", "messageStartEvent", "timerStartEvent", "endEvent", "messageEndEvent",
-               "errorEndEvent", "terminateEndEvent", "intermediateEvent", "messageIntermediateEvent",
-               "timerIntermediateEvent", "boundaryEvent"}
-EVENT_GATEWAY_TYPES = EVENT_TYPES | set(GATEWAYS.values())
-ASSOC_TARGET_TYPES = ACTIVITY_TYPES | EVENT_TYPES
+FLOW_NODES = {"task", "userTask", "serviceTask", "sendTask", "receiveTask", "manualTask", "scriptTask",
+              "businessRuleTask", "callActivity", "subProcess", "transaction", "adHocSubProcess",
+              "startEvent", "endEvent", "intermediateCatchEvent", "intermediateThrowEvent", "boundaryEvent",
+              "exclusiveGateway", "parallelGateway", "inclusiveGateway", "eventBasedGateway", "complexGateway",
+              "dataObjectReference", "dataStoreReference", "textAnnotation", "group"}
+SUBPROCESS = {"subProcess", "transaction", "adHocSubProcess"}
 
 
-def q(tag):
-    return "{%s}%s" % (NS, tag)
+def q(tag, ns=NS):
+    return f"{{{ns}}}{tag}"
 
 
 def local(el):
@@ -60,238 +51,141 @@ def clean(s):
     return " ".join((s or "").split())
 
 
-def event_type(el):
-    """Vocab type of an event element, refined by its (first recognised) event definition."""
-    tag = local(el)
-    defs = {local(c) for c in el if isinstance(c.tag, str) and local(c).endswith("EventDefinition")}
-    if tag == "boundaryEvent":
-        return "boundaryEvent"
-    if tag == "startEvent":
-        if "messageEventDefinition" in defs:
-            return "messageStartEvent"
-        if "timerEventDefinition" in defs:
-            return "timerStartEvent"
-        return "startEvent"
-    if tag == "endEvent":
-        if "messageEventDefinition" in defs:
-            return "messageEndEvent"
-        if "errorEventDefinition" in defs:
-            return "errorEndEvent"
-        if "terminateEventDefinition" in defs:
-            return "terminateEndEvent"
-        return "endEvent"
-    # intermediateCatchEvent / intermediateThrowEvent
-    if "messageEventDefinition" in defs:
-        return "messageIntermediateEvent"
-    if "timerEventDefinition" in defs:
-        return "timerIntermediateEvent"
-    return "intermediateEvent"
-
-
 def convert(path):
     root = etree.parse(str(path)).getroot()
-    warnings = []
-
-    # Element lookup by id, for resolving references.
     by_id = {el.get("id"): el for el in root.iter() if isinstance(el.tag, str) and el.get("id")}
 
-    # Pools: participant id -> (name, processRef)
-    participants = {}
-    for p in root.iter(q("participant")):
-        participants[p.get("id")] = (clean(p.get("name")), p.get("processRef"))
-    pool_of_process = {}
-    for pid, (_, proc) in participants.items():
-        if proc:
-            pool_of_process[proc] = pid
+    # real diagram geometry (BPMN DI)
+    bounds, waypoints = {}, {}
+    for sh in root.iter(q("BPMNShape", DI)):
+        b = sh.find(q("Bounds", DC))
+        if b is not None and sh.get("bpmnElement"):
+            bounds[sh.get("bpmnElement")] = [float(b.get(k)) for k in ("x", "y", "width", "height")]
+    for ed in root.iter(q("BPMNEdge", DI)):
+        if ed.get("bpmnElement"):
+            waypoints[ed.get("bpmnElement")] = [[float(w.get("x")), float(w.get("y"))]
+                                                for w in ed.findall(q("waypoint", DIW))]
 
-    # Lanes: lane id -> (name, pool id, enclosing lane id); node id -> innermost lane id
-    lane_info, lane_of_node = {}, {}
+    participants = {p.get("id"): p for p in root.iter(q("participant"))}
+    pool_of_process = {p.get("processRef"): pid for pid, p in participants.items() if p.get("processRef")}
+
+    nodes, parent = {}, {}
+    for pid, p in participants.items():
+        nodes[pid] = {"id": pid, "type": "participant", "label": clean(p.get("name"))}
+        parent[pid] = None
+
+    lane_of = {}
     for proc in root.iter(q("process")):
         pool = pool_of_process.get(proc.get("id"))
 
         def walk(lane, enclosing):
             lid = lane.get("id")
-            lane_info[lid] = (clean(lane.get("name")), pool, enclosing)
+            nodes[lid] = {"id": lid, "type": "lane", "label": clean(lane.get("name"))}
+            parent[lid] = enclosing or pool
             for ref in lane.findall(q("flowNodeRef")):
-                lane_of_node[(ref.text or "").strip()] = lid
+                lane_of[(ref.text or "").strip()] = lid
             for cls in lane.findall(q("childLaneSet")):
                 for child in cls.findall(q("lane")):
                     walk(child, lid)
 
-        for ls in proc.iter(q("laneSet")):
+        for ls in proc.findall(q("laneSet")):
             for lane in ls.findall(q("lane")):
                 walk(lane, None)
 
-    # Flow elements per process, with their enclosing subprocess (if any).
-    flow_el = {}      # id -> element
-    container = {}    # id -> enclosing subProcess id or None
-    process_of = {}   # id -> process id
-    for proc in root.iter(q("process")):
-        for el in proc.iter():
-            if not isinstance(el.tag, str):
-                continue
-            tag = local(el)
-            if el.tag.split("}")[0][1:] != NS:
-                continue
-            if tag in TASK_TYPES or tag in GATEWAYS or tag in EVENT_TAGS or tag in (
-                    "dataObjectReference", "dataStoreReference", "complexGateway"):
-                fid = el.get("id")
-                flow_el[fid] = el
-                process_of[fid] = proc.get("id")
-                anc = el.getparent()
-                container[fid] = None
-                while anc is not None and anc is not proc:
-                    if isinstance(anc.tag, str) and local(anc) in SUBPROCESS_TAGS:
-                        container[fid] = anc.get("id")
-                        break
-                    anc = anc.getparent()
-
-    # dataObject id -> dataObjectReference id(s)
-    ref_of_dataobj = {}
-    for fid, el in flow_el.items():
-        if local(el) == "dataObjectReference" and el.get("dataObjectRef"):
-            ref_of_dataobj.setdefault(el.get("dataObjectRef"), fid)
-
-    # Build candidate nodes (before skipping).
-    nodes = {}  # id -> dict(type, label, parent_chain)
-    for pid, (name, _) in participants.items():
-        nodes[pid] = {"type": "pool", "label": name, "chain": []}
-    for lid, (name, pool, enclosing) in lane_info.items():
-        chain = [enclosing] if enclosing else []
-        chain.append(pool)
-        nodes[lid] = {"type": "lane", "label": name, "chain": chain}
-    for fid, el in flow_el.items():
-        tag = local(el)
-        name = clean(el.get("name"))
-        if tag in TASK_TYPES:
-            ntype = TASK_TYPES[tag]
-        elif tag in GATEWAYS:
-            ntype = GATEWAYS[tag]
-        elif tag in EVENT_TAGS:
-            ntype = event_type(el)
-        elif tag == "dataObjectReference":
-            ntype = "dataObject"
-            if not name and el.get("dataObjectRef") in by_id:
-                name = clean(by_id[el.get("dataObjectRef")].get("name"))
-        elif tag == "dataStoreReference":
-            ntype = "dataStore"
-            if not name and el.get("dataStoreRef") in by_id:
-                name = clean(by_id[el.get("dataStoreRef")].get("name"))
-        else:
-            warnings.append(f"unsupported element {tag} {fid} ignored")
+    owner_proc = {}
+    for el in root.iter():
+        if not isinstance(el.tag, str) or etree.QName(el).namespace != NS or local(el) not in FLOW_NODES:
             continue
-        chain = []
-        if container.get(fid):
-            chain.append(container[fid])
-        if tag == "boundaryEvent" and el.get("attachedToRef"):
-            chain.append(el.get("attachedToRef"))
-        if fid in lane_of_node:
-            chain.append(lane_of_node[fid])
-        pool = pool_of_process.get(process_of[fid])
-        if pool:
-            chain.append(pool)
-        nodes[fid] = {"type": ntype, "label": name, "chain": chain}
-
-    kept = {}
-    for nid, n in nodes.items():
-        if n["label"] or n["type"] in EVENT_GATEWAY_TYPES:
-            kept[nid] = n
+        fid, tag = el.get("id"), local(el)
+        if tag == "textAnnotation":
+            t = el.find(q("text"))
+            label = clean(t.text if t is not None else "")
+        elif tag == "group":
+            cv = by_id.get(el.get("categoryValueRef"))
+            label = clean(cv.get("value") if cv is not None else "")
         else:
-            warnings.append(f"skipped unnamed {n['type']} {nid}")
+            label = clean(el.get("name"))
+            ref = el.get("dataObjectRef") or el.get("dataStoreRef")
+            if not label and ref in by_id:
+                label = clean(by_id[ref].get("name"))
+        n = {"id": fid, "type": tag, "label": label}
+        defs = [local(c) for c in el if isinstance(c.tag, str) and local(c).endswith("EventDefinition")]
+        if tag.endswith("Event"):
+            n["event_definitions"] = defs
+        if tag == "boundaryEvent":
+            n["attached_to"] = el.get("attachedToRef")
+        nodes[fid] = n
+        # containment: enclosing subProcess, else lane, else participant of the process
+        anc, sub, proc = el.getparent(), None, None
+        while anc is not None:
+            if isinstance(anc.tag, str) and local(anc) in SUBPROCESS and sub is None:
+                sub = anc.get("id")
+            if isinstance(anc.tag, str) and local(anc) == "process":
+                proc = anc.get("id")
+                break
+            anc = anc.getparent()
+        owner_proc[fid] = proc
+        parent[fid] = sub or lane_of.get(fid) or pool_of_process.get(proc)
 
-    # Parent = nearest kept element of the chain (lane/pool/subprocess/attached activity).
-    def parent_of(nid):
-        for cand in nodes[nid]["chain"]:
-            if cand in kept and cand != nid:
-                return cand
-        return None
+    edges = []
 
-    # Deduplicate type+label.
-    counts = {}
-    for nid, n in kept.items():
-        if not n["label"]:
-            continue
-        key = (n["type"], n["label"])
-        counts[key] = counts.get(key, 0) + 1
-        if counts[key] > 1:
-            n["label"] = f"{n['label']} ({counts[key]})"
-            warnings.append(f"renamed duplicate {n['type']} {nid} -> '{n['label']}'")
+    def add(eid, etype, s, t, label=""):
+        e = {"id": eid, "type": etype, "source": s, "target": t, "label": label}
+        if eid in waypoints:
+            e["waypoints"] = waypoints[eid]
+        edges.append(e)
+
+    for sf in root.iter(q("sequenceFlow")):
+        add(sf.get("id"), "sequenceFlow", sf.get("sourceRef"), sf.get("targetRef"), clean(sf.get("name")))
+    for mf in root.iter(q("messageFlow")):
+        add(mf.get("id"), "messageFlow", mf.get("sourceRef"), mf.get("targetRef"), clean(mf.get("name")))
+    for a in root.iter(q("association")):
+        add(a.get("id"), "association", a.get("sourceRef"), a.get("targetRef"))
+
+    def data_ref(ref):
+        """sourceRef/targetRef of a data association may name the dataObject; use its reference node."""
+        if ref in nodes:
+            return ref
+        for nid, n in nodes.items():
+            el = by_id.get(nid)
+            if el is not None and (el.get("dataObjectRef") == ref or el.get("dataStoreRef") == ref):
+                return nid
+        return ref
+
+    for kind in ("dataInputAssociation", "dataOutputAssociation"):
+        for da in root.iter(q(kind)):
+            act = da.getparent().get("id")  # owned by the activity/event
+            srcs = [data_ref((s.text or "").strip()) for s in da.findall(q("sourceRef"))]
+            tgt = da.find(q("targetRef"))
+            tgt = data_ref((tgt.text or "").strip()) if tgt is not None else None
+            if kind == "dataInputAssociation":
+                for s in srcs:
+                    add(da.get("id"), kind, s, act)
+            elif tgt:
+                add(da.get("id"), kind, act, tgt)
 
     out_nodes = []
-    for nid, n in kept.items():
-        out_nodes.append({"id": nid, "type": n["type"], "label": n["label"], "label_id": None,
-                          "parent": parent_of(nid)})
-
-    # Edges
-    edges, seen = [], set()
-
-    def add_edge(eid, etype, src, tgt, label=""):
-        if src not in kept or tgt not in kept:
-            return
-        sig = (etype, src, tgt, label)
-        if sig in seen:
-            return
-        seen.add(sig)
-        edges.append({"id": eid, "type": etype, "source": src, "target": tgt,
-                      "label": label, "label_id": None, "order": None})
-
-    for proc in root.iter(q("process")):
-        for sf in proc.iter(q("sequenceFlow")):
-            add_edge(sf.get("id"), "sequenceFlow", sf.get("sourceRef"), sf.get("targetRef"),
-                     clean(sf.get("name")))
-    for mf in root.iter(q("messageFlow")):
-        add_edge(mf.get("id"), "messageFlow", mf.get("sourceRef"), mf.get("targetRef"),
-                 clean(mf.get("name")))
-
-    def data_node(ref):
-        """Map a referenced id to a kept data node id, or None."""
-        if ref in kept and kept[ref]["type"] in DATA_TYPES:
-            return ref
-        if ref in ref_of_dataobj and ref_of_dataobj[ref] in kept:
-            return ref_of_dataobj[ref]
-        return None
-
-    def orient(eid, a, b, label=""):
-        """Association: data node is the source, activity the target."""
-        da, db = data_node(a), data_node(b)
-        if da and not db and kept.get(b, {}).get("type") in ASSOC_TARGET_TYPES:
-            add_edge(eid, "association", da, b, label)
-        elif db and not da and kept.get(a, {}).get("type") in ASSOC_TARGET_TYPES:
-            add_edge(eid, "association", db, a, label)
-
-    n_assoc = 0
-    for proc in root.iter(q("process")):
-        for assoc in proc.iter(q("association")):
-            n_assoc += 1
-            orient(assoc.get("id") or f"assoc_{n_assoc}", assoc.get("sourceRef"), assoc.get("targetRef"),
-                   clean(assoc.get("name")))
-    for act in root.iter():
-        if not isinstance(act.tag, str) or act.get("id") not in kept:
-            continue
-        for din in act.findall(q("dataInputAssociation")):
-            n_assoc += 1
-            src = (din.findtext(q("sourceRef")) or "").strip()
-            orient(din.get("id") or f"dia_{n_assoc}", src, act.get("id"))
-        for dout in act.findall(q("dataOutputAssociation")):
-            n_assoc += 1
-            tgt = (dout.findtext(q("targetRef")) or "").strip()
-            orient(dout.get("id") or f"doa_{n_assoc}", tgt, act.get("id"))
-
-    return {"diagram_type": DIAGRAM_TYPE, "nodes": out_nodes, "edges": edges}, warnings
+    for nid, n in nodes.items():
+        n["parent"] = parent.get(nid) if parent.get(nid) in nodes else None
+        if nid in bounds:
+            n["bounds"] = bounds[nid]
+        out_nodes.append(n)
+    ids = {n["id"] for n in out_nodes}
+    dangling = [e["id"] for e in edges if e["source"] not in ids or e["target"] not in ids]
+    return {"diagram_type": DIAGRAM_TYPE, "nodes": out_nodes, "edges": edges}, dangling
 
 
 def main(argv):
-    if len(argv) != 2:
+    if len(argv) != 3:
         print(__doc__)
         return 2
-    key, warnings = convert(Path(argv[0]))
-    Path(argv[1]).parent.mkdir(parents=True, exist_ok=True)
-    Path(argv[1]).write_text(json.dumps(key, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    for w in warnings:
-        print("warn:", w, file=sys.stderr)
-    print(f"{len(key['nodes'])} nodes, {len(key['edges'])} edges -> {argv[1]}")
+    key, dangling = convert(argv[1])
+    Path(argv[2]).parent.mkdir(parents=True, exist_ok=True)
+    Path(argv[2]).write_text(json.dumps(key, indent=2, ensure_ascii=False) + "\n")
+    print(f"{argv[2]}: {len(key['nodes'])} nodes, {len(key['edges'])} edges"
+          + (f", dangling edges {dangling}" if dangling else ""))
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1:]))
+    sys.exit(main(sys.argv))

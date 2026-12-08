@@ -1,3 +1,0 @@
-Kenanga Batik is a small fictional online shop in Surakarta. Create a BPMN process diagram of how the Admin handles a new order before it is packed and shipped.
-
-The process begins with a start event labelled "Order received". The flow goes to the task "Check stock", and then to an exclusive decision gateway asking "Stock available?". If the answer is yes, the flow goes to the task "Reserve stock". If the answer is no, the flow goes to the task "Restock item". Both branches join at an unlabelled exclusive gateway. From there the flow continues to the task "Verify payment", then to the task "Pack order", then to the task "Ship order". The process ends with an end event labelled "Order shipped". All steps are in one process, with no pools or lanes.

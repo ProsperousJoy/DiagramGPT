@@ -1,5 +1,0 @@
-Universitas Cahaya Nusantara (UCN) menerima mahasiswa baru dalam tiga gelombang setiap tahun. Buatlah diagram proses BPMN tentang cara calon mahasiswa berpindah dari pendaftaran hingga terdaftar sebagai mahasiswa.
-
-Proses dimulai ketika pendaftaran diterima ("Pendaftaran diterima"). Calon mahasiswa harus "Daftar secara daring" lalu "Unggah dokumen". Staf PMB "Verifikasi dokumen" kemudian menentukan "Dokumen valid?". Jika dokumen tidak valid, pendaftaran berakhir dengan "Pendaftaran ditolak". Jika valid, calon mahasiswa "Bayar biaya pendaftaran", dan petugas keuangan "Konfirmasi pembayaran".
-
-Setelah pembayaran, proses bercabang pada "Jenis program?". Untuk program yang memiliki tes masuk, calon mahasiswa "Ikuti tes masuk"; untuk program kreatif, portofolio "Tinjau portofolio". Kedua cabang bergabung kembali pada gateway penggabung tanpa label. Staf kemudian "Umumkan hasil" dan menentukan "Diterima?". Jika tidak diterima, proses berakhir dengan "Tidak diterima". Jika diterima, calon mahasiswa harus "Daftar ulang", lalu bagian BAAK "Terbitkan NIM", yang berakhir dengan "Mahasiswa terdaftar".

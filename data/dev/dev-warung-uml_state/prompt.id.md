@@ -1,5 +1,0 @@
-Warung Bu Sari adalah tempat makan milik keluarga dengan sekitar dua belas meja. Sebuah pesanan berpindah melalui keadaan dipesan, dimasak, siap, dan disajikan, lalu dibayar. Pelanggan dapat membatalkan pesanan sampai dapur mulai memasak, dan pesanan yang dibatalkan ditutup tanpa pembayaran.
-
-Buatlah diagram mesin keadaan UML tentang siklus hidup sebuah pesanan.
-
-Diagram dimulai dari keadaan awal tanpa label yang mengarah ke "Dipesan". Dari "Dipesan", transisi yang berlabel "dapur menerima" memindahkan pesanan ke "Dimasak", sedangkan transisi yang berlabel "pelanggan membatalkan" memindahkannya ke "Dibatalkan". Dari "Dimasak", transisi yang berlabel "hidangan selesai" memindahkannya ke "Siap", dan dari "Siap" transisi yang berlabel "pelayan mengantar" memindahkannya ke "Disajikan". Dari "Disajikan", transisi yang berlabel "bayar tagihan [jumlah benar] / cetak struk" memindahkannya ke "Dibayar". "Dibayar" mengarah ke keadaan akhir tanpa label, dan "Dibatalkan" juga langsung mengarah ke keadaan akhir yang sama tanpa pembayaran.

@@ -1,7 +1,0 @@
-# Event ticketing (tiket konser)
-
-Tiket Nusa is a small organiser that sells tickets for local music concerts and festivals in open-air venues. Attendees buy online and enter at the gate by showing a QR code on their phone. The organiser has a box office team that handles orders and a gate team that checks tickets on the day.
-
-When an attendee chooses a ticket the box office receives an order and reserves a seat or standing place. The attendee pays with an e-wallet through an external payment gateway. After payment is received two things happen in parallel: a QR code is generated and the seat map is updated; when both are done the e-ticket is sent to the attendee. At the venue, the attendee shows the QR code, a gate staff member scans it with a mobile scanner and admits the attendee when the ticket is valid.
-
-The system is built from a ticket portal used by buyers, an order service, a payment adapter, a ticket generator that also offers validation, a notification service and a gate scanner application. The ticketing application runs on a web server with a database on a separate server, while scanners are handheld devices on a mobile network. Business-wise the organiser offers a ticketing service and an entry service, bundled into the event pass. The diagrams cover the purchase and entry collaboration between attendee and organiser, a layered architecture view and the component structure.

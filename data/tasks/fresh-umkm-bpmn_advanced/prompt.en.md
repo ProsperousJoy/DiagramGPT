@@ -1,5 +1,0 @@
-Kenanga Batik is a small fictional online shop in Surakarta. Create a BPMN collaboration diagram of how an order is packed by the shop and handed over to the courier, showing the shop and the courier as separate participants.
-
-The diagram has two pools. The pool "Shop" contains two lanes, "Admin" at the top and "Packer" below it. The pool "Courier" is a separate participant further down, containing its own steps.
-
-In the "Admin" lane, the start event "Payment confirmed" leads to an unlabelled parallel gateway, which splits the flow in two. One branch goes to the task "Update stock" in the same lane. The other branch goes down to the "Packer" lane, to the task "Pack order". Both branches come back together at a second unlabelled parallel gateway, which sits in the "Packer" lane. From there the flow goes to the send task "Hand over parcel", also in the "Packer" lane, and then to the end event "Order handed over" in that lane. The send task sends a message flow to the message start event "Parcel received" in the "Courier" pool. That event leads to the task "Deliver parcel" and then to the end event "Parcel delivered", both inside the Courier pool.
