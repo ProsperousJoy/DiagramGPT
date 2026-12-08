@@ -75,7 +75,7 @@ def _headline(m):
     return statistics.mean(vals) if vals else 0.0
 
 
-def score(output_path, task, finish_reason=None):
+def score(output_path, task, finish_reason=None, pair_by="type"):
     language = task["language"]
     row = {m: 0.0 for m in METRICS}
     row.update(exists=False, failed=False, fail_reason="", cutoff=0)
@@ -107,7 +107,7 @@ def score(output_path, task, finish_reason=None):
         return row, detail
     best, best_ref = None, None
     for ref in reference_graphs(task):
-        m = compare(g, ref)
+        m = compare(g, ref, pair_by)
         m["match"] = _headline(m)
         if best is None or m["match"] > best["match"]:
             best, best_ref = m, ref

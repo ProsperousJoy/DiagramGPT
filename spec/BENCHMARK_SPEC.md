@@ -74,7 +74,9 @@ same type pair. Type is the standard's name, plus the attributes that change the
 `cancelActivity="false"`, `isInterrupting="false"`; ArchiMate `accessType`, `isDirected`; UML `Pseudostate.kind`,
 `Message.messageSort`, association `aggregation`). Labels are compared with max(fuzzy ratio, multilingual embedding
 cosine), threshold 0.7. Assignment is one-to-one (Hungarian), with near-ties broken by agreeing neighbours; unlabelled
-elements (gateways, start events, pseudostates) pair by their neighbours.
+elements (gateways, start events, pseudostates) pair by their neighbours. Pairing by exact type was kept over pairing
+BPMN flow nodes by their official supertype (activity/event/gateway in Semantic.xsd) because it agrees better with
+expert grades (Spearman 0.35 vs 0.25 on 219 graded models, `docs/scoring-validation.md`).
 
 ## 5. Syntactic accuracy: where every rule comes from
 

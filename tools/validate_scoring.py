@@ -73,10 +73,12 @@ def main(argv=None):
             if not others:
                 continue
             row, _ = score(f, dict(t, references=others))
+            alt, det = score(f, dict(t, references=others), pair_by="kind")
             rows.append({"task": t["id"], "model": f.name, "grade": grade, "is_reference": r in refs,
-                         **{k: row[k] for k in KEYS}})
+                         **{k: row[k] for k in KEYS}, "kind_match": alt["match"],
+                         "kind_type_accuracy": (det.get("match") or {}).get("type_accuracy")})
     corr = {}
-    for k in KEYS:
+    for k in KEYS + ["kind_match", "kind_type_accuracy"]:
         pairs = [(r["grade"], r[k]) for r in rows if r[k] is not None]
         rho, p = spearmanr([x for x, _ in pairs], [y for _, y in pairs]) if len(pairs) > 2 else (None, None)
         corr[k] = {"n": len(pairs), "spearman": None if rho != rho else rho, "p": p}
@@ -111,12 +113,18 @@ def main(argv=None):
           f"{len(rows)} BPMN models, each graded 0-5 by a human expert, scored against the best-graded models of the same "
           "description (a model is never scored against itself).", "",
           "| metric | n | Spearman rho with the grade | p |", "|---|---|---|---|"]
-    for k in KEYS:
+    for k in KEYS + ["kind_match", "kind_type_accuracy"]:
         c = corr[k]
         rho = "-" if c["spearman"] is None else format(c["spearman"], ".3f")
         p = "-" if c["p"] is None else format(c["p"], ".2g")
         L.append(f"| {k} | {c['n']} | {rho} | {p} |")
-    L += ["", "Mean scores per expert grade:", "", "| grade | n | " + " | ".join(KEYS) + " |", "|" + "---|" * (len(KEYS) + 2)]
+    a, b = corr["match"]["spearman"], corr["kind_match"]["spearman"]
+    verdict = ("It agrees less with the expert grades than pairing by exact type (the scorer's rule)."
+               if a is not None and b is not None and b < a else
+               "It agrees at least as well with the expert grades as pairing by exact type: reconsider the scorer's rule.")
+    L += ["", "`kind_match` is the alternative pairing rule (BPMN activities pair with activities, events with events, "
+          "gateways with gateways, by the supertype directly below tFlowNode in Semantic.xsd; exact type counted "
+          f"separately as `kind_type_accuracy`). {verdict}", "", "Mean scores per expert grade:", "", "| grade | n | " + " | ".join(KEYS) + " |", "|" + "---|" * (len(KEYS) + 2)]
     for gr, d in by_grade.items():
         L.append(f"| {gr:g} | {d['n']} | " + " | ".join(f"{d[k]:.3f}" for k in KEYS) + " |")
     L += ["", "## 3. Camunda training participants vs Camunda's model solution", "",
