@@ -107,6 +107,7 @@ def main(argv=None):
     ap.add_argument("--runtime", default="", help="e.g. 'llama.cpp b4500' (logged)")
     ap.add_argument("--split", default="dev", choices=["test", "dev"])
     ap.add_argument("--tasks", default="*", help="glob on task id")
+    ap.add_argument("--shard", default="0/1", help="i/n: run only every n-th task starting at i (parallel runners)")
     ap.add_argument("--langs", default="en,id")
     ap.add_argument("--temperature", type=float, default=0.0)
     ap.add_argument("--seed", type=int, default=0)
@@ -128,7 +129,8 @@ def main(argv=None):
                 "context": a.context, "langs": langs, "peak_mem_gb": a.peak_mem_gb}
     w = C.RunWriter(Path(a.runs_dir) / rid, run_json)
     client = C.Client(a.endpoint, a.model)
-    tasks = C.task_dirs(a.split, a.tasks)
+    si, sn = (int(x) for x in a.shard.split("/"))
+    tasks = [t for k, t in enumerate(C.task_dirs(a.split, a.tasks)) if k % sn == si]
     for k, td in enumerate(tasks):
         dt = json.loads((td / "task.json").read_text())["diagram_type"]
         for lang in langs:
