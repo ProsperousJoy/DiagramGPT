@@ -72,7 +72,8 @@ jobs:
       - name: Start llama-server
         if: steps.work.outputs.n != '0'
         run: |
-          nohup "$LLAMA_SERVER" -m ~/model.gguf -c 16384 -np 1 -rea off -t "$(nproc)" --port 8080 > ~/server.log 2>&1 &
+          # -lm none: without mmap the CPU repack does not keep a second copy of the weights resident
+          nohup "$LLAMA_SERVER" -m ~/model.gguf -c 16384 -np 1 -rea off -lm none -t "$(nproc)" --port 8080 > ~/server.log 2>&1 &
           echo $! > ~/server.pid
           for i in $(seq 1 120); do curl -sf localhost:8080/health && break; sleep 5; done
           curl -sf localhost:8080/health
@@ -117,11 +118,6 @@ jobs:
 
       - uses: actions/download-artifact@v4
         with:
-          path: shards
-
-      - uses: actions/upload-artifact@v4
-        with:
-          name: merged
           path: shards
 
       - name: Merge shards into runs/
