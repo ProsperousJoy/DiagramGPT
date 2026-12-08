@@ -114,6 +114,7 @@ def main(argv=None):
     ap.add_argument("--max-tokens", type=int, default=8192)
     ap.add_argument("--context", type=int, default=16384, help="logged only; set it on the server")
     ap.add_argument("--peak-mem-gb", type=float, default=None, help="logged only; measure on your machine")
+    ap.add_argument("--timeout", type=int, default=1800, help="seconds per LLM request (raise on slow CPUs)")
     ap.add_argument("--no-schema", action="store_true", help="json method without response_format")
     ap.add_argument("--run-id")
     ap.add_argument("--runs-dir", default=str(C.ROOT / "runs"))
@@ -128,7 +129,7 @@ def main(argv=None):
                 "temperature": a.temperature, "seed": a.seed, "max_new_tokens": a.max_tokens,
                 "context": a.context, "langs": langs, "peak_mem_gb": a.peak_mem_gb}
     w = C.RunWriter(Path(a.runs_dir) / rid, run_json)
-    client = C.Client(a.endpoint, a.model)
+    client = C.Client(a.endpoint, a.model, timeout=a.timeout)
     si, sn = (int(x) for x in a.shard.split("/"))
     tasks = [t for k, t in enumerate(C.task_dirs(a.split, a.tasks)) if k % sn == si]
     for k, td in enumerate(tasks):

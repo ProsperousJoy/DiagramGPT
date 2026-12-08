@@ -18,6 +18,9 @@ on:
         default: gemma-4-12b-it-qat-q4_0
       split:
         default: dev
+      timeout:
+        description: 'Seconds per LLM request'
+        default: '10800'
       tasks:
         description: 'Glob on task id (use one task id for a smoke test)'
         default: '*'
@@ -86,7 +89,7 @@ jobs:
             python baselines/run_baseline.py --method ${{ matrix.method }} --endpoint http://localhost:8080/v1 \
               --model "${{ inputs.model_name }}" --person control --profile cpu \
               --runtime "llama.cpp $LLAMA_TAG (CPU, $(nproc) threads, GitHub ubuntu-latest)" \
-              --split ${{ inputs.split }} --tasks '${{ inputs.tasks }}' --shard ${{ matrix.shard }}/20
+              --split ${{ inputs.split }} --tasks '${{ inputs.tasks }}' --shard ${{ matrix.shard }}/20 --timeout ${{ inputs.timeout }}
           done
 
       - name: Record peak memory
@@ -139,9 +142,12 @@ jobs:
                   r["peak"] = max([r["peak"]] + [int(p.read_text() or 0) for p in rd.glob("peak_kb.*")])
           for rid, r in runs.items():
               dst = Path("runs") / rid
-              r["run"]["peak_mem_gb"] = round(r["peak"] / 1024 / 1024, 2)
+              prev = (json.loads((dst / "run.json").read_text()).get("peak_mem_gb") or 0) if (dst / "run.json").exists() else 0
+              r["run"]["peak_mem_gb"] = max(prev, round(r["peak"] / 1024 / 1024, 2))
               (dst / "run.json").write_text(json.dumps(r["run"], indent=2))
-              (dst / "log.jsonl").write_text("\n".join(r["log"]) + "\n")
+              # keep entries already on main when a re-run fills in missing prompts
+              old = (dst / "log.jsonl").read_text().splitlines() if (dst / "log.jsonl").exists() else []
+              (dst / "log.jsonl").write_text("\n".join([l for l in old if l.strip()] + r["log"]) + "\n")
               print(rid, len(list((dst / "out").glob("*.drawio"))), "outputs, peak", r["run"]["peak_mem_gb"], "GB")
           EOF
 
