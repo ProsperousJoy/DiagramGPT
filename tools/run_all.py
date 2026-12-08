@@ -6,7 +6,7 @@
 Usage: python3 tools/run_all.py runs/<run_id> [--split test|dev] [--no-render] [--tasks GLOB]
 A missing output file scores 0 on everything. More than 5 LLM calls on a prompt = failure (all 0).
 """
-import argparse, csv, fnmatch, json, statistics, sys, time
+import argparse, csv, fnmatch, json, re, statistics, sys, time
 from collections import defaultdict
 from pathlib import Path
 
@@ -38,6 +38,21 @@ def load_log(run):
     return log
 
 
+def _snippet(text, err):
+    """A few lines of the output file around the first reported error line (or its tail)."""
+    lines = text.splitlines()
+    m = re.search(r"line (\d+)", err or "")
+    n = int(m.group(1)) if m else len(lines)
+    c = re.search(r"column (\d+)", err or "")
+    lo = max(1, n - 3)
+    out = []
+    for i, l in enumerate(lines[lo - 1:n + 2], lo):
+        # long one-line XML: show around the column, or the end of the line when no column is given
+        a = 0 if i != n else max(0, int(c.group(1)) - 200) if c else max(0, len(l) - 300)
+        out.append(("…" if a else "") + l[a:a + 300] + ("…" if len(l) > a + 300 else ""))
+    return {"from": lo, "mark": n, "lines": out}
+
+
 def score_one(task_dir, lang, out_file, log_entry, renderer, png_dir):
     task = json.loads((task_dir / "task.json").read_text())
     key = json.loads((task_dir / "key.json").read_text())
@@ -47,6 +62,8 @@ def score_one(task_dir, lang, out_file, log_entry, renderer, png_dir):
            **{m: 0 for m in METRICS}, "dgtype_ok": 0,
            "seconds": log_entry.get("seconds"), "llm_calls": log_entry.get("llm_calls"),
            "finish_reason": log_entry.get("finish_reason")}
+    # what each score is made of, for the leaderboard drill-down (details.<split>.json, not the CSV)
+    det = row["_detail"] = {}
     if not out_file.exists():
         row.update(failed=True, fail_reason="missing output", cutoff=1)
         return row
@@ -55,6 +72,11 @@ def score_one(task_dir, lang, out_file, log_entry, renderer, png_dir):
         row.update(failed=True, fail_reason=f"{calls} LLM calls > {MAX_CALLS}")
         return row
     v = validate(out_file, dt)
+    det["validate"] = {k: v[k] for k in ("parse_error", "xsd_errors", "compressed", "dangling", "dgtype_problems",
+                                         "cutoff_reasons")}
+    errs = v["xsd_errors"] or v["cutoff_reasons"]
+    if errs:
+        det["validate"]["snippet"] = _snippet(out_file.read_text(encoding="utf-8", errors="replace"), errs[0])
     row["valid"] = int(v["parses"] and v["xsd_valid"])
     row["link_integrity"] = int(v["parses"] and v["link_integrity"])
     row["dgtype_ok"] = int(v["dgtype_ok"])
@@ -63,7 +85,11 @@ def score_one(task_dir, lang, out_file, log_entry, renderer, png_dir):
         row["fail_reason"] = "does not parse"
         return row
     try:
-        s = score(to_graph(out_file, dt), key, lang)
+        g = to_graph(out_file, dt)
+        s = score(g, key, lang)
+        det["graph"] = {"nodes": [{k: n[k] for k in ("id", "type", "label")} for n in g["nodes"]],
+                        "edges": [{k: e[k] for k in ("id", "type", "source", "target", "label")} for e in g["edges"]]}
+        det["node_map"], det["edge_map"] = s["node_map"], s["edge_map"]
         row.update({k: round(s[k], 4) for k in ("node_f1", "edge_f1", "node_p", "node_r", "edge_p", "edge_r")})
         row.update(n_out_nodes=s["n_out_nodes"], n_key_nodes=s["n_key_nodes"])
     except Exception as e:  # noqa: BLE001
@@ -76,7 +102,10 @@ def score_one(task_dir, lang, out_file, log_entry, renderer, png_dir):
             row["fail_reason"] = (row["fail_reason"] + "; " if row["fail_reason"] else "") + \
                 f"render: {r['error'] or 'blank image'}"[:200]
         states = r.get("states")
-    row["layout"] = layout_score(out_file, dt, states)["layout"]
+        det["render"] = {"error": r["error"], "nonblank": r["nonblank"]}
+    lay = layout_score(out_file, dt, states)
+    row["layout"] = lay["layout"]
+    det["layout"] = {k: lay.get(k) for k in ("pen", "counts", "error", "detail")}
     return row
 
 
@@ -161,6 +190,8 @@ def main(argv=None):
         w = csv.DictWriter(f, fieldnames=COLS, extrasaction="ignore")
         w.writeheader()
         w.writerows(rows)
+    (run / f"details.{a.split}.json").write_text(json.dumps(
+        {f"{r['task_id']}|{r['lang']}": r.get("_detail", {}) for r in rows}, ensure_ascii=False, separators=(",", ":")))
     summary = summarize(rows)
     summary["run"] = run_json
     summary["split"] = a.split
@@ -170,7 +201,7 @@ def main(argv=None):
     o = summary["overall"]
     print(f"{run.name} [{a.split}] n={o['n']} failed={o['failed']} " +
           " ".join(f"{m}={fmt(o[m], m)}" for m in METRICS))
-    print(f"wrote {run}/scores.{a.split}.csv, summary.{a.split}.json, report.{a.split}.md")
+    print(f"wrote {run}/scores.{a.split}.csv, summary.{a.split}.json, report.{a.split}.md, details.{a.split}.json")
 
 
 if __name__ == "__main__":

@@ -168,7 +168,7 @@ def score(out, key, lang="en"):
     return {"node_p": np_, "node_r": nr, "node_f1": nf, "edge_p": ep, "edge_r": er, "edge_f1": ef,
             "n_out_nodes": len(out["nodes"]), "n_key_nodes": len(key["nodes"]),
             "n_out_edges": len(out["edges"]), "n_key_edges": len(key["edges"]),
-            "node_map": nm, "missed_nodes": [n["id"] for n in key["nodes"] if n["id"] not in nm]}
+            "node_map": nm, "edge_map": dict(eh), "missed_nodes": [n["id"] for n in key["nodes"] if n["id"] not in nm]}
 
 
 def main(argv=None):

@@ -4,9 +4,10 @@
 Run by .github/workflows/leaderboard.yml on every push that touches runs/. Scoring always uses the
 answer keys and harness of the checked-out commit (main), never a branch's own copy.
 
-  leaderboard/runs/<run_id>/summary.<split>.json, report.<split>.md, scores.<split>.csv, meta.json
+  leaderboard/runs/<run_id>/summary.<split>.json, report.<split>.md, scores.<split>.csv, details.<split>.json, meta.json
   LEADERBOARD.md                 markdown tables (dev + test), one per hardware profile
-  site/index.html                the same as a web page (published with GitHub Pages)
+  site/index.html                the same as a web page with per-prompt drill-down (published with GitHub Pages)
+  site/runs/<run_id>/out/        the run's .drawio outputs, so the page can render them (not committed)
 
 Usage: python3 tools/ci_leaderboard.py [--refs 'refs/remotes/origin/*'] [--no-render] [--force]
 """
@@ -94,6 +95,7 @@ def main(argv=None):
     hh = harness_hash()
     LB.mkdir(parents=True, exist_ok=True)
     seen = {}
+    shutil.rmtree(ROOT / "site", ignore_errors=True)
     for ref in branches(a.refs):
         branch = ref.split("/", 3)[-1]
         for rid in runs_in(ref):
@@ -101,6 +103,8 @@ def main(argv=None):
             seen[key] = branch
             src = WORK / key
             extract(ref, rid, src)
+            if (src / "out").is_dir():
+                shutil.copytree(src / "out", ROOT / "site" / "runs" / key / "out", dirs_exist_ok=True)
             if not (src / "run.json").exists():
                 print(f"skip {branch}:{rid} (no run.json)")
                 continue
@@ -118,7 +122,7 @@ def main(argv=None):
                 run_all.main(args)
             dst.mkdir(parents=True, exist_ok=True)
             for f in src.glob("*.*"):
-                if f.name.startswith(("summary.", "report.", "scores.")):
+                if f.name.startswith(("summary.", "report.", "scores.", "details.")):
                     shutil.copy(f, dst / f.name)
             for split in splits:  # tag the branch in the summary for display
                 sf = dst / f"summary.{split}.json"

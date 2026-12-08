@@ -47,6 +47,13 @@ def _seg_intersect(p1, p2, p3, p4):
     return (d1 * d2 < 0) and (d3 * d4 < 0)
 
 
+def _cross_pt(p1, p2, p3, p4):
+    """Intersection point of two segments known to cross (for the detail overlay only)."""
+    d = (p2[0] - p1[0]) * (p4[1] - p3[1]) - (p2[1] - p1[1]) * (p4[0] - p3[0])
+    t = ((p3[0] - p1[0]) * (p4[1] - p3[1]) - (p3[1] - p1[1]) * (p4[0] - p3[0])) / (d or 1)
+    return (p1[0] + t * (p2[0] - p1[0]), p1[1] + t * (p2[1] - p1[1]))
+
+
 def _seg_rect(p, q, r, shrink=2):
     x, y, w, h = r[0] + shrink, r[1] + shrink, r[2] - 2 * shrink, r[3] - 2 * shrink
     if w <= 0 or h <= 0:
@@ -168,14 +175,14 @@ def layout_score(path, diagram_type=None, states=None):
         poly = [sp if (seq and sp) else centre(nodes[s]["r"])] + pts + [tp if (seq and tp) else centre(nodes[t]["r"])]
         if states and len(states.get("edges", {}).get(cid, [])) >= 2:
             poly = [tuple(p) for p in states["edges"][cid]]
-        edges.append((s, t, poly))
+        edges.append((s, t, poly, cid))
 
     def segs(poly):
         return list(zip(poly, poly[1:]))
 
     # edges through nodes
-    through = 0
-    for s, t, poly in edges:
+    through, through_l = 0, []
+    for s, t, poly, eid in edges:
         skip = {s, t}
         for cid, n in leaves.items():
             if cid in skip or (seq and n["type"] in ("lifeline", "actor")):
@@ -184,19 +191,23 @@ def layout_score(path, diagram_type=None, states=None):
                 continue
             if any(_seg_rect(p, q, n["r"]) for p, q in segs(poly)):
                 through += 1
+                through_l.append((eid, cid))
                 break
     p_through = through / max(1, len(edges))
 
     # crossings
-    cross = 0
+    cross, cross_l = 0, []
     if not seq:
         for i in range(len(edges)):
             for j in range(i + 1, len(edges)):
                 a, b = edges[i], edges[j]
                 if {a[0], a[1]} & {b[0], b[1]}:
                     continue
-                if any(_seg_intersect(p, q, u, v) for p, q in segs(a[2]) for u, v in segs(b[2])):
+                hit = next(((p, q, u, v) for p, q in segs(a[2]) for u, v in segs(b[2])
+                            if _seg_intersect(p, q, u, v)), None)
+                if hit:
                     cross += 1
+                    cross_l.append((a[3], b[3], _cross_pt(*hit)))
     p_cross = min(1.0, cross / max(1, len(edges)))
 
     # wasted space
@@ -208,13 +219,14 @@ def layout_score(path, diagram_type=None, states=None):
     p_space = max(0.0, 1 - density / 0.10)
 
     # labels
-    bad = 0
-    lab_nodes = [n for n in nodes.values() if not LABEL_OUTSIDE.search(n["type"]) and not n["container"]]
-    for n in lab_nodes:
+    bad, bad_l = 0, []
+    lab_nodes = [(cid, n) for cid, n in nodes.items() if not LABEL_OUTSIDE.search(n["type"]) and not n["container"]]
+    for cid, n in lab_nodes:
         text = n["label"].split(" ") if n["type"] in ("class", "abstractClass", "interface", "enumeration") else None
         lab = n["label"] if text is None else n["label"][:60]
         if not _label_fits(lab, n["r"][2], n["r"][3] if text is None else max(n["r"][3], 30), n["wrap"]):
             bad += 1
+            bad_l.append(cid)
     p_lab = bad / max(1, len(lab_nodes))
 
     pen = {"overlap": p_over, "through": p_through, "crossings": p_cross, "space": p_space, "labels": p_lab}
@@ -223,6 +235,15 @@ def layout_score(path, diagram_type=None, states=None):
     res["n_nodes"], res["n_edges"] = len(nodes), len(edges)
     res["counts"] = {"overlapping_nodes": len(over), "edges_through_nodes": through, "crossings": cross,
                      "density": round(density, 3), "labels_overflow": bad}
+    rnd = lambda v: round(v, 1)  # noqa: E731
+    # per-item findings behind each penalty, for the leaderboard drill-down; never used in the score
+    res["detail"] = {
+        "nodes": [{"id": cid, "r": [rnd(v) for v in n["r"]], "type": n["type"], "label": n["label"][:80],
+                   "container": n["container"]} for cid, n in nodes.items()],
+        "edges": [{"id": eid, "s": s, "t": t, "pts": [[rnd(x), rnd(y)] for x, y in poly]} for s, t, poly, eid in edges],
+        "overlap": sorted(over), "through": through_l,
+        "crossings": [[a, b, [rnd(pt[0]), rnd(pt[1])]] for a, b, pt in cross_l],
+        "bbox": [rnd(x0), rnd(y0), rnd(x1), rnd(y1)], "labels": bad_l, "seq": seq}
     return res
 
 
