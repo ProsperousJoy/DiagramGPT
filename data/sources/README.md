@@ -18,7 +18,7 @@ Every diagram here is a real diagram made by a person or an organisation, in its
 | ArchiMate | [gemma](archimate/gemma) — Dutch municipalities' reference architecture | 248 views | exchange XML | EUPL |
 | ArchiMate | [eira](archimate/eira) — EU interoperability reference architecture v4, v5, v6 | 14 views each | exchange XML / Archi | ISA Product License |
 | ArchiMate | [sara-sabr-ea-models](archimate/sara-sabr-ea-models) — Government of Canada EA models (+ Open Group aviation RA) | 12 models | Archi | CC0 (aviation RA restricted) |
-| ArchiMate | [ea-modelset](archimate/ea-modelset) — 977 models collected by TU Wien | 7,150 views | exchange XML | per model |
+| ArchiMate | [ea-modelset](archimate/ea-modelset) — 976 of the 977 models collected by TU Wien (one left out: leaked token) | about 7,150 views | exchange XML | per model |
 | UML | [pssm](uml/pssm) — test suite of the OMG PSSM specification | 215 (113 state machine, 93 activity, 9 class) | Papyrus (.uml XMI + .notation) | EPL 2.0 |
 | UML | [papyrus-uml-diagrams-org-examples](uml/papyrus-uml-diagrams-org-examples) — uml-diagrams.org examples in Papyrus | 8 | Papyrus | EPL 2.0 |
 | UML | [papyrus-projectmanagement](uml/papyrus-projectmanagement) | 4 class | Papyrus | EPL 1.0 |
