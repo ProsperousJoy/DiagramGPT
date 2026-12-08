@@ -1,0 +1,144 @@
+"""Score one model output against its task's reference diagram(s): every metric, read from the XML.
+
+Metrics (0-1; cutoff: lower is better):
+  valid          output parses and validates against the official XSD (UML: parses and contains UML elements)
+  cutoff         output is truncated (XML ends early, or the model stopped on its length limit)
+  element_f1     elements paired with the reference (same type, similar label)
+  relation_f1    relationships paired (same type, both ends paired)
+  nesting_f1     parent/child containment reproduced (None when neither diagram nests anything)
+  layout_match   reference's left/right and above/below relations reproduced (None without reference positions)
+  syntax         syntactic accuracy: official XSD + rules quoted from the specifications
+  match          headline: mean of element_f1 and relation_f1
+A task with several references (e.g. several solutions graded best by an expert) is scored against each and keeps
+the best by match.
+"""
+import json
+import statistics
+from functools import lru_cache
+from pathlib import Path
+
+from lxml import etree
+
+from . import archimate, bpmn, uml
+from .common import ROOT, parse, schema
+from .match import compare
+from .syntax import read, syntactic_accuracy
+
+METRICS = ["valid", "cutoff", "element_f1", "relation_f1", "nesting_f1", "layout_match", "syntax", "match"]
+TRUNCATION = ("Premature end of data", "EndTag: '</' not found", "Extra content at the end", "expected '>'",
+              "Couldn't find end of Start Tag", "AttValue: ' expected", "Unescaped '<'", "chunk is not well balanced")
+
+
+def _path(p):
+    p = Path(p)
+    return p if p.is_absolute() else ROOT / p
+
+
+@lru_cache(maxsize=256)
+def _bpmn(file):
+    return bpmn.read(_path(file))
+
+
+@lru_cache(maxsize=8)
+def _archimate_views(file):
+    return archimate.read_views(_path(file))  # every view of a file from one parse
+
+
+@lru_cache(maxsize=8)
+def _papyrus(notation):
+    return uml.read_papyrus_all(_path(notation))  # every diagram of a .notation from one parse
+
+
+def _ref(language, file, view=None, notation=None, diagram=None):
+    if language == "bpmn":
+        return _bpmn(file)
+    if language == "archimate":
+        views = _archimate_views(file)
+        if view not in views:
+            raise KeyError(f"view {view} is not in {file}")
+        return views[view]
+    graphs = _papyrus(notation)
+    if diagram not in graphs:
+        raise KeyError(f"diagram {diagram} is not in {notation}")
+    return graphs[diagram]
+
+
+def reference_graphs(task):
+    out = []
+    for r in task["references"]:
+        out.append(_ref(task["language"], r.get("file"), r.get("view"), r.get("notation"), r.get("diagram")))
+    return out
+
+
+def _headline(m):
+    vals = [v for v in (m.get("element_f1"), m.get("relation_f1")) if v is not None]
+    return statistics.mean(vals) if vals else 0.0
+
+
+def score(output_path, task, finish_reason=None):
+    language = task["language"]
+    row = {m: 0.0 for m in METRICS}
+    row.update(exists=False, failed=False, fail_reason="", cutoff=0)
+    detail = {}
+    p = Path(output_path)
+    if not p.exists():
+        row.update(failed=True, fail_reason="missing output", cutoff=1)
+        return row, detail
+    row["exists"] = True
+    try:
+        tree = parse(p)
+    except etree.XMLSyntaxError as e:
+        msg = str(e)
+        row["fail_reason"] = f"does not parse: {msg}"[:300]
+        row["cutoff"] = int(any(t in msg for t in TRUNCATION) or finish_reason == "length")
+        detail["parse_error"] = msg[:500]
+        return row, detail
+    row["cutoff"] = int(finish_reason == "length")
+    s = schema(language)
+    if s is not None:
+        row["valid"] = int(s.validate(tree))
+        detail["xsd_errors"] = [f"line {e.line}: {e.message}" for e in list(s.error_log)[:30]]
+    else:
+        row["valid"] = int(bool(uml.index([tree.getroot()])))
+    try:
+        g = read(language, p)
+    except Exception as e:  # noqa: BLE001
+        row["fail_reason"] = f"cannot read as {language}: {type(e).__name__}: {e}"[:300]
+        return row, detail
+    best, best_ref = None, None
+    for ref in reference_graphs(task):
+        m = compare(g, ref)
+        m["match"] = _headline(m)
+        if best is None or m["match"] > best["match"]:
+            best, best_ref = m, ref
+    for k in ("element_f1", "relation_f1", "nesting_f1", "layout_match", "match"):
+        row[k] = best[k]
+    syn = syntactic_accuracy(language, p, g)
+    row["syntax"] = syn["score"]
+    detail.update(match={k: v for k, v in best.items()}, readable=readable(best, g, best_ref), syntax=syn,
+                  reader_notes=g.notes[:50])
+    return row, detail
+
+
+def readable(m, out, ref):
+    """What paired, what the output missed and what it added, with types and labels (for people, not for scoring)."""
+    def n(g, i):
+        x = g.nodes.get(i, {})
+        return [x.get("type", "?"), x.get("label", "")]
+
+    def e(g, i):
+        x = next((y for y in g.edges if y["id"] == i), None)
+        if x is None:
+            return ["?", "", ""]
+        label = lambda end: (g.nodes.get(end) or {}).get("label") or end  # noqa: E731
+        return [x["type"], label(x["source"]), label(x["target"])]
+    return {"paired": [[*n(ref, r), out.nodes[o]["label"]] for r, o in m["node_map"].items()],
+            "missed_elements": [n(ref, i) for i in m["missed_elements"]],
+            "extra_elements": [n(out, i) for i in m["extra_elements"]],
+            "missed_relations": [e(ref, i) for i in m["missed_relations"]],
+            "extra_relations": [e(out, i) for i in m["extra_relations"]]}
+
+
+def load_tasks(manifest=None):
+    manifest = Path(manifest) if manifest else ROOT / "data" / "tasks" / "manifest.jsonl"
+    return {t["id"]: t for t in (json.loads(l) for l in manifest.read_text().splitlines() if l.strip())}

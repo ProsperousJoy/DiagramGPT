@@ -1,7 +1,0 @@
-ArchiSurance adalah perusahaan asuransi fiktif yang terbentuk dari penggabungan tiga perusahaan asuransi yang sebelumnya independen: Home & Away, yang menjual asuransi pemilik rumah dan asuransi perjalanan; PRO-FIT, yang menjual asuransi otomotif; dan Legally Yours, yang menjual asuransi biaya hukum. Setiap perusahaan terdahulu kini menjadi divisi dengan back office-nya sendiri, dan ArchiSurance menjual langsung kepada nasabah melalui cetak, web, dan pemasaran langsung.
-
-Buatlah tampilan Kerja Sama Aplikasi ArchiMate tentang bagaimana komponen aplikasi ArchiSurance, seperti sistem administrasi polis, CRM, dan portal web, bekerja sama satu sama lain.
-
-Tampilan ini menampilkan komponen aplikasi "Sistem Bank", komponen aplikasi "Home & Away Policy Administration", komponen aplikasi "Manajemen Data Polis", komponen aplikasi "Aplikasi Keuangan", komponen aplikasi "Akses Data Nasabah", komponen aplikasi "Aplikasi pusat panggilan", komponen aplikasi "Portal web", komponen aplikasi "Sistem CRM" dan komponen aplikasi "Penilaian Risiko".
-
-"Sistem Bank" melayani "Aplikasi Keuangan". "Administrasi Polis Home & Away" tersusun dari "Akses Data Nasabah". "Administrasi Polis Home & Away" tersusun dari "Manajemen Data Polis". "Aplikasi Keuangan" melayani "Administrasi Polis Home & Away". "Akses Data Nasabah" melayani "Aplikasi pusat panggilan". "Akses Data Nasabah" melayani "Penilaian Risiko". "Aplikasi pusat panggilan" melayani "Portal web". "Sistem CRM" melayani "Portal web". "Penilaian Risiko" melayani "Portal web".

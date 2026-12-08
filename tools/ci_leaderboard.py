@@ -2,14 +2,15 @@
 """Collect runs/<run_id>/ folders from every branch, score new or changed ones, rebuild the leaderboard.
 
 Run by .github/workflows/leaderboard.yml on every push that touches runs/. Scoring always uses the
-answer keys and harness of the checked-out commit (main), never a branch's own copy.
+reference diagrams (data/sources, data/tasks/manifest.jsonl) and harness of the checked-out commit (main), never a
+branch's own copy.
 
   leaderboard/runs/<run_id>/summary.<split>.json, report.<split>.md, scores.<split>.csv, details.<split>.json, meta.json
   LEADERBOARD.md                 markdown tables (dev + test), one per hardware profile
   site/index.html                the same as a web page with per-prompt drill-down (published with GitHub Pages)
-  site/runs/<run_id>/out/        the run's .drawio outputs, so the page can render them (not committed)
+  site/runs/<run_id>/out/        the run's output files, linked from the page (not committed)
 
-Usage: python3 tools/ci_leaderboard.py [--refs 'refs/remotes/origin/*'] [--no-render] [--force]
+Usage: python3 tools/ci_leaderboard.py [--refs 'refs/remotes/origin/*'] [--force]
 """
 import argparse, hashlib, json, shutil, subprocess, sys, tarfile, io, time
 from pathlib import Path
@@ -18,8 +19,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 LB = ROOT / "leaderboard" / "runs"
 WORK = ROOT / ".lb_work"
-HARNESS_FILES = ["tools/run_all.py", "tools/score_graph.py", "tools/layout_score.py", "tools/render.py",
-                 "tools/validate_drawio.py", "tools/drawio_to_graph.py", "schema/drawio.xsd", "schema/vocab.yaml"]
+HARNESS_GLOBS = ["tools/run_all.py", "tools/xmlscore/*.py", "schema/xsd/*/*.xsd", "schema/rules/*/*",
+                 "data/tasks/manifest.jsonl"]
 
 
 def git(*args, binary=False):
@@ -29,10 +30,10 @@ def git(*args, binary=False):
 
 def harness_hash():
     h = hashlib.sha256()
-    for f in HARNESS_FILES:
-        h.update((ROOT / f).read_bytes())
-    for f in sorted((ROOT / "data").glob("*/*/key.json")):
-        h.update(f.read_bytes())
+    for pattern in HARNESS_GLOBS:
+        for f in sorted(ROOT.glob(pattern)):
+            h.update(str(f.relative_to(ROOT)).encode())
+            h.update(f.read_bytes())
     return h.hexdigest()[:16]
 
 
@@ -79,16 +80,15 @@ def content_hash(d):
 
 
 def splits_present(d):
-    outs = {p.name.rsplit(".", 2)[0] for p in (d / "out").glob("*.drawio")} if (d / "out").exists() else set()
-    test = {p.name for p in (ROOT / "data/tasks").iterdir() if p.is_dir()}
-    dev = {p.name for p in (ROOT / "data/dev").iterdir() if p.is_dir()}
-    return [s for s, ids in (("dev", dev), ("test", test)) if outs & ids]
+    from xmlscore.score import load_tasks
+    outs = {p.name.split(".")[0] for p in (d / "out").iterdir() if p.is_file()} if (d / "out").exists() else set()
+    split_of = {t["id"]: t["split"] for t in load_tasks().values()}
+    return sorted({split_of[o] for o in outs if o in split_of})
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--refs", default="refs/remotes/origin/*")
-    ap.add_argument("--no-render", action="store_true")
     ap.add_argument("--force", action="store_true")
     a = ap.parse_args(argv)
     import run_all
@@ -118,7 +118,7 @@ def main(argv=None):
             splits = splits_present(src)
             print(f"scoring {branch}:{rid} splits={splits}", flush=True)
             for split in splits:
-                args = [str(src), "--split", split] + (["--no-render"] if a.no_render else [])
+                args = [str(src), "--split", split]
                 run_all.main(args)
             dst.mkdir(parents=True, exist_ok=True)
             for f in src.glob("*.*"):

@@ -1,6 +1,6 @@
 name: leaderboard
 
-# Scores every runs/<run_id>/ folder pushed to any branch with main's harness and answer keys,
+# Scores every runs/<run_id>/ folder pushed to any branch with main's harness and reference diagrams,
 # then updates LEADERBOARD.md on main and publishes the web page with GitHub Pages.
 on:
   push:
@@ -41,15 +41,13 @@ jobs:
           cache-dependency-path: requirements.txt
 
       - name: Install harness
-        run: |
-          pip install -r requirements.txt
-          python -m playwright install --with-deps chromium
+        run: pip install -r requirements.txt
 
-      - name: Cache embedding model and draw.io viewer
+      - name: Cache embedding model
         uses: actions/cache@v4
         with:
           path: ~/.cache/diagramgpt
-          key: diagramgpt-cache-v1
+          key: diagramgpt-cache-v2
 
       - name: Score runs and build leaderboard
         run: python tools/ci_leaderboard.py ${{ inputs.force && '--force' || '' }}

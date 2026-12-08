@@ -1,7 +1,0 @@
-ArchiSurance is a fictitious insurance company formed by merging three previously independent insurers: Home & Away, which sells homeowners' and travel insurance; PRO-FIT, which sells auto insurance; and Legally Yours, which sells legal expense insurance. Each former company is now a division with its own back office, and ArchiSurance sells directly to customers through print, web and direct marketing.
-
-Create an ArchiMate Application Co-operation view of how ArchiSurance's application components, such as the policy administration, CRM and web portal systems, work together.
-
-The view shows an application component "Bank System", an application component "Home & Away Policy Administration", an application component "Policy Data Management", an application component "Financial Application", an application component "Customer Data Access", an application component "Call center application", an application component "Web portal", an application component "CRM System" and an application component "Risk Assessment".
-
-"Bank System" serves "Financial Application". "Home & Away Policy Administration" is composed of "Customer Data Access". "Home & Away Policy Administration" is composed of "Policy Data Management". "Financial Application" serves "Home & Away Policy Administration". "Customer Data Access" serves "Call center application". "Customer Data Access" serves "Risk Assessment". "Call center application" serves "Web portal". "CRM System" serves "Web portal". "Risk Assessment" serves "Web portal".
