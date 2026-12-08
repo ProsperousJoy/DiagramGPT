@@ -1,0 +1,30 @@
+<mxfile host="DiagramGPT-oracle"><diagram id="d1" name="Page-1"><mxGraphModel><root>
+<mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="n1" value="" style="ellipse;fillColor=#000000;whiteSpace=wrap;html=1;dgType=initialNode;" vertex="1" parent="1"><mxGeometry x="20" y="20" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="n2" value="Terima tiket pesanan" style="rounded=1;whiteSpace=wrap;html=1;dgType=action;" vertex="1" parent="1"><mxGeometry x="100" y="20" width="180" height="50" as="geometry"/></mxCell>
+<mxCell id="n3" value="Periksa bahan" style="rounded=1;whiteSpace=wrap;html=1;dgType=action;" vertex="1" parent="1"><mxGeometry x="320" y="20" width="131" height="50" as="geometry"/></mxCell>
+<mxCell id="n4" value="" style="rhombus;whiteSpace=wrap;html=1;dgType=decision;" vertex="1" parent="1"><mxGeometry x="491" y="20" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="n5" value="Beli bahan yang kurang" style="rounded=1;whiteSpace=wrap;html=1;dgType=action;" vertex="1" parent="1"><mxGeometry x="571" y="20" width="194" height="50" as="geometry"/></mxCell>
+<mxCell id="n6" value="" style="rhombus;whiteSpace=wrap;html=1;dgType=merge;" vertex="1" parent="1"><mxGeometry x="805" y="20" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="n7" value="" style="fillColor=#000000;whiteSpace=wrap;html=1;dgType=fork;" vertex="1" parent="1"><mxGeometry x="885" y="20" width="80" height="8" as="geometry"/></mxCell>
+<mxCell id="n8" value="Masak hidangan utama" style="rounded=1;whiteSpace=wrap;html=1;dgType=action;" vertex="1" parent="1"><mxGeometry x="1005" y="20" width="180" height="50" as="geometry"/></mxCell>
+<mxCell id="n9" value="Siapkan minuman" style="rounded=1;whiteSpace=wrap;html=1;dgType=action;" vertex="1" parent="1"><mxGeometry x="1022.5" y="110" width="145" height="50" as="geometry"/></mxCell>
+<mxCell id="n10" value="" style="fillColor=#000000;whiteSpace=wrap;html=1;dgType=join;" vertex="1" parent="1"><mxGeometry x="1225" y="20" width="80" height="8" as="geometry"/></mxCell>
+<mxCell id="n11" value="Tata hidangan" style="rounded=1;whiteSpace=wrap;html=1;dgType=action;" vertex="1" parent="1"><mxGeometry x="1345" y="20" width="131" height="50" as="geometry"/></mxCell>
+<mxCell id="n12" value="Panggil pelayan" style="rounded=1;whiteSpace=wrap;html=1;dgType=action;" vertex="1" parent="1"><mxGeometry x="1516" y="20" width="145" height="50" as="geometry"/></mxCell>
+<mxCell id="n13" value="" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;dgType=activityFinal;" vertex="1" parent="1"><mxGeometry x="1701" y="20" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="e_1" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n1" target="n2"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_2" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n2" target="n3"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_3" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n3" target="n4"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_4" value="[cukup]" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n4" target="n6"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_5" value="[tidak cukup]" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n4" target="n5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_6" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n5" target="n6"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_7" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n6" target="n7"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_8" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n7" target="n8"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_9" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n7" target="n9"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_10" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n8" target="n10"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_11" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n9" target="n10"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_12" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n10" target="n11"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_13" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n11" target="n12"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_14" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n12" target="n13"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+</root></mxGraphModel></diagram></mxfile>

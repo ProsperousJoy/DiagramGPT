@@ -1,0 +1,20 @@
+<mxfile host="DiagramGPT-oracle"><diagram id="d1" name="Page-1"><mxGraphModel><root>
+<mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="n1" value="" style="ellipse;fillColor=#000000;whiteSpace=wrap;html=1;dgType=initialState;" vertex="1" parent="1"><mxGeometry x="20" y="20" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="n2" value="Available" style="rounded=1;whiteSpace=wrap;html=1;dgType=state;" vertex="1" parent="1"><mxGeometry x="100" y="20" width="103" height="50" as="geometry"/></mxCell>
+<mxCell id="n3" value="Borrowed" style="rounded=1;whiteSpace=wrap;html=1;dgType=state;" vertex="1" parent="1"><mxGeometry x="383" y="20" width="100" height="50" as="geometry"/></mxCell>
+<mxCell id="n4" value="Overdue" style="rounded=1;whiteSpace=wrap;html=1;dgType=state;" vertex="1" parent="1"><mxGeometry x="523" y="20" width="100" height="50" as="geometry"/></mxCell>
+<mxCell id="n5" value="Lost" style="rounded=1;whiteSpace=wrap;html=1;dgType=state;" vertex="1" parent="1"><mxGeometry x="663" y="20" width="100" height="50" as="geometry"/></mxCell>
+<mxCell id="n6" value="Reserved" style="rounded=1;whiteSpace=wrap;html=1;dgType=state;" vertex="1" parent="1"><mxGeometry x="243" y="20" width="100" height="50" as="geometry"/></mxCell>
+<mxCell id="n7" value="" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;dgType=finalState;" vertex="1" parent="1"><mxGeometry x="803" y="20" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="e_1" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n1" target="n2"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_2" value="borrow [member valid] / create loan" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n2" target="n3"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_3" value="return" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n3" target="n2"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_4" value="dueDatePassed" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n3" target="n4"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_5" value="return / charge fine" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n4" target="n2"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_6" value="60 days passed [not returned]" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n4" target="n5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_7" value="write off" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n5" target="n7"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_8" value="reserve" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n2" target="n6"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_9" value="pickUp / create loan" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n6" target="n3"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_10" value="holdExpired" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n6" target="n2"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+</root></mxGraphModel></diagram></mxfile>

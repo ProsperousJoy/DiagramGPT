@@ -1,0 +1,21 @@
+<mxfile><diagram name="Page-1"><mxGraphModel><root>
+<mxCell id="0"/>
+<mxCell id="1" parent="0"/>
+<mxCell id="2" value="Passenger" style="shape=umlActor;whiteSpace=wrap;html=1;dgType=actor;" vertex="1" parent="1"><mxGeometry x="160" y="80" width="30" height="60" as="geometry"/></mxCell>
+<mxCell id="3" value="Ride App" style="shape=umlLifeline;whiteSpace=wrap;html=1;dgType=lifeline;" vertex="1" parent="1"><mxGeometry x="320" y="40" width="100" height="600" as="geometry"/></mxCell>
+<mxCell id="4" value="Matching Service" style="shape=umlLifeline;whiteSpace=wrap;html=1;dgType=lifeline;" vertex="1" parent="1"><mxGeometry x="560" y="40" width="100" height="600" as="geometry"/></mxCell>
+<mxCell id="5" value="Driver" style="shape=umlActor;whiteSpace=wrap;html=1;dgType=actor;" vertex="1" parent="1"><mxGeometry x="800" y="80" width="30" height="60" as="geometry"/></mxCell>
+<mxCell id="6" value="Wallet" style="shape=umlLifeline;whiteSpace=wrap;html=1;dgType=lifeline;" vertex="1" parent="1"><mxGeometry x="1040" y="40" width="100" height="600" as="geometry"/></mxCell>
+<mxCell id="7" value="requestRide" style="shape=umlLifeline;whiteSpace=wrap;html=1;dgType=actor;" vertex="1" parent="1"><mxGeometry x="160" y="80" width="30" height="60" as="geometry"/></mxCell>
+<mxCell id="8" value="" style="html=1;dgType=syncMessage;dgOrder=1;" edge="1" parent="1" source="2" target="3"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="9" value="findDriver" style="html=1;dgType=syncMessage;dgOrder=2;" edge="1" parent="1" source="3" target="4"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="10" value="offerRide" style="html=1;dgType=asyncMessage;dgOrder=3;" edge="1" parent="1" source="4" target="5"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="11" value="accept" style="html=1;dgType=replyMessage;dgOrder=4;" edge="1" parent="1" source="5" target="4"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="12" value="driverAssigned" style="html=1;dgType=replyMessage;dgOrder=5;" edge="1" parent="1" source="4" target="3"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="13" value="driverDetails" style="html=1;dgType=replyMessage;dgOrder=6;" edge="1" parent="1" source="3" target="2"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="14" value="startTrip" style="html=1;dgType=syncMessage;dgOrder=7;" edge="1" parent="1" source="5" target="3"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="15" value="endTrip" style="html=1;dgType=syncMessage;dgOrder=8;" edge="1" parent="1" source="5" target="3"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="16" value="debitFare" style="html=1;dgType=syncMessage;dgOrder=9;" edge="1" parent="1" source="3" target="6"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="17" value="paid" style="html=1;dgType=replyMessage;dgOrder=10;" edge="1" parent="1" source="6" target="3"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="18" value="sendReceipt" style="html=1;dgType=asyncMessage;dgOrder=11;" edge="1" parent="1" source="3" target="2"><mxGeometry relative="1" as="geometry"/></mxCell>
+</root></mxGraphModel></diagram></mxfile>

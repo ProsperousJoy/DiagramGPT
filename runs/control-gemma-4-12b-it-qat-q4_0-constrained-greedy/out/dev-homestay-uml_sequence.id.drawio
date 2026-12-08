@@ -1,0 +1,17 @@
+<mxfile><diagram name="Page-1"><mxGraphModel><root>
+<mxCell id="0"/>
+<mxCell id="1" parent="0"/>
+<mxCell id="2" value="Tamu" style="shape=umlActor;whiteSpace=wrap;html=1;dgType=actor;" vertex="1" parent="1"><mxGeometry x="160" y="80" width="30" height="60" as="geometry"/></mxCell>
+<mxCell id="3" value="Aplikasi pemesanan" style="shape=umlLifeline;whiteSpace=wrap;html=1;dgType=lifeline;" vertex="1" parent="1"><mxGeometry x="320" y="40" width="120" height="480" as="geometry"/></mxCell>
+<mxCell id="4" value="Tuan rumah" style="shape=umlLifeline;whiteSpace=wrap;html=1;dgType=lifeline;" vertex="1" parent="1"><mxGeometry x="600" y="40" width="120" height="480" as="geometry"/></mxCell>
+<mxCell id="5" value="Gerbang pembayaran" style="shape=umlLifeline;whiteSpace=wrap;html=1;dgType=lifeline;" vertex="1" parent="1"><mxGeometry x="880" y="40" width="120" height="480" as="geometry"/></mxCell>
+<mxCell id="6" value="cari kamar" style="shape=umlLifeline;whiteSpace=wrap;html=1;dgType=actor;" vertex="1" parent="1"><mxGeometry x="160" y="80" width="30" height="60" as="geometry"/></mxCell>
+<mxCell id="7" value="" style="html=1;dgType=syncMessage;dgOrder=1;" edge="1" parent="1" source="2" target="3"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="8" value="kamar tersedia" style="html=1;dgType=replyMessage;dgOrder=2;" edge="1" parent="1" source="3" target="2"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="9" value="pesan kamar" style="html=1;dgType=syncMessage;dgOrder=3;" edge="1" parent="1" source="2" target="3"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="10" value="beri tahu pemesanan" style="html=1;dgType=asyncMessage;dgOrder=4;" edge="1" parent="1" source="3" target="4"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="11" value="konfirmasi pemesanan" style="html=1;dgType=syncMessage;dgOrder=5;" edge="1" parent="1" source="4" target="3"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="12" value="tagih uang muka" style="html=1;dgType=syncMessage;dgOrder=6;" edge="1" parent="1" source="3" target="5"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="13" value="pembayaran berhasil" style="html=1;dgType=replyMessage;dgOrder=7;" edge="1" parent="1" source="5" target="3"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="14" value="bukti konfirmasi pemesanan" style="html=1;dgType=replyMessage;dgOrder=8;" edge="1" parent="1" source="3" target="2"><mxGeometry relative="1" as="geometry"/></mxCell>
+</root></mxGraphModel></diagram></mxfile>

@@ -1,0 +1,36 @@
+<mxfile host="DiagramGPT-oracle"><diagram id="d1" name="Page-1"><mxGraphModel><root>
+<mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="n1" value="" style="ellipse;fillColor=#000000;whiteSpace=wrap;html=1;dgType=initialNode;" vertex="1" parent="1"><mxGeometry x="20" y="20" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="n2" value="" style="rhombus;whiteSpace=wrap;html=1;dgType=merge;" vertex="1" parent="1"><mxGeometry x="100" y="20" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="n3" value="Enter destination" style="rounded=1;whiteSpace=wrap;html=1;dgType=action;" vertex="1" parent="1"><mxGeometry x="180" y="20" width="159" height="50" as="geometry"/></mxCell>
+<mxCell id="n4" value="Show fare estimate" style="rounded=1;whiteSpace=wrap;html=1;dgType=action;" vertex="1" parent="1"><mxGeometry x="379" y="20" width="166" height="50" as="geometry"/></mxCell>
+<mxCell id="n5" value="" style="rhombus;whiteSpace=wrap;html=1;dgType=decision;" vertex="1" parent="1"><mxGeometry x="585" y="20" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="n6" value="Request ride" style="rounded=1;whiteSpace=wrap;html=1;dgType=action;" vertex="1" parent="1"><mxGeometry x="665" y="20" width="124" height="50" as="geometry"/></mxCell>
+<mxCell id="n7" value="Match driver" style="rounded=1;whiteSpace=wrap;html=1;dgType=action;" vertex="1" parent="1"><mxGeometry x="829" y="20" width="124" height="50" as="geometry"/></mxCell>
+<mxCell id="n8" value="" style="fillColor=#000000;whiteSpace=wrap;html=1;dgType=fork;" vertex="1" parent="1"><mxGeometry x="993" y="20" width="80" height="8" as="geometry"/></mxCell>
+<mxCell id="n9" value="Drive to pickup" style="rounded=1;whiteSpace=wrap;html=1;dgType=action;" vertex="1" parent="1"><mxGeometry x="1127" y="20" width="145" height="50" as="geometry"/></mxCell>
+<mxCell id="n10" value="Track driver on map" style="rounded=1;whiteSpace=wrap;html=1;dgType=action;" vertex="1" parent="1"><mxGeometry x="1113" y="110" width="173" height="50" as="geometry"/></mxCell>
+<mxCell id="n11" value="" style="fillColor=#000000;whiteSpace=wrap;html=1;dgType=join;" vertex="1" parent="1"><mxGeometry x="1326" y="20" width="80" height="8" as="geometry"/></mxCell>
+<mxCell id="n12" value="Ride to destination" style="rounded=1;whiteSpace=wrap;html=1;dgType=action;" vertex="1" parent="1"><mxGeometry x="1446" y="20" width="173" height="50" as="geometry"/></mxCell>
+<mxCell id="n13" value="Pay fare" style="rounded=1;whiteSpace=wrap;html=1;dgType=action;" vertex="1" parent="1"><mxGeometry x="1659" y="20" width="100" height="50" as="geometry"/></mxCell>
+<mxCell id="n14" value="Receipt" style="whiteSpace=wrap;html=1;dgType=objectNode;" vertex="1" parent="1"><mxGeometry x="1799" y="20" width="100" height="50" as="geometry"/></mxCell>
+<mxCell id="n15" value="Rate driver" style="rounded=1;whiteSpace=wrap;html=1;dgType=action;" vertex="1" parent="1"><mxGeometry x="1939" y="20" width="117" height="50" as="geometry"/></mxCell>
+<mxCell id="n16" value="" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;dgType=activityFinal;" vertex="1" parent="1"><mxGeometry x="2096" y="20" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="e_1" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n1" target="n2"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_2" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n2" target="n3"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_3" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n3" target="n4"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_4" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n4" target="n5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_5" value="[fare accepted]" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n5" target="n6"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_6" value="[fare rejected]" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n5" target="n2"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_7" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n6" target="n7"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_8" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n7" target="n8"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_9" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n8" target="n9"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_10" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n8" target="n10"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_11" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n9" target="n11"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_12" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n10" target="n11"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_13" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n11" target="n12"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_14" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n12" target="n13"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_15" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=objectFlow;" edge="1" parent="1" source="n13" target="n14"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_16" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=objectFlow;" edge="1" parent="1" source="n14" target="n15"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_17" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=controlFlow;" edge="1" parent="1" source="n15" target="n16"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+</root></mxGraphModel></diagram></mxfile>

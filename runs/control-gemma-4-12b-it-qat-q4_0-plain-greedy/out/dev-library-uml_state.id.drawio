@@ -1,0 +1,95 @@
+<mxfile><diagram name="Siklus Hidup Eksemplar Buku">
+<mxGraphModel>
+<root>
+<mxCell id="0"/>
+<mxCell id="1" parent="0"/>
+<mxCell id="2" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+<mxGeometry x="300" y="380" width="20" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="3" value="Tersedia" style="ellipse;html=1;whiteSpace=wrap;rounded=1;" vertex="1" parent="1">
+<mxGeometry x="260" y="360" width="120" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="4" value="Dipinjam" style="ellipse;html=1;whiteSpace=wrap;rounded=1;" vertex="1" parent="1">
+<mxGeometry x="480" y="360" width="120" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="5" value="Terlambat" style="ellipse;html=1;whiteSpace=wrap;rounded=1;" vertex="1" parent="1">
+<mxGeometry x="760" y="360" width="120" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="6" value="Hilang" style="ellipse;html=1;whiteSpace=wrap;rounded=1;" vertex="1" parent="1">
+<mxGeometry x="1040" y="360" width="120" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="7" value="Dipesan" style="ellipse;html=1;whiteSpace=wrap;rounded=1;" vertex="1" parent="1">
+<mxGeometry x="260" y="180" width="120" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="8" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+<mxGeometry x="1180" y="380" width="20" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="2" target="3">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="10" value="pinjam [anggota valid] / buat peminjaman" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="3" target="4">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="11" value="kembalikan" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="4" target="3">
+<mxGeometry relative="1" as="geometry">
+<mxPoint x="420" y="390" as="sourcePoint"/>
+<mxPoint x="320" y="390" as="targetPoint"/>
+<Array as="points">
+<mxPoint x="420" y="420"/>
+<mxPoint x="320" y="420"/>
+</Array>
+</mxGeometry>
+</mxCell>
+<mxCell id="12" value="jatuh tempo terlewati" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="4" target="5">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="13" value="kembalikan / kenakan denda" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="5" target="3">
+<mxGeometry relative="1" as="geometry">
+<mxPoint x="700" y="390" as="sourcePoint"/>
+<mxPoint x="320" y="390" as="targetPoint"/>
+<Array as="points">
+<mxPoint x="700" y="420"/>
+<mxPoint x="320" y="420"/>
+</Array>
+</mxGeometry>
+</mxCell>
+<mxCell id="14" value="60 hari berlalu [tidak dikembalikan]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="5" target="6">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="15" value="hapus sebagai hilang" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="6" target="8">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="16" value="pesan" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="3" target="7">
+<mxGeometry relative="1" as="geometry">
+<mxPoint x="320" y="310" as="sourcePoint"/>
+<mxPoint x="320" y="240" as="targetPoint"/>
+<Array as="points">
+<mxPoint x="320" y="310"/>
+<mxPoint x="320" y="240"/>
+</Array>
+</mxGeometry>
+</mxCell>
+<mxCell id="17" value="ambil / buat peminjaman" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="7" target="4">
+<mxGeometry relative="1" as="geometry">
+<mxPoint x="380" y="240" as="sourcePoint"/>
+<mxPoint x="540" y="240" as="targetPoint"/>
+<Array as="points">
+<mxPoint x="540" y="240"/>
+<mxPoint x="540" y="390"/>
+</Array>
+</mxGeometry>
+</mxCell>
+<mxCell id="18" value="masa tahan habis" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="7" target="3">
+<mxGeometry relative="1" as="geometry">
+<mxPoint x="260" y="240" as="sourcePoint"/>
+<mxPoint x="260" y="390" as="targetPoint"/>
+<Array as="points">
+<mxPoint x="260" y="310"/>
+<mxPoint x="260" y="390"/>
+</Array>
+</mxGeometry>
+</mxCell>
+</root>
+</mxGraphModel>
+</diagram>
+</mxfile>

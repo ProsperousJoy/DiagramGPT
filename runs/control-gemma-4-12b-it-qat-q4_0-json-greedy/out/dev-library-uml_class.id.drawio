@@ -1,0 +1,28 @@
+<mxfile host="DiagramGPT-oracle"><diagram id="d1" name="Page-1"><mxGraphModel><root>
+<mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="n1" value="Orang" style="swimlane;fontStyle=3;whiteSpace=wrap;html=1;dgType=abstractClass;" vertex="1" parent="1"><mxGeometry x="519" y="20" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="n2" value="Anggota" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="349.5" y="20" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="n3" value="Pustakawan" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="20" y="20" width="110" height="40" as="geometry"/></mxCell>
+<mxCell id="n4" value="Buku" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="519" y="100" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="n5" value="Penulis" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="659" y="20" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="n6" value="Kategori" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="659" y="100" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="n7" value="Eksemplar" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="348" y="100" width="103" height="40" as="geometry"/></mxCell>
+<mxCell id="n8" value="Cabang" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="25" y="100" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="n9" value="Peminjaman" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="170" y="20" width="110" height="40" as="geometry"/></mxCell>
+<mxCell id="n10" value="Pemesanan" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="23.5" y="180" width="103" height="40" as="geometry"/></mxCell>
+<mxCell id="n11" value="Denda" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="25" y="260" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="n12" value="Status peminjaman" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=enumeration;" vertex="1" parent="1"><mxGeometry x="320" y="180" width="159" height="40" as="geometry"/></mxCell>
+<mxCell id="e_1" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;dgType=generalization;" edge="1" parent="1" source="n2" target="n1"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_2" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;dgType=generalization;" edge="1" parent="1" source="n3" target="n1"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_3" value="ditulis oleh" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n4" target="n5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_4" value="termasuk dalam" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n4" target="n6"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_5" value="salinan dari" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n7" target="n4"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_6" value="menyimpan" style="edgeStyle=orthogonalEdgeStyle;html=1;startArrow=diamondThin;startFill=0;endArrow=none;dgType=aggregation;" edge="1" parent="1" source="n8" target="n7"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_7" value="dipinjam oleh" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n9" target="n2"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_8" value="mencakup" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n9" target="n7"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_9" value="dibuat oleh" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n10" target="n2"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_10" value="untuk" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n10" target="n4"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_11" value="dikenai untuk" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n11" target="n9"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_12" value="memproses" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n3" target="n9"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_13" value="status" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n9" target="n12"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+</root></mxGraphModel></diagram></mxfile>

@@ -1,0 +1,68 @@
+<mxfile><diagram name="Page-1"><mxGraphModel><root>
+<mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="2" value="Passenger App" style="shape=component; ARR; whiteSpace=true; html=1;" vertex="1" parent="1">
+<mxGeometry x="40" y="160" width="120" height="80" as="geometry"/>
+</mxCell>
+<mxCell id="3" value="Ride Service" style="shape=component; ARR; whiteSpace=true; html=1;" vertex="1" parent="1">
+<mxGeometry x="320" y="160" width="120" height="80" as="geometry"/>
+</mxCell>
+<mxCell id="4" value="Matching Service" style="shape=component; ARR; whiteSpace=true; html=1;" vertex="1" parent="1">
+<mxGeometry x="640" y="160" width="120" height="80" as="geometry"/>
+</mxCell>
+<mxCell id="5" value="Payment Service" style="shape=component; ARR; whiteSpace=true; html=1;" vertex="1" parent="1">
+<mxGeometry x="320" y="400" width="120" height="80" as="geometry"/>
+</mxCell>
+<mxCell id="6" value="Maps Adapter" style="shape=component; ARR; whiteSpace=true; html=1;" vertex="1" parent="1">
+<mxGeometry x="640" y="400" width="120" height="80" as="geometry"/>
+</mxCell>
+<mxCell id="7" value="IRideRequest" style="shape=interface; whiteSpace=true; html=1;" vertex="1" parent="1">
+<mxGeometry x="200" y="160" width="80" height="80" as="geometry"/>
+</mxCell>
+<mxCell id="8" value="IMatching" style="shape=interface; whiteSpace=true; html=1;" vertex="1" parent="1">
+<mxGeometry x="520" y="160" width="80" height="80" as="geometry"/>
+</mxCell>
+<mxCell id="9" value="IPayment" style="shape=interface; whiteSpace=true; html=1;" vertex="1" parent="1">
+<mxGeometry x="340" y="400" width="80" height="80" as="geometry"/>
+</mxCell>
+<mxCell id="10" value="IMap" style="shape=interface; whiteSpace=true; html=1;" vertex="1" parent="1">
+<mxGeometry x="660" y="400" width="80" height="80" as="geometry"/>
+</mxCell>
+<mxCell id="11" style="edgeStyle=none; html=1; dashed=1; endArrow=open; source=2; target=7;" edge="1" parent="1">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="12" style="edgeStyle=none; html=1; dashed=1; endArrow=open; source=3; target=7;" edge="1" parent="1">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="13" style="edgeStyle=none; html=1; dashed=1; endArrow=open; source=3; target=8;" edge="1" parent="1">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="14" style="edgeStyle=none; html=1; dashed=1; endArrow=open; source=3; target=9;" edge="1" parent="1">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="15" style="edgeStyle=none; html=1; dashed=1; endArrow=open; source=4; target=8;" edge="1" parent="1">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="16" style="edgeStyle=none; html=1; dashed=1; endArrow=open; source=5; target=9;" edge="1" parent="1">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="17" style="edgeStyle=none; html=1; dashed=1; endArrow=open; source=6; target=10;" edge="1" parent="1">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="18" style="edgeStyle=none; html=1; dashed=1; endArrow=open; source=4; target=10;" edge="1" parent="1">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="19" style="edgeStyle=none; html=1; dashed=1; endArrow=open; source=2; target=3;" edge="1" parent="1">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="20" style="edgeStyle=none; html=1; dashed=1; endArrow=open; source=3; target=4;" edge="1" parent="1">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="21" style="edgeStyle=none; html=1; dashed=1; endArrow=open; source=3; target=5;" edge="1" parent="1">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="22" style="edgeStyle=none; html=1; dashed=1; endArrow=open; source=4; target=6;" edge="1" parent="1">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+</root>
+</mxGraphModel>
+</diagram></mxfile>

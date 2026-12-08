@@ -1,0 +1,252 @@
+<mxfile><diagram name="Homestay Pelangi Collaboration">
+<mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1600">
+<root>
+<mxCell id="0"/>
+<mxCell id="1" parent="0"/>
+<mxCell id="pool1" value="Tamu" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+<mxGeometry x="40" y="40" width="600" height="600" as="geometry"/>
+</mxCell>
+<mxCell id="lane1" value="" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="pool1">
+<mxGeometry x="0" y="0" width="600" height="600" as="geometry"/>
+</mxCell>
+<mxCell id="start1" value="Butuh kamar" style="startEvent;whiteSpace=wrap;html=1;" vertex="1" parent="lane1">
+<mxGeometry x="40" y="280" width="36" height="36" as="geometry"/>
+</mxCell>
+<mxCell id="task1" value="Ajukan pemesanan" style="task;whiteSpace=wrap;html=1;" vertex="1" parent="lane1">
+<mxGeometry x="120" y="270" width="100" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="recv1" value="Terima penawaran" style="receiveTask;whiteSpace=wrap;html=1;" vertex="1" parent="lane1">
+<mxGeometry x="280" y="270" width="100" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="gw1" value="Terima penawaran?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="lane1">
+<mxGeometry x="430" y="260" width="100" height="80" as="geometry"/>
+</mxCell>
+<mxCell id="task2" value="Bayar uang muka" style="task;whiteSpace=wrap;html=1;" vertex="1" parent="lane1">
+<mxGeometry x="600" y="180" width="100" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="recv2" value="Terima konfirmasi" style="receiveTask;whiteSpace=wrap;html=1;" vertex="1" parent="lane1">
+<mxGeometry x="780" y="180" width="100" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="task3" value="Check-in" style="task;whiteSpace=wrap;html=1;" vertex="1" parent="lane1">
+<mxGeometry x="940" y="180" width="100" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="end1" value="Menginap dimulai" style="endEvent;whiteSpace=wrap;html=1;" vertex="1" parent="lane1">
+<mxGeometry x="1100" y="200" width="36" height="36" as="geometry"/>
+</mxCell>
+<mxCell id="end2" value="Pemesanan dibatalkan" style="endEvent;whiteSpace=wrap;html=1;" vertex="1" parent="lane1">
+<mxGeometry x="600" y="400" width="36" height="36" as="geometry"/>
+</mxCell>
+<mxCell id="flow1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="lane1" source="start1" target="task1">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="flow2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="lane1" source="task1" target="recv1">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="flow3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="lane1" source="recv1" target="gw1">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="flow4" value="ya" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="lane1" source="gw1" target="task2">
+<mxGeometry relative="1" as="geometry">
+<Array as="points">
+<mxPoint x="530" y="210"/>
+<mxPoint x="650" y="210"/>
+</Array>
+</mxGeometry>
+</mxCell>
+<mxCell id="flow5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="lane1" source="gw1" target="end2">
+<mxGeometry relative="1" as="geometry">
+<Array as="points">
+<mxPoint x="530" y="420"/>
+<mxPoint x="618" y="420"/>
+</mxGeometry>
+</mxCell>
+<mxCell id="flow6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="lane1" source="task2" target="recv2">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="flow7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="lane1" source="recv2" target="task3">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="flow8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="lane1" source="task3" target="end1">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+</mxCell>
+<mxCell id="pool2" value="Homestay" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+<mxGeometry x="700" y="40" width="600" height="600" as="geometry"/>
+</mxCell>
+<mxCell id="lane_host" value="Tuan rumah" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="pool2">
+<mxGeometry x="0" y="0" width="600" height="300" as="geometry"/>
+</mxCell>
+<mxCell id="lane_clean" value="Petugas kebersihan" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="pool2">
+<mxGeometry x="0" y="300" width="600" height="300" as="geometry"/>
+</mxCell>
+<mxCell id="start2" value="Permintaan pemesanan diterima" style="startEvent;whiteSpace=wrap;html=1;" vertex="1" parent="lane_host">
+<mxGeometry x="40" y="130" width="70" height="70" as="geometry"/>
+</mxCell>
+<mxCell id="task4" value="Periksa ketersediaan" style="task;whiteSpace=wrap;html=1;" vertex="1" parent="lane_host">
+<mxGeometry x="150" y="120" width="100" height="80" as="geometry"/>
+</mxCell>
+<mxCell id="gw2" value="Kamar kosong?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="lane_host">
+<mxGeometry x="300" y="110" width="100" height="100" as="geometry"/>
+</mxCell>
+<mxCell id="end3" value="Permintaan ditolak" style="endEvent;whiteSpace=wrap;html=1;" vertex="1" parent="lane_host">
+<mxGeometry x="480" y="130" width="36" height="36" as="geometry"/>
+</mxCell>
+<mxCell id="task5" value="Kirim penawaran" style="sendTask;whiteSpace=wrap;html=1;" vertex="1" parent="lane_host">
+<mxGeometry x="480" y="30" width="100" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="recv3" value="Terima uang muka" style="receiveTask;whiteSpace=wrap;html=1;" vertex="1" parent="lane_host">
+<mxGeometry x="650" y="120" width="100" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="timer1" value="48 jam" style="timerStartEvent;whiteSpace=wrap;html=1;" vertex="1" parent="lane_host">
+<mxGeometry x="780" y="120" width="40" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="task6" value="Lepaskan kamar" style="task;whiteSpace=wrap;html=1;" vertex="1" parent="lane_host">
+<mxGeometry x="880" y="120" width="80" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="end4" value="Pemesanan kedaluwarsa" style="endEvent;whiteSpace=wrap;html=1;" vertex="1" parent="lane_host">
+<mxGeometry x="1000" y="130" width="36" height="36" as="geometry"/>
+</mxCell>
+<mxCell id="gw3" value="" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="lane_host">
+<mxGeometry x="780" y="200" width="40" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="gw4" value="" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="lane_host">
+<mxGeometry x="1000" y="200" width="40" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="task7" value="Kirim konfirmasi" style="sendTask;whiteSpace=wrap;html=1;" vertex="1" parent="lane_host">
+<mxGeometry x="1080" y="30" width="100" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="task8" value="Bersihkan kamar" style="task;whiteSpace=wrap;html=1;" vertex="1" parent="lane_clean">
+<mxGeometry x="150" y="120" width="100" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="task9" value="Siapkan paket sambutan" style="task;whiteSpace=wrap;html=1;" vertex="1" parent="lane_clean">
+<mxGeometry x="300" y="120" width="100" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="task10" value="Sambut tamu" style="task;whiteSpace=wrap;html=1;" vertex="1" parent="lane_host">
+<mxGeometry x="1150" y="120" width="100" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="end5" value="Tamu disambut" style="endEvent;whiteSpace=wrap;html=1;" vertex="1" parent="lane_host">
+<mxGeometry x="1300" y="130" width="36" height="36" as="geometry"/>
+</mxCell>
+<mxCell id="flow_h1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="lane_host" source="start2" target="task4">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="flow_h2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="lane_host" source="task4" target="gw2">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="flow_h3" value="tidak" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="lane_host" source="gw2" target="end3">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="flow_h4" value="ya" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="lane_host" source="gw2" target="task5">
+<mxGeometry relative="1" as="geometry">
+<Array as="points">
+<mxPoint x="400" y="60"/>
+<mxPoint x="530" y="60"/>
+</mxGeometry>
+</mxCell>
+<mxCell id="flow_h5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="lane_host" source="task5" target="recv3">
+<mxGeometry relative="1" as="geometry">
+<Array as="points">
+<mxPoint x="530" y="150"/>
+</Array>
+</mxGeometry>
+</mxCell>
+<mxCell id="flow_h6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="lane_host" source="recv3" target="gw3">
+<mxGeometry relative="1" as="geometry">
+<Array as="points">
+<mxPoint x="700" y="220"/>
+</Array>
+</mxGeometry>
+</mxCell>
+<mxCell id="flow_h7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="lane_host" source="gw3" target="task7">
+<mxGeometry relative="1" as="geometry">
+<Array as="points">
+<mxPoint x="800" y="60"/>
+<mxPoint x="1130" y="60"/>
+</Array>
+</mxGeometry>
+</mxCell>
+<mxCell id="flow_h8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="lane_host" source="gw3" target="gw4">
+<mxGeometry relative="1" as="geometry">
+<Array as="points">
+<mxPoint x="800" y="220"/>
+<mxPoint x="1020" y="220"/>
+</mxGeometry>
+</mxCell>
+<mxCell id="flow_h9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="lane_host" source="gw4" target="task10">
+<mxGeometry relative="1" as="geometry">
+<Array as="points">
+<mxPoint x="1060" y="150"/>
+</Array>
+</mxGeometry>
+</mxCell>
+<mxCell id="flow_h10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="lane_host" source="task10" target="end5">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="flow_h11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="lane_host" source="recv3" target="task8">
+<mxGeometry relative="1" as="geometry">
+<Array as="points">
+<mxPoint x="700" y="350"/>
+</Array>
+</mxGeometry>
+</mxCell>
+<mxCell id="flow_h12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="lane_host" source="task8" target="task9">
+<mxGeometry relative="1" as="geometry">
+<Array as="points">
+<mxPoint x="250" y="350"/>
+</Array>
+</mxGeometry>
+</mxCell>
+<mxCell id="flow_h13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="lane_host" source="task9" target="gw4">
+<mxGeometry relative="1" as="geometry">
+<Array as="points">
+<mxPoint x="400" y="350"/>
+<mxPoint x="400" y="220"/>
+</mxGeometry>
+</mxCell>
+<mxCell id="flow_h14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="lane_host" source="timer1" target="task6">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="flow_h15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="lane_host" source="task6" target="end4">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="flow_h16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="lane_host" source="gw3" target="task10">
+<mxGeometry relative="1" as="geometry">
+<Array as="points">
+<mxPoint x="800" y="300"/>
+<mxPoint x="1150" y="300"/>
+</mxGeometry>
+</mxCell>
+</mxCell>
+<mxCell id="msg1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" edge="1" parent="1" source="task1" target="start2">
+<mxGeometry relative="1" as="geometry">
+<Array as="points">
+<mxPoint x="680" y="310"/>
+<mxPoint x="680" y="170"/>
+</mxGeometry>
+</mxCell>
+<mxCell id="msg2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;dashed=1;" edge="1" parent="1" source="task5" target="recv1">
+<mxGeometry relative="1" as="geometry">
+<Array as="points">
+<mxPoint x="850" y="100"/>
+<mxPoint x="330" y="100"/>
+</mxGeometry>
+</mxCell>
+<mxCell id="msg3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;dashed=1;" edge="1" parent="1" source="task2" target="recv3">
+<mxGeometry relative="1" as="geometry">
+<Array as="points">
+<mxPoint x="650" y="100"/>
+<mxPoint x="700" y="100"/>
+</mxGeometry>
+</mxCell>
+<mxCell id="msg4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;dashed=1;" edge="1" parent="1" source="task7" target="recv2">
+<mxGeometry relative="1" as="geometry">
+<Array as="points">
+<mxPoint x="1180" y="100"/>
+<mxPoint x="850" y="100"/>
+</mxGeometry>
+</mxCell>
+</mxCell>
+</root>
+</mxGraphModel>
+</diagram>
+</mxfile>

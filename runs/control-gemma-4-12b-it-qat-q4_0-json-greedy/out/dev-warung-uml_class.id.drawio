@@ -1,0 +1,26 @@
+<mxfile host="DiagramGPT-oracle"><diagram id="d1" name="Page-1"><mxGraphModel><root>
+<mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="n1" value="Pelanggan" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="44.5" y="20" width="103" height="40" as="geometry"/></mxCell>
+<mxCell id="n2" value="Pesanan" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="502" y="20" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="n3" value="Pelayan" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="46" y="100" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="n4" value="Meja" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="661" y="20" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="n5" value="Item pesanan" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="649" y="100" width="124" height="40" as="geometry"/></mxCell>
+<mxCell id="n6" value="Item menu" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="820" y="20" width="103" height="40" as="geometry"/></mxCell>
+<mxCell id="n7" value="Bahan" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="963" y="20" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="n8" value="Tagihan" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="362" y="20" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="n9" value="Pembayaran" style="swimlane;fontStyle=3;whiteSpace=wrap;html=1;dgType=abstractClass;" vertex="1" parent="1"><mxGeometry x="212" y="20" width="110" height="40" as="geometry"/></mxCell>
+<mxCell id="n10" value="Pembayaran tunai" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="20" y="180" width="152" height="40" as="geometry"/></mxCell>
+<mxCell id="n11" value="Pembayaran QRIS" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="23.5" y="260" width="145" height="40" as="geometry"/></mxCell>
+<mxCell id="n12" value="Status pesanan" style="swimlane;fontStyle=1;whiteSpace=wrap;html=1;dgType=enumeration;" vertex="1" parent="1"><mxGeometry x="642" y="180" width="138" height="40" as="geometry"/></mxCell>
+<mxCell id="e_1" value="memesan" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n1" target="n2"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_2" value="mencatat" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n3" target="n2"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_3" value="disajikan di" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n2" target="n4"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_4" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;startArrow=diamondThin;startFill=1;endArrow=none;dgType=composition;" edge="1" parent="1" source="n2" target="n5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_5" value="merujuk ke" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n5" target="n6"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_6" value="menggunakan" style="edgeStyle=orthogonalEdgeStyle;html=1;startArrow=diamondThin;startFill=0;endArrow=none;dgType=aggregation;" edge="1" parent="1" source="n6" target="n7"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_7" value="untuk" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n8" target="n2"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_8" value="melunasi" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n9" target="n8"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_9" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;dgType=generalization;" edge="1" parent="1" source="n10" target="n9"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_10" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;dgType=generalization;" edge="1" parent="1" source="n11" target="n9"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_11" value="status" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;dgType=association;" edge="1" parent="1" source="n2" target="n12"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+</root></mxGraphModel></diagram></mxfile>

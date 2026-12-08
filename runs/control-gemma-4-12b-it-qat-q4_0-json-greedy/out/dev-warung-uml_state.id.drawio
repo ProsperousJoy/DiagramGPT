@@ -1,0 +1,19 @@
+<mxfile host="DiagramGPT-oracle"><diagram id="d1" name="Page-1"><mxGraphModel><root>
+<mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="n1" value="" style="ellipse;fillColor=#000000;whiteSpace=wrap;html=1;dgType=initialState;" vertex="1" parent="1"><mxGeometry x="20" y="20" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="n2" value="Dipesan" style="rounded=1;whiteSpace=wrap;html=1;dgType=state;" vertex="1" parent="1"><mxGeometry x="100" y="20" width="100" height="50" as="geometry"/></mxCell>
+<mxCell id="n3" value="Dimasak" style="rounded=1;whiteSpace=wrap;html=1;dgType=state;" vertex="1" parent="1"><mxGeometry x="245" y="20" width="100" height="50" as="geometry"/></mxCell>
+<mxCell id="n4" value="Dibatalkan" style="rounded=1;whiteSpace=wrap;html=1;dgType=state;" vertex="1" parent="1"><mxGeometry x="240" y="110" width="110" height="50" as="geometry"/></mxCell>
+<mxCell id="n5" value="Siap" style="rounded=1;whiteSpace=wrap;html=1;dgType=state;" vertex="1" parent="1"><mxGeometry x="390" y="20" width="100" height="50" as="geometry"/></mxCell>
+<mxCell id="n6" value="Disajikan" style="rounded=1;whiteSpace=wrap;html=1;dgType=state;" vertex="1" parent="1"><mxGeometry x="530" y="20" width="103" height="50" as="geometry"/></mxCell>
+<mxCell id="n7" value="Dibayar" style="rounded=1;whiteSpace=wrap;html=1;dgType=state;" vertex="1" parent="1"><mxGeometry x="673" y="20" width="100" height="50" as="geometry"/></mxCell>
+<mxCell id="n8" value="" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;dgType=finalState;" vertex="1" parent="1"><mxGeometry x="813" y="20" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="e_1" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n1" target="n2"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_2" value="dapur menerima" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n2" target="n3"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_3" value="pelanggan membatalkan" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n2" target="n4"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_4" value="hidangan selesai" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n3" target="n5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_5" value="pelayan mengantar" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n5" target="n6"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_6" value="bayar tagihan [jumlah benar] / cetak struk" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n6" target="n7"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_7" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n7" target="n8"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_8" value="tanpa pembayaran" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=transition;" edge="1" parent="1" source="n4" target="n8"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+</root></mxGraphModel></diagram></mxfile>

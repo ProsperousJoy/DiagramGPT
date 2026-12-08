@@ -1,0 +1,98 @@
+<mxfile><diagram name="Page-1"><mxGraphModel><root>
+<mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="tp" value="Ticket Portal" style="shape=component; ARR_STYLE_FILL_NONE; whiteSpace=wrap;" vertex="1" parent="1">
+<mxGeometry x="40" y="160" width="120" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="os" value="Order Service" style="shape=component; ARR_STYLE_FILL_NONE; whiteSpace=wrap;" vertex="1" parent="1">
+<mxGeometry x="320" y="160" width="120" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="pa" value="Payment Adapter" style="shape=component; ARR_STYLE_FILL_NONE; whiteSpace=wrap;" vertex="1" parent="1">
+<mxGeometry x="640" y="40" width="120" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="tg" value="Ticket Generator" style="shape=component; ARR_STYLE_FILL_NONE; whiteSpace=wrap;" vertex="1" parent="1">
+<mxGeometry x="640" y="260" width="120" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="ns" value="Notification Service" style="shape=component; ARR_STYLE_FILL_NONE; whiteSpace=wrap;" vertex="1" parent="1">
+<mxGeometry x="920" y="260" width="120" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="gs" value="Gate Scanner" style="shape=component; ARR_STYLE_FILL_NONE; whiteSpace=wrap;" vertex="1" parent="1">
+<mxGeometry x="40" y="360" width="120" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="iOrder" value="IOrder" style="shape=providedInterface; whiteSpace=wrap;" vertex="1" parent="1">
+<mxGeometry x="240" y="170" width="40" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="iPay" value="IPayment" style="shape=providedInterface; whiteSpace=wrap;" vertex="1" parent="1">
+<mxGeometry x="660" y="60" width="40" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="iTick" value="ITicket" style="shape=providedInterface; whiteSpace=wrap;" vertex="1" parent="1">
+<mxGeometry x="660" y="280" width="40" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="iVal" value="IValidate" style="shape=providedInterface; whiteSpace=wrap;" vertex="1" parent="1">
+<mxGeometry x="660" y="340" width="40" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="iNot" value="INotify" style="shape=providedInterface; whiteSpace=wrap;" vertex="1" parent="1">
+<mxGeometry x="940" y="280" width="40" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="rOrder" value="" style="shape=requiredInterface; whiteSpace=wrap;" vertex="1" parent="1">
+<mxGeometry x="160" y="170" width="40" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="rPay" value="" style="shape=requiredInterface; whiteSpace=wrap;" vertex="1" parent="1">
+<mxGeometry x="440" y="170" width="40" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="rTick" value="" style="shape=requiredInterface; whiteSpace=wrap;" vertex="1" parent="1">
+<mxGeometry x="440" y="280" width="40" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="rNot" value="" style="shape=requiredInterface; whiteSpace=wrap;" vertex="1" parent="1">
+<mxGeometry x="660" y="280" width="40" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="rVal" value="" style="shape=requiredInterface; whiteSpace=wrap;" vertex="1" parent="1">
+<mxGeometry x="160" y="360" width="40" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="e1" value="provides" style="edgeStyle=none; dgType=provides;" edge="1" parent="1" source="os" target="iOrder">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="e2" value="provides" style="edgeStyle=none; dgType=provides;" edge="1" parent="1" source="pa" target="iPay">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="e3" value="provides" style="edgeStyle=none; dgType=provides;" edge="1" parent="1" source="tg" target="iTick">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="e4" value="provides" style="edgeStyle=none; dgType=provides;" edge="1" parent="1" source="tg" target="iVal">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="e5" value="provides" style="edgeStyle=none; dgType=provides;" edge="1" parent="1" source="ns" target="iNot">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="e6" value="requires" style="edgeStyle=none; dgType=requires;" edge="1" parent="1" source="tp" target="rOrder">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="e7" value="requires" style="edgeStyle=none; dgType=requires;" edge="1" parent="1" source="os" target="rPay">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="e8" value="requires" style="edgeStyle=none; dgType=requires;" edge="1" parent="1" source="os" target="rTick">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="e9" value="requires" style="edgeStyle=none; dgType=requires;" edge="1" parent="1" source="tg" target="rNot">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="e10" value="requires" style="edgeStyle=none; dgType=requires;" edge="1" parent="1" source="gs" target="rVal">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="e11" value="" style="edgeStyle=none; dgType=assembly;" edge="1" parent="1" source="tp" target="os">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="e12" value="" style="edgeStyle=none; dgType=assembly;" edge="1" parent="1" source="os" target="pa">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="e13" value="" style="edgeStyle=none; dgType=assembly;" edge="1" parent="1" source="os" target="tg">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="e14" value="" style="edgeStyle=none; dgType=assembly;" edge="1" parent="1" source="tg" target="ns">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="e15" value="" style="edgeStyle=none; dgType=assembly;" edge="1" parent="1" source="gs" target="tg">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+</root>
+</mxGraphModel>
+</diagram></mxfile>

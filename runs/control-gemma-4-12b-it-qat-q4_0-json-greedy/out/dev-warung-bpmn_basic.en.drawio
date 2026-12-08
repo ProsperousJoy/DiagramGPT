@@ -1,0 +1,25 @@
+<mxfile host="DiagramGPT-oracle"><diagram id="d1" name="Page-1"><mxGraphModel><root>
+<mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="n1" value="Customer sits down" style="ellipse;whiteSpace=wrap;html=1;dgType=startEvent;" vertex="1" parent="1"><mxGeometry x="20" y="20" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="n2" value="Take order" style="rounded=1;whiteSpace=wrap;html=1;dgType=userTask;" vertex="1" parent="1"><mxGeometry x="100" y="20" width="110" height="50" as="geometry"/></mxCell>
+<mxCell id="n3" value="Item in stock?" style="rhombus;whiteSpace=wrap;html=1;dgType=exclusiveGateway;" vertex="1" parent="1"><mxGeometry x="250" y="20" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="n4" value="Suggest alternative" style="rounded=1;whiteSpace=wrap;html=1;dgType=userTask;" vertex="1" parent="1"><mxGeometry x="330" y="20" width="173" height="50" as="geometry"/></mxCell>
+<mxCell id="n5" value="" style="rhombus;whiteSpace=wrap;html=1;dgType=exclusiveGateway;" vertex="1" parent="1"><mxGeometry x="543" y="20" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="n6" value="Cook meal" style="rounded=1;whiteSpace=wrap;html=1;dgType=serviceTask;" vertex="1" parent="1"><mxGeometry x="623" y="20" width="103" height="50" as="geometry"/></mxCell>
+<mxCell id="n7" value="Serve meal" style="rounded=1;whiteSpace=wrap;html=1;dgType=userTask;" vertex="1" parent="1"><mxGeometry x="766" y="20" width="110" height="50" as="geometry"/></mxCell>
+<mxCell id="n8" value="Present bill" style="rounded=1;whiteSpace=wrap;html=1;dgType=userTask;" vertex="1" parent="1"><mxGeometry x="916" y="20" width="124" height="50" as="geometry"/></mxCell>
+<mxCell id="n9" value="Receive payment" style="rounded=1;whiteSpace=wrap;html=1;dgType=userTask;" vertex="1" parent="1"><mxGeometry x="1080" y="20" width="145" height="50" as="geometry"/></mxCell>
+<mxCell id="n10" value="Clean table" style="rounded=1;whiteSpace=wrap;html=1;dgType=userTask;" vertex="1" parent="1"><mxGeometry x="1265" y="20" width="117" height="50" as="geometry"/></mxCell>
+<mxCell id="n11" value="Table free" style="ellipse;whiteSpace=wrap;html=1;dgType=endEvent;" vertex="1" parent="1"><mxGeometry x="1422" y="20" width="40" height="40" as="geometry"/></mxCell>
+<mxCell id="e_1" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n1" target="n2"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_2" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n2" target="n3"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_3" value="yes" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n3" target="n5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_4" value="no" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n3" target="n4"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_5" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n4" target="n5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_6" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n5" target="n6"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_7" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n6" target="n7"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_8" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n7" target="n8"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_9" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n8" target="n9"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_10" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n9" target="n10"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_11" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dgType=sequenceFlow;" edge="1" parent="1" source="n10" target="n11"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+</root></mxGraphModel></diagram></mxfile>

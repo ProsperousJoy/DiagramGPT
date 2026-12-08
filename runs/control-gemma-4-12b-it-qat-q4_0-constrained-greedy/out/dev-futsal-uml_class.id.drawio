@@ -1,0 +1,28 @@
+<mxfile><diagram name="Page-1"><mxGraphModel><root>
+<mxCell id="0"/>
+<mxCell id="1" parent="0"/>
+<mxCell id="2" value="Orang" style="swimlane;whiteSpace=wrap;html=1;dgType=abstractClass;" vertex="1" parent="1"><mxGeometry x="400" y="40" width="160" height="60" as="geometry"/></mxCell>
+<mxCell id="3" value="Pemain" style="swimlane;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="160" y="180" width="120" height="60" as="geometry"/></mxCell>
+<mxCell id="4" value="Pelatih" style="swimlane;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="640" y="180" width="120" height="60" as="geometry"/></mxCell>
+<mxCell id="5" value="Klub" style="swimlane;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="400" y="360" width="120" height="60" as="geometry"/></mxCell>
+<mxCell id="6" value="Tim" style="swimlane;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="400" y="580" width="120" height="60" as="geometry"/></mxCell>
+<mxCell id="7" value="Pertandingan" style="swimlane;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="100" y="850" width="120" height="60" as="geometry"/></mxCell>
+<mxCell id="8" value="Lapangan" style="swimlane;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="600" y="850" width="120" height="60" as="geometry"/></mxCell>
+<mxCell id="9" value="Pemesanan lapangan" style="swimlane;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="350" y="1050" width="140" height="60" as="geometry"/></mxCell>
+<mxCell id="10" value="Gol" style="swimlane;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="100" y="1150" width="120" height="60" as="geometry"/></mxCell>
+<mxCell id="11" value="Iuran keanggotaan" style="swimlane;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="10" y="180" width="120" height="60" as="geometry"/></mxCell>
+<mxCell id="12" value="Posisi" style="swimlane;whiteSpace=wrap;html=1;dgType=enumeration;" vertex="1" parent="1"><mxGeometry x="280" y="180" width="120" height="60" as="geometry"/></mxCell>
+<mxCell id="13" value="" style="html=1;dgType=generalization;" edge="1" parent="1" source="3" target="2"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="14" value="" style="html=1;dgType=generalization;" edge="1" parent="1" source="4" target="2"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="15" value="" style="html=1;dgType=aggregation;" edge="1" parent="1" source="5" target="6"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="16" value="" style="html=1;dgType=aggregation;" edge="1" parent="1" source="6" target="3"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="17" value="memimpin" style="html=1;dgType=association;" edge="1" parent="1" source="4" target="6"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="18" value="dimainkan oleh" style="html=1;dgType=association;" edge="1" parent="1" source="7" target="6"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="19" value="diadakan di" style="html=1;dgType=association;" edge="1" parent="1" source="7" target="8"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="20" value="memesan" style="html=1;dgType=association;" edge="1" parent="1" source="9" target="8"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="21" value="dibuat oleh" style="html=1;dgType=association;" edge="1" parent="1" source="9" target="6"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="22" value="membayar" style="html=1;dgType=association;" edge="1" parent="1" source="3" target="11"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="23" value="bermain sebagai" style="html=1;dgType=association;" edge="1" parent="1" source="3" target="12"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="24" value="" style="html=1;dgType=composition;" edge="1" parent="1" source="7" target="10"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="25" value="dicetak oleh" style="html=1;dgType=association;" edge="1" parent="1" source="10" target="3"><mxGeometry relative="1" as="geometry"/></mxCell>
+</root></mxGraphModel></diagram></mxfile>

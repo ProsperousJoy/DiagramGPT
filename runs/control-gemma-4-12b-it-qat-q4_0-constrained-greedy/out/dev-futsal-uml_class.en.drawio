@@ -1,0 +1,28 @@
+<mxfile><diagram name="Page-1"><mxGraphModel><root>
+<mxCell id="0"/>
+<mxCell id="1" parent="0"/>
+<mxCell id="2" value="Person" style="swimlane;whiteSpace=wrap;html=1;dgType=abstractClass;" vertex="1" parent="1"><mxGeometry x="400" y="40" width="160" height="60" as="geometry"/></mxCell>
+<mxCell id="3" value="Player" style="swimlane;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="160" y="180" width="120" height="60" as="geometry"/></mxCell>
+<mxCell id="4" value="Coach" style="swimlane;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="640" y="180" width="120" height="60" as="geometry"/></mxCell>
+<mxCell id="5" value="Club" style="swimlane;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="400" y="360" width="120" height="60" as="geometry"/></mxCell>
+<mxCell id="6" value="Team" style="swimlane;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="160" y="540" width="120" height="60" as="geometry"/></mxCell>
+<mxCell id="7" value="Match" style="swimlane;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="400" y="720" width="120" height="60" as="geometry"/></mxCell>
+<mxCell id="8" value="Court" style="swimlane;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="640" y="720" width="120" height="60" as="geometry"/></mxCell>
+<mxCell id="9" value="Booking" style="swimlane;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="400" y="900" width="120" height="60" as="geometry"/></mxCell>
+<mxCell id="10" value="MembershipFee" style="swimlane;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="40" y="180" width="120" height="60" as="geometry"/></mxCell>
+<mxCell id="11" value="Position" style="swimlane;whiteSpace=wrap;html=1;dgType=enumeration;" vertex="1" parent="1"><mxGeometry x="280" y="180" width="120" height="60" as="geometry"/></mxCell>
+<mxCell id="12" value="Goal" style="swimlane;whiteSpace=wrap;html=1;dgType=class;" vertex="1" parent="1"><mxGeometry x="400" y="1000" width="120" height="60" as="geometry"/></mxCell>
+<mxCell id="13" value="" style="html=1;dgType=generalization;" edge="1" parent="1" source="3" target="2"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="14" value="" style="html=1;dgType=generalization;" edge="1" parent="1" source="4" target="2"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="15" value="" style="html=1;dgType=aggregation;" edge="1" parent="1" source="5" target="6"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="16" value="" style="html=1;dgType=aggregation;" edge="1" parent="1" source="6" target="3"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="17" value="leads" style="html=1;dgType=association;" edge="1" parent="1" source="4" target="6"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="18" value="played by" style="html=1;dgType=association;" edge="1" parent="1" source="7" target="6"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="19" value="held at" style="html=1;dgType=association;" edge="1" parent="1" source="7" target="8"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="20" value="reserves" style="html=1;dgType=association;" edge="1" parent="1" source="9" target="8"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="21" value="made by" style="html=1;dgType=association;" edge="1" parent="1" source="9" target="6"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="22" value="pays" style="html=1;dgType=association;" edge="1" parent="1" source="3" target="10"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="23" value="plays as" style="html=1;dgType=association;" edge="1" parent="1" source="3" target="11"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="24" value="" style="html=1;dgType=composition;" edge="1" parent="1" source="7" target="12"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="25" value="scored by" style="html=1;dgType=association;" edge="1" parent="1" source="12" target="3"><mxGeometry relative="1" as="geometry"/></mxCell>
+</root></mxGraphModel></diagram></mxfile>
