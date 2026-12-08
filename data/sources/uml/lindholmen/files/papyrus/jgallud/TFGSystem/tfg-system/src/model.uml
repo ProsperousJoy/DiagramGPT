@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="20110701" xmlns:xmi="http://www.omg.org/spec/XMI/20110701" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:MVC="http://Profile/schemas/MVC/_GgEikEiQEeSRN4Y0WunNiA/2" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/4.0.0/UML" xsi:schemaLocation="http://Profile/schemas/MVC/_GgEikEiQEeSRN4Y0WunNiA/2 ../../EjemploProfile/model.profile.uml#_GgEikUiQEeSRN4Y0WunNiA">
+  <uml:Model xmi:id="_4tQJcEe_EeSpc8zwCNI6wA" name="model">
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_BrXT8EfAEeSpc8zwCNI6wA" name="Proponer TFG" subject="_d-V6MEfoEeSpc8zwCNI6wA">
+      <include xmi:id="_WlIisEfBEeSpc8zwCNI6wA" addition="_SJxKoEfBEeSpc8zwCNI6wA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="_Fh3EYEfAEeSpc8zwCNI6wA" name="Alumno"/>
+    <packagedElement xmi:type="uml:Actor" xmi:id="_HPm_oEfAEeSpc8zwCNI6wA" name="Profesor"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="_L5mpkEfAEeSpc8zwCNI6wA" name="A_profesor_proponer tfg" memberEnd="_L5mpkUfAEeSpc8zwCNI6wA _L5mplEfAEeSpc8zwCNI6wA">
+      <ownedEnd xmi:id="_L5mpkUfAEeSpc8zwCNI6wA" name="profesor" type="_HPm_oEfAEeSpc8zwCNI6wA" association="_L5mpkEfAEeSpc8zwCNI6wA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_L5mpkkfAEeSpc8zwCNI6wA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_L5mpk0fAEeSpc8zwCNI6wA" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_L5mplEfAEeSpc8zwCNI6wA" name="proponer tfg" type="_BrXT8EfAEeSpc8zwCNI6wA" association="_L5mpkEfAEeSpc8zwCNI6wA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_L5mplUfAEeSpc8zwCNI6wA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_L5mplkfAEeSpc8zwCNI6wA" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_N8iKoEfAEeSpc8zwCNI6wA" name="Solicitar TFG">
+      <include xmi:id="_Uc31sEfBEeSpc8zwCNI6wA" addition="_SJxKoEfBEeSpc8zwCNI6wA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_RVNWoEfAEeSpc8zwCNI6wA" name="A_alumno_elegir tfg" memberEnd="_RVNWoUfAEeSpc8zwCNI6wA _RVNWpEfAEeSpc8zwCNI6wA">
+      <ownedEnd xmi:id="_RVNWoUfAEeSpc8zwCNI6wA" name="alumno" type="_Fh3EYEfAEeSpc8zwCNI6wA" association="_RVNWoEfAEeSpc8zwCNI6wA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_RVNWokfAEeSpc8zwCNI6wA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_RVNWo0fAEeSpc8zwCNI6wA" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_RVNWpEfAEeSpc8zwCNI6wA" name="elegir tfg" type="_N8iKoEfAEeSpc8zwCNI6wA" association="_RVNWoEfAEeSpc8zwCNI6wA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_RVNWpUfAEeSpc8zwCNI6wA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_RVNWpkfAEeSpc8zwCNI6wA" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_aG1kUEfAEeSpc8zwCNI6wA" name="Validar TFG">
+      <include xmi:id="_XoyYEEfBEeSpc8zwCNI6wA" addition="_SJxKoEfBEeSpc8zwCNI6wA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="_cAAscEfAEeSpc8zwCNI6wA" name="Miembro Comision">
+      <generalization xmi:id="_jQURUEfAEeSpc8zwCNI6wA" general="_HPm_oEfAEeSpc8zwCNI6wA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_lBjlcEfAEeSpc8zwCNI6wA" name="A_miembro comision_validar tfg" memberEnd="_lBjlcUfAEeSpc8zwCNI6wA _lBjldEfAEeSpc8zwCNI6wA">
+      <ownedEnd xmi:id="_lBjlcUfAEeSpc8zwCNI6wA" name="miembro comision" type="_cAAscEfAEeSpc8zwCNI6wA" association="_lBjlcEfAEeSpc8zwCNI6wA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_lBjlckfAEeSpc8zwCNI6wA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_lBjlc0fAEeSpc8zwCNI6wA" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_lBjldEfAEeSpc8zwCNI6wA" name="validar tfg" type="_aG1kUEfAEeSpc8zwCNI6wA" association="_lBjlcEfAEeSpc8zwCNI6wA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_lBjldUfAEeSpc8zwCNI6wA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_lBjldkfAEeSpc8zwCNI6wA" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_p1encEfAEeSpc8zwCNI6wA" name="Consultar TFG">
+      <include xmi:id="_VxL9QEfBEeSpc8zwCNI6wA" addition="_SJxKoEfBEeSpc8zwCNI6wA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_tZgu4EfAEeSpc8zwCNI6wA" name="A_alumno_consultar tfg" memberEnd="_tZgu4UfAEeSpc8zwCNI6wA _tZgu5EfAEeSpc8zwCNI6wA">
+      <ownedEnd xmi:id="_tZgu4UfAEeSpc8zwCNI6wA" name="alumno" type="_Fh3EYEfAEeSpc8zwCNI6wA" association="_tZgu4EfAEeSpc8zwCNI6wA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_tZgu4kfAEeSpc8zwCNI6wA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_tZgu40fAEeSpc8zwCNI6wA" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_tZgu5EfAEeSpc8zwCNI6wA" name="consultar tfg" type="_p1encEfAEeSpc8zwCNI6wA" association="_tZgu4EfAEeSpc8zwCNI6wA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_tZgu5UfAEeSpc8zwCNI6wA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_tZgu5kfAEeSpc8zwCNI6wA" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_SJxKoEfBEeSpc8zwCNI6wA" name="Validar Usuario"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_q_Jv0EfBEeSpc8zwCNI6wA" name="Modificar TFG">
+      <include xmi:id="_wAEE8EfBEeSpc8zwCNI6wA" addition="_SJxKoEfBEeSpc8zwCNI6wA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_s1UnQEfBEeSpc8zwCNI6wA" name="A_profesor_modificar tfg" memberEnd="_s1UnQUfBEeSpc8zwCNI6wA _s1UnREfBEeSpc8zwCNI6wA">
+      <ownedEnd xmi:id="_s1UnQUfBEeSpc8zwCNI6wA" name="profesor" type="_HPm_oEfAEeSpc8zwCNI6wA" association="_s1UnQEfBEeSpc8zwCNI6wA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_s1UnQkfBEeSpc8zwCNI6wA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_s1UnQ0fBEeSpc8zwCNI6wA" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_s1UnREfBEeSpc8zwCNI6wA" name="modificar tfg" type="_q_Jv0EfBEeSpc8zwCNI6wA" association="_s1UnQEfBEeSpc8zwCNI6wA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_s1UnRUfBEeSpc8zwCNI6wA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_s1UnRkfBEeSpc8zwCNI6wA" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_y0xoQEfBEeSpc8zwCNI6wA" name="A_miembro comision_publicar lista tfg" memberEnd="_y0xoQUfBEeSpc8zwCNI6wA _y0xoREfBEeSpc8zwCNI6wA">
+      <ownedEnd xmi:id="_y0xoQUfBEeSpc8zwCNI6wA" name="miembro comision" type="_7qcKIEf9EeSpc8zwCNI6wA" association="_y0xoQEfBEeSpc8zwCNI6wA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_y0xoQkfBEeSpc8zwCNI6wA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_y0xoQ0fBEeSpc8zwCNI6wA" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_y0xoREfBEeSpc8zwCNI6wA" name="publicar lista tfg" type="_mvWHgEfBEeSpc8zwCNI6wA" association="_y0xoQEfBEeSpc8zwCNI6wA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_y0xoRUfBEeSpc8zwCNI6wA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_y0xoRkfBEeSpc8zwCNI6wA" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_mvWHgEfBEeSpc8zwCNI6wA" name="Publicar Lista TFG">
+      <include xmi:id="_88F2gEfBEeSpc8zwCNI6wA" addition="_SJxKoEfBEeSpc8zwCNI6wA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_d-V6MEfoEeSpc8zwCNI6wA" name="ProponerTFG" useCase="_BrXT8EfAEeSpc8zwCNI6wA">
+      <ownedComment xmi:id="_gtGD0EgGEeSpc8zwCNI6wA" annotatedElement="_d-V6MEfoEeSpc8zwCNI6wA">
+        <body>Clase interfaz</body>
+      </ownedComment>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="_7qcKIEf9EeSpc8zwCNI6wA" name="Coordinador">
+      <generalization xmi:id="_-YEOAEf9EeSpc8zwCNI6wA" general="_HPm_oEfAEeSpc8zwCNI6wA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_PpFgQEi2EeSpc8zwCNI6wA" name="GestorTFG"/>
+    <packagedElement xmi:type="uml:Interaction" xmi:id="_YGE6sEi2EeSpc8zwCNI6wA" name="sd Inicio Sesion">
+      <ownedComment xmi:id="_wYAToEldEeSUdcIjDLTOgQ">
+        <body> </body>
+      </ownedComment>
+      <ownedComment xmi:id="_arXEMElhEeSUdcIjDLTOgQ">
+        <body>Interfaz</body>
+      </ownedComment>
+      <ownedComment xmi:id="_d6t8IElhEeSUdcIjDLTOgQ">
+        <body>Control</body>
+      </ownedComment>
+      <ownedComment xmi:id="_ft2tsElhEeSUdcIjDLTOgQ">
+        <body>Entidad</body>
+      </ownedComment>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_7zWLAElcEeSUdcIjDLTOgQ" name="Message0Send0" covered="_N0hDsElYEeSUdcIjDLTOgQ" message="_7ypAYElcEeSUdcIjDLTOgQ"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_7zWyEElcEeSUdcIjDLTOgQ" name="Message0Recv0" covered="_44sXwElcEeSUdcIjDLTOgQ" message="_7ypAYElcEeSUdcIjDLTOgQ"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_A3yVQEldEeSUdcIjDLTOgQ" name="Message0Send1" covered="_44sXwElcEeSUdcIjDLTOgQ" message="_A3pLUEldEeSUdcIjDLTOgQ"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_A3y8UEldEeSUdcIjDLTOgQ" name="Message0Recv1" covered="__TNkIElcEeSUdcIjDLTOgQ" message="_A3pLUEldEeSUdcIjDLTOgQ"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_EMK3IEldEeSUdcIjDLTOgQ" name="Message0Send2" covered="_44sXwElcEeSUdcIjDLTOgQ" message="_EMCUQEldEeSUdcIjDLTOgQ"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_EMK3IUldEeSUdcIjDLTOgQ" name="Message0Recv2" covered="_44sXwElcEeSUdcIjDLTOgQ" message="_EMCUQEldEeSUdcIjDLTOgQ"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_QH63cEldEeSUdcIjDLTOgQ" name="Message0Send3" covered="_44sXwElcEeSUdcIjDLTOgQ" message="_QHzisEldEeSUdcIjDLTOgQ"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_QH63cUldEeSUdcIjDLTOgQ" name="Message0Recv3" covered="_NNj_IEldEeSUdcIjDLTOgQ" message="_QHzisEldEeSUdcIjDLTOgQ"/>
+      <lifeline xmi:id="_N0hDsElYEeSUdcIjDLTOgQ" name=":UI_inicioSesion" coveredBy="_7zWLAElcEeSUdcIjDLTOgQ"/>
+      <lifeline xmi:id="_44sXwElcEeSUdcIjDLTOgQ" name=":GestorUsuarios" coveredBy="_7zWyEElcEeSUdcIjDLTOgQ _A3yVQEldEeSUdcIjDLTOgQ _EMK3IEldEeSUdcIjDLTOgQ _EMK3IUldEeSUdcIjDLTOgQ _QH63cEldEeSUdcIjDLTOgQ"/>
+      <lifeline xmi:id="__TNkIElcEeSUdcIjDLTOgQ" name=":Usuario" coveredBy="_A3y8UEldEeSUdcIjDLTOgQ"/>
+      <lifeline xmi:id="_NNj_IEldEeSUdcIjDLTOgQ" name=":UI_Main" coveredBy="_QH63cUldEeSUdcIjDLTOgQ"/>
+      <message xmi:id="_7ypAYElcEeSUdcIjDLTOgQ" name="1:login" receiveEvent="_7zWyEElcEeSUdcIjDLTOgQ" sendEvent="_7zWLAElcEeSUdcIjDLTOgQ"/>
+      <message xmi:id="_A3pLUEldEeSUdcIjDLTOgQ" name="2:obtenerUsuarioClave" receiveEvent="_A3y8UEldEeSUdcIjDLTOgQ" sendEvent="_A3yVQEldEeSUdcIjDLTOgQ"/>
+      <message xmi:id="_EMCUQEldEeSUdcIjDLTOgQ" name="3:comprobarCredenciales" receiveEvent="_EMK3IUldEeSUdcIjDLTOgQ" sendEvent="_EMK3IEldEeSUdcIjDLTOgQ"/>
+      <message xmi:id="_QHzisEldEeSUdcIjDLTOgQ" name="4:ok" receiveEvent="_QH63cUldEeSUdcIjDLTOgQ" sendEvent="_QH63cEldEeSUdcIjDLTOgQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_qY-DMEl6EeSUdcIjDLTOgQ" name="Pre-asignar TFG">
+      <include xmi:id="_9xqWMEl6EeSUdcIjDLTOgQ" addition="_SJxKoEfBEeSpc8zwCNI6wA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_tVEA4El6EeSUdcIjDLTOgQ" name="A_profesor_asignar tfg" memberEnd="_tVEA4Ul6EeSUdcIjDLTOgQ _tVEA5El6EeSUdcIjDLTOgQ">
+      <ownedEnd xmi:id="_tVEA4Ul6EeSUdcIjDLTOgQ" name="profesor" type="_HPm_oEfAEeSpc8zwCNI6wA" association="_tVEA4El6EeSUdcIjDLTOgQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_tVEA4kl6EeSUdcIjDLTOgQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_tVEA40l6EeSUdcIjDLTOgQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_tVEA5El6EeSUdcIjDLTOgQ" name="asignar tfg" type="_qY-DMEl6EeSUdcIjDLTOgQ" association="_tVEA4El6EeSUdcIjDLTOgQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_tVEA5Ul6EeSUdcIjDLTOgQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_tVEA5kl6EeSUdcIjDLTOgQ" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_yePhMEl6EeSUdcIjDLTOgQ" name="Solicitar TFG">
+      <include xmi:id="_8x47QEl6EeSUdcIjDLTOgQ" addition="_SJxKoEfBEeSpc8zwCNI6wA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_41McMEl6EeSUdcIjDLTOgQ" name="A_coordinador_asignar tfg" memberEnd="_41McMUl6EeSUdcIjDLTOgQ _41McNEl6EeSUdcIjDLTOgQ">
+      <ownedEnd xmi:id="_41McMUl6EeSUdcIjDLTOgQ" name="coordinador" type="_7qcKIEf9EeSpc8zwCNI6wA" association="_41McMEl6EeSUdcIjDLTOgQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_41McMkl6EeSUdcIjDLTOgQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_41McM0l6EeSUdcIjDLTOgQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_41McNEl6EeSUdcIjDLTOgQ" name="asignar tfg" type="_yePhMEl6EeSUdcIjDLTOgQ" association="_41McMEl6EeSUdcIjDLTOgQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_41McNUl6EeSUdcIjDLTOgQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_41McNkl6EeSUdcIjDLTOgQ" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_GC0XQEl_EeSUdcIjDLTOgQ" name="A_profesor_consultar tfg" memberEnd="_GC0XQUl_EeSUdcIjDLTOgQ _GC0XREl_EeSUdcIjDLTOgQ">
+      <ownedEnd xmi:id="_GC0XQUl_EeSUdcIjDLTOgQ" name="profesor" type="_HPm_oEfAEeSpc8zwCNI6wA" association="_GC0XQEl_EeSUdcIjDLTOgQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_GC0XQkl_EeSUdcIjDLTOgQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_GC0XQ0l_EeSUdcIjDLTOgQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_GC0XREl_EeSUdcIjDLTOgQ" name="consultar tfg" type="_p1encEfAEeSpc8zwCNI6wA" association="_GC0XQEl_EeSUdcIjDLTOgQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_GC0XRUl_EeSUdcIjDLTOgQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_GC0XRkl_EeSUdcIjDLTOgQ" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_QmpPAEoGEeSdwvY3eCqmwA" name="A_profesor_validar usuario" memberEnd="_QmpPAUoGEeSdwvY3eCqmwA _QmpPBEoGEeSdwvY3eCqmwA">
+      <ownedEnd xmi:id="_QmpPAUoGEeSdwvY3eCqmwA" name="profesor" type="_HPm_oEfAEeSpc8zwCNI6wA" association="_QmpPAEoGEeSdwvY3eCqmwA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_QmpPAkoGEeSdwvY3eCqmwA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_QmpPA0oGEeSdwvY3eCqmwA" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_QmpPBEoGEeSdwvY3eCqmwA" name="validar usuario" type="_SJxKoEfBEeSpc8zwCNI6wA" association="_QmpPAEoGEeSdwvY3eCqmwA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_QmpPBUoGEeSdwvY3eCqmwA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_QmpPBkoGEeSdwvY3eCqmwA" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_dTswcEoGEeSdwvY3eCqmwA" name="A_alumno_consultar tfg" memberEnd="_dTswcUoGEeSdwvY3eCqmwA _dTswdEoGEeSdwvY3eCqmwA">
+      <ownedEnd xmi:id="_dTswcUoGEeSdwvY3eCqmwA" name="alumno" type="_Fh3EYEfAEeSpc8zwCNI6wA" association="_dTswcEoGEeSdwvY3eCqmwA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_dTswckoGEeSdwvY3eCqmwA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_dTswc0oGEeSdwvY3eCqmwA" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_dTswdEoGEeSdwvY3eCqmwA" name="consultar tfg" type="_p1encEfAEeSpc8zwCNI6wA" association="_dTswcEoGEeSdwvY3eCqmwA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_dTswdUoGEeSdwvY3eCqmwA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_dTswdkoGEeSdwvY3eCqmwA" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_eHMC4EoGEeSdwvY3eCqmwA" name="A_alumno_validar usuario" memberEnd="_eHMC4UoGEeSdwvY3eCqmwA _eHMC5EoGEeSdwvY3eCqmwA">
+      <ownedEnd xmi:id="_eHMC4UoGEeSdwvY3eCqmwA" name="alumno" type="_Fh3EYEfAEeSpc8zwCNI6wA" association="_eHMC4EoGEeSdwvY3eCqmwA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_eHMC4koGEeSdwvY3eCqmwA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_eHMC40oGEeSdwvY3eCqmwA" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_eHMC5EoGEeSdwvY3eCqmwA" name="validar usuario" type="_SJxKoEfBEeSpc8zwCNI6wA" association="_eHMC4EoGEeSdwvY3eCqmwA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_eHMC5UoGEeSdwvY3eCqmwA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_eHMC5koGEeSdwvY3eCqmwA" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_ohnaYEoGEeSdwvY3eCqmwA" name="A_profesor_consultar tfg" memberEnd="_ohnaYUoGEeSdwvY3eCqmwA _ohnaZEoGEeSdwvY3eCqmwA">
+      <ownedEnd xmi:id="_ohnaYUoGEeSdwvY3eCqmwA" name="profesor" type="_HPm_oEfAEeSpc8zwCNI6wA" association="_ohnaYEoGEeSdwvY3eCqmwA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ohnaYkoGEeSdwvY3eCqmwA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ohnaY0oGEeSdwvY3eCqmwA" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_ohnaZEoGEeSdwvY3eCqmwA" name="consultar tfg" type="_p1encEfAEeSpc8zwCNI6wA" association="_ohnaYEoGEeSdwvY3eCqmwA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ohnaZUoGEeSdwvY3eCqmwA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ohnaZkoGEeSdwvY3eCqmwA" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_GBxd4EoNEeSdwvY3eCqmwA" name="Consultar TFG Propuestos"/>
+    <packagedElement xmi:type="uml:Model" xmi:id="_uhfM8EoYEeSdwvY3eCqmwA" name="Model1"/>
+    <packagedElement xmi:type="uml:Package" xmi:id="_wsLi4EoYEeSdwvY3eCqmwA" name="TFG"/>
+    <packagedElement xmi:type="uml:Package" xmi:id="_z-wG4EoYEeSdwvY3eCqmwA" name="Usuarios"/>
+    <packagedElement xmi:type="uml:Package" xmi:id="_2F2rYEoaEeSdwvY3eCqmwA" clientDependency="_6V2g8EoaEeSdwvY3eCqmwA _Ak3n8EobEeSdwvY3eCqmwA _GtLC8EobEeSdwvY3eCqmwA _NiQrcEobEeSdwvY3eCqmwA _PCd58EobEeSdwvY3eCqmwA _QXiPcEobEeSdwvY3eCqmwA _R6pA8EobEeSdwvY3eCqmwA _TA-98EobEeSdwvY3eCqmwA _d52k8EobEeSdwvY3eCqmwA" name="TFG">
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_6V2g8EoaEeSdwvY3eCqmwA" name="trace" client="_2F2rYEoaEeSdwvY3eCqmwA" supplier="_yePhMEl6EeSUdcIjDLTOgQ"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_Ak3n8EobEeSdwvY3eCqmwA" name="trace" client="_2F2rYEoaEeSdwvY3eCqmwA" supplier="_aG1kUEfAEeSpc8zwCNI6wA"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_GtLC8EobEeSdwvY3eCqmwA" name="" client="_2F2rYEoaEeSdwvY3eCqmwA" supplier="_EDGpYEobEeSdwvY3eCqmwA"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_NiQrcEobEeSdwvY3eCqmwA" name="trace" client="_2F2rYEoaEeSdwvY3eCqmwA" supplier="_p1encEfAEeSpc8zwCNI6wA"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_PCd58EobEeSdwvY3eCqmwA" name="trace" client="_2F2rYEoaEeSdwvY3eCqmwA" supplier="_qY-DMEl6EeSUdcIjDLTOgQ"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_QXiPcEobEeSdwvY3eCqmwA" name="trace" client="_2F2rYEoaEeSdwvY3eCqmwA" supplier="_BrXT8EfAEeSpc8zwCNI6wA"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_R6pA8EobEeSdwvY3eCqmwA" name="trace" client="_2F2rYEoaEeSdwvY3eCqmwA" supplier="_q_Jv0EfBEeSpc8zwCNI6wA"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_TA-98EobEeSdwvY3eCqmwA" name="trace" client="_2F2rYEoaEeSdwvY3eCqmwA" supplier="_mvWHgEfBEeSpc8zwCNI6wA"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_d52k8EobEeSdwvY3eCqmwA" name="Usage1" client="_2F2rYEoaEeSdwvY3eCqmwA" supplier="_EDGpYEobEeSdwvY3eCqmwA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_EDGpYEobEeSdwvY3eCqmwA" clientDependency="_FClJYEobEeSdwvY3eCqmwA" name="Usuarios">
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_FClJYEobEeSdwvY3eCqmwA" name="trace" client="_EDGpYEobEeSdwvY3eCqmwA" supplier="_SJxKoEfBEeSpc8zwCNI6wA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:TimeObservation" xmi:id="_C8DIcEogEeSdwvY3eCqmwA" name="TimeObservation1"/>
+    <profileApplication xmi:id="_md-lcEiXEeSpc8zwCNI6wA">
+      <eAnnotations xmi:id="_meKLoEiXEeSpc8zwCNI6wA" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="../../EjemploProfile/model.profile.uml#_GgEikUiQEeSRN4Y0WunNiA"/>
+      </eAnnotations>
+      <appliedProfile href="../../EjemploProfile/model.profile.uml#_RVAhQEiPEeSRN4Y0WunNiA"/>
+    </profileApplication>
+  </uml:Model>
+  <MVC:Boundary xmi:id="_opwggEiXEeSpc8zwCNI6wA" base_Class="_d-V6MEfoEeSpc8zwCNI6wA"/>
+  <MVC:Control xmi:id="_xjlaYEi3EeSpc8zwCNI6wA" base_Class="_PpFgQEi2EeSpc8zwCNI6wA"/>
+</xmi:XMI>

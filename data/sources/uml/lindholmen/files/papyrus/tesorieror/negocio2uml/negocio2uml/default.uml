@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<xmi:XMI xmi:version="20110701" xmlns:xmi="http://www.omg.org/spec/XMI/20110701" xmlns:uml="http://www.eclipse.org/uml2/4.0.0/UML">
+  <uml:Model xmi:id="_nPk40Oi5EeSYBfwaf2BhZg" name="libreria">
+    <packagedElement xmi:type="uml:Class" xmi:id="_nPk40ei5EeSYBfwaf2BhZg" name="Libreria">
+      <ownedOperation xmi:id="_nPk40ui5EeSYBfwaf2BhZg" name="agregarClienteEmpresa">
+        <ownedParameter xmi:id="_nPk40-i5EeSYBfwaf2BhZg" name="p" type="_nPk42Oi5EeSYBfwaf2BhZg"/>
+      </ownedOperation>
+      <ownedOperation xmi:id="_nPk41Oi5EeSYBfwaf2BhZg" name="agregarProveedor">
+        <ownedParameter xmi:id="_nPk41ei5EeSYBfwaf2BhZg" name="p" type="_nPk44Oi5EeSYBfwaf2BhZg"/>
+      </ownedOperation>
+      <ownedOperation xmi:id="_nPk41ui5EeSYBfwaf2BhZg" name="agregarClienteParticular">
+        <ownedParameter xmi:id="_nPk41-i5EeSYBfwaf2BhZg" name="p" type="_nPk46Oi5EeSYBfwaf2BhZg"/>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_nPk42Oi5EeSYBfwaf2BhZg" name="ClienteEmpresa"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="_nPk42ei5EeSYBfwaf2BhZg" name="libreria_clienteempresas" memberEnd="_nPk42ui5EeSYBfwaf2BhZg _nPk43ei5EeSYBfwaf2BhZg" navigableOwnedEnd="_nPk42ui5EeSYBfwaf2BhZg _nPk43ei5EeSYBfwaf2BhZg">
+      <ownedEnd xmi:id="_nPk42ui5EeSYBfwaf2BhZg" name="libreria" type="_nPk40ei5EeSYBfwaf2BhZg" association="_nPk42ei5EeSYBfwaf2BhZg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_nPk42-i5EeSYBfwaf2BhZg" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nPk43Oi5EeSYBfwaf2BhZg" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_nPk43ei5EeSYBfwaf2BhZg" name="clienteempresas" type="_nPk42Oi5EeSYBfwaf2BhZg" aggregation="composite" association="_nPk42ei5EeSYBfwaf2BhZg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_nPk43ui5EeSYBfwaf2BhZg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nPk43-i5EeSYBfwaf2BhZg" value="*"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_nPk44Oi5EeSYBfwaf2BhZg" name="Proveedor"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="_nPk44ei5EeSYBfwaf2BhZg" name="libreria_proveedors" memberEnd="_nPk44ui5EeSYBfwaf2BhZg _nPk45ei5EeSYBfwaf2BhZg" navigableOwnedEnd="_nPk44ui5EeSYBfwaf2BhZg _nPk45ei5EeSYBfwaf2BhZg">
+      <ownedEnd xmi:id="_nPk44ui5EeSYBfwaf2BhZg" name="libreria" type="_nPk40ei5EeSYBfwaf2BhZg" association="_nPk44ei5EeSYBfwaf2BhZg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_nPk44-i5EeSYBfwaf2BhZg" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nPk45Oi5EeSYBfwaf2BhZg" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_nPk45ei5EeSYBfwaf2BhZg" name="proveedors" type="_nPk44Oi5EeSYBfwaf2BhZg" aggregation="composite" association="_nPk44ei5EeSYBfwaf2BhZg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_nPk45ui5EeSYBfwaf2BhZg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nPk45-i5EeSYBfwaf2BhZg" value="*"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_nPk46Oi5EeSYBfwaf2BhZg" name="ClienteParticular"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="_nPk46ei5EeSYBfwaf2BhZg" name="libreria_clienteparticulars" memberEnd="_nPk46ui5EeSYBfwaf2BhZg _nPk47ei5EeSYBfwaf2BhZg" navigableOwnedEnd="_nPk46ui5EeSYBfwaf2BhZg _nPk47ei5EeSYBfwaf2BhZg">
+      <ownedEnd xmi:id="_nPk46ui5EeSYBfwaf2BhZg" name="libreria" type="_nPk40ei5EeSYBfwaf2BhZg" association="_nPk46ei5EeSYBfwaf2BhZg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_nPk46-i5EeSYBfwaf2BhZg" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nPk47Oi5EeSYBfwaf2BhZg" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_nPk47ei5EeSYBfwaf2BhZg" name="clienteparticulars" type="_nPk46Oi5EeSYBfwaf2BhZg" aggregation="composite" association="_nPk46ei5EeSYBfwaf2BhZg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_nPk47ui5EeSYBfwaf2BhZg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nPk47-i5EeSYBfwaf2BhZg" value="*"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_nPk48Oi5EeSYBfwaf2BhZg" name="Libro">
+      <ownedAttribute xmi:id="_nPk48ei5EeSYBfwaf2BhZg" name="descripcion" type="_nPk4_ui5EeSYBfwaf2BhZg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_nPk48ui5EeSYBfwaf2BhZg" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nPk48-i5EeSYBfwaf2BhZg" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:id="_nPk49Oi5EeSYBfwaf2BhZg" name="precio" type="_nPk4_-i5EeSYBfwaf2BhZg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_nPk49ei5EeSYBfwaf2BhZg" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nPk49ui5EeSYBfwaf2BhZg" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:id="_nPk49-i5EeSYBfwaf2BhZg" name="stock" type="_nPk5AOi5EeSYBfwaf2BhZg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_nPk4-Oi5EeSYBfwaf2BhZg" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nPk4-ei5EeSYBfwaf2BhZg" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:id="_nPk4-ui5EeSYBfwaf2BhZg" name="stockMin" type="_nPk5AOi5EeSYBfwaf2BhZg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_nPk4--i5EeSYBfwaf2BhZg" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nPk4_Oi5EeSYBfwaf2BhZg" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+  </uml:Model>
+  <uml:Package xmi:id="_nPk4_ei5EeSYBfwaf2BhZg" name="primitives">
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_nPk4_ui5EeSYBfwaf2BhZg" name="string"/>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_nPk4_-i5EeSYBfwaf2BhZg" name="double"/>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_nPk5AOi5EeSYBfwaf2BhZg" name="integer"/>
+  </uml:Package>
+</xmi:XMI>

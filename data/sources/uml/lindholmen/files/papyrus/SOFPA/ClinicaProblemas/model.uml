@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ActionLanguage="http://www.omg.org/spec/ALF/20120827/ActionLanguage-Profile" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xsi:schemaLocation="http://www.omg.org/spec/ALF/20120827/ActionLanguage-Profile pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#_sYse0YZLEeKyw49uR6nx3g">
+  <uml:Model xmi:id="_AzHxYEsCEeS5GccLFu7kfQ" name="model">
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_hSsbEEsCEeS5GccLFu7kfQ" name="Date"/>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_iKuPQEsCEeS5GccLFu7kfQ" name="String"/>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_kQ0ZEEsCEeS5GccLFu7kfQ" name="Integer"/>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_k3YCwEsCEeS5GccLFu7kfQ" name="Long"/>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_lhPfIEsCEeS5GccLFu7kfQ" name="Boolean"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_5w7PEEsDEeS5GccLFu7kfQ" name="Usuario">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_nUgEIEsQEeS5GccLFu7kfQ" name="cantidadVisitas" type="_kQ0ZEEsCEeS5GccLFu7kfQ">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="_xst1IEsQEeS5GccLFu7kfQ"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_2o6pYEsQEeS5GccLFu7kfQ" name="carrera" type="_iKuPQEsCEeS5GccLFu7kfQ">
+        <defaultValue xmi:type="uml:LiteralNull" xmi:id="_6gfX4EsQEeS5GccLFu7kfQ"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_3Tc0IEsQEeS5GccLFu7kfQ" name="cursoActual" type="_iKuPQEsCEeS5GccLFu7kfQ">
+        <defaultValue xmi:type="uml:LiteralNull" xmi:id="_-n3c8EsQEeS5GccLFu7kfQ"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_V_o0oEsREeS5GccLFu7kfQ" name="codigo" type="_iKuPQEsCEeS5GccLFu7kfQ">
+        <defaultValue xmi:type="uml:LiteralNull" xmi:id="_afpcIEsREeS5GccLFu7kfQ"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_btcE8EsREeS5GccLFu7kfQ" name="seccMagistral" type="_iKuPQEsCEeS5GccLFu7kfQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_yjqOwEsREeS5GccLFu7kfQ" name="seccComplementaria" type="_iKuPQEsCEeS5GccLFu7kfQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_vzh6YEsaEeS5GccLFu7kfQ" name="estudiantes_recientes" type="_5w7PEEsDEeS5GccLFu7kfQ" aggregation="shared" association="_vzjIgEsaEeS5GccLFu7kfQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_vzh6YUsaEeS5GccLFu7kfQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_vzh6YksaEeS5GccLFu7kfQ" value="*"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_ZNWNIEsZEeS5GccLFu7kfQ" name="uTI_estudiantes">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ZNWNIUsZEeS5GccLFu7kfQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ZNWNIksZEeS5GccLFu7kfQ" value="*"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_gDosAFPLEeS5GccLFu7kfQ" name="id" type="_k3YCwEsCEeS5GccLFu7kfQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_rnfJsFPLEeS5GccLFu7kfQ" name="name" type="_iKuPQEsCEeS5GccLFu7kfQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_9bG3EFShEeSUzavwcjIMDg" name="apellidos" type="_iKuPQEsCEeS5GccLFu7kfQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_9bWusFShEeSUzavwcjIMDg" name="contrasenia" type="_iKuPQEsCEeS5GccLFu7kfQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_9blYMFShEeSUzavwcjIMDg" name="correo" type="_iKuPQEsCEeS5GccLFu7kfQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_gUITEFVgEeSUzavwcjIMDg" name="rol" type="_iKuPQEsCEeS5GccLFu7kfQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_jpWWIEsSEeS5GccLFu7kfQ" name="Recurso">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_qrLaIEsSEeS5GccLFu7kfQ" name="tema" type="_iKuPQEsCEeS5GccLFu7kfQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_ua_TwEsSEeS5GccLFu7kfQ" name="tipo" type="_iKuPQEsCEeS5GccLFu7kfQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_GrRAwEsTEeS5GccLFu7kfQ" name="curso" type="_iKuPQEsCEeS5GccLFu7kfQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_J_wQUEsTEeS5GccLFu7kfQ" name="dificultad" type="_kQ0ZEEsCEeS5GccLFu7kfQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_XYOtUEsTEeS5GccLFu7kfQ" name="contenido" type="_iKuPQEsCEeS5GccLFu7kfQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_Z6X58EsTEeS5GccLFu7kfQ" name="semestre" type="_iKuPQEsCEeS5GccLFu7kfQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_dP2A8EsTEeS5GccLFu7kfQ" name="avalado" type="_lhPfIEsCEeS5GccLFu7kfQ">
+        <defaultValue xmi:type="uml:LiteralBoolean" xmi:id="_hIwzQEsTEeS5GccLFu7kfQ"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_h9NH8EsTEeS5GccLFu7kfQ" name="cantidadVisitas" type="_kQ0ZEEsCEeS5GccLFu7kfQ">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="_mDp_8EsTEeS5GccLFu7kfQ"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_ozitoEsTEeS5GccLFu7kfQ" name="ultimaFechaVisita" type="_hSsbEEsCEeS5GccLFu7kfQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_w6C2gEsaEeS5GccLFu7kfQ" name="publicacion" type="_jj6qQEsXEeS5GccLFu7kfQ" aggregation="composite" association="_w6EEoEsaEeS5GccLFu7kfQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_w6C2gUsaEeS5GccLFu7kfQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_w6C2gksaEeS5GccLFu7kfQ" value="*"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_cN6XoFPLEeS5GccLFu7kfQ" name="id" type="_k3YCwEsCEeS5GccLFu7kfQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_sFvL8FPLEeS5GccLFu7kfQ" name="name" type="_iKuPQEsCEeS5GccLFu7kfQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_rh_gcFShEeSUzavwcjIMDg" name="tema" type="_iKuPQEsCEeS5GccLFu7kfQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_jj6qQEsXEeS5GccLFu7kfQ" name="Comentario">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_n5p7cEsXEeS5GccLFu7kfQ" name="contenido" type="_iKuPQEsCEeS5GccLFu7kfQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_qfTIAEsXEeS5GccLFu7kfQ" name="fechaCreacion" type="_hSsbEEsCEeS5GccLFu7kfQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_gutCQFPLEeS5GccLFu7kfQ" name="id" type="_k3YCwEsCEeS5GccLFu7kfQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_sk3_AFPLEeS5GccLFu7kfQ" name="name" type="_iKuPQEsCEeS5GccLFu7kfQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_vzjIgEsaEeS5GccLFu7kfQ" name="estudiantesRecientes" memberEnd="_vzjIgUsaEeS5GccLFu7kfQ _vzh6YEsaEeS5GccLFu7kfQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_vzjIgUsaEeS5GccLFu7kfQ" name="recurso" type="_jpWWIEsSEeS5GccLFu7kfQ" association="_vzjIgEsaEeS5GccLFu7kfQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_vzjIgksaEeS5GccLFu7kfQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_vzjIg0saEeS5GccLFu7kfQ" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_w6EEoEsaEeS5GccLFu7kfQ" name="comentarioRecurso" memberEnd="_w6EEoUsaEeS5GccLFu7kfQ _w6C2gEsaEeS5GccLFu7kfQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_w6EEoUsaEeS5GccLFu7kfQ" name="recurso_publicacion" type="_jpWWIEsSEeS5GccLFu7kfQ" association="_w6EEoEsaEeS5GccLFu7kfQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_w6EEoksaEeS5GccLFu7kfQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_w6EEo0saEeS5GccLFu7kfQ" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_VziK8EsUEeS5GccLFu7kfQ">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_V0JO8EsUEeS5GccLFu7kfQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#_sYse0YZLEeKyw49uR6nx3g"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#ActionLanguage"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_F8l2EFVJEeSUzavwcjIMDg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_F9tQYFVJEeSUzavwcjIMDg" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#_sYse0YZLEeKyw49uR6nx3g"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#ActionLanguage"/>
+    </profileApplication>
+  </uml:Model>
+  <ActionLanguage:TextualRepresentation xmi:id="_F8jZ0FVJEeSUzavwcjIMDg" language="org.eclipse.papyrus.uml.textedit.property.xtext.UmlProperty"/>
+  <ActionLanguage:TextualRepresentation xmi:id="_F8kn8FVJEeSUzavwcjIMDg" language="org.eclipse.papyrus.uml.textedit.property.xtext.UmlProperty"/>
+</xmi:XMI>

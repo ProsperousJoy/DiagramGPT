@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="2.1" xmlns:xmi="http://schema.omg.org/spec/XMI/2.1" xmlns:uml="http://www.eclipse.org/uml2/3.0.0/UML" xmi:id="_qb8akM37EdqwVrslYOdUDA">
+  <packagedElement xmi:type="uml:Package" xmi:id="_w8IxIM37EdqwVrslYOdUDA" name="DefaultName">
+    <packagedElement xmi:type="uml:Actor" xmi:id="_8kIzoH-xEeKmhvn8cyNh1Q" name="Grunt"/>
+    <packagedElement xmi:type="uml:Package" xmi:id="_DgvZYH-yEeKmhvn8cyNh1Q" name="Package1">
+      <packagedElement xmi:type="uml:UseCase" xmi:id="_EI6MoH-yEeKmhvn8cyNh1Q" name="UseCase1"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_XxcScH-yEeKmhvn8cyNh1Q" name="UseCase1"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="_ZHEBkH-yEeKmhvn8cyNh1Q" name="A_&lt;actor1>_&lt;useCase1>" memberEnd="_ZHEooH-yEeKmhvn8cyNh1Q _ZHEoo3-yEeKmhvn8cyNh1Q">
+      <ownedEnd xmi:id="_ZHEooH-yEeKmhvn8cyNh1Q" name="actor1" type="_8kIzoH-xEeKmhvn8cyNh1Q" association="_ZHEBkH-yEeKmhvn8cyNh1Q">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ZHEooX-yEeKmhvn8cyNh1Q" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ZHEoon-yEeKmhvn8cyNh1Q" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_ZHEoo3-yEeKmhvn8cyNh1Q" name="useCase1" type="_EI6MoH-yEeKmhvn8cyNh1Q" association="_ZHEBkH-yEeKmhvn8cyNh1Q">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ZHEopH-yEeKmhvn8cyNh1Q" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ZHEopX-yEeKmhvn8cyNh1Q" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_4r6vcH-yEeKmhvn8cyNh1Q" name="UseCase1"/>
+    <packagedElement xmi:type="uml:Actor" xmi:id="_9BYT0H-yEeKmhvn8cyNh1Q" name="Elite"/>
+    <packagedElement xmi:type="uml:Actor" xmi:id="_AEth8H-zEeKmhvn8cyNh1Q" name="Prophet">
+      <generalization xmi:id="_hW5vs4FFEeKcIqvH9ARIrQ" general="_9BYT0H-yEeKmhvn8cyNh1Q"/>
+      <generalization xmi:id="_phTecInOEeK4-PhxDB2ybA" general="_9BYT0H-yEeKmhvn8cyNh1Q"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_vqK5wH_AEeKXgIO5FbxCUw" name="ClockInOut">
+      <extend xmi:id="_E9HBBn_DEeKXgIO5FbxCUw" name="Extend1" extendedCase="_MHf2AH_BEeKXgIO5FbxCUw" extensionLocation="_E80tIH_DEeKXgIO5FbxCUw">
+        <condition xmi:id="_E9HBB3_DEeKXgIO5FbxCUw" constrainedElement="_E9HBBn_DEeKXgIO5FbxCUw">
+          <specification xmi:type="uml:OpaqueExpression" xmi:id="_E9HBCH_DEeKXgIO5FbxCUw">
+            <body>User wishes to party</body>
+          </specification>
+        </condition>
+      </extend>
+      <extensionPoint xmi:id="_NBbAQH_EEeKXgIO5FbxCUw" name="1"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_wDc8cn_AEeKXgIO5FbxCUw" name="Send Notification">
+      <include xmi:id="_vYPxZH_CEeKXgIO5FbxCUw" name="Include1" addition="_wY0Icn_AEeKXgIO5FbxCUw"/>
+      <include xmi:id="_KFvAU3_GEeKXgIO5FbxCUw" name="Include2" addition="_L_GvAH_BEeKXgIO5FbxCUw"/>
+      <include xmi:id="_Klgsk3_GEeKXgIO5FbxCUw" name="Include3" addition="_Lz2hQH_BEeKXgIO5FbxCUw"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_wY0Icn_AEeKXgIO5FbxCUw" name="ReviewTimesheets">
+      <extend xmi:id="_2TdQAH_CEeKXgIO5FbxCUw" name="Extend1" extendedCase="_Lz2hQH_BEeKXgIO5FbxCUw" extensionLocation="__a4HgH_CEeKXgIO5FbxCUw">
+        <condition xmi:id="_A-daIH_DEeKXgIO5FbxCUw" constrainedElement="_2TdQAH_CEeKXgIO5FbxCUw">
+          <specification xmi:type="uml:OpaqueExpression" xmi:id="_A-daIX_DEeKXgIO5FbxCUw">
+            <body>User requests VacaSick</body>
+          </specification>
+        </condition>
+      </extend>
+      <extensionPoint xmi:id="_Q1AmoH_EEeKXgIO5FbxCUw" name="2"/>
+      <extensionPoint xmi:id="_4tGgkH_FEeKXgIO5FbxCUw" name="3"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_KpQ9cH_BEeKXgIO5FbxCUw" name="ModifyUser">
+      <ownedUseCase xmi:id="_KzkI8H_BEeKXgIO5FbxCUw" name="ClockInOut"/>
+      <include xmi:id="_rJSWoInTEeK4-PhxDB2ybA" name="Include1" addition="_wDc8cn_AEeKXgIO5FbxCUw"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_LnKwIH_BEeKXgIO5FbxCUw" name="AddUser">
+      <include xmi:id="_p0gVAInTEeK4-PhxDB2ybA" name="Include1" addition="_wDc8cn_AEeKXgIO5FbxCUw"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_Lz2hQH_BEeKXgIO5FbxCUw" name="ApproveVacaSick">
+      <include xmi:id="_Nheuc3_GEeKXgIO5FbxCUw" name="Include1" addition="_wDc8cn_AEeKXgIO5FbxCUw"/>
+      <extend xmi:id="_Q1S6hH_EEeKXgIO5FbxCUw" name="Extend1" extendedCase="_wY0Icn_AEeKXgIO5FbxCUw" extensionLocation="_Q1AmoH_EEeKXgIO5FbxCUw">
+        <condition xmi:id="_Q1S6hX_EEeKXgIO5FbxCUw" constrainedElement="_Q1S6hH_EEeKXgIO5FbxCUw">
+          <specification xmi:type="uml:OpaqueExpression" xmi:id="_Q1S6hn_EEeKXgIO5FbxCUw">
+            <body>User has requested VacaSick</body>
+          </specification>
+        </condition>
+      </extend>
+      <extensionPoint xmi:id="_2S4oQH_CEeKXgIO5FbxCUw" name="point1"/>
+      <extensionPoint xmi:id="__a4HgH_CEeKXgIO5FbxCUw" name="ExtensionPoint1"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_L_GvAH_BEeKXgIO5FbxCUw" name="DoesntClock">
+      <include xmi:id="_unH2dX_CEeKXgIO5FbxCUw" name="Include1" addition="_wY0Icn_AEeKXgIO5FbxCUw"/>
+      <include xmi:id="_NFjAY3_GEeKXgIO5FbxCUw" name="Include2" addition="_wDc8cn_AEeKXgIO5FbxCUw"/>
+      <extend xmi:id="_4tZbgH_FEeKXgIO5FbxCUw" name="Extend1" extendedCase="_wY0Icn_AEeKXgIO5FbxCUw" extensionLocation="_4tGgkH_FEeKXgIO5FbxCUw">
+        <condition xmi:id="_4tZbgX_FEeKXgIO5FbxCUw" constrainedElement="_4tZbgH_FEeKXgIO5FbxCUw">
+          <specification xmi:type="uml:OpaqueExpression" xmi:id="_4tZbgn_FEeKXgIO5FbxCUw">
+            <body>User fails to clock</body>
+          </specification>
+        </condition>
+      </extend>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_MHf2AH_BEeKXgIO5FbxCUw" name="RequestVacaSick">
+      <extend xmi:id="_JI2l4InNEeK4-PhxDB2ybA" name="Extend1" extendedCase="_yuClsInMEeK4-PhxDB2ybA" extensionLocation="_LeSzQInNEeK4-PhxDB2ybA">
+        <condition xmi:id="_LfJH0InNEeK4-PhxDB2ybA" constrainedElement="_JI2l4InNEeK4-PhxDB2ybA">
+          <specification xmi:type="uml:OpaqueExpression" xmi:id="_LfJH0YnNEeK4-PhxDB2ybA">
+            <body>&lt;&lt;extend>></body>
+          </specification>
+        </condition>
+      </extend>
+      <extensionPoint xmi:id="_E80tIH_DEeKXgIO5FbxCUw" name="ExtensionPoint1"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_Q1tcIH_CEeKXgIO5FbxCUw" name="RemoveUser"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_dmBs8H_CEeKXgIO5FbxCUw" name="DenyTS">
+      <include xmi:id="_7heNBH_CEeKXgIO5FbxCUw" name="Include1" addition="_wY0Icn_AEeKXgIO5FbxCUw"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_iL5E0H_CEeKXgIO5FbxCUw" name="ApproveTS">
+      <include xmi:id="_7AqmBH_CEeKXgIO5FbxCUw" name="Include1" addition="_wY0Icn_AEeKXgIO5FbxCUw"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="_UlH3sn_DEeKXgIO5FbxCUw" name="CFO"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="_XBp5oH_FEeKXgIO5FbxCUw" name="&lt;&lt;initiates>>" memberEnd="_XBp5oX_FEeKXgIO5FbxCUw _XBp5pH_FEeKXgIO5FbxCUw">
+      <ownedEnd xmi:id="_XBp5oX_FEeKXgIO5FbxCUw" name="grunt" type="_8kIzoH-xEeKmhvn8cyNh1Q" association="_XBp5oH_FEeKXgIO5FbxCUw">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_XBp5on_FEeKXgIO5FbxCUw" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_XBp5o3_FEeKXgIO5FbxCUw" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_XBp5pH_FEeKXgIO5FbxCUw" name="clockInOut" type="_vqK5wH_AEeKXgIO5FbxCUw" association="_XBp5oH_FEeKXgIO5FbxCUw">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_XBp5pX_FEeKXgIO5FbxCUw" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_XBp5pn_FEeKXgIO5FbxCUw" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_pl7GFn_FEeKXgIO5FbxCUw" name="&lt;&lt;initiates>>" memberEnd="_pl7GF3_FEeKXgIO5FbxCUw _pl7GGn_FEeKXgIO5FbxCUw">
+      <ownedEnd xmi:id="_pl7GF3_FEeKXgIO5FbxCUw" name="elite" type="_9BYT0H-yEeKmhvn8cyNh1Q" association="_pl7GFn_FEeKXgIO5FbxCUw">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_pl7GGH_FEeKXgIO5FbxCUw" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_pl7GGX_FEeKXgIO5FbxCUw" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_pl7GGn_FEeKXgIO5FbxCUw" name="reviewTimesheets" type="_wY0Icn_AEeKXgIO5FbxCUw" association="_pl7GFn_FEeKXgIO5FbxCUw">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_pl7GG3_FEeKXgIO5FbxCUw" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_pl7GHH_FEeKXgIO5FbxCUw" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_vMCaBn_FEeKXgIO5FbxCUw" name="&lt;&lt;initiates>>" memberEnd="_vMCaB3_FEeKXgIO5FbxCUw _vMCaCn_FEeKXgIO5FbxCUw">
+      <ownedEnd xmi:id="_vMCaB3_FEeKXgIO5FbxCUw" name="elite" type="_AEth8H-zEeKmhvn8cyNh1Q" association="_vMCaBn_FEeKXgIO5FbxCUw">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_vMCaCH_FEeKXgIO5FbxCUw" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_vMCaCX_FEeKXgIO5FbxCUw" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_vMCaCn_FEeKXgIO5FbxCUw" name="modifyUser" type="_KpQ9cH_BEeKXgIO5FbxCUw" association="_vMCaBn_FEeKXgIO5FbxCUw">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_vMCaC3_FEeKXgIO5FbxCUw" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_vMCaDH_FEeKXgIO5FbxCUw" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="_gEhpMIFCEeKcIqvH9ARIrQ" name="GruntPlus"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_gmBMsIFCEeKcIqvH9ARIrQ" name="EnterTime"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="_ogzR8IFCEeKcIqvH9ARIrQ" name="A_&lt;actor1>_&lt;enterTime>" memberEnd="_ogzR8YFCEeKcIqvH9ARIrQ _ogzR9IFCEeKcIqvH9ARIrQ">
+      <ownedEnd xmi:id="_ogzR8YFCEeKcIqvH9ARIrQ" name="actor1" type="_gEhpMIFCEeKcIqvH9ARIrQ" association="_ogzR8IFCEeKcIqvH9ARIrQ">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ogzR8oFCEeKcIqvH9ARIrQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ogzR84FCEeKcIqvH9ARIrQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_ogzR9IFCEeKcIqvH9ARIrQ" name="enterTime" type="_gmBMsIFCEeKcIqvH9ARIrQ" association="_ogzR8IFCEeKcIqvH9ARIrQ">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ogzR9YFCEeKcIqvH9ARIrQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ogzR9oFCEeKcIqvH9ARIrQ" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_rSk2BIFCEeKcIqvH9ARIrQ" name="initiates" memberEnd="_rSk2BYFCEeKcIqvH9ARIrQ _rSk2CIFCEeKcIqvH9ARIrQ">
+      <ownedEnd xmi:id="_rSk2BYFCEeKcIqvH9ARIrQ" name="actor1" type="_gEhpMIFCEeKcIqvH9ARIrQ" association="_rSk2BIFCEeKcIqvH9ARIrQ">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_rSk2BoFCEeKcIqvH9ARIrQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_rSk2B4FCEeKcIqvH9ARIrQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_rSk2CIFCEeKcIqvH9ARIrQ" name="enterTime" type="_gmBMsIFCEeKcIqvH9ARIrQ" association="_rSk2BIFCEeKcIqvH9ARIrQ">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_rSk2CYFCEeKcIqvH9ARIrQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_rSk2CoFCEeKcIqvH9ARIrQ" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_b6K2sIFEEeKcIqvH9ARIrQ" name="ApplyGlobalTime"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="_f9FShoFEEeKcIqvH9ARIrQ" name="initiates" memberEnd="_f9FSh4FEEeKcIqvH9ARIrQ _f9F5kIFEEeKcIqvH9ARIrQ">
+      <ownedEnd xmi:id="_f9FSh4FEEeKcIqvH9ARIrQ" name="cFO" type="_UlH3sn_DEeKXgIO5FbxCUw" association="_f9FShoFEEeKcIqvH9ARIrQ">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_f9FSiIFEEeKcIqvH9ARIrQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_f9FSiYFEEeKcIqvH9ARIrQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_f9F5kIFEEeKcIqvH9ARIrQ" name="applyGlobalTime" type="_b6K2sIFEEeKcIqvH9ARIrQ" association="_f9FShoFEEeKcIqvH9ARIrQ">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_f9F5kYFEEeKcIqvH9ARIrQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_f9F5koFEEeKcIqvH9ARIrQ" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_rDxTEIFEEeKcIqvH9ARIrQ" name="ExportData"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="_smPydoFEEeKcIqvH9ARIrQ" name="initiates" memberEnd="_smPyd4FEEeKcIqvH9ARIrQ _smPyeoFEEeKcIqvH9ARIrQ">
+      <ownedEnd xmi:id="_smPyd4FEEeKcIqvH9ARIrQ" name="cFO" type="_UlH3sn_DEeKXgIO5FbxCUw" association="_smPydoFEEeKcIqvH9ARIrQ">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_smPyeIFEEeKcIqvH9ARIrQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_smPyeYFEEeKcIqvH9ARIrQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_smPyeoFEEeKcIqvH9ARIrQ" name="exportData" type="_rDxTEIFEEeKcIqvH9ARIrQ" association="_smPydoFEEeKcIqvH9ARIrQ">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_smPye4FEEeKcIqvH9ARIrQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_smPyfIFEEeKcIqvH9ARIrQ" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_nX5BxoFFEeKcIqvH9ARIrQ" name="initiates" memberEnd="_nX5Bx4FFEeKcIqvH9ARIrQ _nX5ByoFFEeKcIqvH9ARIrQ">
+      <ownedEnd xmi:id="_nX5Bx4FFEeKcIqvH9ARIrQ" name="cFO" type="_UlH3sn_DEeKXgIO5FbxCUw" association="_nX5BxoFFEeKcIqvH9ARIrQ">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nX5ByIFFEeKcIqvH9ARIrQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_nX5ByYFFEeKcIqvH9ARIrQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_nX5ByoFFEeKcIqvH9ARIrQ" name="modifyUser" type="_KpQ9cH_BEeKXgIO5FbxCUw" association="_nX5BxoFFEeKcIqvH9ARIrQ">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nX5By4FFEeKcIqvH9ARIrQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_nX5BzIFFEeKcIqvH9ARIrQ" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_imoIIInKEeK-eIyjpasOaA" name="Edit Password"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="_kmhRZonMEeK4-PhxDB2ybA" name="&lt;&lt;initiates>>" memberEnd="_kmh4cInMEeK4-PhxDB2ybA _kmh4c4nMEeK4-PhxDB2ybA">
+      <ownedEnd xmi:id="_kmh4cInMEeK4-PhxDB2ybA" name="edit Password" type="_imoIIInKEeK-eIyjpasOaA" association="_kmhRZonMEeK4-PhxDB2ybA">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_kmh4cYnMEeK4-PhxDB2ybA" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_kmh4conMEeK4-PhxDB2ybA" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_kmh4c4nMEeK4-PhxDB2ybA" name="prophet" type="_AEth8H-zEeKmhvn8cyNh1Q" association="_kmhRZonMEeK4-PhxDB2ybA">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_kmh4dInMEeK4-PhxDB2ybA" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_kmh4dYnMEeK4-PhxDB2ybA" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="_urNpcInMEeK4-PhxDB2ybA" name="Grunt+"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_yuClsInMEeK4-PhxDB2ybA" name="LogHours">
+      <extensionPoint xmi:id="_JHPcUInNEeK4-PhxDB2ybA" name="ExtensionPoint1"/>
+      <extensionPoint xmi:id="_K126QInNEeK4-PhxDB2ybA" name="-"/>
+      <extensionPoint xmi:id="_LeSzQInNEeK4-PhxDB2ybA" name="ExtensionPoint2"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_5VCH0InMEeK4-PhxDB2ybA" name="&lt;&lt;initiates>>" memberEnd="_5VCH0YnMEeK4-PhxDB2ybA _5VCu4InMEeK4-PhxDB2ybA">
+      <ownedEnd xmi:id="_5VCH0YnMEeK4-PhxDB2ybA" name="grunt+" type="_urNpcInMEeK4-PhxDB2ybA" association="_5VCH0InMEeK4-PhxDB2ybA">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_5VCH0onMEeK4-PhxDB2ybA" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_5VCH04nMEeK4-PhxDB2ybA" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_5VCu4InMEeK4-PhxDB2ybA" name="logHours" type="_yuClsInMEeK4-PhxDB2ybA" association="_5VCH0InMEeK4-PhxDB2ybA">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_5VCu4YnMEeK4-PhxDB2ybA" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_5VCu4onMEeK4-PhxDB2ybA" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_SR-tkInNEeK4-PhxDB2ybA" name="IssueGlobalHours"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="_auvegInNEeK4-PhxDB2ybA" name="&lt;&lt;initiates>>" memberEnd="_auvegYnNEeK4-PhxDB2ybA _auvehInNEeK4-PhxDB2ybA">
+      <ownedEnd xmi:id="_auvegYnNEeK4-PhxDB2ybA" name="cFO" type="_UlH3sn_DEeKXgIO5FbxCUw" association="_auvegInNEeK4-PhxDB2ybA">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_auvegonNEeK4-PhxDB2ybA" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_auveg4nNEeK4-PhxDB2ybA" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_auvehInNEeK4-PhxDB2ybA" name="issueGlobalHours" type="_SR-tkInNEeK4-PhxDB2ybA" association="_auvegInNEeK4-PhxDB2ybA">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_auvehYnNEeK4-PhxDB2ybA" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_auwFkInNEeK4-PhxDB2ybA" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_i2vuIInSEeK4-PhxDB2ybA" name="&lt;&lt;intiates>>" memberEnd="_i2vuIYnSEeK4-PhxDB2ybA _i2vuJInSEeK4-PhxDB2ybA">
+      <ownedEnd xmi:id="_i2vuIYnSEeK4-PhxDB2ybA" name="elite" type="_9BYT0H-yEeKmhvn8cyNh1Q" association="_i2vuIInSEeK4-PhxDB2ybA">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_i2vuIonSEeK4-PhxDB2ybA" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_i2vuI4nSEeK4-PhxDB2ybA" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_i2vuJInSEeK4-PhxDB2ybA" name="removeUser" type="_Q1tcIH_CEeKXgIO5FbxCUw" association="_i2vuIInSEeK4-PhxDB2ybA">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_i2vuJYnSEeK4-PhxDB2ybA" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_i2vuJonSEeK4-PhxDB2ybA" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_kSD1kInSEeK4-PhxDB2ybA" name="&lt;&lt;initiates>>" memberEnd="_kSD1kYnSEeK4-PhxDB2ybA _kSD1lInSEeK4-PhxDB2ybA">
+      <ownedEnd xmi:id="_kSD1kYnSEeK4-PhxDB2ybA" name="elite" type="_9BYT0H-yEeKmhvn8cyNh1Q" association="_kSD1kInSEeK4-PhxDB2ybA">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_kSD1konSEeK4-PhxDB2ybA" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_kSD1k4nSEeK4-PhxDB2ybA" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_kSD1lInSEeK4-PhxDB2ybA" name="addUser" type="_LnKwIH_BEeKXgIO5FbxCUw" association="_kSD1kInSEeK4-PhxDB2ybA">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_kSD1lYnSEeK4-PhxDB2ybA" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_kSD1lonSEeK4-PhxDB2ybA" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_6kKwQInTEeK4-PhxDB2ybA" name="ExportData"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="_Lh9uIInUEeK4-PhxDB2ybA" name="&lt;&lt;initiates>>" memberEnd="_Lh9uIYnUEeK4-PhxDB2ybA _Lh9uJInUEeK4-PhxDB2ybA">
+      <ownedEnd xmi:id="_Lh9uIYnUEeK4-PhxDB2ybA" name="cFO" type="_UlH3sn_DEeKXgIO5FbxCUw" association="_Lh9uIInUEeK4-PhxDB2ybA">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Lh9uIonUEeK4-PhxDB2ybA" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Lh9uI4nUEeK4-PhxDB2ybA" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_Lh9uJInUEeK4-PhxDB2ybA" name="exportData" type="_6kKwQInTEeK4-PhxDB2ybA" association="_Lh9uIInUEeK4-PhxDB2ybA">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Lh9uJYnUEeK4-PhxDB2ybA" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Lh9uJonUEeK4-PhxDB2ybA" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_SpWnkInUEeK4-PhxDB2ybA" name="AdministerHolidayPay"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="_T8TdMInUEeK4-PhxDB2ybA" name="&lt;&lt;initiates>>" memberEnd="_T8TdMYnUEeK4-PhxDB2ybA _T8TdNInUEeK4-PhxDB2ybA">
+      <ownedEnd xmi:id="_T8TdMYnUEeK4-PhxDB2ybA" name="cFO" type="_UlH3sn_DEeKXgIO5FbxCUw" association="_T8TdMInUEeK4-PhxDB2ybA">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_T8TdMonUEeK4-PhxDB2ybA" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_T8TdM4nUEeK4-PhxDB2ybA" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:id="_T8TdNInUEeK4-PhxDB2ybA" name="useCase2" type="_SpWnkInUEeK4-PhxDB2ybA" association="_T8TdMInUEeK4-PhxDB2ybA">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_T8TdNYnUEeK4-PhxDB2ybA" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_T8TdNonUEeK4-PhxDB2ybA" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

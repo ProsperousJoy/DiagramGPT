@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="2.1" xmlns:xmi="http://schema.omg.org/spec/XMI/2.1" xmlns:uml="http://www.eclipse.org/uml2/3.0.0/UML" xmi:id="_RgTf4OywEeKNxYIPTNb26A" name="model">
+  <packagedElement xmi:type="uml:Class" xmi:id="_WvFR4OywEeKNxYIPTNb26A" name="Carro">
+    <ownedAttribute xmi:id="_dCqIwOywEeKNxYIPTNb26A" name="id" type="_kTiVYOywEeKNxYIPTNb26A"/>
+    <ownedAttribute xmi:id="_lMbsQOywEeKNxYIPTNb26A" name="marca" type="_qtoD8OywEeKNxYIPTNb26A"/>
+    <ownedAttribute xmi:id="_rlrtUOywEeKNxYIPTNb26A" name="modelo" type="_t3msoOywEeKNxYIPTNb26A"/>
+    <ownedAttribute xmi:id="_utXP8OywEeKNxYIPTNb26A" name="tipo" type="_yCNr4OywEeKNxYIPTNb26A"/>
+    <ownedAttribute xmi:id="_zCdn8OywEeKNxYIPTNb26A" name="caracteristica" type="_15zogOywEeKNxYIPTNb26A"/>
+    <ownedAttribute xmi:id="_2nPWQOywEeKNxYIPTNb26A" name="tarifa" type="_470A8OywEeKNxYIPTNb26A"/>
+    <ownedAttribute xmi:id="_6EKJEOywEeKNxYIPTNb26A" name="status" type="_8XVFkOywEeKNxYIPTNb26A"/>
+    <ownedAttribute xmi:id="_V1PqYOyxEeKNxYIPTNb26A" name="cliente" type="_ZrHlMOywEeKNxYIPTNb26A" association="_V1SGoOyxEeKNxYIPTNb26A">
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_V1PqYeyxEeKNxYIPTNb26A" value="1"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_V1PqYuyxEeKNxYIPTNb26A"/>
+    </ownedAttribute>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_kTiVYOywEeKNxYIPTNb26A" name="integer"/>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_qtoD8OywEeKNxYIPTNb26A" name="string"/>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_t3msoOywEeKNxYIPTNb26A" name="string"/>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_yCNr4OywEeKNxYIPTNb26A" name="enumerator"/>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_15zogOywEeKNxYIPTNb26A" name="string"/>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_470A8OywEeKNxYIPTNb26A" name="float"/>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_8XVFkOywEeKNxYIPTNb26A" name="enumerator"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_ZrHlMOywEeKNxYIPTNb26A" name="Cliente">
+    <ownedAttribute xmi:id="_Dm4cgOyxEeKNxYIPTNb26A" name="cpf" type="_FxQCUOyxEeKNxYIPTNb26A"/>
+    <ownedAttribute xmi:id="_GmXscOyxEeKNxYIPTNb26A" name="nome" type="_IY8dUOyxEeKNxYIPTNb26A"/>
+    <ownedAttribute xmi:id="_JF_wkOyxEeKNxYIPTNb26A" name="endereco" type="_LKSjkOyxEeKNxYIPTNb26A"/>
+    <ownedAttribute xmi:id="_MEeT4OyxEeKNxYIPTNb26A" name="telefone" type="_PeLaoOyxEeKNxYIPTNb26A"/>
+    <ownedAttribute xmi:id="_QGDS8OyxEeKNxYIPTNb26A" name="email" type="_R2IwgOyxEeKNxYIPTNb26A"/>
+    <ownedAttribute xmi:id="_V1SGoeyxEeKNxYIPTNb26A" name="carro" type="_WvFR4OywEeKNxYIPTNb26A" association="_V1SGoOyxEeKNxYIPTNb26A">
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_V1SGouyxEeKNxYIPTNb26A" value="*"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_V1SGo-yxEeKNxYIPTNb26A" value="1"/>
+    </ownedAttribute>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_FxQCUOyxEeKNxYIPTNb26A" name="long"/>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_IY8dUOyxEeKNxYIPTNb26A" name="string"/>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_LKSjkOyxEeKNxYIPTNb26A" name="string"/>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_PeLaoOyxEeKNxYIPTNb26A" name="integer"/>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_R2IwgOyxEeKNxYIPTNb26A" name="string"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_V1SGoOyxEeKNxYIPTNb26A" name="association" memberEnd="_V1SGoeyxEeKNxYIPTNb26A _V1PqYOyxEeKNxYIPTNb26A"/>
+</uml:Model>

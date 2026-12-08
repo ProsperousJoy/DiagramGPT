@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_gfGBIJXcEeWtZbi4EnRFrQ" name="RootElement">
+  <packagedElement xmi:type="uml:Package" xmi:id="_h8eHgJdwEeW9FdtnBhCZ1w" name="CustomerClient">
+    <packagedElement xmi:type="uml:Class" xmi:id="_ztBYAJdwEeW9FdtnBhCZ1w" name="Client">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="__MxY0ZdwEeW9FdtnBhCZ1w" name="frame">
+        <type xmi:type="uml:Class" href="SoftwareModel.uml#_ayqQYJdpEeW9FdtnBhCZ1w"/>
+        <association xmi:type="uml:Association" href="SoftwareModel.uml#__MwxwJdwEeW9FdtnBhCZ1w"/>
+      </ownedAttribute>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_gIffMJhyEeWatpqnQATTNw" name="main" isStatic="true"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_jT9CYJdxEeWC3IBRAUSVQQ" client="_ztBYAJdwEeW9FdtnBhCZ1w">
+      <supplier xmi:type="uml:Class" href="SoftwareModel.uml#_eeeswJdnEeW9FdtnBhCZ1w"/>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="_ll2pAJdwEeW9FdtnBhCZ1w" name="EmployeeClient">
+    <packagedElement xmi:type="uml:Class" xmi:id="_7oR-YJdwEeW9FdtnBhCZ1w" name="Client">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_-FbWQJdwEeW9FdtnBhCZ1w" name="frame">
+        <type xmi:type="uml:Class" href="SoftwareModel.uml#_ayqQYJdpEeW9FdtnBhCZ1w"/>
+        <association xmi:type="uml:Association" href="SoftwareModel.uml#_-FavMJdwEeW9FdtnBhCZ1w"/>
+      </ownedAttribute>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_h7wzoJhyEeWatpqnQATTNw" name="main" isStatic="true"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_Yv8REJdxEeWC3IBRAUSVQQ" client="_7oR-YJdwEeW9FdtnBhCZ1w">
+      <supplier xmi:type="uml:Class" href="SoftwareModel.uml#_v91l8JdvEeW9FdtnBhCZ1w"/>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="_IZB44Jh1EeWatpqnQATTNw" name="Behavior">
+    <packagedElement xmi:type="uml:Interaction" xmi:id="_PhaMoJh8EeWtxMjZa_7njg" name="Interaction1">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_TJBMgZh8EeWtxMjZa_7njg" name="">
+        <type xmi:type="uml:Class" href="SoftwareModel.uml#_eeeswJdnEeW9FdtnBhCZ1w"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_a9FlwJh8EeWtxMjZa_7njg" name="">
+        <type xmi:type="uml:Class" href="SoftwareModel.uml#_FEGqoJhYEeWatpqnQATTNw"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_rZu-YJh8EeWtxMjZa_7njg" name="">
+        <type xmi:type="uml:Class" href="SoftwareModel.uml#_ayqQYJdpEeW9FdtnBhCZ1w"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_gCye0Jh9EeWtxMjZa_7njg" name="">
+        <type xmi:type="uml:Class" href="SoftwareModel.uml#_z-rgIJhqEeWatpqnQATTNw"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_ecbvkJh-EeWtxMjZa_7njg" name="">
+        <type xmi:type="uml:Class" href="SoftwareModel.uml#_W_QpgJdkEeW9FdtnBhCZ1w"/>
+      </ownedAttribute>
+      <lifeline xmi:type="uml:Lifeline" xmi:id="_RgmdMJh8EeWtxMjZa_7njg" name="Customer" coveredBy="_V7Z0kZh8EeWtxMjZa_7njg _Y03VAJh8EeWtxMjZa_7njg _jj5OEZh9EeWtxMjZa_7njg _oq3u8Jh9EeWtxMjZa_7njg _WAon8Zh-EeWtxMjZa_7njg _YlX1kJh-EeWtxMjZa_7njg _nnaRYJh-EeWtxMjZa_7njg"/>
+      <lifeline xmi:type="uml:Lifeline" xmi:id="_TJBMgJh8EeWtxMjZa_7njg" name="" represents="_TJBMgZh8EeWtxMjZa_7njg" coveredBy="_V7Z0kJh8EeWtxMjZa_7njg _Y038EJh8EeWtxMjZa_7njg _c01xkJh8EeWtxMjZa_7njg _2j04QJh8EeWtxMjZa_7njg"/>
+      <lifeline xmi:type="uml:Lifeline" xmi:id="_a9E-sJh8EeWtxMjZa_7njg" name="" represents="_a9FlwJh8EeWtxMjZa_7njg" coveredBy="_c02YoJh8EeWtxMjZa_7njg _P_k54Jh9EeWtxMjZa_7njg _jj5OEJh9EeWtxMjZa_7njg _oq4WAJh9EeWtxMjZa_7njg _xjeuYJh9EeWtxMjZa_7njg _UdRXwZh-EeWtxMjZa_7njg _WAon8Jh-EeWtxMjZa_7njg _YlX1kZh-EeWtxMjZa_7njg _hhxI0Jh-EeWtxMjZa_7njg _nnZqUJh-EeWtxMjZa_7njg _t3u_8Jh-EeWtxMjZa_7njg"/>
+      <lifeline xmi:type="uml:Lifeline" xmi:id="_rZuXUJh8EeWtxMjZa_7njg" name="" represents="_rZu-YJh8EeWtxMjZa_7njg" coveredBy="_2j1fUJh8EeWtxMjZa_7njg _P_kS0Jh9EeWtxMjZa_7njg"/>
+      <lifeline xmi:type="uml:Lifeline" xmi:id="_gCxQsJh9EeWtxMjZa_7njg" name="" represents="_gCye0Jh9EeWtxMjZa_7njg" coveredBy="_xjeuYZh9EeWtxMjZa_7njg _UdRXwJh-EeWtxMjZa_7njg"/>
+      <lifeline xmi:type="uml:Lifeline" xmi:id="_ecbIgJh-EeWtxMjZa_7njg" name="" represents="_ecbvkJh-EeWtxMjZa_7njg" coveredBy="_hhxI0Zh-EeWtxMjZa_7njg _t3uY4Jh-EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_V7Z0kJh8EeWtxMjZa_7njg" name="MessageSend" covered="_TJBMgJh8EeWtxMjZa_7njg" message="_V7YmcJh8EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_V7Z0kZh8EeWtxMjZa_7njg" name="MessageRecv" covered="_RgmdMJh8EeWtxMjZa_7njg" message="_V7YmcJh8EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_Y03VAJh8EeWtxMjZa_7njg" name="MessageSend0" covered="_RgmdMJh8EeWtxMjZa_7njg" message="_Y02t8Jh8EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_Y038EJh8EeWtxMjZa_7njg" name="MessageRecv0" covered="_TJBMgJh8EeWtxMjZa_7njg" message="_Y02t8Jh8EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_c01xkJh8EeWtxMjZa_7njg" name="MessageSend1" covered="_TJBMgJh8EeWtxMjZa_7njg" message="_c01KgJh8EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_c02YoJh8EeWtxMjZa_7njg" name="MessageRecv1" covered="_a9E-sJh8EeWtxMjZa_7njg" message="_c01KgJh8EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_2j04QJh8EeWtxMjZa_7njg" name="ChangeView_MessageSend" covered="_TJBMgJh8EeWtxMjZa_7njg" message="_2j0RMJh8EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_2j1fUJh8EeWtxMjZa_7njg" name="ChangeView_MessageRecv" covered="_rZuXUJh8EeWtxMjZa_7njg" message="_2j0RMJh8EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_P_kS0Jh9EeWtxMjZa_7njg" name="Run_MessageSend" covered="_rZuXUJh8EeWtxMjZa_7njg" message="_P_jrwJh9EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_P_k54Jh9EeWtxMjZa_7njg" name="Run_MessageRecv" covered="_a9E-sJh8EeWtxMjZa_7njg" message="_P_jrwJh9EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_t3u_8Jh-EeWtxMjZa_7njg" name="MessageRecv8" covered="_a9E-sJh8EeWtxMjZa_7njg" message="_t3tx0Jh-EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_jj5OEJh9EeWtxMjZa_7njg" name="MessageSend2" covered="_a9E-sJh8EeWtxMjZa_7njg" message="_jj4nAJh9EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_jj5OEZh9EeWtxMjZa_7njg" name="MessageRecv2" covered="_RgmdMJh8EeWtxMjZa_7njg" message="_jj4nAJh9EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_oq3u8Jh9EeWtxMjZa_7njg" name="MessageSend3" covered="_RgmdMJh8EeWtxMjZa_7njg" message="_oq3H4Jh9EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_oq4WAJh9EeWtxMjZa_7njg" name="MessageRecv3" covered="_a9E-sJh8EeWtxMjZa_7njg" message="_oq3H4Jh9EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_xjeuYJh9EeWtxMjZa_7njg" name="availibleRoomTypes_MessageSend" covered="_a9E-sJh8EeWtxMjZa_7njg" message="_xjeHUJh9EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_xjeuYZh9EeWtxMjZa_7njg" name="availibleRoomTypes_MessageRecv" covered="_gCxQsJh9EeWtxMjZa_7njg" message="_xjeHUJh9EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_UdRXwJh-EeWtxMjZa_7njg" name="MessageSend4" covered="_gCxQsJh9EeWtxMjZa_7njg" message="_UdQJoJh-EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_UdRXwZh-EeWtxMjZa_7njg" name="MessageRecv4" covered="_a9E-sJh8EeWtxMjZa_7njg" message="_UdQJoJh-EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_WAon8Jh-EeWtxMjZa_7njg" name="MessageSend5" covered="_a9E-sJh8EeWtxMjZa_7njg" message="_WAoA4Jh-EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_WAon8Zh-EeWtxMjZa_7njg" name="MessageRecv5" covered="_RgmdMJh8EeWtxMjZa_7njg" message="_WAoA4Jh-EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_YlX1kJh-EeWtxMjZa_7njg" name="MessageSend6" covered="_RgmdMJh8EeWtxMjZa_7njg" message="_YlXOgJh-EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_YlX1kZh-EeWtxMjZa_7njg" name="MessageRecv6" covered="_a9E-sJh8EeWtxMjZa_7njg" message="_YlXOgJh-EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_hhxI0Jh-EeWtxMjZa_7njg" name="make_MessageSend" covered="_a9E-sJh8EeWtxMjZa_7njg" message="_hhwhwJh-EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_hhxI0Zh-EeWtxMjZa_7njg" name="make_MessageRecv" covered="_ecbIgJh-EeWtxMjZa_7njg" message="_hhwhwJh-EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_t3uY4Jh-EeWtxMjZa_7njg" name="MessageSend8" covered="_ecbIgJh-EeWtxMjZa_7njg" message="_t3tx0Jh-EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_nnZqUJh-EeWtxMjZa_7njg" name="MessageSend7" covered="_a9E-sJh8EeWtxMjZa_7njg" message="_nnZDQJh-EeWtxMjZa_7njg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_nnaRYJh-EeWtxMjZa_7njg" name="MessageRecv7" covered="_RgmdMJh8EeWtxMjZa_7njg" message="_nnZDQJh-EeWtxMjZa_7njg"/>
+      <message xmi:type="uml:Message" xmi:id="_V7YmcJh8EeWtxMjZa_7njg" name="Display options" receiveEvent="_V7Z0kZh8EeWtxMjZa_7njg" sendEvent="_V7Z0kJh8EeWtxMjZa_7njg"/>
+      <message xmi:type="uml:Message" xmi:id="_Y02t8Jh8EeWtxMjZa_7njg" name="Selects make reservation" receiveEvent="_Y038EJh8EeWtxMjZa_7njg" sendEvent="_Y03VAJh8EeWtxMjZa_7njg"/>
+      <message xmi:type="uml:Message" xmi:id="_c01KgJh8EeWtxMjZa_7njg" name="view = &lt;&lt;create>>" messageSort="createMessage" receiveEvent="_c02YoJh8EeWtxMjZa_7njg" sendEvent="_c01xkJh8EeWtxMjZa_7njg"/>
+      <message xmi:type="uml:Message" xmi:id="_2j0RMJh8EeWtxMjZa_7njg" name="changeView(reservationView)" receiveEvent="_2j1fUJh8EeWtxMjZa_7njg" sendEvent="_2j04QJh8EeWtxMjZa_7njg">
+        <signature xmi:type="uml:Operation" href="SoftwareModel.uml#_JPamoJdqEeW9FdtnBhCZ1w"/>
+      </message>
+      <message xmi:type="uml:Message" xmi:id="_P_jrwJh9EeWtxMjZa_7njg" name="Run()" receiveEvent="_P_k54Jh9EeWtxMjZa_7njg" sendEvent="_P_kS0Jh9EeWtxMjZa_7njg">
+        <signature xmi:type="uml:Operation" href="SoftwareModel.uml#_KG9IYJh3EeWatpqnQATTNw"/>
+      </message>
+      <message xmi:type="uml:Message" xmi:id="_jj4nAJh9EeWtxMjZa_7njg" name="Ask foor room requirements" receiveEvent="_jj5OEZh9EeWtxMjZa_7njg" sendEvent="_jj5OEJh9EeWtxMjZa_7njg"/>
+      <message xmi:type="uml:Message" xmi:id="_oq3H4Jh9EeWtxMjZa_7njg" name="Enter room requirements" receiveEvent="_oq4WAJh9EeWtxMjZa_7njg" sendEvent="_oq3u8Jh9EeWtxMjZa_7njg"/>
+      <message xmi:type="uml:Message" xmi:id="_xjeHUJh9EeWtxMjZa_7njg" name="availibleRoomTypes" receiveEvent="_xjeuYZh9EeWtxMjZa_7njg" sendEvent="_xjeuYJh9EeWtxMjZa_7njg">
+        <signature xmi:type="uml:Operation" href="SoftwareModel.uml#_HwC8YJhsEeWatpqnQATTNw"/>
+      </message>
+      <message xmi:type="uml:Message" xmi:id="_UdQJoJh-EeWtxMjZa_7njg" name="Availible room types" receiveEvent="_UdRXwZh-EeWtxMjZa_7njg" sendEvent="_UdRXwJh-EeWtxMjZa_7njg"/>
+      <message xmi:type="uml:Message" xmi:id="_WAoA4Jh-EeWtxMjZa_7njg" name="Display availible room types" receiveEvent="_WAon8Zh-EeWtxMjZa_7njg" sendEvent="_WAon8Jh-EeWtxMjZa_7njg"/>
+      <message xmi:type="uml:Message" xmi:id="_YlXOgJh-EeWtxMjZa_7njg" name="select room types" receiveEvent="_YlX1kZh-EeWtxMjZa_7njg" sendEvent="_YlX1kJh-EeWtxMjZa_7njg"/>
+      <message xmi:type="uml:Message" xmi:id="_hhwhwJh-EeWtxMjZa_7njg" name="make()" receiveEvent="_hhxI0Zh-EeWtxMjZa_7njg" sendEvent="_hhxI0Jh-EeWtxMjZa_7njg">
+        <signature xmi:type="uml:Operation" href="SoftwareModel.uml#_jqnrIJgPEeWYQbOYnriDZw"/>
+      </message>
+      <message xmi:type="uml:Message" xmi:id="_nnZDQJh-EeWtxMjZa_7njg" name="Display reservation number" receiveEvent="_nnaRYJh-EeWtxMjZa_7njg" sendEvent="_nnZqUJh-EeWtxMjZa_7njg"/>
+      <message xmi:type="uml:Message" xmi:id="_t3tx0Jh-EeWtxMjZa_7njg" name="reservation" receiveEvent="_t3u_8Jh-EeWtxMjZa_7njg" sendEvent="_t3uY4Jh-EeWtxMjZa_7njg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interaction" xmi:id="_MOa-AJjhEeWd7cQ9VBEZ9w" name="Check out">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_XPnakZjhEeWd7cQ9VBEZ9w" name="" type="_B4fMUJjeEeWNkry9trC1Ww"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_c6i9EZjhEeWd7cQ9VBEZ9w" name="" type="_3Aeg8JjdEeWNkry9trC1Ww"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_kecMUJjhEeWd7cQ9VBEZ9w" name="" type="_I5ZDQJjeEeWNkry9trC1Ww"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_olsVkJjhEeWd7cQ9VBEZ9w" name="" type="_I5ZDQJjeEeWNkry9trC1Ww"/>
+      <lifeline xmi:type="uml:Lifeline" xmi:id="_XPnakJjhEeWd7cQ9VBEZ9w" name="" represents="_XPnakZjhEeWd7cQ9VBEZ9w" coveredBy="_63aZcJjhEeWd7cQ9VBEZ9w _63aZcZjhEeWd7cQ9VBEZ9w _IWX48ZjiEeWd7cQ9VBEZ9w _buK0EZjiEeWd7cQ9VBEZ9w _nQGmMJjiEeWd7cQ9VBEZ9w _0flfQJjiEeWd7cQ9VBEZ9w _SnGFYpjjEeWd7cQ9VBEZ9w _ifikwZjjEeWd7cQ9VBEZ9w"/>
+      <lifeline xmi:type="uml:Lifeline" xmi:id="_c6i9EJjhEeWd7cQ9VBEZ9w" name="" represents="_c6i9EZjhEeWd7cQ9VBEZ9w" coveredBy="_9STukpjhEeWd7cQ9VBEZ9w _9STukZjhEeWd7cQ9VBEZ9w _IWX48pjiEeWd7cQ9VBEZ9w _buK0EJjiEeWd7cQ9VBEZ9w _tZ1kkJjiEeWd7cQ9VBEZ9w _SnGFYZjjEeWd7cQ9VBEZ9w _iforYJjjEeWd7cQ9VBEZ9w"/>
+      <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_63aZcJjhEeWd7cQ9VBEZ9w" name="ActionExecSpecStart" covered="_XPnakJjhEeWd7cQ9VBEZ9w" execution="_63aZcZjhEeWd7cQ9VBEZ9w"/>
+      <fragment xmi:type="uml:ActionExecutionSpecification" xmi:id="_63aZcZjhEeWd7cQ9VBEZ9w" name="ActionExecSpec" covered="_XPnakJjhEeWd7cQ9VBEZ9w" finish="_nQGmMJjiEeWd7cQ9VBEZ9w" start="_63aZcJjhEeWd7cQ9VBEZ9w"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_IWX48ZjiEeWd7cQ9VBEZ9w" name="GetRoomBooking_MessageSend" covered="_XPnakJjhEeWd7cQ9VBEZ9w" message="_IWX48JjiEeWd7cQ9VBEZ9w"/>
+      <fragment xmi:type="uml:ActionExecutionSpecification" xmi:id="_9STukZjhEeWd7cQ9VBEZ9w" name="ActionExecSpec0" covered="_c6i9EJjhEeWd7cQ9VBEZ9w" finish="_9STukpjhEeWd7cQ9VBEZ9w" start="_IWX48pjiEeWd7cQ9VBEZ9w"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_IWX48pjiEeWd7cQ9VBEZ9w" name="GetRoomBooking_MessageRecv" covered="_c6i9EJjhEeWd7cQ9VBEZ9w" message="_IWX48JjiEeWd7cQ9VBEZ9w"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_buK0EJjiEeWd7cQ9VBEZ9w" name="MessageSend" covered="_c6i9EJjhEeWd7cQ9VBEZ9w" message="_buEtcJjiEeWd7cQ9VBEZ9w"/>
+      <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_9STukpjhEeWd7cQ9VBEZ9w" name="ActionExecSpec0Finish" covered="_c6i9EJjhEeWd7cQ9VBEZ9w" execution="_9STukZjhEeWd7cQ9VBEZ9w"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_iforYJjjEeWd7cQ9VBEZ9w" name="CheckOut_MessageRecv" covered="_c6i9EJjhEeWd7cQ9VBEZ9w" message="_ifikwJjjEeWd7cQ9VBEZ9w"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_0flfQJjiEeWd7cQ9VBEZ9w" name="CheckOut_MessageSend" covered="_XPnakJjhEeWd7cQ9VBEZ9w"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_buK0EZjiEeWd7cQ9VBEZ9w" name="MessageRecv" covered="_XPnakJjhEeWd7cQ9VBEZ9w" message="_buEtcJjiEeWd7cQ9VBEZ9w"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ifikwZjjEeWd7cQ9VBEZ9w" name="CheckOut_MessageSend0" covered="_XPnakJjhEeWd7cQ9VBEZ9w" message="_ifikwJjjEeWd7cQ9VBEZ9w"/>
+      <fragment xmi:type="uml:ActionExecutionSpecification" xmi:id="_tZ1kkJjiEeWd7cQ9VBEZ9w" name="ActionExecSpec1" covered="_c6i9EJjhEeWd7cQ9VBEZ9w" finish="_SnGFYZjjEeWd7cQ9VBEZ9w" start="_iforYJjjEeWd7cQ9VBEZ9w"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_SnGFYZjjEeWd7cQ9VBEZ9w" name="MessageSend0" covered="_c6i9EJjhEeWd7cQ9VBEZ9w" message="_SnGFYJjjEeWd7cQ9VBEZ9w"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_SnGFYpjjEeWd7cQ9VBEZ9w" name="MessageRecv0" covered="_XPnakJjhEeWd7cQ9VBEZ9w" message="_SnGFYJjjEeWd7cQ9VBEZ9w"/>
+      <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_nQGmMJjiEeWd7cQ9VBEZ9w" name="ActionExecSpecFinish" covered="_XPnakJjhEeWd7cQ9VBEZ9w" execution="_63aZcZjhEeWd7cQ9VBEZ9w"/>
+      <message xmi:type="uml:Message" xmi:id="_IWX48JjiEeWd7cQ9VBEZ9w" name="GetRoomBooking_Message" receiveEvent="_IWX48pjiEeWd7cQ9VBEZ9w" sendEvent="_IWX48ZjiEeWd7cQ9VBEZ9w" signature="_ozdMIJjeEeWNkry9trC1Ww"/>
+      <message xmi:type="uml:Message" xmi:id="_buEtcJjiEeWd7cQ9VBEZ9w" name="RoomBoking" messageSort="reply" receiveEvent="_buK0EZjiEeWd7cQ9VBEZ9w" sendEvent="_buK0EJjiEeWd7cQ9VBEZ9w"/>
+      <message xmi:type="uml:Message" xmi:id="_SnGFYJjjEeWd7cQ9VBEZ9w" name="success" messageSort="reply" receiveEvent="_SnGFYpjjEeWd7cQ9VBEZ9w" sendEvent="_SnGFYZjjEeWd7cQ9VBEZ9w"/>
+      <message xmi:type="uml:Message" xmi:id="_ifikwJjjEeWd7cQ9VBEZ9w" name="CheckOut_Message" receiveEvent="_iforYJjjEeWd7cQ9VBEZ9w" sendEvent="_ifikwZjjEeWd7cQ9VBEZ9w" signature="_rhccYJjeEeWNkry9trC1Ww"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interaction" xmi:id="_UYplwJjnEeWp0I64NPhkKg" name="Check in">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_Wt3JoJjnEeWp0I64NPhkKg" name="" type="_B4fMUJjeEeWNkry9trC1Ww"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_XfYtMJjnEeWp0I64NPhkKg" name="" type="_3Aeg8JjdEeWNkry9trC1Ww"/>
+      <lifeline xmi:type="uml:Lifeline" xmi:id="_Wt2ikJjnEeWp0I64NPhkKg" name="" represents="_Wt3JoJjnEeWp0I64NPhkKg" coveredBy="_YUjaoJjnEeWp0I64NPhkKg _YUkBsJjnEeWp0I64NPhkKg _YUjaoZjnEeWp0I64NPhkKg _fQTEwJjnEeWp0I64NPhkKg _m1R5IJjnEeWp0I64NPhkKg _rzii4JjnEeWp0I64NPhkKg _vIeeYZjnEeWp0I64NPhkKg"/>
+      <lifeline xmi:type="uml:Lifeline" xmi:id="_XfYGIJjnEeWp0I64NPhkKg" name="" represents="_XfYtMJjnEeWp0I64NPhkKg" coveredBy="_ZArg0ZjnEeWp0I64NPhkKg _ZjhvMJjnEeWp0I64NPhkKg _fQTr0JjnEeWp0I64NPhkKg _m1SgMJjnEeWp0I64NPhkKg _rzh70ZjnEeWp0I64NPhkKg _vIeeYJjnEeWp0I64NPhkKg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_vIeeYZjnEeWp0I64NPhkKg" name="MessageRecv0" covered="_Wt2ikJjnEeWp0I64NPhkKg" message="_vId3UJjnEeWp0I64NPhkKg"/>
+      <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_YUjaoJjnEeWp0I64NPhkKg" name="ActionExecSpecStart" covered="_Wt2ikJjnEeWp0I64NPhkKg" execution="_YUjaoZjnEeWp0I64NPhkKg"/>
+      <fragment xmi:type="uml:ActionExecutionSpecification" xmi:id="_YUjaoZjnEeWp0I64NPhkKg" name="ActionExecSpec" covered="_Wt2ikJjnEeWp0I64NPhkKg" finish="_YUkBsJjnEeWp0I64NPhkKg" start="_YUjaoJjnEeWp0I64NPhkKg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_fQTEwJjnEeWp0I64NPhkKg" name="GetRoomBooking_MessageSend" covered="_Wt2ikJjnEeWp0I64NPhkKg" message="_fQSdsJjnEeWp0I64NPhkKg"/>
+      <fragment xmi:type="uml:ActionExecutionSpecification" xmi:id="_ZArg0ZjnEeWp0I64NPhkKg" name="ActionExecSpec0" covered="_XfYGIJjnEeWp0I64NPhkKg" finish="_rzh70ZjnEeWp0I64NPhkKg" start="_fQTr0JjnEeWp0I64NPhkKg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_fQTr0JjnEeWp0I64NPhkKg" name="GetRoomBooking_MessageRecv" covered="_XfYGIJjnEeWp0I64NPhkKg" message="_fQSdsJjnEeWp0I64NPhkKg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_rzh70ZjnEeWp0I64NPhkKg" name="MessageSend" covered="_XfYGIJjnEeWp0I64NPhkKg" message="_rzh70JjnEeWp0I64NPhkKg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_rzii4JjnEeWp0I64NPhkKg" name="MessageRecv" covered="_Wt2ikJjnEeWp0I64NPhkKg" message="_rzh70JjnEeWp0I64NPhkKg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_m1R5IJjnEeWp0I64NPhkKg" name="CheckIn_MessageSend" covered="_Wt2ikJjnEeWp0I64NPhkKg" message="_m1RSEJjnEeWp0I64NPhkKg"/>
+      <fragment xmi:type="uml:ActionExecutionSpecification" xmi:id="_ZjhvMJjnEeWp0I64NPhkKg" name="ActionExecSpec1" covered="_XfYGIJjnEeWp0I64NPhkKg" finish="_vIeeYJjnEeWp0I64NPhkKg" start="_m1SgMJjnEeWp0I64NPhkKg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_m1SgMJjnEeWp0I64NPhkKg" name="CheckIn_MessageRecv" covered="_XfYGIJjnEeWp0I64NPhkKg" message="_m1RSEJjnEeWp0I64NPhkKg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_vIeeYJjnEeWp0I64NPhkKg" name="MessageSend0" covered="_XfYGIJjnEeWp0I64NPhkKg" message="_vId3UJjnEeWp0I64NPhkKg"/>
+      <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_YUkBsJjnEeWp0I64NPhkKg" name="ActionExecSpecFinish" covered="_Wt2ikJjnEeWp0I64NPhkKg" execution="_YUjaoZjnEeWp0I64NPhkKg"/>
+      <message xmi:type="uml:Message" xmi:id="_fQSdsJjnEeWp0I64NPhkKg" name="GetRoomBooking_Message" receiveEvent="_fQTr0JjnEeWp0I64NPhkKg" sendEvent="_fQTEwJjnEeWp0I64NPhkKg" signature="_ozdMIJjeEeWNkry9trC1Ww"/>
+      <message xmi:type="uml:Message" xmi:id="_m1RSEJjnEeWp0I64NPhkKg" name="CheckIn_Message" receiveEvent="_m1SgMJjnEeWp0I64NPhkKg" sendEvent="_m1R5IJjnEeWp0I64NPhkKg" signature="_qnJ-YJjeEeWNkry9trC1Ww"/>
+      <message xmi:type="uml:Message" xmi:id="_rzh70JjnEeWp0I64NPhkKg" name="RoomBoking" messageSort="reply" receiveEvent="_rzii4JjnEeWp0I64NPhkKg" sendEvent="_rzh70ZjnEeWp0I64NPhkKg"/>
+      <message xmi:type="uml:Message" xmi:id="_vId3UJjnEeWp0I64NPhkKg" name="RoomNumber" messageSort="reply" receiveEvent="_vIeeYZjnEeWp0I64NPhkKg" sendEvent="_vIeeYJjnEeWp0I64NPhkKg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interaction" xmi:id="_vKG5QJjrEeWshPrMD0A9Hg" name="Interaction2">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_6rCl0JjrEeWshPrMD0A9Hg" name="" type="_AtexwJjeEeWNkry9trC1Ww"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_7Lb9IZjrEeWshPrMD0A9Hg" name="" type="_3Aeg8JjdEeWNkry9trC1Ww"/>
+      <lifeline xmi:type="uml:Lifeline" xmi:id="_6rB-wJjrEeWshPrMD0A9Hg" name="" represents="_6rCl0JjrEeWshPrMD0A9Hg" coveredBy="_7u3aUJjrEeWshPrMD0A9Hg _7u3aUZjrEeWshPrMD0A9Hg _EjHeMJjsEeWshPrMD0A9Hg _JiJkAJjsEeWshPrMD0A9Hg _Y1YdgJjsEeWshPrMD0A9Hg _gcs0MJjsEeWshPrMD0A9Hg"/>
+      <lifeline xmi:type="uml:Lifeline" xmi:id="_7Lb9IJjrEeWshPrMD0A9Hg" name="" represents="_7Lb9IZjrEeWshPrMD0A9Hg" coveredBy="_8IWRUZjrEeWshPrMD0A9Hg _EjIFQJjsEeWshPrMD0A9Hg _JiI88ZjsEeWshPrMD0A9Hg _KoDcIJjsEeWshPrMD0A9Hg _gcsNIJjsEeWshPrMD0A9Hg _TtG8IZjsEeWshPrMD0A9Hg _Y1ZEkJjsEeWshPrMD0A9Hg _TtG8IJjsEeWshPrMD0A9Hg"/>
+      <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_7u3aUJjrEeWshPrMD0A9Hg" name="ActionExecSpecStart" covered="_6rB-wJjrEeWshPrMD0A9Hg" execution="_7u3aUZjrEeWshPrMD0A9Hg"/>
+      <fragment xmi:type="uml:ActionExecutionSpecification" xmi:id="_7u3aUZjrEeWshPrMD0A9Hg" name="ActionExecSpec" covered="_6rB-wJjrEeWshPrMD0A9Hg" finish="_gcs0MJjsEeWshPrMD0A9Hg" start="_7u3aUJjrEeWshPrMD0A9Hg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_EjHeMJjsEeWshPrMD0A9Hg" name="AvailableRoomTypes_MessageSend" covered="_6rB-wJjrEeWshPrMD0A9Hg" message="_EjG3IJjsEeWshPrMD0A9Hg"/>
+      <fragment xmi:type="uml:ActionExecutionSpecification" xmi:id="_8IWRUZjrEeWshPrMD0A9Hg" name="ActionExecSpec0" covered="_7Lb9IJjrEeWshPrMD0A9Hg" finish="_KoDcIJjsEeWshPrMD0A9Hg" start="_EjIFQJjsEeWshPrMD0A9Hg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_EjIFQJjsEeWshPrMD0A9Hg" name="AvailableRoomTypes_MessageRecv" covered="_7Lb9IJjrEeWshPrMD0A9Hg" message="_EjG3IJjsEeWshPrMD0A9Hg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_JiI88ZjsEeWshPrMD0A9Hg" name="MessageSend" covered="_7Lb9IJjrEeWshPrMD0A9Hg" message="_JiI88JjsEeWshPrMD0A9Hg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_JiJkAJjsEeWshPrMD0A9Hg" name="MessageRecv" covered="_6rB-wJjrEeWshPrMD0A9Hg" message="_JiI88JjsEeWshPrMD0A9Hg"/>
+      <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="__KwSYZjrEeWshPrMD0A9Hg" name="ActionExecSpec0Start" execution="_8IWRUZjrEeWshPrMD0A9Hg"/>
+      <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_KoDcIJjsEeWshPrMD0A9Hg" name="ActionExecSpec0Finish" covered="_7Lb9IJjrEeWshPrMD0A9Hg" execution="_8IWRUZjrEeWshPrMD0A9Hg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_Y1YdgJjsEeWshPrMD0A9Hg" name="Make_MessageSend" covered="_6rB-wJjrEeWshPrMD0A9Hg" message="_Y1X2cJjsEeWshPrMD0A9Hg"/>
+      <fragment xmi:type="uml:ActionExecutionSpecification" xmi:id="_TtG8IJjsEeWshPrMD0A9Hg" name="ActionExecSpec2" covered="_7Lb9IJjrEeWshPrMD0A9Hg" finish="_TtG8IZjsEeWshPrMD0A9Hg" start="_Y1ZEkJjsEeWshPrMD0A9Hg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_Y1ZEkJjsEeWshPrMD0A9Hg" name="Make_MessageRecv" covered="_7Lb9IJjrEeWshPrMD0A9Hg" message="_Y1X2cJjsEeWshPrMD0A9Hg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_gcsNIJjsEeWshPrMD0A9Hg" name="MessageSend0" covered="_7Lb9IJjrEeWshPrMD0A9Hg" message="_gcpw4JjsEeWshPrMD0A9Hg"/>
+      <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_gcs0MJjsEeWshPrMD0A9Hg" name="MessageRecv0" covered="_6rB-wJjrEeWshPrMD0A9Hg" message="_gcpw4JjsEeWshPrMD0A9Hg"/>
+      <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="__Kho4ZjrEeWshPrMD0A9Hg" name="ActionExecSpec1Finish" execution="__Kho4JjrEeWshPrMD0A9Hg"/>
+      <fragment xmi:type="uml:ActionExecutionSpecification" xmi:id="__Kho4JjrEeWshPrMD0A9Hg" name="ActionExecSpec1" finish="__Kho4ZjrEeWshPrMD0A9Hg"/>
+      <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_TtG8IZjsEeWshPrMD0A9Hg" name="ActionExecSpec2Finish" covered="_7Lb9IJjrEeWshPrMD0A9Hg" execution="_TtG8IJjsEeWshPrMD0A9Hg"/>
+      <message xmi:type="uml:Message" xmi:id="_EjG3IJjsEeWshPrMD0A9Hg" name="AvailableRoomTypes()" receiveEvent="_EjIFQJjsEeWshPrMD0A9Hg" sendEvent="_EjHeMJjsEeWshPrMD0A9Hg" signature="_hWGCsJjeEeWNkry9trC1Ww"/>
+      <message xmi:type="uml:Message" xmi:id="_JiI88JjsEeWshPrMD0A9Hg" name="availible room types" messageSort="reply" receiveEvent="_JiJkAJjsEeWshPrMD0A9Hg" sendEvent="_JiI88ZjsEeWshPrMD0A9Hg"/>
+      <message xmi:type="uml:Message" xmi:id="_Y1X2cJjsEeWshPrMD0A9Hg" name="MakeReservation" receiveEvent="_Y1ZEkJjsEeWshPrMD0A9Hg" sendEvent="_Y1YdgJjsEeWshPrMD0A9Hg" signature="_dmfkcJjeEeWNkry9trC1Ww"/>
+      <message xmi:type="uml:Message" xmi:id="_gcpw4JjsEeWshPrMD0A9Hg" name="Reservation" messageSort="reply" receiveEvent="_gcs0MJjsEeWshPrMD0A9Hg" sendEvent="_gcsNIJjsEeWshPrMD0A9Hg"/>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="_OvvjUJh1EeWatpqnQATTNw" name="ComponentDiagram">
+    <packagedElement xmi:type="uml:Component" xmi:id="_3Aeg8JjdEeWNkry9trC1Ww" name="Hotel System">
+      <generalization xmi:type="uml:Generalization" xmi:id="_xuZt4JjeEeWNkry9trC1Ww" general="_I5ZDQJjeEeWNkry9trC1Ww" isSubstitutable="false"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_1yaV4JjeEeWNkry9trC1Ww" general="_HojtgJjeEeWNkry9trC1Ww"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_2sUZYJjeEeWNkry9trC1Ww" general="_GUOX0JjeEeWNkry9trC1Ww"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_8JM40JjeEeWNkry9trC1Ww" general="_EGtXYJjeEeWNkry9trC1Ww"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_DtGvIJjfEeWNkry9trC1Ww" client="_3Aeg8JjdEeWNkry9trC1Ww" supplier="_KmCLQJjeEeWNkry9trC1Ww"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_4mCwkJjdEeWNkry9trC1Ww" name="Paymment System">
+      <generalization xmi:type="uml:Generalization" xmi:id="_GxQcoJjfEeWNkry9trC1Ww" general="_KmCLQJjeEeWNkry9trC1Ww"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_80wzwJjdEeWNkry9trC1Ww" name="Manager">
+      <generalization xmi:type="uml:Generalization" xmi:id="_TDd_sJjgEeWNkry9trC1Ww" general="_B4fMUJjeEeWNkry9trC1Ww"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_IXF8kJjgEeWNkry9trC1Ww" client="_80wzwJjdEeWNkry9trC1Ww" supplier="_EGtXYJjeEeWNkry9trC1Ww"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_AtexwJjeEeWNkry9trC1Ww" name="Customer">
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_A6yjEJjgEeWNkry9trC1Ww" client="_AtexwJjeEeWNkry9trC1Ww" supplier="_GUOX0JjeEeWNkry9trC1Ww"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_EbMuwJjgEeWNkry9trC1Ww" client="_AtexwJjeEeWNkry9trC1Ww" supplier="_HojtgJjeEeWNkry9trC1Ww"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_B4fMUJjeEeWNkry9trC1Ww" name="Employee">
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_FuaqIJjgEeWNkry9trC1Ww" client="_B4fMUJjeEeWNkry9trC1Ww" supplier="_HojtgJjeEeWNkry9trC1Ww"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_Gf3VMJjgEeWNkry9trC1Ww" client="_B4fMUJjeEeWNkry9trC1Ww" supplier="_GUOX0JjeEeWNkry9trC1Ww"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_HWlh0JjgEeWNkry9trC1Ww" client="_B4fMUJjeEeWNkry9trC1Ww" supplier="_I5ZDQJjeEeWNkry9trC1Ww"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_EGtXYJjeEeWNkry9trC1Ww" name="RoomManagement">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_SEF4QJjeEeWNkry9trC1Ww" name="addRoom">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_b4z80JjtEeWshPrMD0A9Hg" name="roomNr">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_eHkTYJjtEeWshPrMD0A9Hg" name="availability">
+          <type xmi:type="uml:Enumeration" href="SoftwareModel.uml#_uXjB4JhREeWatpqnQATTNw"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_UOi9oJjeEeWNkry9trC1Ww" name="removeRoom">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_XJyB4JjtEeWshPrMD0A9Hg" name="room">
+          <type xmi:type="uml:Class" href="SoftwareModel.uml#_jC8d8JXcEeWtZbi4EnRFrQ"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_Y8Pb0JjeEeWNkry9trC1Ww" name="SetRate">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_UwDKYJjtEeWshPrMD0A9Hg" name="room">
+          <type xmi:type="uml:Class" href="SoftwareModel.uml#_jC8d8JXcEeWtZbi4EnRFrQ"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_DgLlEJjtEeWshPrMD0A9Hg" name="makeRoomUnavailible">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_PVzIMJjtEeWshPrMD0A9Hg" name="room">
+          <type xmi:type="uml:Class" href="SoftwareModel.uml#_jC8d8JXcEeWtZbi4EnRFrQ"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_GUOX0JjeEeWNkry9trC1Ww" name="Reservations">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_dmfkcJjeEeWNkry9trC1Ww" name="MakeReservation">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_VoDT8JjuEeWshPrMD0A9Hg" name="selectedRooms">
+          <type xmi:type="uml:Class" href="SoftwareModel.uml#_5lCx4JXcEeWtZbi4EnRFrQ"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_mNuswJjuEeWshPrMD0A9Hg" name="paymentDetails">
+          <type xmi:type="uml:Class" href="SoftwareModel.uml#_v3-yMJdGEeWbutPRr4NuZg"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_qBaZwJjuEeWshPrMD0A9Hg" name="payNow">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_t9a8UJjuEeWshPrMD0A9Hg" name="madeByCustomer">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_fBsXIJjeEeWNkry9trC1Ww" name="Cancel"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_HojtgJjeEeWNkry9trC1Ww" name="Rooms">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_hWGCsJjeEeWNkry9trC1Ww" name="AvailableRoomTypes">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_xA6_AJjtEeWshPrMD0A9Hg" name="adults">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_yYP-UJjtEeWshPrMD0A9Hg" name="children">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_64PpcJjtEeWshPrMD0A9Hg" name="startDate">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_86AF0JjtEeWshPrMD0A9Hg" name="endDate">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_I5ZDQJjeEeWNkry9trC1Ww" name="RoomBookings">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_ozdMIJjeEeWNkry9trC1Ww" name="GetRoomBooking" concurrency="concurrent">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_XfDEEJjpEeWp0I64NPhkKg" name="name">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_qnJ-YJjeEeWNkry9trC1Ww" name="CheckIn">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_mj_0gJjqEeWp0I64NPhkKg" name="roomBooking">
+          <type xmi:type="uml:Class" href="SoftwareModel.uml#_5lCx4JXcEeWtZbi4EnRFrQ"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_rhccYJjeEeWNkry9trC1Ww" name="CheckOut">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_GSY44JjrEeWp0I64NPhkKg" name="roomBooking">
+          <type xmi:type="uml:Class" href="SoftwareModel.uml#_5lCx4JXcEeWtZbi4EnRFrQ"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_KmCLQJjeEeWNkry9trC1Ww" name="PaymentAuthorization"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_CoUL8JjMEeWshPrMD0A9Hg">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_CoX2UJjMEeWshPrMD0A9Hg" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_CoX2UZjMEeWshPrMD0A9Hg" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <memberEnd xmi:type="uml:Property" href="SoftwareModel.uml#_CoaSkJjMEeWshPrMD0A9Hg"/>
+    <memberEnd xmi:type="uml:Property" href="#_Coa5oJjMEeWshPrMD0A9Hg"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_Coa5oJjMEeWshPrMD0A9Hg" name="availibleroomfinder" association="_CoUL8JjMEeWshPrMD0A9Hg">
+      <type xmi:type="uml:Class" href="SoftwareModel.uml#_864EQJhYEeWatpqnQATTNw"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_D3xqQJuhEeWYeq6AFoWyvA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_D3xqQZuhEeWYeq6AFoWyvA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_D3xqQpuhEeWYeq6AFoWyvA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <memberEnd xmi:type="uml:Property" href="SoftwareModel.uml#_D3xqQ5uhEeWYeq6AFoWyvA"/>
+    <memberEnd xmi:type="uml:Property" href="#_D3yRUJuhEeWYeq6AFoWyvA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_D3yRUJuhEeWYeq6AFoWyvA" name="roomtype" association="_D3xqQJuhEeWYeq6AFoWyvA">
+      <type xmi:type="uml:Class" href="SoftwareModel.uml#_uJFr8JXcEeWtZbi4EnRFrQ"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" href="SoftwareModel.uml#_7ZzmIJulEeWYeq6AFoWyvA"/>
+  <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_iC-xQJdGEeWbutPRr4NuZg">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_iDBNgJdGEeWbutPRr4NuZg" source="http://www.eclipse.org/uml2/2.0.0/UML">
+      <references xmi:type="ecore:EPackage" href="pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#_Kv8EIKFXEeS_KNX0nfvIVQ"/>
+    </eAnnotations>
+    <appliedProfile xmi:type="uml:Profile" href="pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#ActionLanguage"/>
+  </profileApplication>
+</uml:Model>

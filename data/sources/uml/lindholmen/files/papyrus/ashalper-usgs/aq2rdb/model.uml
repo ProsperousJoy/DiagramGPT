@@ -1,0 +1,752 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_S7VJMGOfEeW6x4SviYVDbQ" name="Model">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_TEz1UGOfEeW6x4SviYVDbQ">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:DataType" xmi:id="_17K6sGbVEeW2ybKigGMHUA" name="Object"/>
+  <packagedElement xmi:type="uml:DataType" xmi:id="_EqLFwGbWEeW2ybKigGMHUA" name="Array"/>
+  <packagedElement xmi:type="uml:Package" xmi:id="_EzMpcGbXEeW2ybKigGMHUA" name="http">
+    <packagedElement xmi:type="uml:DataType" xmi:id="_GIQ-8GbXEeW2ybKigGMHUA" name="ServerResponse"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="_SRHAEGbXEeW2ybKigGMHUA" name="aq2rdb">
+    <packagedElement xmi:type="uml:Class" xmi:id="_VkE3kGbVEeW2ybKigGMHUA" name="TimeSeriesIdentifier">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_aiNTkGbXEeW2ybKigGMHUA" name="text" type="_hhmHkGbXEeW2ybKigGMHUA"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_pkRkkGbXEeW2ybKigGMHUA" name="TimeSeriesIdentifier">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_5-mpAGbXEeW2ybKigGMHUA" name="text" type="_hhmHkGbXEeW2ybKigGMHUA"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_FAlIsGbYEeW2ybKigGMHUA" name="siteNumber">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_KqQG8GbYEeW2ybKigGMHUA" type="_hhmHkGbXEeW2ybKigGMHUA" direction="return"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_ZZEEwGbYEeW2ybKigGMHUA" name="parameter">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_dGbHUGbYEeW2ybKigGMHUA" type="_hhmHkGbXEeW2ybKigGMHUA" direction="return"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_kTE7QGbYEeW2ybKigGMHUA" name="locationIdentifier">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_og7bwGbYEeW2ybKigGMHUA" type="_hhmHkGbXEeW2ybKigGMHUA" direction="return"/>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_cObPsGbVEeW2ybKigGMHUA" name="TimeSeriesDescriptionSet">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_oA-QsGbVEeW2ybKigGMHUA" name="field" visibility="private" type="_17K6sGbVEeW2ybKigGMHUA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_9DMGQGbVEeW2ybKigGMHUA" name="timeSeriesDescriptions" visibility="private" type="_EqLFwGbWEeW2ybKigGMHUA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_P0FZcGbWEeW2ybKigGMHUA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_P0H1sGbWEeW2ybKigGMHUA" value="1"/>
+      </ownedAttribute>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_X7F80GbWEeW2ybKigGMHUA" name="TimeSeriesDescriptionSet">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_jIaJ0GbWEeW2ybKigGMHUA" name="field" type="_17K6sGbVEeW2ybKigGMHUA"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_qAPkUGbWEeW2ybKigGMHUA" name="timeSeriesDescriptions" type="_EqLFwGbWEeW2ybKigGMHUA"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_yX2IcGbWEeW2ybKigGMHUA" name="dvRespond">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_6h6m4GbWEeW2ybKigGMHUA" name="aq2rdbResponse" type="_GIQ-8GbXEeW2ybKigGMHUA"/>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_2ECmAGbZEeW2ybKigGMHUA" name="Query">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_1ch78G0tEeWacZFUJCoMig" name="token" type="_hhmHkGbXEeW2ybKigGMHUA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_WtXooGbaEeW2ybKigGMHUA" name="environment" type="_hhmHkGbXEeW2ybKigGMHUA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_iq6YsGbaEeW2ybKigGMHUA" name="agencyCode" type="_hhmHkGbXEeW2ybKigGMHUA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_qTbCMGbaEeW2ybKigGMHUA" name="siteNumber" type="_hhmHkGbXEeW2ybKigGMHUA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_HuYEUGbbEeW2ybKigGMHUA" name="from" type="_-HctsGbXEeW2ybKigGMHUA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_O1YjQGbbEeW2ybKigGMHUA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_O1ZxYGbbEeW2ybKigGMHUA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_Pq85UGbbEeW2ybKigGMHUA" name="to" type="_-HctsGbXEeW2ybKigGMHUA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_R6D1MGbbEeW2ybKigGMHUA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_R6EcQGbbEeW2ybKigGMHUA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_QO--AGbcEeW2ybKigGMHUA" name="statisticName" type="_hhmHkGbXEeW2ybKigGMHUA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_AKfRkGbaEeW2ybKigGMHUA" name="DVQuery">
+      <generalization xmi:type="uml:Generalization" xmi:id="_J5OnwGbaEeW2ybKigGMHUA" general="_2ECmAGbZEeW2ybKigGMHUA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_b6y_cGeNEeWJu7PhhXLrqQ" name="TimeSeriesCorrectedData">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_1LK3gGeNEeWJu7PhhXLrqQ" name="responseVersion" type="_DA0YsGeOEeWJu7PhhXLrqQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Owd54GeSEeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_OwfvEGeSEeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_WCw_oGeOEeWJu7PhhXLrqQ" name="responseTime" type="_-HctsGbXEeW2ybKigGMHUA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_QyifUGeSEeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_QyjGYGeSEeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_nZ-jEGeOEeWJu7PhhXLrqQ" name="summary" type="_hhmHkGbXEeW2ybKigGMHUA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_QyjtcGeSEeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Qyk7kGeSEeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_xUUsUGeOEeWJu7PhhXLrqQ" name="uniqueId" type="_hhmHkGbXEeW2ybKigGMHUA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_T8lZcGeSEeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_T8mAgGeSEeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_4Wu_IGeOEeWJu7PhhXLrqQ" name="parameter" type="_hhmHkGbXEeW2ybKigGMHUA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_T8mAgWeSEeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_T8mnkGeSEeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_-w6NQGeOEeWJu7PhhXLrqQ" name="label" type="_hhmHkGbXEeW2ybKigGMHUA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_T8mnkWeSEeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_T8nOoGeSEeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_FkyU0GePEeWJu7PhhXLrqQ" name="locationIdentifier" type="_hhmHkGbXEeW2ybKigGMHUA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_T8nOoWeSEeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_T8n1sGeSEeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_Lzpq0GePEeWJu7PhhXLrqQ" name="numPoints" type="_DA0YsGeOEeWJu7PhhXLrqQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_T8n1sWeSEeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_T8ocwGeSEeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_R7eksGePEeWJu7PhhXLrqQ" name="unit" type="_hhmHkGbXEeW2ybKigGMHUA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_T8ocwWeSEeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_T8ocwmeSEeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_uUeTMGeSEeWJu7PhhXLrqQ" name="timeRange" type="_wWGMsGeSEeWJu7PhhXLrqQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="__8hvAGeSEeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="__8jkMGeSEeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_aEAyEGePEeWJu7PhhXLrqQ" name="Approval">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_bRjRUGeREeWJu7PhhXLrqQ" name="approvalLevel" type="_DA0YsGeOEeWJu7PhhXLrqQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_4nEZ0GeREeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_4nFA4GeREeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_heNA0GeREeWJu7PhhXLrqQ" name="dateAppliedUtc" type="_-HctsGbXEeW2ybKigGMHUA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_5R77wGeREeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_5R9J4GeREeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_rfPA4GeREeWJu7PhhXLrqQ" name="user" type="_hhmHkGbXEeW2ybKigGMHUA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_uczlQGeREeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_uc0zYGeREeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_y7O4YGeREeWJu7PhhXLrqQ" name="levelDescription" type="_hhmHkGbXEeW2ybKigGMHUA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_0xjg0GeREeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_0xkH4GeREeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_AeVRAGeSEeWJu7PhhXLrqQ" name="comment" type="_hhmHkGbXEeW2ybKigGMHUA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_CcHzYGeSEeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_CcIacGeSEeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_ibrAkGePEeWJu7PhhXLrqQ" name="Qualifier">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_iYU00GeTEeWJu7PhhXLrqQ" name="identifier" type="_hhmHkGbXEeW2ybKigGMHUA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ma3dMGeTEeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ma4rUGeTEeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_sEOSYGeTEeWJu7PhhXLrqQ" name="dateApplied" type="_-HctsGbXEeW2ybKigGMHUA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_u4kCQGeTEeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_u4kpUGeTEeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_zOSsYGeTEeWJu7PhhXLrqQ" name="user" type="_hhmHkGbXEeW2ybKigGMHUA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_2dzVUGeTEeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_2dz8YGeTEeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_rCo2YGePEeWJu7PhhXLrqQ" name="Method">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_Bz1ZcGeUEeWJu7PhhXLrqQ" name="methodCode" type="_hhmHkGbXEeW2ybKigGMHUA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_GXjcQGeUEeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_GXkqYGeUEeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_wJzkgGePEeWJu7PhhXLrqQ" name="Grade">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_6fT7kGeWEeWJu7PhhXLrqQ" name="gradeCode" type="_hhmHkGbXEeW2ybKigGMHUA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="__MKsQGeWEeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="__MKsQWeWEeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_0N_ysGePEeWJu7PhhXLrqQ" name="GapTolerance">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_HAY2gGeXEeWJu7PhhXLrqQ" name="toleranceInMinutes" type="_DA0YsGeOEeWJu7PhhXLrqQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_JkNeIGeXEeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_JkQhcGeXEeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_6MUyUGePEeWJu7PhhXLrqQ" name="InterpolationType">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_d1DhIGeXEeWJu7PhhXLrqQ" name="type" type="_hhmHkGbXEeW2ybKigGMHUA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_hBUBwGeXEeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_hBXFEGeXEeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_DBajsGeQEeWJu7PhhXLrqQ" name="Note">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_lHXRIGeXEeWJu7PhhXLrqQ" name="noteText">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_n7JnYGeXEeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_n7JnYWeXEeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_K3KX8GeQEeWJu7PhhXLrqQ" name="TimeSeriesPoint">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_7SFxcGeYEeWJu7PhhXLrqQ" name="timestamp" type="_B0Kz0GeYEeWJu7PhhXLrqQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_-u_9MGeYEeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_-u_9MWeYEeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_CRX3wGeZEeWJu7PhhXLrqQ" name="value" type="_DA0YsGeOEeWJu7PhhXLrqQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_GmPmQGeZEeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_GmPmQWeZEeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_wWGMsGeSEeWJu7PhhXLrqQ" name="StatisticalTimeRange">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_JJkGUGeTEeWJu7PhhXLrqQ" name="startTime" type="_B0Kz0GeYEeWJu7PhhXLrqQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_MoBKMGeTEeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_MoBxQGeTEeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_PWW_wGeTEeWJu7PhhXLrqQ" name="endTime" type="_B0Kz0GeYEeWJu7PhhXLrqQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_UdRPMGeTEeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_UdR2QGeTEeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_WpJ38GeTEeWJu7PhhXLrqQ" name="TimeSeriesCorrectedData.timeRange" client="_b6y_cGeNEeWJu7PhhXLrqQ" supplier="_wWGMsGeSEeWJu7PhhXLrqQ"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_B0Kz0GeYEeWJu7PhhXLrqQ" name="StatisticalDateTimeOffset">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_L7aJkGeYEeWJu7PhhXLrqQ" name="dateTimeOffset" type="_p1940GeYEeWJu7PhhXLrqQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_PQw70GeYEeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_PQz_IGeYEeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_R9tqQGeYEeWJu7PhhXLrqQ" name="representsEndOfTimePeriod" type="_YtQrcGeYEeWJu7PhhXLrqQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_cmEwEGeYEeWJu7PhhXLrqQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_cmFXIGeYEeWJu7PhhXLrqQ" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_ev6KYGeYEeWJu7PhhXLrqQ" name="StatisticalTimeRange.startTime" client="_wWGMsGeSEeWJu7PhhXLrqQ" supplier="_B0Kz0GeYEeWJu7PhhXLrqQ"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_grz2YGeYEeWJu7PhhXLrqQ" name="StatisticalTimeRange.endTime" client="_wWGMsGeSEeWJu7PhhXLrqQ" supplier="_B0Kz0GeYEeWJu7PhhXLrqQ"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_p1940GeYEeWJu7PhhXLrqQ" name="DateTimeOffset"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_uxO48GeYEeWJu7PhhXLrqQ" name="StatisticalDateTimeOffset.dateTimeOffset" client="_B0Kz0GeYEeWJu7PhhXLrqQ" supplier="_p1940GeYEeWJu7PhhXLrqQ"/>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_0oCtYJ0kEeW0_5GYJNErLQ" name="GetUVTableEndpoint" isAbstract="true">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_CjjmAJ0lEeW0_5GYJNErLQ" name="userName" type="_hhmHkGbXEeW2ybKigGMHUA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_IDzigJ0lEeW0_5GYJNErLQ" name="password" type="_hhmHkGbXEeW2ybKigGMHUA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_NmfvAJ0lEeW0_5GYJNErLQ" name="LocationIdentifier" type="_hhmHkGbXEeW2ybKigGMHUA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_gXwOkJ0lEeW0_5GYJNErLQ" name="Parameter" type="_hhmHkGbXEeW2ybKigGMHUA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_1YYIsJ0lEeW0_5GYJNErLQ" name="QueryFrom" type="_hhmHkGbXEeW2ybKigGMHUA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_5byTwJ0lEeW0_5GYJNErLQ" name="QueryTo" type="_hhmHkGbXEeW2ybKigGMHUA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_ApXUwJ0mEeW0_5GYJNErLQ" name="GetUVTableHeader" isAbstract="true">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_SperQJ0mEeW0_5GYJNErLQ" name="fileType" type="_hhmHkGbXEeW2ybKigGMHUA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_ZBR60J0mEeW0_5GYJNErLQ" name="site" type="_hvmq8J0oEeW0_5GYJNErLQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_uUcWcJ0mEeW0_5GYJNErLQ" name="subLocationIdentifer" type="_hhmHkGbXEeW2ybKigGMHUA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_84cLYJ0mEeW0_5GYJNErLQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_84cycJ0mEeW0_5GYJNErLQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_08pZgJ0mEeW0_5GYJNErLQ" name="range" type="_17K6sGbVEeW2ybKigGMHUA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_4cVMcJ0mEeW0_5GYJNErLQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_4cXBoJ0mEeW0_5GYJNErLQ" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_hvmq8J0oEeW0_5GYJNErLQ" name="Site" isAbstract="true">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_UIgGoJ0pEeW0_5GYJNErLQ" name="agencyCode" type="_hhmHkGbXEeW2ybKigGMHUA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_nCiHsJ0pEeW0_5GYJNErLQ" name="number" type="_hhmHkGbXEeW2ybKigGMHUA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_7qDlUJ0pEeW0_5GYJNErLQ" name="name" type="_hhmHkGbXEeW2ybKigGMHUA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_taVXQJ0pEeW0_5GYJNErLQ" name="tzCode" type="_hhmHkGbXEeW2ybKigGMHUA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_yC42wJ0pEeW0_5GYJNErLQ" name="localTimeFlag" type="_hhmHkGbXEeW2ybKigGMHUA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_LLHfcJ0qEeW0_5GYJNErLQ" client="_ApXUwJ0mEeW0_5GYJNErLQ" supplier="_hvmq8J0oEeW0_5GYJNErLQ"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_afwNcBC1EeaYL67HiZ0LQA" name="UVQuery">
+      <generalization xmi:type="uml:Generalization" xmi:id="_fq2ZUBC1EeaYL67HiZ0LQA" general="_2ECmAGbZEeW2ybKigGMHUA"/>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="_dpt3EGbXEeW2ybKigGMHUA" name="JavaScript">
+    <packagedElement xmi:type="uml:DataType" xmi:id="_hhmHkGbXEeW2ybKigGMHUA" name="String"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_-HctsGbXEeW2ybKigGMHUA" name="Date"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_DA0YsGeOEeWJu7PhhXLrqQ" name="Number"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_YtQrcGeYEeWJu7PhhXLrqQ" name="Boolean"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_Z7B_wGeQEeWJu7PhhXLrqQ" memberEnd="_Z7EcAGeQEeWJu7PhhXLrqQ _Z7EcAWeQEeWJu7PhhXLrqQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Z7DN4GeQEeWJu7PhhXLrqQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Z7DN4WeQEeWJu7PhhXLrqQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_Z7EcAGeQEeWJu7PhhXLrqQ" name="approval" type="_aEAyEGePEeWJu7PhhXLrqQ" aggregation="composite" association="_Z7B_wGeQEeWJu7PhhXLrqQ">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_gzJuIGeQEeWJu7PhhXLrqQ"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_gzLjUGeQEeWJu7PhhXLrqQ" value="*"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_Z7EcAWeQEeWJu7PhhXLrqQ" name="timeseriescorrecteddata" type="_b6y_cGeNEeWJu7PhhXLrqQ" association="_Z7B_wGeQEeWJu7PhhXLrqQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_jrqMUGeQEeWJu7PhhXLrqQ" memberEnd="_jrracGeQEeWJu7PhhXLrqQ _jrracWeQEeWJu7PhhXLrqQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_jrqzYGeQEeWJu7PhhXLrqQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_jrqzYWeQEeWJu7PhhXLrqQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_jrracGeQEeWJu7PhhXLrqQ" name="qualifier" type="_ibrAkGePEeWJu7PhhXLrqQ" aggregation="composite" association="_jrqMUGeQEeWJu7PhhXLrqQ">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_l-4zMGeQEeWJu7PhhXLrqQ"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_l-5aQGeQEeWJu7PhhXLrqQ" value="*"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_jrracWeQEeWJu7PhhXLrqQ" name="timeseriescorrecteddata" type="_b6y_cGeNEeWJu7PhhXLrqQ" association="_jrqMUGeQEeWJu7PhhXLrqQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_nBhU4GeQEeWJu7PhhXLrqQ" memberEnd="_nBh78WeQEeWJu7PhhXLrqQ _nBh78meQEeWJu7PhhXLrqQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_nBhU4WeQEeWJu7PhhXLrqQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_nBh78GeQEeWJu7PhhXLrqQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_nBh78WeQEeWJu7PhhXLrqQ" name="method" type="_rCo2YGePEeWJu7PhhXLrqQ" aggregation="composite" association="_nBhU4GeQEeWJu7PhhXLrqQ">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_pp33MGeQEeWJu7PhhXLrqQ"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_pp4eQGeQEeWJu7PhhXLrqQ" value="*"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_nBh78meQEeWJu7PhhXLrqQ" name="timeseriescorrecteddata" type="_b6y_cGeNEeWJu7PhhXLrqQ" association="_nBhU4GeQEeWJu7PhhXLrqQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_ssX-4GeQEeWJu7PhhXLrqQ" memberEnd="_ssYl8WeQEeWJu7PhhXLrqQ _ssYl8meQEeWJu7PhhXLrqQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ssX-4WeQEeWJu7PhhXLrqQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ssYl8GeQEeWJu7PhhXLrqQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_ssYl8WeQEeWJu7PhhXLrqQ" name="grade" type="_wJzkgGePEeWJu7PhhXLrqQ" aggregation="composite" association="_ssX-4GeQEeWJu7PhhXLrqQ">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_uzxwQGeQEeWJu7PhhXLrqQ"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_uzyXUGeQEeWJu7PhhXLrqQ" value="*"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_ssYl8meQEeWJu7PhhXLrqQ" name="timeseriescorrecteddata" type="_b6y_cGeNEeWJu7PhhXLrqQ" association="_ssX-4GeQEeWJu7PhhXLrqQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_vxiZAGeQEeWJu7PhhXLrqQ" memberEnd="_vxiZA2eQEeWJu7PhhXLrqQ _vxiZBGeQEeWJu7PhhXLrqQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_vxiZAWeQEeWJu7PhhXLrqQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_vxiZAmeQEeWJu7PhhXLrqQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_vxiZA2eQEeWJu7PhhXLrqQ" name="gaptolerance" type="_0N_ysGePEeWJu7PhhXLrqQ" aggregation="composite" association="_vxiZAGeQEeWJu7PhhXLrqQ">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_xeYVUGeQEeWJu7PhhXLrqQ"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_xeY8YGeQEeWJu7PhhXLrqQ" value="*"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_vxiZBGeQEeWJu7PhhXLrqQ" name="timeseriescorrecteddata" type="_b6y_cGeNEeWJu7PhhXLrqQ" association="_vxiZAGeQEeWJu7PhhXLrqQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_ype2gGeQEeWJu7PhhXLrqQ" memberEnd="_ypfdkGeQEeWJu7PhhXLrqQ _ypfdkWeQEeWJu7PhhXLrqQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ype2gWeQEeWJu7PhhXLrqQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ype2gmeQEeWJu7PhhXLrqQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_ypfdkGeQEeWJu7PhhXLrqQ" name="interpolationtype" type="_6MUyUGePEeWJu7PhhXLrqQ" aggregation="composite" association="_ype2gGeQEeWJu7PhhXLrqQ">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_0YJXwGeQEeWJu7PhhXLrqQ"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_0YKl4GeQEeWJu7PhhXLrqQ" value="*"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_ypfdkWeQEeWJu7PhhXLrqQ" name="timeseriescorrecteddata" type="_b6y_cGeNEeWJu7PhhXLrqQ" association="_ype2gGeQEeWJu7PhhXLrqQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_1KFyEGeQEeWJu7PhhXLrqQ" memberEnd="_1KFyE2eQEeWJu7PhhXLrqQ _1KGZIGeQEeWJu7PhhXLrqQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_1KFyEWeQEeWJu7PhhXLrqQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_1KFyEmeQEeWJu7PhhXLrqQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_1KFyE2eQEeWJu7PhhXLrqQ" name="note" type="_DBajsGeQEeWJu7PhhXLrqQ" aggregation="composite" association="_1KFyEGeQEeWJu7PhhXLrqQ">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_36TP4GeQEeWJu7PhhXLrqQ"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_36T28GeQEeWJu7PhhXLrqQ" value="*"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_1KGZIGeQEeWJu7PhhXLrqQ" name="timeseriescorrecteddata" type="_b6y_cGeNEeWJu7PhhXLrqQ" association="_1KFyEGeQEeWJu7PhhXLrqQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_47V2IGeQEeWJu7PhhXLrqQ" memberEnd="_47V2I2eQEeWJu7PhhXLrqQ _47V2JGeQEeWJu7PhhXLrqQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_47V2IWeQEeWJu7PhhXLrqQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_47V2ImeQEeWJu7PhhXLrqQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_47V2I2eQEeWJu7PhhXLrqQ" name="timeseriespoint" type="_K3KX8GeQEeWJu7PhhXLrqQ" aggregation="composite" association="_47V2IGeQEeWJu7PhhXLrqQ">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6_OZcGeQEeWJu7PhhXLrqQ"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6_PAgGeQEeWJu7PhhXLrqQ" value="*"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_47V2JGeQEeWJu7PhhXLrqQ" name="timeseriescorrecteddata" type="_b6y_cGeNEeWJu7PhhXLrqQ" association="_47V2IGeQEeWJu7PhhXLrqQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_8GS3sG1NEeWacZFUJCoMig" name="RDBTable" isAbstract="true"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="_au9qIG1OEeWacZFUJCoMig" name="Header" isAbstract="true">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_gfkW0G1OEeWacZFUJCoMig" name="toString">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_n-0WoG1OEeWacZFUJCoMig" type="_hhmHkGbXEeW2ybKigGMHUA" direction="return"/>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_rynYYG1OEeWacZFUJCoMig" name="Heading" isAbstract="true">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_vPCb8G1OEeWacZFUJCoMig" name="toString">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_ymb1kG1OEeWacZFUJCoMig" type="_hhmHkGbXEeW2ybKigGMHUA" direction="return"/>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_2p98cG1OEeWacZFUJCoMig" memberEnd="_2qA_wW1OEeWacZFUJCoMig _2qA_wm1OEeWacZFUJCoMig">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2p98cW1OEeWacZFUJCoMig" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_2qA_wG1OEeWacZFUJCoMig" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_2qA_wm1OEeWacZFUJCoMig" name="rdbtable" type="_8GS3sG1NEeWacZFUJCoMig" association="_2p98cG1OEeWacZFUJCoMig"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_2qA_wW1OEeWacZFUJCoMig" name="header" type="_au9qIG1OEeWacZFUJCoMig" aggregation="composite" association="_2p98cG1OEeWacZFUJCoMig"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_3PMJYG1OEeWacZFUJCoMig" memberEnd="_3PMJY21OEeWacZFUJCoMig _3PMJZG1OEeWacZFUJCoMig">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_3PMJYW1OEeWacZFUJCoMig" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_3PMJYm1OEeWacZFUJCoMig" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_3PMJZG1OEeWacZFUJCoMig" name="rdbtable" type="_8GS3sG1NEeWacZFUJCoMig" association="_3PMJYG1OEeWacZFUJCoMig"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_3PMJY21OEeWacZFUJCoMig" name="heading" type="_rynYYG1OEeWacZFUJCoMig" aggregation="composite" association="_3PMJYG1OEeWacZFUJCoMig"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_LBOwgG1PEeWacZFUJCoMig" name="Body" isAbstract="true"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_P3YAEG1PEeWacZFUJCoMig" memberEnd="_P3YAE21PEeWacZFUJCoMig _P3YAFG1PEeWacZFUJCoMig">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_P3YAEW1PEeWacZFUJCoMig" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_P3YAEm1PEeWacZFUJCoMig" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_P3YAFG1PEeWacZFUJCoMig" name="rdbtable" type="_8GS3sG1NEeWacZFUJCoMig" association="_P3YAEG1PEeWacZFUJCoMig"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_P3YAE21PEeWacZFUJCoMig" name="body" type="_LBOwgG1PEeWacZFUJCoMig" aggregation="composite" association="_P3YAEG1PEeWacZFUJCoMig"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="__24igG1PEeWacZFUJCoMig" name="Response" isAbstract="true"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="_I3qmgG1QEeWacZFUJCoMig" name="Request" isAbstract="true"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="_7YxgkG3gEeWWXI905mrYGQ" name="Resource" isAbstract="true">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_CgslgG3hEeWWXI905mrYGQ" name="name" type="_hhmHkGbXEeW2ybKigGMHUA"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_Sj_qAG3hEeWWXI905mrYGQ" name="uri" type="_hhmHkGbXEeW2ybKigGMHUA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="_kJmOQHjjEeWSJsf5P-lLZw" name="GetDVTable" node="_4wSlcHjjEeWSJsf5P-lLZw">
+    <node xmi:type="uml:InitialNode" xmi:id="_4wSlcHjjEeWSJsf5P-lLZw" name=""/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="_0WuqAJ0bEeW0_5GYJNErLQ" name="httpdispatcher.onGet" node="_pDnsIJ0dEeW0_5GYJNErLQ _yJ0boJ0dEeW0_5GYJNErLQ">
+    <ownedBehavior xmi:type="uml:Activity" xmi:id="_67QcEJ0dEeW0_5GYJNErLQ" name="cb" node="_FpOaoJ0eEeW0_5GYJNErLQ _HOjZsJ0eEeW0_5GYJNErLQ _H7SucJ0fEeW0_5GYJNErLQ _bEDvEJ0fEeW0_5GYJNErLQ _kgZGoJ0fEeW0_5GYJNErLQ _uYU1EJ0fEeW0_5GYJNErLQ _E8MqoJ0gEeW0_5GYJNErLQ _XOWMUJ0gEeW0_5GYJNErLQ" group="_XOWMUJ0gEeW0_5GYJNErLQ">
+      <edge xmi:type="uml:ControlFlow" xmi:id="_MubGQJ0fEeW0_5GYJNErLQ" target="_bEDvEJ0fEeW0_5GYJNErLQ" source="_H7SucJ0fEeW0_5GYJNErLQ"/>
+      <edge xmi:type="uml:ControlFlow" xmi:id="_q5A1kJ0fEeW0_5GYJNErLQ" target="_kgZGoJ0fEeW0_5GYJNErLQ" source="_bEDvEJ0fEeW0_5GYJNErLQ"/>
+      <edge xmi:type="uml:ControlFlow" xmi:id="_x9haIJ0fEeW0_5GYJNErLQ" target="_uYU1EJ0fEeW0_5GYJNErLQ" source="_kgZGoJ0fEeW0_5GYJNErLQ"/>
+      <edge xmi:type="uml:ControlFlow" xmi:id="_IurdwJ0gEeW0_5GYJNErLQ" target="_E8MqoJ0gEeW0_5GYJNErLQ" source="_uYU1EJ0fEeW0_5GYJNErLQ"/>
+      <edge xmi:type="uml:ControlFlow" xmi:id="_ldJNUJ0gEeW0_5GYJNErLQ" target="_XOWMUJ0gEeW0_5GYJNErLQ" source="_E8MqoJ0gEeW0_5GYJNErLQ"/>
+      <structuredNode xmi:type="uml:SequenceNode" xmi:id="_XOWMUJ0gEeW0_5GYJNErLQ" name="async.waterfall" incoming="_ldJNUJ0gEeW0_5GYJNErLQ">
+        <executableNode xmi:type="uml:ValueSpecificationAction" xmi:id="_ChzPUJ0hEeW0_5GYJNErLQ" name="field assignment">
+          <result xmi:type="uml:OutputPin" xmi:id="_ChzPUZ0hEeW0_5GYJNErLQ" name="field"/>
+          <value xmi:type="uml:Expression" xmi:id="_ChzPUp0hEeW0_5GYJNErLQ" name="url.parse"/>
+        </executableNode>
+      </structuredNode>
+      <node xmi:type="uml:ActivityParameterNode" xmi:id="_FpOaoJ0eEeW0_5GYJNErLQ" name="request">
+        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_FpPBsJ0eEeW0_5GYJNErLQ" value="1"/>
+      </node>
+      <node xmi:type="uml:ActivityParameterNode" xmi:id="_HOjZsJ0eEeW0_5GYJNErLQ" name="response">
+        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_HOkAwJ0eEeW0_5GYJNErLQ" value="1"/>
+      </node>
+      <node xmi:type="uml:InitialNode" xmi:id="_H7SucJ0fEeW0_5GYJNErLQ" name="" outgoing="_MubGQJ0fEeW0_5GYJNErLQ"/>
+      <node xmi:type="uml:DataStoreNode" xmi:id="_bEDvEJ0fEeW0_5GYJNErLQ" name="field" incoming="_MubGQJ0fEeW0_5GYJNErLQ" outgoing="_q5A1kJ0fEeW0_5GYJNErLQ" type="_17K6sGbVEeW2ybKigGMHUA">
+        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_bEEWIJ0fEeW0_5GYJNErLQ" value="1"/>
+      </node>
+      <node xmi:type="uml:DataStoreNode" xmi:id="_kgZGoJ0fEeW0_5GYJNErLQ" name="token" incoming="_q5A1kJ0fEeW0_5GYJNErLQ" outgoing="_x9haIJ0fEeW0_5GYJNErLQ" type="_hhmHkGbXEeW2ybKigGMHUA">
+        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_kgZGoZ0fEeW0_5GYJNErLQ" value="1"/>
+      </node>
+      <node xmi:type="uml:DataStoreNode" xmi:id="_uYU1EJ0fEeW0_5GYJNErLQ" name="locationIdentifier" incoming="_x9haIJ0fEeW0_5GYJNErLQ" outgoing="_IurdwJ0gEeW0_5GYJNErLQ" type="_17K6sGbVEeW2ybKigGMHUA">
+        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_uYVcIJ0fEeW0_5GYJNErLQ" value="1"/>
+      </node>
+      <node xmi:type="uml:DataStoreNode" xmi:id="_E8MqoJ0gEeW0_5GYJNErLQ" name="parameter" incoming="_IurdwJ0gEeW0_5GYJNErLQ" outgoing="_ldJNUJ0gEeW0_5GYJNErLQ" type="_hhmHkGbXEeW2ybKigGMHUA">
+        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_E8NRsJ0gEeW0_5GYJNErLQ" value="1"/>
+      </node>
+    </ownedBehavior>
+    <node xmi:type="uml:ActivityParameterNode" xmi:id="_pDnsIJ0dEeW0_5GYJNErLQ" name="url">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_pDnsIZ0dEeW0_5GYJNErLQ" value="1"/>
+    </node>
+    <node xmi:type="uml:ActivityParameterNode" xmi:id="_yJ0boJ0dEeW0_5GYJNErLQ" name="cb">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_yJ1CsJ0dEeW0_5GYJNErLQ" value="1"/>
+    </node>
+  </packagedElement>
+  <packagedElement xmi:type="uml:ExecutionEnvironment" xmi:id="_JR7xILSgEeW_hbWU8NPbcA" name=".usgs.gov">
+    <nestedClassifier xmi:type="uml:Node" xmi:id="_Yz8_cLSeEeW_hbWU8NPbcA" name="HTTP client"/>
+    <nestedClassifier xmi:type="uml:Node" xmi:id="_5LbgILYqEeWSb-BnuzDP_Q" name="USGS Site Web Service"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:ExecutionEnvironment" xmi:id="_cRxNULSiEeW_hbWU8NPbcA" name="AWS">
+    <nestedClassifier xmi:type="uml:ExecutionEnvironment" xmi:id="_NRYpQLSgEeW_hbWU8NPbcA" name="EC2">
+      <nestedClassifier xmi:type="uml:Node" xmi:id="_AsB9MLSeEeW_hbWU8NPbcA" name="AQUARIUS"/>
+      <nestedClassifier xmi:type="uml:Node" xmi:id="_8ZslULSdEeW_hbWU8NPbcA" name="aquarius-token"/>
+    </nestedClassifier>
+    <nestedClassifier xmi:type="uml:ExecutionEnvironment" xmi:id="_4mnDULSfEeW_hbWU8NPbcA" name="Lambda">
+      <nestedClassifier xmi:type="uml:Node" xmi:id="_q77G4LSdEeW_hbWU8NPbcA" name="aq2rdb"/>
+    </nestedClassifier>
+    <nestedClassifier xmi:type="uml:Node" xmi:id="_9Ypj8LYpEeWSb-BnuzDP_Q" name="NWIS-RA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_hzDgkNWcEeWHepY6nmkRSw" client="_Yz8_cLSeEeW_hbWU8NPbcA" supplier="_q77G4LSdEeW_hbWU8NPbcA"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_kzmgcNWcEeWHepY6nmkRSw" client="_q77G4LSdEeW_hbWU8NPbcA" supplier="_5LbgILYqEeWSb-BnuzDP_Q"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_mY64cNWcEeWHepY6nmkRSw" client="_q77G4LSdEeW_hbWU8NPbcA" supplier="_9Ypj8LYpEeWSb-BnuzDP_Q"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_o7b4gNWcEeWHepY6nmkRSw" client="_q77G4LSdEeW_hbWU8NPbcA" supplier="_8ZslULSdEeW_hbWU8NPbcA"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_rLhr0NWcEeWHepY6nmkRSw" client="_q77G4LSdEeW_hbWU8NPbcA" supplier="_AsB9MLSeEeW_hbWU8NPbcA"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_tH9jUNWcEeWHepY6nmkRSw" client="_8ZslULSdEeW_hbWU8NPbcA" supplier="_AsB9MLSeEeW_hbWU8NPbcA"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="_m8HPEPw-EeWH3qkMoKm_WA" name="TimeSeriesDataServiceResponse">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_RKoqUPw_EeWH3qkMoKm_WA" name="responseVersion" isUnique="false">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_gLT0MPw_EeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_gLW3gPw_EeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_qq5YgPw_EeWH3qkMoKm_WA" name="responseTime" type="_Q7io8PxAEeWH3qkMoKm_WA" isUnique="false">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_v_znsPw_EeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_v_znsfw_EeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_1OR3sPw_EeWH3qkMoKm_WA" name="summary" isUnique="false">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_4b8GgPw_EeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_4b_J0Pw_EeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_9BhKgPw_EeWH3qkMoKm_WA" name="uniqueId" type="_CiaAMPxAEeWH3qkMoKm_WA" isUnique="false">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="__b9zsPw_EeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="__b9zsfw_EeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_kvcRQPxAEeWH3qkMoKm_WA" name="parameter" isUnique="false">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_rDRm0PxAEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_rDRm0fxAEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_u5cnIPxAEeWH3qkMoKm_WA" name="label" isUnique="false">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_xnErAPxAEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_xnErAfxAEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_2N5FIPxAEeWH3qkMoKm_WA" name="locationIdentifier" isUnique="false">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6xTl8PxAEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6xWpQPxAEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_-AT4kPxAEeWH3qkMoKm_WA" name="numPoints" isUnique="false">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#UnlimitedNatural"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_BHV68PxBEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_BHV68fxBEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_JLy5kPxBEeWH3qkMoKm_WA" name="unit" isUnique="false">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Q2NAgPxBEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Q2QD0PxBEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_1n-lkPxJEeWH3qkMoKm_WA" name="timeRange" type="_4Xb1cPxJEeWH3qkMoKm_WA" isUnique="false">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Bn4tIPxKEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Bn4tIfxKEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:DataType" xmi:id="_CiaAMPxAEeWH3qkMoKm_WA" name="Guid"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_JGkQwPxAEeWH3qkMoKm_WA" name="TimeSeriesDataServiceResponse.uniqueId" client="_m8HPEPw-EeWH3qkMoKm_WA" supplier="_CiaAMPxAEeWH3qkMoKm_WA"/>
+  <packagedElement xmi:type="uml:DataType" xmi:id="_Q7io8PxAEeWH3qkMoKm_WA" name="DateTimeOffset"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_XRvWAPxAEeWH3qkMoKm_WA" name="TimeSeriesDataServiceResponse.responseTime" client="_m8HPEPw-EeWH3qkMoKm_WA" supplier="_Q7io8PxAEeWH3qkMoKm_WA"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="_YR1EkPxBEeWH3qkMoKm_WA" name="Approval">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_0QNbAPxBEeWH3qkMoKm_WA" name="approvalLevel" isUnique="false">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_347OIPxBEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_34-RcPxBEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_-HZikPxBEeWH3qkMoKm_WA" name="dateAppliedUtc" type="_AaJoUPxCEeWH3qkMoKm_WA" isUnique="false">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_If0H4PxCEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_If3LMPxCEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_QDwacPxCEeWH3qkMoKm_WA" name="user" isUnique="false">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_SVkFAPxCEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_SVkFAfxCEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_V8OpsPxCEeWH3qkMoKm_WA" name="levelDescription" isUnique="false">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Y8O3APxCEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Y8R6UPxCEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_fyarsPxCEeWH3qkMoKm_WA" name="comment" isUnique="false">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_iAP1MPxCEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_iAP1MfxCEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_eXGZsPxBEeWH3qkMoKm_WA" memberEnd="_eXJdAvxBEeWH3qkMoKm_WA _eXJdA_xBEeWH3qkMoKm_WA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_eXJdAPxBEeWH3qkMoKm_WA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_eXJdAfxBEeWH3qkMoKm_WA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_eXJdA_xBEeWH3qkMoKm_WA" name="timeseriesdataserviceresponse" type="_m8HPEPw-EeWH3qkMoKm_WA" association="_eXGZsPxBEeWH3qkMoKm_WA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mTb-IPxBEeWH3qkMoKm_WA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mTfBcPxBEeWH3qkMoKm_WA" value="1"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_eXJdAvxBEeWH3qkMoKm_WA" name="approval" type="_YR1EkPxBEeWH3qkMoKm_WA" aggregation="composite" association="_eXGZsPxBEeWH3qkMoKm_WA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_oaGvsPxBEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_oaGvsfxBEeWH3qkMoKm_WA" value="*"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:DataType" xmi:id="_AaJoUPxCEeWH3qkMoKm_WA" name="DateTime"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_KrFFkPxCEeWH3qkMoKm_WA" name="Approval.dateAppliedUtc" client="_YR1EkPxBEeWH3qkMoKm_WA" supplier="_AaJoUPxCEeWH3qkMoKm_WA"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="_s8jKsPxCEeWH3qkMoKm_WA" name="Qualifier">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_If2usPxDEeWH3qkMoKm_WA" name="identifier" isUnique="false">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_MvU_0PxDEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_MvU_0fxDEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_R8wuAPxDEeWH3qkMoKm_WA" name="dateApplied" type="_Q7io8PxAEeWH3qkMoKm_WA" isUnique="false">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Tng_oPxDEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_TnkC8PxDEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_Zapb4PxDEeWH3qkMoKm_WA" name="user" isUnique="false">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_cbL0sPxDEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_cbL0sfxDEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_y3gtQPxCEeWH3qkMoKm_WA" memberEnd="_y3gtQ_xCEeWH3qkMoKm_WA _y3gtRPxCEeWH3qkMoKm_WA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_y3gtQfxCEeWH3qkMoKm_WA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_y3gtQvxCEeWH3qkMoKm_WA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_y3gtRPxCEeWH3qkMoKm_WA" name="qualifier" type="_s8jKsPxCEeWH3qkMoKm_WA" aggregation="composite" association="_y3gtQPxCEeWH3qkMoKm_WA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6YOFoPxCEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6YRI8PxCEeWH3qkMoKm_WA" value="*"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_y3gtQ_xCEeWH3qkMoKm_WA" name="timeseriesdataserviceresponse" type="_m8HPEPw-EeWH3qkMoKm_WA" association="_y3gtQPxCEeWH3qkMoKm_WA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_f85n8PxDEeWH3qkMoKm_WA" name="Qualifier.dateApplied" client="_s8jKsPxCEeWH3qkMoKm_WA" supplier="_Q7io8PxAEeWH3qkMoKm_WA"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="_ooffEPxDEeWH3qkMoKm_WA" name="Method">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_xvWV4PxDEeWH3qkMoKm_WA" name="methodCode" isUnique="false">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_0hTgIPxDEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_0hWjcPxDEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_6GWdEPxDEeWH3qkMoKm_WA" memberEnd="_6GWdE_xDEeWH3qkMoKm_WA _6GWdFPxDEeWH3qkMoKm_WA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_6GWdEfxDEeWH3qkMoKm_WA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_6GWdEvxDEeWH3qkMoKm_WA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_6GWdFPxDEeWH3qkMoKm_WA" name="timeseriesdataserviceresponse" type="_m8HPEPw-EeWH3qkMoKm_WA" association="_6GWdEPxDEeWH3qkMoKm_WA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_9BzhkPxDEeWH3qkMoKm_WA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_9BzhkfxDEeWH3qkMoKm_WA" value="1"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_6GWdE_xDEeWH3qkMoKm_WA" name="method" type="_ooffEPxDEeWH3qkMoKm_WA" aggregation="composite" association="_6GWdEPxDEeWH3qkMoKm_WA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_-Z9nUPxDEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_-aAqoPxDEeWH3qkMoKm_WA" value="*"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_QJPsgPxEEeWH3qkMoKm_WA" name="Grade">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_XIbsMPxEEeWH3qkMoKm_WA" name="gradeCode" isUnique="false">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Z94PUPxEEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Z94PUfxEEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_dm_rEPxEEeWH3qkMoKm_WA" memberEnd="_dm_rE_xEEeWH3qkMoKm_WA _dm_rFPxEEeWH3qkMoKm_WA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_dm_rEfxEEeWH3qkMoKm_WA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_dm_rEvxEEeWH3qkMoKm_WA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_dm_rFPxEEeWH3qkMoKm_WA" name="timeseriesdataserviceresponse" type="_m8HPEPw-EeWH3qkMoKm_WA" association="_dm_rEPxEEeWH3qkMoKm_WA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_dm_rE_xEEeWH3qkMoKm_WA" name="grade" type="_QJPsgPxEEeWH3qkMoKm_WA" aggregation="composite" association="_dm_rEPxEEeWH3qkMoKm_WA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_f3MMEPxEEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_f3PPYPxEEeWH3qkMoKm_WA" value="*"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_2x6bYPxEEeWH3qkMoKm_WA" name="GapTolerance">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ArLmkPxFEeWH3qkMoKm_WA" name="toleranceInMinutes" isUnique="false">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#UnlimitedNatural"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_GSEWkPxFEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_GSEWkfxFEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_I4TZAPxFEeWH3qkMoKm_WA" memberEnd="_I4TZA_xFEeWH3qkMoKm_WA _I4TZBPxFEeWH3qkMoKm_WA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_I4TZAfxFEeWH3qkMoKm_WA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_I4TZAvxFEeWH3qkMoKm_WA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_I4TZBPxFEeWH3qkMoKm_WA" name="timeseriesdataserviceresponse" type="_m8HPEPw-EeWH3qkMoKm_WA" association="_I4TZAPxFEeWH3qkMoKm_WA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_I4TZA_xFEeWH3qkMoKm_WA" name="gaptolerance" type="_2x6bYPxEEeWH3qkMoKm_WA" aggregation="composite" association="_I4TZAPxFEeWH3qkMoKm_WA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_MXVEoPxFEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_MXVEofxFEeWH3qkMoKm_WA" value="*"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_jXra0PxFEeWH3qkMoKm_WA" name="InterpolationType">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_swGiwPxFEeWH3qkMoKm_WA" name="type" isUnique="false">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_yEZG4PxFEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_yEZG4fxFEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_0LfWQPxFEeWH3qkMoKm_WA" memberEnd="_0LiZkvxFEeWH3qkMoKm_WA _0LiZk_xFEeWH3qkMoKm_WA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_0LiZkPxFEeWH3qkMoKm_WA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_0LiZkfxFEeWH3qkMoKm_WA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_0LiZk_xFEeWH3qkMoKm_WA" name="timeseriesdataserviceresponse" type="_m8HPEPw-EeWH3qkMoKm_WA" association="_0LfWQPxFEeWH3qkMoKm_WA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_0LiZkvxFEeWH3qkMoKm_WA" name="interpolationtype" type="_jXra0PxFEeWH3qkMoKm_WA" aggregation="composite" association="_0LfWQPxFEeWH3qkMoKm_WA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_2Gj70PxFEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_2Gj70fxFEeWH3qkMoKm_WA" value="*"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_8I80sPxIEeWH3qkMoKm_WA" name="Note">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_B0HnwPxJEeWH3qkMoKm_WA" name="noteText">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_IAr3sPxJEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_IAr3sfxJEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_M_9OEPxJEeWH3qkMoKm_WA" memberEnd="_NAARYfxJEeWH3qkMoKm_WA _NAARYvxJEeWH3qkMoKm_WA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_M_9OEfxJEeWH3qkMoKm_WA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_NAARYPxJEeWH3qkMoKm_WA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_NAARYvxJEeWH3qkMoKm_WA" name="timeseriesdataserviceresponse" type="_m8HPEPw-EeWH3qkMoKm_WA" association="_M_9OEPxJEeWH3qkMoKm_WA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_NAARYfxJEeWH3qkMoKm_WA" name="note" type="_8I80sPxIEeWH3qkMoKm_WA" aggregation="composite" association="_M_9OEPxJEeWH3qkMoKm_WA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_PbYusPxJEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_PbYusfxJEeWH3qkMoKm_WA" value="*"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:DataType" xmi:id="_4Xb1cPxJEeWH3qkMoKm_WA" name="StatisticalTimeRange">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_uNh7UPxLEeWH3qkMoKm_WA" name="startTime" type="_w1USYPxKEeWH3qkMoKm_WA" isUnique="false">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ypS8APxLEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ypS8AfxLEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_zijfQPxLEeWH3qkMoKm_WA" name="endTime" type="_w1USYPxKEeWH3qkMoKm_WA" isUnique="false">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_1V4eEPxLEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_1V4eEfxLEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_DZhp4PxKEeWH3qkMoKm_WA" name="TimeSeriesDataServiceResponse.timeRange" client="_m8HPEPw-EeWH3qkMoKm_WA" supplier="_4Xb1cPxJEeWH3qkMoKm_WA"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="_KiZKAPxKEeWH3qkMoKm_WA" name="TimeSeriesPoint">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_osa4oPxKEeWH3qkMoKm_WA" name="timestamp" type="_w1USYPxKEeWH3qkMoKm_WA" isUnique="false">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_s_7VMPxKEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_s_-YgPxKEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_NpgPcPxLEeWH3qkMoKm_WA" name="value" type="_P8xSkPxLEeWH3qkMoKm_WA" isUnique="false">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_TElYEPxLEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_TElYEfxLEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_P9TTgPxKEeWH3qkMoKm_WA" memberEnd="_P9TTg_xKEeWH3qkMoKm_WA _P9TThPxKEeWH3qkMoKm_WA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_P9TTgfxKEeWH3qkMoKm_WA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_P9TTgvxKEeWH3qkMoKm_WA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_P9TThPxKEeWH3qkMoKm_WA" name="timeseriesdataserviceresponse" type="_m8HPEPw-EeWH3qkMoKm_WA" association="_P9TTgPxKEeWH3qkMoKm_WA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_P9TTg_xKEeWH3qkMoKm_WA" name="timeseriespoint" type="_KiZKAPxKEeWH3qkMoKm_WA" aggregation="composite" association="_P9TTgPxKEeWH3qkMoKm_WA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_SPyTgPxKEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_SPyTgfxKEeWH3qkMoKm_WA" value="*"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:DataType" xmi:id="_w1USYPxKEeWH3qkMoKm_WA" name="StatisticalDateTimeOffset">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_fiz94PxMEeWH3qkMoKm_WA" name="dateTimeOffset" type="_Q7io8PxAEeWH3qkMoKm_WA" isUnique="false">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_hvyLwPxMEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_hv1PEPxMEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_wugYYPxNEeWH3qkMoKm_WA" name="representsEndOfTimePeriod" isUnique="false">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_0ailQPxNEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_0alokPxNEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_2vwQgPxKEeWH3qkMoKm_WA" name="TimeSeriesPoint.timestamp" client="_KiZKAPxKEeWH3qkMoKm_WA" supplier="_w1USYPxKEeWH3qkMoKm_WA"/>
+  <packagedElement xmi:type="uml:DataType" xmi:id="_P8xSkPxLEeWH3qkMoKm_WA" name="DoubleWithDisplay">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_T95TwPxNEeWH3qkMoKm_WA" name="numeric" isUnique="false">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Real"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ZhpQMPxNEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ZhpQMfxNEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_c4zZQPxNEeWH3qkMoKm_WA" name="display">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_i8GYcPxNEeWH3qkMoKm_WA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_i8GYcfxNEeWH3qkMoKm_WA" value="1"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_Z65voPxLEeWH3qkMoKm_WA" name="TimeSeriesPoint.value" client="_KiZKAPxKEeWH3qkMoKm_WA" supplier="_P8xSkPxLEeWH3qkMoKm_WA"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_QA3S8PxMEeWH3qkMoKm_WA" name="StatisticalTimeRange.startTime" client="_S7VJMGOfEeW6x4SviYVDbQ" supplier="_fiz94PxMEeWH3qkMoKm_WA"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_S9KsAPxMEeWH3qkMoKm_WA" name="StatisticalTimeRange.endTime" client="_S7VJMGOfEeW6x4SviYVDbQ" supplier="_w1USYPxKEeWH3qkMoKm_WA"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_8Bb6oPxMEeWH3qkMoKm_WA" name="StatisticalDateTimeOffset.dateTimeOffset" client="_w1USYPxKEeWH3qkMoKm_WA" supplier="_Q7io8PxAEeWH3qkMoKm_WA"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_j_ZzkAJjEeaQE4v55jj7GQ" name="aq2rdb Client">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_338KoAJrEeaQE4v55jj7GQ" client="_j_ZzkAJjEeaQE4v55jj7GQ" supplier="_uECAkAJrEeaQE4v55jj7GQ" contract="_uECAkAJrEeaQE4v55jj7GQ"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_V2KgoAJmEeaQE4v55jj7GQ" client="_j_ZzkAJjEeaQE4v55jj7GQ" supplier="_MmoO8AJmEeaQE4v55jj7GQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_v07QEAJjEeaQE4v55jj7GQ" name="aq2rdb Server">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_gRbloAJmEeaQE4v55jj7GQ" client="_v07QEAJjEeaQE4v55jj7GQ" supplier="_MmoO8AJmEeaQE4v55jj7GQ" contract="_MmoO8AJmEeaQE4v55jj7GQ"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_1ofCwAJmEeaQE4v55jj7GQ" client="_v07QEAJjEeaQE4v55jj7GQ" supplier="_rKwfoAJmEeaQE4v55jj7GQ"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_VsBT4AJrEeaQE4v55jj7GQ" client="_v07QEAJjEeaQE4v55jj7GQ" supplier="_jaqDkAJqEeaQE4v55jj7GQ"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_U3DlUAJsEeaQE4v55jj7GQ" client="_v07QEAJjEeaQE4v55jj7GQ" supplier="_JjFWsAJsEeaQE4v55jj7GQ"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_IIbqsAJ5EeaQE4v55jj7GQ" client="_v07QEAJjEeaQE4v55jj7GQ" supplier="__McAEAJ4EeaQE4v55jj7GQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_JbzjoAJkEeaQE4v55jj7GQ" name="aquarius-token">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_3pB-MAJmEeaQE4v55jj7GQ" client="_JbzjoAJkEeaQE4v55jj7GQ" supplier="_rKwfoAJmEeaQE4v55jj7GQ" contract="_rKwfoAJmEeaQE4v55jj7GQ"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_ZRQFcAJ8EeaQE4v55jj7GQ" client="_JbzjoAJkEeaQE4v55jj7GQ" supplier="_6b64YAJtEeaQE4v55jj7GQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_sade4AJkEeaQE4v55jj7GQ" name="USGS Water Services">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_Y-RSUAJsEeaQE4v55jj7GQ" client="_sade4AJkEeaQE4v55jj7GQ" supplier="_JjFWsAJsEeaQE4v55jj7GQ" contract="_JjFWsAJsEeaQE4v55jj7GQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_MmoO8AJmEeaQE4v55jj7GQ" name="aq2rdb"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_rKwfoAJmEeaQE4v55jj7GQ" name="services">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_nrPo0AKHEeaQE4v55jj7GQ" name="GetAQToken"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="_xO1lIAJqEeaQE4v55jj7GQ" name="AQUARIUS">
+    <packagedElement xmi:type="uml:Component" xmi:id="_OSj3MAJkEeaQE4v55jj7GQ" name="AQUARIUS">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_FwHJcAJuEeaQE4v55jj7GQ" client="_OSj3MAJkEeaQE4v55jj7GQ" supplier="_6b64YAJtEeaQE4v55jj7GQ" contract="_6b64YAJtEeaQE4v55jj7GQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_6b64YAJtEeaQE4v55jj7GQ" name="V2">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_H1WPQAJ8EeaQE4v55jj7GQ" name="Authenticate"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_rgRQEAJ7EeaQE4v55jj7GQ" name="GetLocationData"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_lwWqcAJ8EeaQE4v55jj7GQ" name="GetTimeSeriesCorrectedData"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_6yOXMAJ7EeaQE4v55jj7GQ" name="GetTimeSeriesDescriptionList"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_8zNWgAKGEeaQE4v55jj7GQ" name="GetQualifierList"/>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="__hxfQAJqEeaQE4v55jj7GQ" name="NWIS-RA">
+    <packagedElement xmi:type="uml:Component" xmi:id="_GQ3RoAJkEeaQE4v55jj7GQ" name="NWIS-RA">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tcJWoAJqEeaQE4v55jj7GQ" client="_GQ3RoAJkEeaQE4v55jj7GQ" supplier="_jaqDkAJqEeaQE4v55jj7GQ" contract="_jaqDkAJqEeaQE4v55jj7GQ"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_HRCIoAJ5EeaQE4v55jj7GQ" client="_GQ3RoAJkEeaQE4v55jj7GQ" supplier="__McAEAJ4EeaQE4v55jj7GQ" contract="__McAEAJ4EeaQE4v55jj7GQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_jaqDkAJqEeaQE4v55jj7GQ" name="auth">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_Yz2WwAKHEeaQE4v55jj7GQ" name="authenticate"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="__McAEAJ4EeaQE4v55jj7GQ" name="view">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_iVcBwAKHEeaQE4v55jj7GQ" name="parameters"/>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="_eNwrcAJrEeaQE4v55jj7GQ" name="GCMRC">
+    <packagedElement xmi:type="uml:Component" xmi:id="_AN5poAJkEeaQE4v55jj7GQ" name="gdaws-synchronization-adaps">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_qxQf4AJ5EeaQE4v55jj7GQ" client="_AN5poAJkEeaQE4v55jj7GQ" supplier="_Z6XbQAJ5EeaQE4v55jj7GQ" contract="_Z6XbQAJ5EeaQE4v55jj7GQ"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_5ntfIAJrEeaQE4v55jj7GQ" client="_AN5poAJkEeaQE4v55jj7GQ" supplier="_uECAkAJrEeaQE4v55jj7GQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_X40m0AJkEeaQE4v55jj7GQ" name="gdaws-autoproc">
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_r-nq4AJ5EeaQE4v55jj7GQ" client="_X40m0AJkEeaQE4v55jj7GQ" supplier="_Z6XbQAJ5EeaQE4v55jj7GQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_Z6XbQAJ5EeaQE4v55jj7GQ" name="RDB"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_uECAkAJrEeaQE4v55jj7GQ" name="aq2rdb Client"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_JjFWsAJsEeaQE4v55jj7GQ" name="nwis">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_yjIYYAKHEeaQE4v55jj7GQ" name="site"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_IKm18AJuEeaQE4v55jj7GQ" client="_v07QEAJjEeaQE4v55jj7GQ" supplier="_6b64YAJtEeaQE4v55jj7GQ"/>
+</uml:Model>

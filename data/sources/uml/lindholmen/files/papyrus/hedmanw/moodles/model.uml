@@ -1,0 +1,437 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_1_xm0HPCEeSkvsspMFpoeg" name="model">
+  <packagedElement xmi:type="uml:Activity" xmi:id="_VnKesHScEeSXwZsvCuIXXA" name="BookingActivity" node="_6ABHEHScEeSXwZsvCuIXXA _8UlKsHScEeSXwZsvCuIXXA _D3W_oHSdEeSXwZsvCuIXXA _aORjAHS4EeSa8dvmBbGoMA _c97nMHS4EeSa8dvmBbGoMA _j9ou0HS5EeSa8dvmBbGoMA _1F20AHS5EeSa8dvmBbGoMA _8vBk0HS5EeSa8dvmBbGoMA _eHuO4HS6EeSa8dvmBbGoMA _yw0Z0HS6EeSa8dvmBbGoMA _4ToiIHS6EeSa8dvmBbGoMA _BjiAMHS7EeSa8dvmBbGoMA _B_tJYHS8EeSa8dvmBbGoMA _D_FnMHS8EeSa8dvmBbGoMA _G_LUEHS8EeSa8dvmBbGoMA _e6i7kIUkEeSDQ4Ss6KTOyg _o1WX0IUkEeSDQ4Ss6KTOyg _u4gNEIUkEeSDQ4Ss6KTOyg _LVfyIIUlEeSDQ4Ss6KTOyg _cgs54IUlEeSDQ4Ss6KTOyg">
+    <edge xmi:type="uml:ControlFlow" xmi:id="_NTwBkHSdEeSXwZsvCuIXXA" target="_8UlKsHScEeSXwZsvCuIXXA" source="_6ABHEHScEeSXwZsvCuIXXA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_mHLDoHS4EeSa8dvmBbGoMA" target="_aORjAHS4EeSa8dvmBbGoMA" source="_c97nMHS4EeSa8dvmBbGoMA">
+      <guard xmi:type="uml:LiteralString" xmi:id="_8ktnsHS4EeSa8dvmBbGoMA" value="reservations done"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_zWNQwHS4EeSa8dvmBbGoMA" target="_8UlKsHScEeSXwZsvCuIXXA" source="_c97nMHS4EeSa8dvmBbGoMA">
+      <guard xmi:type="uml:LiteralString" xmi:id="_6FNfYHS4EeSa8dvmBbGoMA" value="reservations left"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_zYtVsHS5EeSa8dvmBbGoMA" target="_j9ou0HS5EeSa8dvmBbGoMA" source="_aORjAHS4EeSa8dvmBbGoMA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_-DfdYHS5EeSa8dvmBbGoMA" target="_8vBk0HS5EeSa8dvmBbGoMA" source="_j9ou0HS5EeSa8dvmBbGoMA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_-2Xr0HS5EeSa8dvmBbGoMA" target="_1F20AHS5EeSa8dvmBbGoMA" source="_8vBk0HS5EeSa8dvmBbGoMA">
+      <guard xmi:type="uml:LiteralString" xmi:id="_AwrcYHS6EeSa8dvmBbGoMA" value="does not exist"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_DdGJ4HS7EeSa8dvmBbGoMA" target="_BjiAMHS7EeSa8dvmBbGoMA" source="_eHuO4HS6EeSa8dvmBbGoMA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_EfBg8HS7EeSa8dvmBbGoMA" target="_yw0Z0HS6EeSa8dvmBbGoMA" source="_BjiAMHS7EeSa8dvmBbGoMA">
+      <guard xmi:type="uml:LiteralString" xmi:id="_VHo5AHS7EeSa8dvmBbGoMA" value="> 0"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_FbzSQHS7EeSa8dvmBbGoMA" target="_4ToiIHS6EeSa8dvmBbGoMA" source="_BjiAMHS7EeSa8dvmBbGoMA">
+      <guard xmi:type="uml:LiteralString" xmi:id="_RQXsgHS7EeSa8dvmBbGoMA" value="== 0"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_GHkMEHS7EeSa8dvmBbGoMA" target="_4ToiIHS6EeSa8dvmBbGoMA" source="_yw0Z0HS6EeSa8dvmBbGoMA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_M15P0HS8EeSa8dvmBbGoMA" target="_D_FnMHS8EeSa8dvmBbGoMA" source="_B_tJYHS8EeSa8dvmBbGoMA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Nfj34HS8EeSa8dvmBbGoMA" target="_G_LUEHS8EeSa8dvmBbGoMA" source="_D_FnMHS8EeSa8dvmBbGoMA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Px5G4HS8EeSa8dvmBbGoMA" target="_c97nMHS4EeSa8dvmBbGoMA" source="_G_LUEHS8EeSa8dvmBbGoMA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_lX9D4IUkEeSDQ4Ss6KTOyg" target="_e6i7kIUkEeSDQ4Ss6KTOyg" source="_8UlKsHScEeSXwZsvCuIXXA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_l47C8IUkEeSDQ4Ss6KTOyg" target="_B_tJYHS8EeSa8dvmBbGoMA" source="_e6i7kIUkEeSDQ4Ss6KTOyg"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_s9AJsIUkEeSDQ4Ss6KTOyg" target="_o1WX0IUkEeSDQ4Ss6KTOyg" source="_1F20AHS5EeSa8dvmBbGoMA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_w4P3QIUkEeSDQ4Ss6KTOyg" target="_u4gNEIUkEeSDQ4Ss6KTOyg" source="_o1WX0IUkEeSDQ4Ss6KTOyg"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_xxmhIIUkEeSDQ4Ss6KTOyg" target="_o1WX0IUkEeSDQ4Ss6KTOyg" source="_u4gNEIUkEeSDQ4Ss6KTOyg">
+      <guard xmi:type="uml:LiteralString" xmi:id="_6Xoi0IUkEeSDQ4Ss6KTOyg" value="invalid Payment Details"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_-WLcAIUkEeSDQ4Ss6KTOyg" name="" target="_eHuO4HS6EeSa8dvmBbGoMA" source="_8vBk0HS5EeSa8dvmBbGoMA">
+      <guard xmi:type="uml:LiteralString" xmi:id="_oMytkIUlEeSDQ4Ss6KTOyg" value="already exists"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_BV-1AIUlEeSDQ4Ss6KTOyg" target="_eHuO4HS6EeSa8dvmBbGoMA" source="_u4gNEIUkEeSDQ4Ss6KTOyg">
+      <guard xmi:type="uml:LiteralString" xmi:id="_mZUk0IUlEeSDQ4Ss6KTOyg" value="valid payment details"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_NNtQ8IUlEeSDQ4Ss6KTOyg" target="_D3W_oHSdEeSXwZsvCuIXXA" source="_LVfyIIUlEeSDQ4Ss6KTOyg">
+      <guard xmi:type="uml:LiteralString" xmi:id="_TkwSkIUlEeSDQ4Ss6KTOyg" value="booking was confirmed"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_UNWjoIUlEeSDQ4Ss6KTOyg" target="_LVfyIIUlEeSDQ4Ss6KTOyg" source="_4ToiIHS6EeSa8dvmBbGoMA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_fPEkoIUlEeSDQ4Ss6KTOyg" target="_cgs54IUlEeSDQ4Ss6KTOyg" source="_LVfyIIUlEeSDQ4Ss6KTOyg">
+      <guard xmi:type="uml:LiteralString" xmi:id="_jO0XsIUlEeSDQ4Ss6KTOyg" value="not confirmed"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_gbRSAIUlEeSDQ4Ss6KTOyg" target="_4ToiIHS6EeSa8dvmBbGoMA" source="_cgs54IUlEeSDQ4Ss6KTOyg"/>
+    <node xmi:type="uml:InitialNode" xmi:id="_6ABHEHScEeSXwZsvCuIXXA" name="InitialNode1" outgoing="_NTwBkHSdEeSXwZsvCuIXXA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_8UlKsHScEeSXwZsvCuIXXA" name="Make reservation" incoming="_NTwBkHSdEeSXwZsvCuIXXA _zWNQwHS4EeSa8dvmBbGoMA" outgoing="_lX9D4IUkEeSDQ4Ss6KTOyg"/>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="_D3W_oHSdEeSXwZsvCuIXXA" name="ActivityFinalNode1" incoming="_NNtQ8IUlEeSDQ4Ss6KTOyg"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_aORjAHS4EeSa8dvmBbGoMA" name="Generate preliminary bill" incoming="_mHLDoHS4EeSa8dvmBbGoMA" outgoing="_zYtVsHS5EeSa8dvmBbGoMA"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_c97nMHS4EeSa8dvmBbGoMA" name="DecisionNode1" incoming="_Px5G4HS8EeSa8dvmBbGoMA" outgoing="_mHLDoHS4EeSa8dvmBbGoMA _zWNQwHS4EeSa8dvmBbGoMA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_j9ou0HS5EeSa8dvmBbGoMA" name="Lookup customer" incoming="_zYtVsHS5EeSa8dvmBbGoMA" outgoing="_-DfdYHS5EeSa8dvmBbGoMA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_1F20AHS5EeSa8dvmBbGoMA" name="Create customer" incoming="_-2Xr0HS5EeSa8dvmBbGoMA" outgoing="_s9AJsIUkEeSDQ4Ss6KTOyg"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_8vBk0HS5EeSa8dvmBbGoMA" name="DecisionNode2" incoming="_-DfdYHS5EeSa8dvmBbGoMA" outgoing="_-2Xr0HS5EeSa8dvmBbGoMA _-WLcAIUkEeSDQ4Ss6KTOyg"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_eHuO4HS6EeSa8dvmBbGoMA" name="Get loyalty level" incoming="_-WLcAIUkEeSDQ4Ss6KTOyg _BV-1AIUlEeSDQ4Ss6KTOyg" outgoing="_DdGJ4HS7EeSa8dvmBbGoMA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_yw0Z0HS6EeSa8dvmBbGoMA" name="Generate preliminary bill" incoming="_EfBg8HS7EeSa8dvmBbGoMA" outgoing="_GHkMEHS7EeSa8dvmBbGoMA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_4ToiIHS6EeSa8dvmBbGoMA" name="Confim booking" incoming="_FbzSQHS7EeSa8dvmBbGoMA _GHkMEHS7EeSa8dvmBbGoMA _gbRSAIUlEeSDQ4Ss6KTOyg" outgoing="_UNWjoIUlEeSDQ4Ss6KTOyg"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_BjiAMHS7EeSa8dvmBbGoMA" name="DecisionNode3" incoming="_DdGJ4HS7EeSa8dvmBbGoMA" outgoing="_EfBg8HS7EeSa8dvmBbGoMA _FbzSQHS7EeSa8dvmBbGoMA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_B_tJYHS8EeSa8dvmBbGoMA" name="Select actual room type" incoming="_l47C8IUkEeSDQ4Ss6KTOyg" outgoing="_M15P0HS8EeSa8dvmBbGoMA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_D_FnMHS8EeSa8dvmBbGoMA" name="Select check in/check out date" incoming="_M15P0HS8EeSa8dvmBbGoMA" outgoing="_Nfj34HS8EeSa8dvmBbGoMA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_G_LUEHS8EeSa8dvmBbGoMA" name="Select room" incoming="_Nfj34HS8EeSa8dvmBbGoMA" outgoing="_Px5G4HS8EeSa8dvmBbGoMA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_e6i7kIUkEeSDQ4Ss6KTOyg" name="Select cost category" incoming="_lX9D4IUkEeSDQ4Ss6KTOyg" outgoing="_l47C8IUkEeSDQ4Ss6KTOyg"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_o1WX0IUkEeSDQ4Ss6KTOyg" name="Add and verify payment details" incoming="_s9AJsIUkEeSDQ4Ss6KTOyg _xxmhIIUkEeSDQ4Ss6KTOyg" outgoing="_w4P3QIUkEeSDQ4Ss6KTOyg"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_u4gNEIUkEeSDQ4Ss6KTOyg" name="DecisionNode4" incoming="_w4P3QIUkEeSDQ4Ss6KTOyg" outgoing="_xxmhIIUkEeSDQ4Ss6KTOyg _BV-1AIUlEeSDQ4Ss6KTOyg"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_LVfyIIUlEeSDQ4Ss6KTOyg" name="DecisionNode5" incoming="_UNWjoIUlEeSDQ4Ss6KTOyg" outgoing="_NNtQ8IUlEeSDQ4Ss6KTOyg _fPEkoIUlEeSDQ4Ss6KTOyg"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_cgs54IUlEeSDQ4Ss6KTOyg" name="Change what was wrong" incoming="_fPEkoIUlEeSDQ4Ss6KTOyg" outgoing="_gbRSAIUlEeSDQ4Ss6KTOyg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" href="HotelCore.uml#_Tu3wAHVPEeSFlMIer3mkJA"/>
+  <packagedElement xmi:type="uml:Package" href="bankingService.uml#_GczDsHynEeSemIR3Zeitew"/>
+  <packagedElement xmi:type="uml:Package" href="keyCardService.uml#_ctqTkHdKEeSa9_mJi2PydA"/>
+  <packagedElement xmi:type="uml:Package" href="hotelService.uml#_zU4-sHymEeSemIR3Zeitew"/>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="_HL6sIHo5EeSvwbb0zOoNmg" name="nonReservedRooms">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_tlojkHo6EeSvwbb0zOoNmg" name="u">
+      <type xmi:type="uml:Component" href="hotelService.uml#_jkbPEHyEEeS59rPATntwDA"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_6-CmkHyUEeSlVv_1rKRmzw" name="rm">
+      <type xmi:type="uml:Interface" href="hotelService.uml#_DyqAMHx8EeSyZvvyd5lTNA"/>
+    </ownedAttribute>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_q58ZYHo6EeSvwbb0zOoNmg" name="actor" represents="_tlojkHo6EeSvwbb0zOoNmg" coveredBy="_LDwC4XpFEeSXTMmqtXqoMA _6smdgIU1EeSx-f9AOVnOrQ"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_3T4B8HyUEeSlVv_1rKRmzw" name="roomManager" represents="_6-CmkHyUEeSlVv_1rKRmzw" coveredBy="_6snEkIU1EeSx-f9AOVnOrQ"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_6snEkIU1EeSx-f9AOVnOrQ" name="getAvailableRooms_MessageRecv" covered="_3T4B8HyUEeSlVv_1rKRmzw" message="_6sizIIU1EeSx-f9AOVnOrQ"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_LDwC4XpFEeSXTMmqtXqoMA" name="getRoomOccupancy_MessageRecv" covered="_q58ZYHo6EeSvwbb0zOoNmg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_6smdgIU1EeSx-f9AOVnOrQ" name="getAvailableRooms_MessageSend" covered="_q58ZYHo6EeSvwbb0zOoNmg" message="_6sizIIU1EeSx-f9AOVnOrQ"/>
+    <message xmi:type="uml:Message" xmi:id="_6sizIIU1EeSx-f9AOVnOrQ" name="getAvailableRooms_Message" messageSort="asynchCall" receiveEvent="_6snEkIU1EeSx-f9AOVnOrQ" sendEvent="_6smdgIU1EeSx-f9AOVnOrQ">
+      <signature xmi:type="uml:Operation" href="hotelService.uml#_Cl6ooHn9EeShtIICY7OyLw"/>
+    </message>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="_lb4hIHotEeSyq9V5IfgrHg" name="CheckInSuccess">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_lvknQHovEeSyq9V5IfgrHg" name="r">
+      <type xmi:type="uml:Class" href="HotelCore.uml#_eUmw8HlzEeSJYOaXazdB-A"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_rluiUHovEeSyq9V5IfgrHg" name="k">
+      <type xmi:type="uml:Interface" href="keyCardService.uml#__t4cEHluEeSNP_QJ-oV69w"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_V61WoHpEEeSXTMmqtXqoMA" name="customer">
+      <type xmi:type="uml:Class" href="HotelCore.uml#_J3LAQHlvEeSJYOaXazdB-A"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_pjjDcHyFEeSzd-4yXNUKkQ" name="actor">
+      <type xmi:type="uml:Component" href="hotelService.uml#_jkbPEHyEEeS59rPATntwDA"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_D4G8YHyGEeSzd-4yXNUKkQ" name="bm">
+      <type xmi:type="uml:Interface" href="hotelService.uml#_l5AacHx8EeSyZvvyd5lTNA"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_x0Fg0HyGEeSzd-4yXNUKkQ" name="b">
+      <type xmi:type="uml:Class" href="HotelCore.uml#_qdnKIHlzEeSJYOaXazdB-A"/>
+    </ownedAttribute>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_lnCxoHyFEeSzd-4yXNUKkQ" name="actor" represents="_pjjDcHyFEeSzd-4yXNUKkQ" coveredBy="_ZJ77QHyGEeSzd-4yXNUKkQ _UAlw8HyIEeSzd-4yXNUKkQ _oAsucH7nEeSyZvvyd5lTNA _oAw_4H7nEeSyZvvyd5lTNA _J4DfoIRoEeSzIolRy83OMQ"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_4rsuUHyFEeSzd-4yXNUKkQ" name="reservation" represents="_lvknQHovEeSyq9V5IfgrHg" coveredBy="_ddBPIHyIEeSzd-4yXNUKkQ _ngzoQXyIEeSzd-4yXNUKkQ _33KysHyIEeSzd-4yXNUKkQ __p_10XyIEeSzd-4yXNUKkQ"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_8yQ7EHyFEeSzd-4yXNUKkQ" name="booking" represents="_D4G8YHyGEeSzd-4yXNUKkQ" coveredBy="_ZJ9JYHyGEeSzd-4yXNUKkQ _oAsucH7nEeSyZvvyd5lTNA _oAw_4H7nEeSyZvvyd5lTNA"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_SM53sHyGEeSzd-4yXNUKkQ" name="keycardsys" represents="_rluiUHovEeSyq9V5IfgrHg" coveredBy="_uZc7EHyIEeSzd-4yXNUKkQ"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_pe7MsHyGEeSzd-4yXNUKkQ" name="b" represents="_x0Fg0HyGEeSzd-4yXNUKkQ" coveredBy="_UAmYAHyIEeSzd-4yXNUKkQ"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_bOCJcIRnEeSzIolRy83OMQ" name="Lifeline" represents="_eri_IHyFEeSgHNlcR1u9fg" coveredBy="_ddAoEHyIEeSzd-4yXNUKkQ _ngzoQHyIEeSzd-4yXNUKkQ _uZcUAHyIEeSzd-4yXNUKkQ _33JkkHyIEeSzd-4yXNUKkQ __p_10HyIEeSzd-4yXNUKkQ _J4EGsIRoEeSzIolRy83OMQ"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_J4EGsIRoEeSzIolRy83OMQ" name="checkInReservation_MessageRecv" covered="_bOCJcIRnEeSzIolRy83OMQ" message="_J4AcUIRoEeSzIolRy83OMQ"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ZJ77QHyGEeSzd-4yXNUKkQ" name="getBookingsByCustomer_MessageSend" covered="_lnCxoHyFEeSzd-4yXNUKkQ" message="_ZJZvwHyGEeSzd-4yXNUKkQ"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ZJ9JYHyGEeSzd-4yXNUKkQ" name="getBookingsByCustomer_MessageRecv" covered="_8yQ7EHyFEeSzd-4yXNUKkQ" message="_ZJZvwHyGEeSzd-4yXNUKkQ"/>
+    <fragment xmi:type="uml:CombinedFragment" xmi:id="_oAsucH7nEeSyZvvyd5lTNA" name="CombinedFragment" covered="_8yQ7EHyFEeSzd-4yXNUKkQ _lnCxoHyFEeSzd-4yXNUKkQ" interactionOperator="alt">
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_oAw_4H7nEeSyZvvyd5lTNA" name="InteractionOperand" covered="_8yQ7EHyFEeSzd-4yXNUKkQ _lnCxoHyFEeSzd-4yXNUKkQ">
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_C6IbwHyHEeSzd-4yXNUKkQ" name="getBooking_MessageSend" message="_C6H0sHyHEeSzd-4yXNUKkQ"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_C6IbwXyHEeSzd-4yXNUKkQ" name="getBooking_MessageRecv" message="_C6H0sHyHEeSzd-4yXNUKkQ"/>
+        <guard xmi:type="uml:InteractionConstraint" xmi:id="_oAw_4X7nEeSyZvvyd5lTNA">
+          <specification xmi:type="uml:LiteralString" xmi:id="_zx8u8H7nEeSyZvvyd5lTNA" value="No booking exists for the name of the customer"/>
+          <maxint xmi:type="uml:LiteralInteger" xmi:id="_oAxm8X7nEeSyZvvyd5lTNA" value="1"/>
+          <minint xmi:type="uml:LiteralInteger" xmi:id="_oAxm8H7nEeSyZvvyd5lTNA"/>
+        </guard>
+      </operand>
+    </fragment>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_UAlw8HyIEeSzd-4yXNUKkQ" name="getReservations_MessageSend" covered="_lnCxoHyFEeSzd-4yXNUKkQ" message="_UAj7wHyIEeSzd-4yXNUKkQ"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_UAmYAHyIEeSzd-4yXNUKkQ" name="getReservations_MessageRecv" covered="_pe7MsHyGEeSzd-4yXNUKkQ" message="_UAj7wHyIEeSzd-4yXNUKkQ"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_J4DfoIRoEeSzIolRy83OMQ" name="checkInReservation_MessageSend" covered="_lnCxoHyFEeSzd-4yXNUKkQ" message="_J4AcUIRoEeSzIolRy83OMQ"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ddAoEHyIEeSzd-4yXNUKkQ" name="setResponsible_MessageSend" covered="_bOCJcIRnEeSzIolRy83OMQ" message="_dc_Z8HyIEeSzd-4yXNUKkQ"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ddBPIHyIEeSzd-4yXNUKkQ" name="setResponsible_MessageRecv" covered="_4rsuUHyFEeSzd-4yXNUKkQ" message="_dc_Z8HyIEeSzd-4yXNUKkQ"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ngzoQHyIEeSzd-4yXNUKkQ" name="setNbrOfGuests_MessageSend" covered="_bOCJcIRnEeSzIolRy83OMQ" message="_ngzBMHyIEeSzd-4yXNUKkQ"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ngzoQXyIEeSzd-4yXNUKkQ" name="setNbrOfGuests_MessageRecv" covered="_4rsuUHyFEeSzd-4yXNUKkQ" message="_ngzBMHyIEeSzd-4yXNUKkQ"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_uZcUAHyIEeSzd-4yXNUKkQ" name="assignCardsToReservation_MessageSend" covered="_bOCJcIRnEeSzIolRy83OMQ" message="_uZbs8HyIEeSzd-4yXNUKkQ"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_uZc7EHyIEeSzd-4yXNUKkQ" name="assignCardsToReservation_MessageRecv" covered="_SM53sHyGEeSzd-4yXNUKkQ" message="_uZbs8HyIEeSzd-4yXNUKkQ"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_33JkkHyIEeSzd-4yXNUKkQ" name="addKeyCard_MessageSend" covered="_bOCJcIRnEeSzIolRy83OMQ" message="_33HvYHyIEeSzd-4yXNUKkQ"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_33KysHyIEeSzd-4yXNUKkQ" name="addKeyCard_MessageRecv" covered="_4rsuUHyFEeSzd-4yXNUKkQ" message="_33HvYHyIEeSzd-4yXNUKkQ"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="__p_10HyIEeSzd-4yXNUKkQ" name="setCheckedIn_MessageSend" covered="_bOCJcIRnEeSzIolRy83OMQ" message="__p-nsHyIEeSzd-4yXNUKkQ"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="__p_10XyIEeSzd-4yXNUKkQ" name="setCheckedIn_MessageRecv" covered="_4rsuUHyFEeSzd-4yXNUKkQ" message="__p-nsHyIEeSzd-4yXNUKkQ"/>
+    <message xmi:type="uml:Message" xmi:id="_ZJZvwHyGEeSzd-4yXNUKkQ" name="getBookingsByCustomer_Message" messageSort="asynchCall" receiveEvent="_ZJ9JYHyGEeSzd-4yXNUKkQ" sendEvent="_ZJ77QHyGEeSzd-4yXNUKkQ">
+      <signature xmi:type="uml:Operation" href="hotelService.uml#_py4lIHoCEeShtIICY7OyLw"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_C6H0sHyHEeSzd-4yXNUKkQ" name="getBooking_Message" messageSort="asynchCall" receiveEvent="_C6IbwXyHEeSzd-4yXNUKkQ" sendEvent="_C6IbwHyHEeSzd-4yXNUKkQ">
+      <signature xmi:type="uml:Operation" href="hotelService.uml#_P2Z1A3oCEeShtIICY7OyLw"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_UAj7wHyIEeSzd-4yXNUKkQ" name="getReservations_Message" messageSort="asynchCall" receiveEvent="_UAmYAHyIEeSzd-4yXNUKkQ" sendEvent="_UAlw8HyIEeSzd-4yXNUKkQ"/>
+    <message xmi:type="uml:Message" xmi:id="_dc_Z8HyIEeSzd-4yXNUKkQ" name="setResponsible_Message" messageSort="asynchCall" receiveEvent="_ddBPIHyIEeSzd-4yXNUKkQ" sendEvent="_ddAoEHyIEeSzd-4yXNUKkQ"/>
+    <message xmi:type="uml:Message" xmi:id="_ngzBMHyIEeSzd-4yXNUKkQ" name="setNbrOfGuests_Message" messageSort="asynchCall" receiveEvent="_ngzoQXyIEeSzd-4yXNUKkQ" sendEvent="_ngzoQHyIEeSzd-4yXNUKkQ"/>
+    <message xmi:type="uml:Message" xmi:id="_uZbs8HyIEeSzd-4yXNUKkQ" name="assignCardsToReservation_Message" messageSort="asynchCall" receiveEvent="_uZc7EHyIEeSzd-4yXNUKkQ" sendEvent="_uZcUAHyIEeSzd-4yXNUKkQ">
+      <signature xmi:type="uml:Operation" href="keyCardService.uml#_rGKCwHlxEeSNP_QJ-oV69w"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_33HvYHyIEeSzd-4yXNUKkQ" name="addKeyCard_Message" messageSort="asynchCall" receiveEvent="_33KysHyIEeSzd-4yXNUKkQ" sendEvent="_33JkkHyIEeSzd-4yXNUKkQ"/>
+    <message xmi:type="uml:Message" xmi:id="__p-nsHyIEeSzd-4yXNUKkQ" name="setCheckedIn_Message" messageSort="asynchCall" receiveEvent="__p_10XyIEeSzd-4yXNUKkQ" sendEvent="__p_10HyIEeSzd-4yXNUKkQ"/>
+    <message xmi:type="uml:Message" xmi:id="_J4AcUIRoEeSzIolRy83OMQ" name="checkInReservation_Message" messageSort="asynchCall" receiveEvent="_J4EGsIRoEeSzIolRy83OMQ" sendEvent="_J4DfoIRoEeSzIolRy83OMQ">
+      <signature xmi:type="uml:Operation" href="hotelService.uml#_FR8wEHoIEeShtIICY7OyLw"/>
+    </message>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="_BRP0kHolEeSXTMmqtXqoMA" name="reserveARoom">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_vUCSAHotEeSXTMmqtXqoMA" name="r">
+      <type xmi:type="uml:Component" href="hotelService.uml#_jkbPEHyEEeS59rPATntwDA"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_J7QBMHouEeSXTMmqtXqoMA" name="reservation">
+      <type xmi:type="uml:Class" href="HotelCore.uml#_eUmw8HlzEeSJYOaXazdB-A"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_PTeiwHoxEeSXTMmqtXqoMA" name="booking">
+      <type xmi:type="uml:Class" href="HotelCore.uml#_qdnKIHlzEeSJYOaXazdB-A"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_8bgdYHyEEeSgHNlcR1u9fg" name="roomManager">
+      <type xmi:type="uml:Interface" href="hotelService.uml#_DyqAMHx8EeSyZvvyd5lTNA"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_eri_IHyFEeSgHNlcR1u9fg" name="rm">
+      <type xmi:type="uml:Interface" href="hotelService.uml#_VffOUHx8EeSyZvvyd5lTNA"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_6b1ZwHyGEeSgHNlcR1u9fg" name="bookingManager">
+      <type xmi:type="uml:Interface" href="hotelService.uml#_l5AacHx8EeSyZvvyd5lTNA"/>
+    </ownedAttribute>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_q2iL8HotEeSXTMmqtXqoMA" name="System" represents="_J7QBMHouEeSXTMmqtXqoMA" coveredBy="_N8jc0HyGEeSgHNlcR1u9fg _QQIB8HyGEeSgHNlcR1u9fg _UUTCAHyGEeSgHNlcR1u9fg _WmS50HyGEeSgHNlcR1u9fg"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_LWUJoHoxEeSXTMmqtXqoMA" name="booking" represents="_PTeiwHoxEeSXTMmqtXqoMA" coveredBy="_cflocHyGEeSgHNlcR1u9fg _W4BjgIUMEeSHpOnacedNDA"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_11_XYHyDEeSgHNlcR1u9fg" name="Lifeline" represents="_8bgdYHyEEeSgHNlcR1u9fg" coveredBy="_17IEIHyFEeSgHNlcR1u9fg"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_YK4HcHyFEeSgHNlcR1u9fg" represents="_eri_IHyFEeSgHNlcR1u9fg" coveredBy="_92W1UHyFEeSgHNlcR1u9fg _N8i1wHyGEeSgHNlcR1u9fg _QQHa4HyGEeSgHNlcR1u9fg _UUSa8HyGEeSgHNlcR1u9fg _WmSSwHyGEeSgHNlcR1u9fg _cfkaUHyGEeSgHNlcR1u9fg _W4A8cIUMEeSHpOnacedNDA"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_p2OH0HyFEeSgHNlcR1u9fg" name="Lifeline0" represents="_vUCSAHotEeSXTMmqtXqoMA" coveredBy="_17HdEHyFEeSgHNlcR1u9fg _92VnMHyFEeSgHNlcR1u9fg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_17HdEHyFEeSgHNlcR1u9fg" name="getAvailableRooms_MessageSend" covered="_p2OH0HyFEeSgHNlcR1u9fg" message="_17FA0HyFEeSgHNlcR1u9fg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_17IEIHyFEeSgHNlcR1u9fg" name="getAvailableRooms_MessageRecv" covered="_11_XYHyDEeSgHNlcR1u9fg" message="_17FA0HyFEeSgHNlcR1u9fg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_92VnMHyFEeSgHNlcR1u9fg" name="createReservation_MessageSend" covered="_p2OH0HyFEeSgHNlcR1u9fg" message="_92UZEHyFEeSgHNlcR1u9fg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_92W1UHyFEeSgHNlcR1u9fg" name="createReservation_MessageRecv" covered="_YK4HcHyFEeSgHNlcR1u9fg" message="_92UZEHyFEeSgHNlcR1u9fg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_N8i1wHyGEeSgHNlcR1u9fg" name="setStartDay_MessageSend" covered="_YK4HcHyFEeSgHNlcR1u9fg" message="_N8hnoHyGEeSgHNlcR1u9fg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_N8jc0HyGEeSgHNlcR1u9fg" name="setStartDay_MessageRecv" covered="_q2iL8HotEeSXTMmqtXqoMA" message="_N8hnoHyGEeSgHNlcR1u9fg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_QQHa4HyGEeSgHNlcR1u9fg" name="setEndDay_MessageSend" covered="_YK4HcHyFEeSgHNlcR1u9fg" message="_QQGz0HyGEeSgHNlcR1u9fg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_QQIB8HyGEeSgHNlcR1u9fg" name="setEndDay_MessageRecv" covered="_q2iL8HotEeSXTMmqtXqoMA" message="_QQGz0HyGEeSgHNlcR1u9fg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_UUSa8HyGEeSgHNlcR1u9fg" name="addCostCategory_MessageSend" covered="_YK4HcHyFEeSgHNlcR1u9fg" message="_UUQlwHyGEeSgHNlcR1u9fg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_UUTCAHyGEeSgHNlcR1u9fg" name="addCostCategory_MessageRecv" covered="_q2iL8HotEeSXTMmqtXqoMA" message="_UUQlwHyGEeSgHNlcR1u9fg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_WmSSwHyGEeSgHNlcR1u9fg" name="setRoom_MessageSend" covered="_YK4HcHyFEeSgHNlcR1u9fg" message="_WmQdkHyGEeSgHNlcR1u9fg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_WmS50HyGEeSgHNlcR1u9fg" name="setRoom_MessageRecv" covered="_q2iL8HotEeSXTMmqtXqoMA" message="_WmQdkHyGEeSgHNlcR1u9fg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_cfkaUHyGEeSgHNlcR1u9fg" name="addReservation_MessageSend" covered="_YK4HcHyFEeSgHNlcR1u9fg" message="_cfjzQHyGEeSgHNlcR1u9fg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_cflocHyGEeSgHNlcR1u9fg" name="addReservation_MessageRecv" covered="_LWUJoHoxEeSXTMmqtXqoMA" message="_cfjzQHyGEeSgHNlcR1u9fg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_W4A8cIUMEeSHpOnacedNDA" name="getBill_MessageSend" covered="_YK4HcHyFEeSgHNlcR1u9fg" message="_W395IIUMEeSHpOnacedNDA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_W4BjgIUMEeSHpOnacedNDA" name="getBill_MessageRecv" covered="_LWUJoHoxEeSXTMmqtXqoMA" message="_W395IIUMEeSHpOnacedNDA"/>
+    <message xmi:type="uml:Message" xmi:id="_17FA0HyFEeSgHNlcR1u9fg" name="getAvailableRooms_Message" messageSort="asynchCall" receiveEvent="_17IEIHyFEeSgHNlcR1u9fg" sendEvent="_17HdEHyFEeSgHNlcR1u9fg">
+      <signature xmi:type="uml:Operation" href="hotelService.uml#_Cl6ooHn9EeShtIICY7OyLw"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_92UZEHyFEeSgHNlcR1u9fg" name="createReservation_Message" messageSort="asynchCall" receiveEvent="_92W1UHyFEeSgHNlcR1u9fg" sendEvent="_92VnMHyFEeSgHNlcR1u9fg">
+      <signature xmi:type="uml:Operation" href="hotelService.uml#_ak6YYHn9EeShtIICY7OyLw"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_N8hnoHyGEeSgHNlcR1u9fg" name="setStartDay_Message" messageSort="asynchCall" receiveEvent="_N8jc0HyGEeSgHNlcR1u9fg" sendEvent="_N8i1wHyGEeSgHNlcR1u9fg"/>
+    <message xmi:type="uml:Message" xmi:id="_QQGz0HyGEeSgHNlcR1u9fg" name="setEndDay_Message" messageSort="asynchCall" receiveEvent="_QQIB8HyGEeSgHNlcR1u9fg" sendEvent="_QQHa4HyGEeSgHNlcR1u9fg"/>
+    <message xmi:type="uml:Message" xmi:id="_UUQlwHyGEeSgHNlcR1u9fg" name="addCostCategory_Message" messageSort="asynchCall" receiveEvent="_UUTCAHyGEeSgHNlcR1u9fg" sendEvent="_UUSa8HyGEeSgHNlcR1u9fg"/>
+    <message xmi:type="uml:Message" xmi:id="_WmQdkHyGEeSgHNlcR1u9fg" name="setRoom_Message" messageSort="asynchCall" receiveEvent="_WmS50HyGEeSgHNlcR1u9fg" sendEvent="_WmSSwHyGEeSgHNlcR1u9fg"/>
+    <message xmi:type="uml:Message" xmi:id="_cfjzQHyGEeSgHNlcR1u9fg" name="addReservation_Message" messageSort="asynchCall" receiveEvent="_cflocHyGEeSgHNlcR1u9fg" sendEvent="_cfkaUHyGEeSgHNlcR1u9fg"/>
+    <message xmi:type="uml:Message" xmi:id="_W395IIUMEeSHpOnacedNDA" name="getBill_Message" messageSort="asynchCall" receiveEvent="_W4BjgIUMEeSHpOnacedNDA" sendEvent="_W4A8cIUMEeSHpOnacedNDA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="_-q8NwHoxEeSXTMmqtXqoMA" name="makeABooking">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_Gr2wMHoyEeSXTMmqtXqoMA" name="r" visibility="private">
+      <type xmi:type="uml:Component" href="hotelService.uml#_jkbPEHyEEeS59rPATntwDA"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_UeqYwHoyEeSXTMmqtXqoMA" name="b">
+      <type xmi:type="uml:Class" href="HotelCore.uml#_qdnKIHlzEeSJYOaXazdB-A"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_zUgZoHo0EeSXTMmqtXqoMA" name="c">
+      <type xmi:type="uml:Class" href="HotelCore.uml#_J3LAQHlvEeSJYOaXazdB-A"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_gGv5YHo2EeSXTMmqtXqoMA" name="pd">
+      <type xmi:type="uml:Class" href="HotelCore.uml#_obLVIHlvEeSJYOaXazdB-A"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_DyN2UHpCEeSXTMmqtXqoMA" name="bank">
+      <type xmi:type="uml:Interface" href="bankingService.uml#_qlXxQHluEeSNP_QJ-oV69w"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_X6220H7oEeSTPtnf2K9h1Q" name="bm">
+      <type xmi:type="uml:Interface" href="hotelService.uml#_l5AacHx8EeSyZvvyd5lTNA"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_XqMvMH7pEeSTPtnf2K9h1Q" name="cm">
+      <type xmi:type="uml:Interface" href="hotelService.uml#_uycgUHx8EeSyZvvyd5lTNA"/>
+    </ownedAttribute>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_CGThYHoyEeSXTMmqtXqoMA" name="Actor" represents="_Gr2wMHoyEeSXTMmqtXqoMA" coveredBy="_V9CwYHo0EeSXTMmqtXqoMA _izDZgHo0EeSXTMmqtXqoMA _TOP88Xo2EeSXTMmqtXqoMA _9roeIHo3EeSXTMmqtXqoMA _AVpDkH7pEeSTPtnf2K9h1Q _hOQfYH7pEeSTPtnf2K9h1Q _t417oH7pEeSTPtnf2K9h1Q _CVmMUH7tEeSTPtnf2K9h1Q _vsaOMH7tEeSTPtnf2K9h1Q _PE2JUH7xEeSTPtnf2K9h1Q _ac0uMH7xEeSTPtnf2K9h1Q _NbfwoHo1EeSXTMmqtXqoMA _cP7gMHozEeSXTMmqtXqoMA _FOioMHozEeSXTMmqtXqoMA _S5eq0H7sEeSTPtnf2K9h1Q _Nbhl0Ho1EeSXTMmqtXqoMA _cP9VYHozEeSXTMmqtXqoMA _FOjPQHozEeSXTMmqtXqoMA _S5iVMH7sEeSTPtnf2K9h1Q _zJihgISBEeS7qbyBpgeb2Q _ml5VkISTEeSwoPdyNC_E6w _ml7KwISTEeSwoPdyNC_E6w"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_Da7yAHoyEeSXTMmqtXqoMA" name="Booking" represents="_UeqYwHoyEeSXTMmqtXqoMA" coveredBy="_izEAkHo0EeSXTMmqtXqoMA _NbfwoHo1EeSXTMmqtXqoMA _Nbhl0Ho1EeSXTMmqtXqoMA _9rpFMHo3EeSXTMmqtXqoMA _cP7gMHozEeSXTMmqtXqoMA _cP9VYHozEeSXTMmqtXqoMA _S5eq0H7sEeSTPtnf2K9h1Q _S5iVMH7sEeSTPtnf2K9h1Q _vsa1QH7tEeSTPtnf2K9h1Q _ml5VkISTEeSwoPdyNC_E6w _ml7KwISTEeSwoPdyNC_E6w"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_xhYPIHo0EeSXTMmqtXqoMA" name="Lifeline" represents="_zUgZoHo0EeSXTMmqtXqoMA" coveredBy="_NbfwoHo1EeSXTMmqtXqoMA _Nbhl0Ho1EeSXTMmqtXqoMA _S5eq0H7sEeSTPtnf2K9h1Q _S5iVMH7sEeSTPtnf2K9h1Q"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_RhBvsHpCEeSXTMmqtXqoMA" name="Lifeline0" represents="_DyN2UHpCEeSXTMmqtXqoMA" coveredBy="_NbfwoHo1EeSXTMmqtXqoMA _Nbhl0Ho1EeSXTMmqtXqoMA _S5eq0H7sEeSTPtnf2K9h1Q _S5iVMH7sEeSTPtnf2K9h1Q _CVmzYH7tEeSTPtnf2K9h1Q _WWdSkH7tEeSTPtnf2K9h1Q"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_VZshoH7oEeSTPtnf2K9h1Q" name="bookingManager" represents="_X6220H7oEeSTPtnf2K9h1Q" coveredBy="_AVqRsH7pEeSTPtnf2K9h1Q _cP7gMHozEeSXTMmqtXqoMA _S5eq0H7sEeSTPtnf2K9h1Q _NbfwoHo1EeSXTMmqtXqoMA _cP9VYHozEeSXTMmqtXqoMA _S5iVMH7sEeSTPtnf2K9h1Q _Nbhl0Ho1EeSXTMmqtXqoMA _zJjIkISBEeS7qbyBpgeb2Q _WWcrgH7tEeSTPtnf2K9h1Q _ml5VkISTEeSwoPdyNC_E6w _ml7KwISTEeSwoPdyNC_E6w"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_UHNJkH7pEeSTPtnf2K9h1Q" name="customerManager" represents="_XqMvMH7pEeSTPtnf2K9h1Q" coveredBy="_NbfwoHo1EeSXTMmqtXqoMA _Nbhl0Ho1EeSXTMmqtXqoMA _t417oX7pEeSTPtnf2K9h1Q _PE2wYH7xEeSTPtnf2K9h1Q _S5eq0H7sEeSTPtnf2K9h1Q _S5iVMH7sEeSTPtnf2K9h1Q _ac0uMX7xEeSTPtnf2K9h1Q _ml5VkISTEeSwoPdyNC_E6w _ml7KwISTEeSwoPdyNC_E6w"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_AVpDkH7pEeSTPtnf2K9h1Q" name="createBooking_MessageSend" covered="_CGThYHoyEeSXTMmqtXqoMA" message="_AVmnUH7pEeSTPtnf2K9h1Q"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_AVqRsH7pEeSTPtnf2K9h1Q" name="createBooking_MessageRecv" covered="_VZshoH7oEeSTPtnf2K9h1Q" message="_AVmnUH7pEeSTPtnf2K9h1Q"/>
+    <fragment xmi:type="uml:CombinedFragment" xmi:id="_cP7gMHozEeSXTMmqtXqoMA" name="CombinedFragment0" covered="_Da7yAHoyEeSXTMmqtXqoMA _CGThYHoyEeSXTMmqtXqoMA _VZshoH7oEeSTPtnf2K9h1Q" interactionOperator="loop">
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_cP9VYHozEeSXTMmqtXqoMA" name="InteractionOperand" covered="_Da7yAHoyEeSXTMmqtXqoMA _CGThYHoyEeSXTMmqtXqoMA _VZshoH7oEeSTPtnf2K9h1Q">
+        <fragment xmi:type="uml:CombinedFragment" xmi:id="_FOioMHozEeSXTMmqtXqoMA" name="CombinedFragment" covered="_CGThYHoyEeSXTMmqtXqoMA">
+          <operand xmi:type="uml:InteractionOperand" xmi:id="_FOjPQHozEeSXTMmqtXqoMA" name="InteractionOperand" covered="_CGThYHoyEeSXTMmqtXqoMA">
+            <guard xmi:type="uml:InteractionConstraint" xmi:id="_FOj2UHozEeSXTMmqtXqoMA">
+              <specification xmi:type="uml:LiteralString" xmi:id="_FOj2UXozEeSXTMmqtXqoMA" value="Use case: Reserve A Room"/>
+              <maxint xmi:type="uml:LiteralInteger" xmi:id="_FOkdYXozEeSXTMmqtXqoMA" value="1"/>
+              <minint xmi:type="uml:LiteralInteger" xmi:id="_FOkdYHozEeSXTMmqtXqoMA"/>
+            </guard>
+          </operand>
+        </fragment>
+        <guard xmi:type="uml:InteractionConstraint" xmi:id="_cP9VYXozEeSXTMmqtXqoMA" name="reservationsToMake">
+          <specification xmi:type="uml:LiteralString" xmi:id="_cP9VYnozEeSXTMmqtXqoMA" value="while (reservations left to make)"/>
+          <minint xmi:type="uml:LiteralInteger" xmi:id="_cP98cHozEeSXTMmqtXqoMA"/>
+        </guard>
+      </operand>
+    </fragment>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_izDZgHo0EeSXTMmqtXqoMA" name="getBill_Message0Send" covered="_CGThYHoyEeSXTMmqtXqoMA" message="_izCycHo0EeSXTMmqtXqoMA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_izEAkHo0EeSXTMmqtXqoMA" name="getBill_Message0Recv" covered="_Da7yAHoyEeSXTMmqtXqoMA" message="_izCycHo0EeSXTMmqtXqoMA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_hOQfYH7pEeSTPtnf2K9h1Q" name="getCustomerByIdNumber_MessageSend" covered="_CGThYHoyEeSXTMmqtXqoMA" message="_hOPRQH7pEeSTPtnf2K9h1Q"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_hORtgH7pEeSTPtnf2K9h1Q" name="getCustomerByIdNumber_MessageRecv" message="_hOPRQH7pEeSTPtnf2K9h1Q"/>
+    <fragment xmi:type="uml:CombinedFragment" xmi:id="_NbfwoHo1EeSXTMmqtXqoMA" name="CombinedFragment1" covered="_Da7yAHoyEeSXTMmqtXqoMA _xhYPIHo0EeSXTMmqtXqoMA _RhBvsHpCEeSXTMmqtXqoMA _UHNJkH7pEeSTPtnf2K9h1Q _CGThYHoyEeSXTMmqtXqoMA _VZshoH7oEeSTPtnf2K9h1Q" interactionOperator="opt">
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_Nbhl0Ho1EeSXTMmqtXqoMA" name="InteractionOperand" covered="_Da7yAHoyEeSXTMmqtXqoMA _xhYPIHo0EeSXTMmqtXqoMA _RhBvsHpCEeSXTMmqtXqoMA _UHNJkH7pEeSTPtnf2K9h1Q _CGThYHoyEeSXTMmqtXqoMA _VZshoH7oEeSTPtnf2K9h1Q">
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_t417oH7pEeSTPtnf2K9h1Q" name="createCustomer_MessageSend" covered="_CGThYHoyEeSXTMmqtXqoMA" message="_t41UkH7pEeSTPtnf2K9h1Q"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_t417oX7pEeSTPtnf2K9h1Q" name="createCustomer_MessageRecv" covered="_UHNJkH7pEeSTPtnf2K9h1Q" message="_t41UkH7pEeSTPtnf2K9h1Q"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_PE2JUH7xEeSTPtnf2K9h1Q" name="setPaymentDetailsForCustomer_MessageSend" covered="_CGThYHoyEeSXTMmqtXqoMA" message="_PE1iQH7xEeSTPtnf2K9h1Q"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_PE2wYH7xEeSTPtnf2K9h1Q" name="setPaymentDetailsForCustomer_MessageRecv" covered="_UHNJkH7pEeSTPtnf2K9h1Q" message="_PE1iQH7xEeSTPtnf2K9h1Q"/>
+        <guard xmi:type="uml:InteractionConstraint" xmi:id="_Nbiz8Ho1EeSXTMmqtXqoMA">
+          <specification xmi:type="uml:LiteralString" xmi:id="_Nbiz8Xo1EeSXTMmqtXqoMA" value="Customer does not exist"/>
+          <maxint xmi:type="uml:LiteralInteger" xmi:id="_NbjbAHo1EeSXTMmqtXqoMA" value="1"/>
+          <minint xmi:type="uml:LiteralInteger" xmi:id="_Nbiz8no1EeSXTMmqtXqoMA"/>
+        </guard>
+      </operand>
+    </fragment>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_9roeIHo3EeSXTMmqtXqoMA" name="setCustomer_MessageSend" covered="_CGThYHoyEeSXTMmqtXqoMA" message="_9rn3EHo3EeSXTMmqtXqoMA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_9rpFMHo3EeSXTMmqtXqoMA" name="setCustomer_MessageRecv" covered="_Da7yAHoyEeSXTMmqtXqoMA" message="_9rn3EHo3EeSXTMmqtXqoMA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_vsaOMH7tEeSTPtnf2K9h1Q" name="getBill_Message1Send" covered="_CGThYHoyEeSXTMmqtXqoMA" message="_vsZnIH7tEeSTPtnf2K9h1Q"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_vsa1QH7tEeSTPtnf2K9h1Q" name="getBill_Message1Recv" covered="_Da7yAHoyEeSXTMmqtXqoMA" message="_vsZnIH7tEeSTPtnf2K9h1Q"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ac0uMH7xEeSTPtnf2K9h1Q" name="setPaymentDetailsForCustomer_Message0Send" covered="_CGThYHoyEeSXTMmqtXqoMA" message="_ac0HIH7xEeSTPtnf2K9h1Q"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ac0uMX7xEeSTPtnf2K9h1Q" name="setPaymentDetailsForCustomer_Message0Recv" covered="_UHNJkH7pEeSTPtnf2K9h1Q" message="_ac0HIH7xEeSTPtnf2K9h1Q"/>
+    <fragment xmi:type="uml:CombinedFragment" xmi:id="_S5eq0H7sEeSTPtnf2K9h1Q" name="CombinedFragment2" covered="_Da7yAHoyEeSXTMmqtXqoMA _RhBvsHpCEeSXTMmqtXqoMA _xhYPIHo0EeSXTMmqtXqoMA _UHNJkH7pEeSTPtnf2K9h1Q _CGThYHoyEeSXTMmqtXqoMA _VZshoH7oEeSTPtnf2K9h1Q" interactionOperator="loop">
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_S5iVMH7sEeSTPtnf2K9h1Q" name="InteractionOperand" covered="_Da7yAHoyEeSXTMmqtXqoMA _RhBvsHpCEeSXTMmqtXqoMA _xhYPIHo0EeSXTMmqtXqoMA _UHNJkH7pEeSTPtnf2K9h1Q _CGThYHoyEeSXTMmqtXqoMA _VZshoH7oEeSTPtnf2K9h1Q">
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_zJihgISBEeS7qbyBpgeb2Q" name="confirmBooking_MessageSend" covered="_CGThYHoyEeSXTMmqtXqoMA" message="_zJgFQISBEeS7qbyBpgeb2Q"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_zJjIkISBEeS7qbyBpgeb2Q" name="confirmBooking_MessageRecv" covered="_VZshoH7oEeSTPtnf2K9h1Q" message="_zJgFQISBEeS7qbyBpgeb2Q"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_WWcrgH7tEeSTPtnf2K9h1Q" name="isCreditCardValid_Message0Send" covered="_VZshoH7oEeSTPtnf2K9h1Q" message="_WWcEcH7tEeSTPtnf2K9h1Q"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_WWdSkH7tEeSTPtnf2K9h1Q" name="isCreditCardValid_Message0Recv" covered="_RhBvsHpCEeSXTMmqtXqoMA" message="_WWcEcH7tEeSTPtnf2K9h1Q"/>
+        <fragment xmi:type="uml:CombinedFragment" xmi:id="_ml5VkISTEeSwoPdyNC_E6w" name="CombinedFragment" covered="_UHNJkH7pEeSTPtnf2K9h1Q _Da7yAHoyEeSXTMmqtXqoMA _CGThYHoyEeSXTMmqtXqoMA _VZshoH7oEeSTPtnf2K9h1Q" interactionOperator="alt">
+          <operand xmi:type="uml:InteractionOperand" xmi:id="_ml7KwISTEeSwoPdyNC_E6w" name="InteractionOperand" covered="_UHNJkH7pEeSTPtnf2K9h1Q _Da7yAHoyEeSXTMmqtXqoMA _CGThYHoyEeSXTMmqtXqoMA _VZshoH7oEeSTPtnf2K9h1Q">
+            <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_jKb7UISTEeSwoPdyNC_E6w" name="setPaymentDetailsForCustomer_Message1Send" message="_jKZfEISTEeSwoPdyNC_E6w"/>
+            <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_jKciYISTEeSwoPdyNC_E6w" name="setPaymentDetailsForCustomer_Message1Recv" message="_jKZfEISTEeSwoPdyNC_E6w"/>
+            <guard xmi:type="uml:InteractionConstraint" xmi:id="_ml7x0ISTEeSwoPdyNC_E6w">
+              <specification xmi:type="uml:LiteralString" xmi:id="_ml7x0YSTEeSwoPdyNC_E6w" value="could not confirm"/>
+              <maxint xmi:type="uml:LiteralInteger" xmi:id="_ml8Y4ISTEeSwoPdyNC_E6w" value="1"/>
+              <minint xmi:type="uml:LiteralInteger" xmi:id="_ml7x0oSTEeSwoPdyNC_E6w"/>
+            </guard>
+          </operand>
+        </fragment>
+        <guard xmi:type="uml:InteractionConstraint" xmi:id="_S5i8QH7sEeSTPtnf2K9h1Q" name="asdf">
+          <specification xmi:type="uml:LiteralString" xmi:id="_S5i8QX7sEeSTPtnf2K9h1Q" value="credit card not authorized"/>
+          <minint xmi:type="uml:LiteralInteger" xmi:id="_XRjBwISTEeSwoPdyNC_E6w" value="1"/>
+        </guard>
+      </operand>
+    </fragment>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_TOP88Xo2EeSXTMmqtXqoMA" name="getBill_Message2Recv" covered="_CGThYHoyEeSXTMmqtXqoMA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_V9CwYHo0EeSXTMmqtXqoMA" name="getBill_MessageRecv" covered="_CGThYHoyEeSXTMmqtXqoMA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_CVmzYH7tEeSTPtnf2K9h1Q" name="isCreditCardValid_MessageRecv" covered="_RhBvsHpCEeSXTMmqtXqoMA" message="_CVllQH7tEeSTPtnf2K9h1Q"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_CVmMUH7tEeSTPtnf2K9h1Q" name="isCreditCardValid_MessageSend" covered="_CGThYHoyEeSXTMmqtXqoMA" message="_CVllQH7tEeSTPtnf2K9h1Q"/>
+    <message xmi:type="uml:Message" xmi:id="_izCycHo0EeSXTMmqtXqoMA" name="getBill_Message0" messageSort="asynchCall" receiveEvent="_izEAkHo0EeSXTMmqtXqoMA" sendEvent="_izDZgHo0EeSXTMmqtXqoMA"/>
+    <message xmi:type="uml:Message" xmi:id="_9rn3EHo3EeSXTMmqtXqoMA" name="setCustomer_Message" messageSort="asynchCall" receiveEvent="_9rpFMHo3EeSXTMmqtXqoMA" sendEvent="_9roeIHo3EeSXTMmqtXqoMA"/>
+    <message xmi:type="uml:Message" xmi:id="_AVmnUH7pEeSTPtnf2K9h1Q" name="createBooking_Message" messageSort="asynchCall" receiveEvent="_AVqRsH7pEeSTPtnf2K9h1Q" sendEvent="_AVpDkH7pEeSTPtnf2K9h1Q">
+      <signature xmi:type="uml:Operation" href="hotelService.uml#_P2Z1BnoCEeShtIICY7OyLw"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_hOPRQH7pEeSTPtnf2K9h1Q" name="getCustomerByIdNumber_Message" messageSort="asynchCall" receiveEvent="_hORtgH7pEeSTPtnf2K9h1Q" sendEvent="_hOQfYH7pEeSTPtnf2K9h1Q">
+      <signature xmi:type="uml:Operation" href="hotelService.uml#_sEv6EHoCEeShtIICY7OyLw"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_t41UkH7pEeSTPtnf2K9h1Q" name="createCustomer_Message" messageSort="asynchCall" receiveEvent="_t417oX7pEeSTPtnf2K9h1Q" sendEvent="_t417oH7pEeSTPtnf2K9h1Q">
+      <signature xmi:type="uml:Operation" href="hotelService.uml#_1GBtUHoCEeShtIICY7OyLw"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_CVllQH7tEeSTPtnf2K9h1Q" name="isCreditCardValid_Message" messageSort="asynchCall" receiveEvent="_CVmzYH7tEeSTPtnf2K9h1Q" sendEvent="_CVmMUH7tEeSTPtnf2K9h1Q">
+      <signature xmi:type="uml:Operation" href="bankingService.uml#_qlXxSnluEeSNP_QJ-oV69w"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_WWcEcH7tEeSTPtnf2K9h1Q" name="isCreditCardValid_Message0" messageSort="asynchCall" receiveEvent="_WWdSkH7tEeSTPtnf2K9h1Q" sendEvent="_WWcrgH7tEeSTPtnf2K9h1Q">
+      <signature xmi:type="uml:Operation" href="bankingService.uml#_qlXxSnluEeSNP_QJ-oV69w"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_vsZnIH7tEeSTPtnf2K9h1Q" name="getBill_Message1" messageSort="asynchCall" receiveEvent="_vsa1QH7tEeSTPtnf2K9h1Q" sendEvent="_vsaOMH7tEeSTPtnf2K9h1Q"/>
+    <message xmi:type="uml:Message" xmi:id="_PE1iQH7xEeSTPtnf2K9h1Q" name="setPaymentDetailsForCustomer_Message" messageSort="asynchCall" receiveEvent="_PE2wYH7xEeSTPtnf2K9h1Q" sendEvent="_PE2JUH7xEeSTPtnf2K9h1Q">
+      <signature xmi:type="uml:Operation" href="hotelService.uml#_-4Y_QHoCEeShtIICY7OyLw"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_ac0HIH7xEeSTPtnf2K9h1Q" name="setPaymentDetailsForCustomer_Message0" messageSort="asynchCall" receiveEvent="_ac0uMX7xEeSTPtnf2K9h1Q" sendEvent="_ac0uMH7xEeSTPtnf2K9h1Q">
+      <signature xmi:type="uml:Operation" href="hotelService.uml#_-4Y_QHoCEeShtIICY7OyLw"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_zJgFQISBEeS7qbyBpgeb2Q" name="confirmBooking_Message" messageSort="asynchCall" receiveEvent="_zJjIkISBEeS7qbyBpgeb2Q" sendEvent="_zJihgISBEeS7qbyBpgeb2Q">
+      <signature xmi:type="uml:Operation" href="hotelService.uml#_kR3_IISAEeS7qbyBpgeb2Q"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_jKZfEISTEeSwoPdyNC_E6w" name="setPaymentDetailsForCustomer_Message1" messageSort="asynchCall" receiveEvent="_jKciYISTEeSwoPdyNC_E6w" sendEvent="_jKb7UISTEeSwoPdyNC_E6w">
+      <signature xmi:type="uml:Operation" href="hotelService.uml#_-4Y_QHoCEeShtIICY7OyLw"/>
+    </message>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="_LA4A8Ho4EeSXTMmqtXqoMA" name="checkOutSuccess">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_Zd2n4Ho4EeSXTMmqtXqoMA" name="actor">
+      <type xmi:type="uml:Component" href="hotelService.uml#_jkbPEHyEEeS59rPATntwDA"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_oBuhAHo4EeSXTMmqtXqoMA" name="keyCards">
+      <type xmi:type="uml:Interface" href="keyCardService.uml#__t4cEHluEeSNP_QJ-oV69w"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_nKjWgHo6EeSXTMmqtXqoMA" name="r">
+      <type xmi:type="uml:Class" href="HotelCore.uml#_eUmw8HlzEeSJYOaXazdB-A"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_G-NjIHpAEeSXTMmqtXqoMA" name="b">
+      <type xmi:type="uml:Class" href="HotelCore.uml#_qdnKIHlzEeSJYOaXazdB-A"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_S8XXMHpAEeSXTMmqtXqoMA" name="bank">
+      <type xmi:type="uml:Interface" href="bankingService.uml#_qlXxQHluEeSNP_QJ-oV69w"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_BpaMMHpBEeSXTMmqtXqoMA" name="c">
+      <type xmi:type="uml:Class" href="HotelCore.uml#_J3LAQHlvEeSJYOaXazdB-A"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_S3T1sH7uEeSsKvkxZhAATQ" name="rm">
+      <type xmi:type="uml:Interface" href="hotelService.uml#_VffOUHx8EeSyZvvyd5lTNA"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_WAXN4H-JEeSLM4agWErSNA" name="bm">
+      <type xmi:type="uml:Interface" href="hotelService.uml#_l5AacHx8EeSyZvvyd5lTNA"/>
+    </ownedAttribute>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_SVEnUHo4EeSXTMmqtXqoMA" name="actor" represents="_Zd2n4Ho4EeSXTMmqtXqoMA" coveredBy="_0bXsUHo6EeSXTMmqtXqoMA _7Ch0QXo_EeSXTMmqtXqoMA _yJndYHpAEeSXTMmqtXqoMA _M14_MH-FEeSLM4agWErSNA _K2ZXMH-GEeSLM4agWErSNA"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_T22jIHo4EeSXTMmqtXqoMA" name="keyCard" represents="_oBuhAHo4EeSXTMmqtXqoMA" coveredBy="_halJsHo_EeSXTMmqtXqoMA"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_RCFqkHo6EeSXTMmqtXqoMA" name="Booking" represents="_G-NjIHpAEeSXTMmqtXqoMA" coveredBy="_c_angH-FEeSLM4agWErSNA _c_dq0H-FEeSLM4agWErSNA _2yDa8H-MEeSLM4agWErSNA"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_SA74cHo6EeSXTMmqtXqoMA" name="Reservation" represents="_nKjWgHo6EeSXTMmqtXqoMA" coveredBy="_I79Q8Ho6EeSXTMmqtXqoMA _I7-fEHo6EeSXTMmqtXqoMA"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_Q62ycHpAEeSXTMmqtXqoMA" name="banking" represents="_S8XXMHpAEeSXTMmqtXqoMA" coveredBy="_c_angH-FEeSLM4agWErSNA _c_dq0H-FEeSLM4agWErSNA"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_Pn3eMH7uEeSsKvkxZhAATQ" name="Lifeline" represents="_S3T1sH7uEeSsKvkxZhAATQ" coveredBy="_haecAHo_EeSXTMmqtXqoMA _I79Q8Ho6EeSXTMmqtXqoMA _I7-fEHo6EeSXTMmqtXqoMA _M14_MX-FEeSLM4agWErSNA _K2Z-QH-GEeSLM4agWErSNA _DAmGUH-LEeSLM4agWErSNA __uwjIIRhEeS5mMjnZSMSOw"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_O38ZsH-JEeSLM4agWErSNA" name="bookingManager" represents="_WAXN4H-JEeSLM4agWErSNA" coveredBy="_c_angH-FEeSLM4agWErSNA _c_dq0H-FEeSLM4agWErSNA _DAmtYH-LEeSLM4agWErSNA _2yCz4H-MEeSLM4agWErSNA _7TRgMH-IEeSLM4agWErSNA _h5NHUH-NEeSLM4agWErSNA __uxKMIRhEeS5mMjnZSMSOw"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_QbkLwH-NEeSLM4agWErSNA" name="customer" represents="_BpaMMHpBEeSXTMmqtXqoMA" coveredBy="_c_angH-FEeSLM4agWErSNA _c_dq0H-FEeSLM4agWErSNA _h5NuYH-NEeSLM4agWErSNA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_K2ZXMH-GEeSLM4agWErSNA" name="getCurrentReservationByRoomNumber_MessageSend" covered="_SVEnUHo4EeSXTMmqtXqoMA" message="_K2YJEH-GEeSLM4agWErSNA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_K2Z-QH-GEeSLM4agWErSNA" name="getCurrentReservationByRoomNumber_MessageRecv" covered="_Pn3eMH7uEeSsKvkxZhAATQ" message="_K2YJEH-GEeSLM4agWErSNA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_M14_MH-FEeSLM4agWErSNA" name="checkOutReservation_MessageSend" covered="_SVEnUHo4EeSXTMmqtXqoMA" message="_M1174H-FEeSLM4agWErSNA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_M14_MX-FEeSLM4agWErSNA" name="checkOutReservation_MessageRecv1" covered="_Pn3eMH7uEeSsKvkxZhAATQ" message="_M1174H-FEeSLM4agWErSNA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_haecAHo_EeSXTMmqtXqoMA" name="returnedCards_MessageSend" covered="_Pn3eMH7uEeSsKvkxZhAATQ" message="_hacm0Ho_EeSXTMmqtXqoMA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_halJsHo_EeSXTMmqtXqoMA" name="returnedCards_MessageRecv" covered="_T22jIHo4EeSXTMmqtXqoMA" message="_hacm0Ho_EeSXTMmqtXqoMA"/>
+    <fragment xmi:type="uml:CombinedFragment" xmi:id="_I79Q8Ho6EeSXTMmqtXqoMA" name="CombinedFragment" covered="_Pn3eMH7uEeSsKvkxZhAATQ _SA74cHo6EeSXTMmqtXqoMA">
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_I7-fEHo6EeSXTMmqtXqoMA" name="InteractionOperand" covered="_Pn3eMH7uEeSsKvkxZhAATQ _SA74cHo6EeSXTMmqtXqoMA">
+        <guard xmi:type="uml:InteractionConstraint" xmi:id="_I7-fEXo6EeSXTMmqtXqoMA">
+          <specification xmi:type="uml:LiteralString" xmi:id="_I7_GIHo6EeSXTMmqtXqoMA" value="Use Case: View all items on tab"/>
+          <maxint xmi:type="uml:LiteralInteger" xmi:id="_I7_GIno6EeSXTMmqtXqoMA" value="1"/>
+          <minint xmi:type="uml:LiteralInteger" xmi:id="_I7_GIXo6EeSXTMmqtXqoMA"/>
+        </guard>
+      </operand>
+    </fragment>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_udl3kHpAEeSXTMmqtXqoMA" name="setCheckedOut_MessageSend" message="_udlQgHpAEeSXTMmqtXqoMA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_udl3kXpAEeSXTMmqtXqoMA" name="setCheckedOut_MessageRecv" message="_udlQgHpAEeSXTMmqtXqoMA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_DAmGUH-LEeSLM4agWErSNA" name="getBookingByReservation_MessageSend" covered="_Pn3eMH7uEeSsKvkxZhAATQ" message="_DAk4MH-LEeSLM4agWErSNA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_DAmtYH-LEeSLM4agWErSNA" name="getBookingByReservation_MessageRecv" covered="_O38ZsH-JEeSLM4agWErSNA" message="_DAk4MH-LEeSLM4agWErSNA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="__uwjIIRhEeS5mMjnZSMSOw" name="makePaymentIfLastReservation()_MessageSend" covered="_Pn3eMH7uEeSsKvkxZhAATQ" message="__uZ90IRhEeS5mMjnZSMSOw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="__uxKMIRhEeS5mMjnZSMSOw" name="makePaymentIfLastReservation()_MessageRecv" covered="_O38ZsH-JEeSLM4agWErSNA" message="__uZ90IRhEeS5mMjnZSMSOw"/>
+    <fragment xmi:type="uml:CombinedFragment" xmi:id="_c_angH-FEeSLM4agWErSNA" name="CombinedFragment0" covered="_RCFqkHo6EeSXTMmqtXqoMA _Q62ycHpAEeSXTMmqtXqoMA _O38ZsH-JEeSLM4agWErSNA _QbkLwH-NEeSLM4agWErSNA" interactionOperator="opt">
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_c_dq0H-FEeSLM4agWErSNA" name="InteractionOperand" covered="_RCFqkHo6EeSXTMmqtXqoMA _Q62ycHpAEeSXTMmqtXqoMA _O38ZsH-JEeSLM4agWErSNA _QbkLwH-NEeSLM4agWErSNA">
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_2yCz4H-MEeSLM4agWErSNA" name="getBill_MessageSend" covered="_O38ZsH-JEeSLM4agWErSNA" message="_2yCM0H-MEeSLM4agWErSNA"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_2yDa8H-MEeSLM4agWErSNA" name="getBill_MessageRecv" covered="_RCFqkHo6EeSXTMmqtXqoMA" message="_2yCM0H-MEeSLM4agWErSNA"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_7TRgMH-IEeSLM4agWErSNA" name="getCustomer_Message0Send" covered="_O38ZsH-JEeSLM4agWErSNA" message="_7TQ5IH-IEeSLM4agWErSNA"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_7TSHQH-IEeSLM4agWErSNA" name="getCustomer_Message0Recv" message="_7TQ5IH-IEeSLM4agWErSNA"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_h5NHUH-NEeSLM4agWErSNA" name="addLoyaltyPoints_MessageSend" covered="_O38ZsH-JEeSLM4agWErSNA" message="_h5MgQH-NEeSLM4agWErSNA"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_h5NuYH-NEeSLM4agWErSNA" name="addLoyaltyPoints_MessageRecv" covered="_QbkLwH-NEeSLM4agWErSNA" message="_h5MgQH-NEeSLM4agWErSNA"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_pZmI4H-IEeSLM4agWErSNA" name="makePayment_MessageSend" message="_pZk6wH-IEeSLM4agWErSNA"/>
+        <guard xmi:type="uml:InteractionConstraint" xmi:id="_c_dq0X-FEeSLM4agWErSNA">
+          <specification xmi:type="uml:LiteralString" xmi:id="_c_dq0n-FEeSLM4agWErSNA" value="this is the last reservation in the booking being checked out"/>
+          <maxint xmi:type="uml:LiteralInteger" xmi:id="_c_eR4X-FEeSLM4agWErSNA" value="1"/>
+          <minint xmi:type="uml:LiteralInteger" xmi:id="_c_eR4H-FEeSLM4agWErSNA"/>
+        </guard>
+      </operand>
+    </fragment>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_0bXsUHo6EeSXTMmqtXqoMA" name="checkOutReservation_MessageRecv" covered="_SVEnUHo4EeSXTMmqtXqoMA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_7Ch0QXo_EeSXTMmqtXqoMA" name="getBill_MessageRecv" covered="_SVEnUHo4EeSXTMmqtXqoMA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_yJndYHpAEeSXTMmqtXqoMA" name="checkOutReservation_MessageRecv0" covered="_SVEnUHo4EeSXTMmqtXqoMA"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_pZnXAH-IEeSLM4agWErSNA" name="makePayment_MessageRecv" message="_pZk6wH-IEeSLM4agWErSNA"/>
+    <message xmi:type="uml:Message" xmi:id="_hacm0Ho_EeSXTMmqtXqoMA" name="returnedCards_Message" messageSort="asynchCall" receiveEvent="_halJsHo_EeSXTMmqtXqoMA" sendEvent="_haecAHo_EeSXTMmqtXqoMA">
+      <signature xmi:type="uml:Operation" href="keyCardService.uml#_d1ghgHlwEeSNP_QJ-oV69w"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_udlQgHpAEeSXTMmqtXqoMA" name="setCheckedOut_Message" messageSort="asynchCall" receiveEvent="_udl3kXpAEeSXTMmqtXqoMA" sendEvent="_udl3kHpAEeSXTMmqtXqoMA"/>
+    <message xmi:type="uml:Message" xmi:id="_M1174H-FEeSLM4agWErSNA" name="checkOutReservation_Message" messageSort="asynchCall" receiveEvent="_M14_MX-FEeSLM4agWErSNA" sendEvent="_M14_MH-FEeSLM4agWErSNA">
+      <signature xmi:type="uml:Operation" href="hotelService.uml#_ctXRoHoIEeShtIICY7OyLw"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_K2YJEH-GEeSLM4agWErSNA" name="getCurrentReservationByRoomNumber_Message" messageSort="asynchCall" receiveEvent="_K2Z-QH-GEeSLM4agWErSNA" sendEvent="_K2ZXMH-GEeSLM4agWErSNA">
+      <signature xmi:type="uml:Operation" href="hotelService.uml#_1nyfUHo-EeSXTMmqtXqoMA"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_pZk6wH-IEeSLM4agWErSNA" name="makePayment_Message" messageSort="asynchCall" receiveEvent="_pZnXAH-IEeSLM4agWErSNA" sendEvent="_pZmI4H-IEeSLM4agWErSNA">
+      <signature xmi:type="uml:Operation" href="bankingService.uml#_qlXxQXluEeSNP_QJ-oV69w"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_7TQ5IH-IEeSLM4agWErSNA" name="getCustomer_Message0" messageSort="asynchCall" receiveEvent="_7TSHQH-IEeSLM4agWErSNA" sendEvent="_7TRgMH-IEeSLM4agWErSNA"/>
+    <message xmi:type="uml:Message" xmi:id="_DAk4MH-LEeSLM4agWErSNA" name="getBookingByReservation_Message" messageSort="asynchCall" receiveEvent="_DAmtYH-LEeSLM4agWErSNA" sendEvent="_DAmGUH-LEeSLM4agWErSNA">
+      <signature xmi:type="uml:Operation" href="hotelService.uml#_7o5VcH-JEeSLM4agWErSNA"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_2yCM0H-MEeSLM4agWErSNA" name="getBill_Message" messageSort="asynchCall" receiveEvent="_2yDa8H-MEeSLM4agWErSNA" sendEvent="_2yCz4H-MEeSLM4agWErSNA"/>
+    <message xmi:type="uml:Message" xmi:id="_h5MgQH-NEeSLM4agWErSNA" name="addLoyaltyPoints_Message" messageSort="asynchCall" receiveEvent="_h5NuYH-NEeSLM4agWErSNA" sendEvent="_h5NHUH-NEeSLM4agWErSNA"/>
+    <message xmi:type="uml:Message" xmi:id="__uZ90IRhEeS5mMjnZSMSOw" name="makePaymentIfLastReservation()_Message" messageSort="asynchCall" receiveEvent="__uxKMIRhEeS5mMjnZSMSOw" sendEvent="__uwjIIRhEeS5mMjnZSMSOw">
+      <signature xmi:type="uml:Operation" href="hotelService.uml#_cnCygIRhEeS5mMjnZSMSOw"/>
+    </message>
+  </packagedElement>
+</uml:Model>

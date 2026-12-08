@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_-00CkKuhEeSLJ9V7u_kkWQ" name="model">
+  <packagedElement xmi:type="uml:Activity" xmi:id="_--YOQKuhEeSLJ9V7u_kkWQ" name="Ticket Order System" node="_KS7v0K7QEeSezf5qoJBmmA _WT0u0K7QEeSezf5qoJBmmA _YSZUUK7QEeSezf5qoJBmmA _djZ68K7QEeSezf5qoJBmmA _2uGo0K7QEeSezf5qoJBmmA _QGDvkK7REeSezf5qoJBmmA _5uCIMK7REeSezf5qoJBmmA _GI2DEK7SEeSezf5qoJBmmA _zUv1cK7SEeSezf5qoJBmmA _Hw37YK7TEeSezf5qoJBmmA _YWpa0K7TEeSezf5qoJBmmA _q0JQ4K7TEeSezf5qoJBmmA _4oM2oK7TEeSezf5qoJBmmA _AhHToK7UEeSezf5qoJBmmA _Fgrk8K7UEeSezf5qoJBmmA">
+    <edge xmi:type="uml:ControlFlow" xmi:id="_iAApIK7QEeSezf5qoJBmmA" target="_djZ68K7QEeSezf5qoJBmmA" source="_OBnoEK7QEeSezf5qoJBmmA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_i9jPcK7QEeSezf5qoJBmmA" target="_WT0u0K7QEeSezf5qoJBmmA" source="_djZ68K7QEeSezf5qoJBmmA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_kQdBwK7QEeSezf5qoJBmmA" target="_fM95wK7QEeSezf5qoJBmmA" source="_djZ68K7QEeSezf5qoJBmmA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_ccmOcK7REeSezf5qoJBmmA" target="_2uGo0K7QEeSezf5qoJBmmA" source="_X0YtMK7REeSezf5qoJBmmA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_FAgiAK7SEeSezf5qoJBmmA" target="_-ZM20K7REeSezf5qoJBmmA" source="_5uCIMK7REeSezf5qoJBmmA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_T5HfkK7TEeSezf5qoJBmmA" source="_5uCIMK7REeSezf5qoJBmmA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_1aWakK7TEeSezf5qoJBmmA" target="_5uCIMK7REeSezf5qoJBmmA" source="_t_1w0K7TEeSezf5qoJBmmA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_5fQacK7TEeSezf5qoJBmmA" target="_4oM2oK7TEeSezf5qoJBmmA" source="_Hw37YK7TEeSezf5qoJBmmA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_6NWPgK7TEeSezf5qoJBmmA" name="in person" target="_4oM2oK7TEeSezf5qoJBmmA" source="_YWpa0K7TEeSezf5qoJBmmA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_BgP1YK7UEeSezf5qoJBmmA" target="_AhHToK7UEeSezf5qoJBmmA" source="_4oM2oK7TEeSezf5qoJBmmA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_CKhhcK7UEeSezf5qoJBmmA" target="_AhHToK7UEeSezf5qoJBmmA" source="_QGDvkK7REeSezf5qoJBmmA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_w8YWQK7aEeSezf5qoJBmmA" target="_2uGo0K7QEeSezf5qoJBmmA" source="_YSZUUK7QEeSezf5qoJBmmA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_3aV4MK7aEeSezf5qoJBmmA" target="_yEcxkK7aEeSezf5qoJBmmA" source="_5uCIMK7REeSezf5qoJBmmA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_-H0c0K7aEeSezf5qoJBmmA" target="_YWpa0K7TEeSezf5qoJBmmA" source="_6SdU0K7aEeSezf5qoJBmmA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_-9tjAK7aEeSezf5qoJBmmA" name="delivery" target="_58r5IK7aEeSezf5qoJBmmA" source="_YWpa0K7TEeSezf5qoJBmmA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_n-0DgLE5EeSAcL352eXJuA" target="_KS7v0K7QEeSezf5qoJBmmA" source="_zUv1cK7SEeSezf5qoJBmmA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_pEVhILE5EeSAcL352eXJuA" target="_tH3nAK7TEeSezf5qoJBmmA" source="_2uGo0K7QEeSezf5qoJBmmA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_qMTOwLE5EeSAcL352eXJuA" target="_Fgrk8K7UEeSezf5qoJBmmA" source="_AhHToK7UEeSezf5qoJBmmA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_KS7v0K7QEeSezf5qoJBmmA" name="Travel info" incoming="_n-0DgLE5EeSAcL352eXJuA">
+      <outputValue xmi:type="uml:OutputPin" xmi:id="_OBnoEK7QEeSezf5qoJBmmA" name="travel info" outgoing="_iAApIK7QEeSezf5qoJBmmA">
+        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_OBnoEa7QEeSezf5qoJBmmA" value="1"/>
+      </outputValue>
+    </node>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_WT0u0K7QEeSezf5qoJBmmA" name="Billing info" incoming="_i9jPcK7QEeSezf5qoJBmmA">
+      <outputValue xmi:type="uml:OutputPin" xmi:id="_X0YtMK7REeSezf5qoJBmmA" name="billing info" outgoing="_ccmOcK7REeSezf5qoJBmmA">
+        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_X0ZUQK7REeSezf5qoJBmmA" value="1"/>
+      </outputValue>
+    </node>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_YSZUUK7QEeSezf5qoJBmmA" name="Process Reservation" outgoing="_w8YWQK7aEeSezf5qoJBmmA">
+      <inputValue xmi:type="uml:InputPin" xmi:id="_fM95wK7QEeSezf5qoJBmmA" name="travel info" incoming="_kQdBwK7QEeSezf5qoJBmmA">
+        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_fM-g0K7QEeSezf5qoJBmmA" value="1"/>
+      </inputValue>
+    </node>
+    <node xmi:type="uml:ForkNode" xmi:id="_djZ68K7QEeSezf5qoJBmmA" name="ForkNode1" incoming="_iAApIK7QEeSezf5qoJBmmA" outgoing="_i9jPcK7QEeSezf5qoJBmmA _kQdBwK7QEeSezf5qoJBmmA"/>
+    <node xmi:type="uml:JoinNode" xmi:id="_2uGo0K7QEeSezf5qoJBmmA" name="JoinNode1" incoming="_ccmOcK7REeSezf5qoJBmmA _w8YWQK7aEeSezf5qoJBmmA" outgoing="_pEVhILE5EeSAcL352eXJuA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_QGDvkK7REeSezf5qoJBmmA" name="Process Payment" outgoing="_CKhhcK7UEeSezf5qoJBmmA">
+      <inputValue xmi:type="uml:InputPin" xmi:id="_-ZM20K7REeSezf5qoJBmmA" name="billing info" incoming="_FAgiAK7SEeSezf5qoJBmmA">
+        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_-ZNd4K7REeSezf5qoJBmmA" value="1"/>
+      </inputValue>
+    </node>
+    <node xmi:type="uml:ForkNode" xmi:id="_5uCIMK7REeSezf5qoJBmmA" name="ForkNode2" incoming="_1aWakK7TEeSezf5qoJBmmA" outgoing="_FAgiAK7SEeSezf5qoJBmmA _T5HfkK7TEeSezf5qoJBmmA _3aV4MK7aEeSezf5qoJBmmA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_GI2DEK7SEeSezf5qoJBmmA" name="Select mode of recipt">
+      <inputValue xmi:type="uml:InputPin" xmi:id="_yEcxkK7aEeSezf5qoJBmmA" name="billing info" incoming="_3aV4MK7aEeSezf5qoJBmmA">
+        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_yEdYoK7aEeSezf5qoJBmmA" value="1"/>
+      </inputValue>
+      <outputValue xmi:type="uml:OutputPin" xmi:id="_6SdU0K7aEeSezf5qoJBmmA" name="billing info" outgoing="_-H0c0K7aEeSezf5qoJBmmA">
+        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_6SdU0a7aEeSezf5qoJBmmA" value="1"/>
+      </outputValue>
+    </node>
+    <node xmi:type="uml:InitialNode" xmi:id="_zUv1cK7SEeSezf5qoJBmmA" name="InitialNode1" outgoing="_n-0DgLE5EeSAcL352eXJuA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_Hw37YK7TEeSezf5qoJBmmA" name="Delivery address" outgoing="_5fQacK7TEeSezf5qoJBmmA">
+      <inputValue xmi:type="uml:InputPin" xmi:id="_58r5IK7aEeSezf5qoJBmmA" name="billing info" incoming="_-9tjAK7aEeSezf5qoJBmmA">
+        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_58r5Ia7aEeSezf5qoJBmmA" value="1"/>
+      </inputValue>
+    </node>
+    <node xmi:type="uml:DecisionNode" xmi:id="_YWpa0K7TEeSezf5qoJBmmA" name="DecisionNode2" incoming="_-H0c0K7aEeSezf5qoJBmmA" outgoing="_6NWPgK7TEeSezf5qoJBmmA _-9tjAK7aEeSezf5qoJBmmA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_q0JQ4K7TEeSezf5qoJBmmA" name="Payment info">
+      <inputValue xmi:type="uml:InputPin" xmi:id="_tH3nAK7TEeSezf5qoJBmmA" name="billing info" incoming="_pEVhILE5EeSAcL352eXJuA">
+        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_tH4OEK7TEeSezf5qoJBmmA" value="1"/>
+      </inputValue>
+      <outputValue xmi:type="uml:OutputPin" xmi:id="_t_1w0K7TEeSezf5qoJBmmA" name="billing info" outgoing="_1aWakK7TEeSezf5qoJBmmA">
+        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_t_1w0a7TEeSezf5qoJBmmA" value="1"/>
+      </outputValue>
+    </node>
+    <node xmi:type="uml:MergeNode" xmi:id="_4oM2oK7TEeSezf5qoJBmmA" name="MergeNode3" incoming="_5fQacK7TEeSezf5qoJBmmA _6NWPgK7TEeSezf5qoJBmmA" outgoing="_BgP1YK7UEeSezf5qoJBmmA"/>
+    <node xmi:type="uml:JoinNode" xmi:id="_AhHToK7UEeSezf5qoJBmmA" name="JoinNode2" incoming="_BgP1YK7UEeSezf5qoJBmmA _CKhhcK7UEeSezf5qoJBmmA" outgoing="_qMTOwLE5EeSAcL352eXJuA"/>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="_Fgrk8K7UEeSezf5qoJBmmA" name="ActivityFinalNode1" incoming="_qMTOwLE5EeSAcL352eXJuA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_OnpUAK7VEeSezf5qoJBmmA" name="BillingInfo">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_GSV5IK7ZEeSezf5qoJBmmA" name="creditCardOwner" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_C3XnEK7ZEeSezf5qoJBmmA" name="creditCardNr" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ZS2gMK7aEeSezf5qoJBmmA" name="billingName" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_MsIFsK7ZEeSezf5qoJBmmA" name="billingAddress" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_OmkZIK7ZEeSezf5qoJBmmA" name="deliveryAddress" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_TxskwK7aEeSezf5qoJBmmA" name="inFullDischarge" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_Po9nEK7VEeSezf5qoJBmmA" name="TravelInfo">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_4mDkwK7XEeSezf5qoJBmmA" name="billingInfo" visibility="private" type="_OnpUAK7VEeSezf5qoJBmmA" aggregation="composite" association="_4mEL0K7XEeSezf5qoJBmmA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_4mDkwa7XEeSezf5qoJBmmA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_4mDkwq7XEeSezf5qoJBmmA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_Rhr74K7YEeSezf5qoJBmmA" name="id" visibility="private" isLeaf="true" aggregation="composite">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ZKaAwK7YEeSezf5qoJBmmA" name="origin" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_tVFxYK7YEeSezf5qoJBmmA" name="destination" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_xKD30K7YEeSezf5qoJBmmA" name="travelDate" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_07xO4K7YEeSezf5qoJBmmA" name="returnDate" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_6B1w0K7YEeSezf5qoJBmmA" name="nrOfPassengers" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_KvQ68K7aEeSezf5qoJBmmA" name="reservationAccepted" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_4mEL0K7XEeSezf5qoJBmmA" memberEnd="_4mEL0a7XEeSezf5qoJBmmA _4mDkwK7XEeSezf5qoJBmmA">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_4mEL0a7XEeSezf5qoJBmmA" name="travelInfo" type="_Po9nEK7VEeSezf5qoJBmmA" association="_4mEL0K7XEeSezf5qoJBmmA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_4mEL0q7XEeSezf5qoJBmmA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_4mEL067XEeSezf5qoJBmmA" value="1"/>
+    </ownedEnd>
+  </packagedElement>
+</uml:Model>

@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ActionLanguage="http://www.omg.org/spec/ALF/20120827/ActionLanguage-Profile" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xsi:schemaLocation="http://www.omg.org/spec/ALF/20120827/ActionLanguage-Profile pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#_sYse0YZLEeKyw49uR6nx3g">
+  <uml:Model xmi:id="_D5wRgF6SEeSLzPlIIV-Vtg" name="model">
+    <packagedElement xmi:type="uml:Class" xmi:id="_FDJigF6SEeSLzPlIIV-Vtg" name="Game">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_SLXrEF6UEeSLzPlIIV-Vtg" name="id" type="_NcBnEF6UEeSLzPlIIV-Vtg"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_bJSL0F6VEeSLzPlIIV-Vtg" name="turn" type="_OiZZQF6UEeSLzPlIIV-Vtg"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_bzKZ0F6WEeSLzPlIIV-Vtg" name="player" type="_GIGYYF6SEeSLzPlIIV-Vtg" association="_bzLA4F6WEeSLzPlIIV-Vtg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_bzKZ0V6WEeSLzPlIIV-Vtg" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_bzKZ0l6WEeSLzPlIIV-Vtg" value="*"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_bexVUGmmEeSQ-_BI5MDphQ" name="difficulty" visibility="public" type="_OiZZQF6UEeSLzPlIIV-Vtg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_eIDrwGmmEeSQ-_BI5MDphQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_eIE54GmmEeSQ-_BI5MDphQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_DVG1QKDeEeSMY9t7svOtWg" name="getVertices" type="_P6SEIF6SEeSLzPlIIV-Vtg" association="_DVLGsKDeEeSMY9t7svOtWg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_DVG1QaDeEeSMY9t7svOtWg" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_DVG1QqDeEeSMY9t7svOtWg" value="*"/>
+      </ownedAttribute>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_HoPO4GDWEeSe9u7L8PUPaQ" name="endTurn"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_YjEtcGDYEeSe9u7L8PUPaQ" name="hasFinished"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_9HD5sGDWEeSe9u7L8PUPaQ" name="shortestPath" visibility="package">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_B79bkKDfEeSMY9t7svOtWg" name="from" type="_P6SEIF6SEeSLzPlIIV-Vtg"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_Dz5NkKDfEeSMY9t7svOtWg" name="to" type="_P6SEIF6SEeSLzPlIIV-Vtg"/>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_GIGYYF6SEeSLzPlIIV-Vtg" name="Player">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_WUQMAF6UEeSLzPlIIV-Vtg" name="nickname" type="_NcBnEF6UEeSLzPlIIV-Vtg"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_Wmr_0F6UEeSLzPlIIV-Vtg" name="score" type="_OiZZQF6UEeSLzPlIIV-Vtg"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_XCE7UF6UEeSLzPlIIV-Vtg" name="goalsCompleted" visibility="public" type="_OiZZQF6UEeSLzPlIIV-Vtg"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_aAp6YF6WEeSLzPlIIV-Vtg" name="resources" type="_G3rbMF6SEeSLzPlIIV-Vtg" association="_aArIgF6WEeSLzPlIIV-Vtg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_aAp6YV6WEeSLzPlIIV-Vtg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_aAp6Yl6WEeSLzPlIIV-Vtg" value="*"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_coxMIF6WEeSLzPlIIV-Vtg" name="trains" type="_NGGsUF6SEeSLzPlIIV-Vtg" association="_coxzMF6WEeSLzPlIIV-Vtg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_coxMIV6WEeSLzPlIIV-Vtg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_coxMIl6WEeSLzPlIIV-Vtg" value="*"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_0kPt0F6WEeSLzPlIIV-Vtg" name="goals" type="_n7Z-AF6WEeSLzPlIIV-Vtg" association="_0kQU4F6WEeSLzPlIIV-Vtg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_0kPt0V6WEeSLzPlIIV-Vtg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_0kPt0l6WEeSLzPlIIV-Vtg" value="*"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_eXD5AGBOEeSqL4GcLDqFQQ" name="contracts">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_eXD5AWBOEeSqL4GcLDqFQQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_eXD5AmBOEeSqL4GcLDqFQQ" value="*"/>
+      </ownedAttribute>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_mb-o4GDWEeSe9u7L8PUPaQ" name="getCurrentAge"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_TRMnUGDcEeSe9u7L8PUPaQ" name="buy" visibility="public">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_aFio8GDcEeSe9u7L8PUPaQ" name="what" type="_Bs5DEGDcEeSe9u7L8PUPaQ"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_7qOjwGDgEeSe9u7L8PUPaQ" name="canBuy" visibility="public">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_7qOjwWDgEeSe9u7L8PUPaQ" name="what" type="_Bs5DEGDcEeSe9u7L8PUPaQ"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_3IVkQGmkEeSQ-_BI5MDphQ" name="checkGoalsCompletion"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_G3rbMF6SEeSLzPlIIV-Vtg" name="Resource" isAbstract="true">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_lXivkF6VEeSLzPlIIV-Vtg" name="name" visibility="public" type="_NcBnEF6UEeSLzPlIIV-Vtg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m42xUF6VEeSLzPlIIV-Vtg" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m43YYF6VEeSLzPlIIV-Vtg" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_L8EiIF6SEeSLzPlIIV-Vtg" name="Age">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_aSC3QF6UEeSLzPlIIV-Vtg" name="name" type="_NcBnEF6UEeSLzPlIIV-Vtg"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_bgckEF6UEeSLzPlIIV-Vtg" name="minGoals" type="_OiZZQF6UEeSLzPlIIV-Vtg"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_dcfIEF6WEeSLzPlIIV-Vtg" name="trains" type="_NGGsUF6SEeSLzPlIIV-Vtg" association="_dcfvIl6WEeSLzPlIIV-Vtg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_dcfvIF6WEeSLzPlIIV-Vtg" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_dcfvIV6WEeSLzPlIIV-Vtg" value="*"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_ahc5YGBOEeSqL4GcLDqFQQ" name="randomObstacleEvents">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ahc5YWBOEeSqL4GcLDqFQQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ahc5YmBOEeSqL4GcLDqFQQ" value="*"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_NGGsUF6SEeSLzPlIIV-Vtg" name="Train">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_i6SfcF6UEeSLzPlIIV-Vtg" name="name" type="_NcBnEF6UEeSLzPlIIV-Vtg"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_kyXbYF6UEeSLzPlIIV-Vtg" name="baseSpeed" type="_OiZZQF6UEeSLzPlIIV-Vtg"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_KWeyQGDgEeSe9u7L8PUPaQ" name="status" type="_DBru8GDgEeSe9u7L8PUPaQ" association="_KWfZUGDgEeSe9u7L8PUPaQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_KWeyQWDgEeSe9u7L8PUPaQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_KWeyQmDgEeSe9u7L8PUPaQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_k5ldgGDgEeSe9u7L8PUPaQ" name="obstacle">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_k5ldgWDgEeSe9u7L8PUPaQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_k5ldgmDgEeSe9u7L8PUPaQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_bDsKcKDeEeSMY9t7svOtWg" name="actualSpeed" type="_OiZZQF6UEeSLzPlIIV-Vtg"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_r5vGgGDgEeSe9u7L8PUPaQ" name="calculateSpeed" visibility="public"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_ZY9S8GDgEeSe9u7L8PUPaQ" name="moveForward"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_O_gd8F6SEeSLzPlIIV-Vtg" name="Edge">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_06XZsF6UEeSLzPlIIV-Vtg" name="length" visibility="public" type="_OiZZQF6UEeSLzPlIIV-Vtg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_10hU0F6UEeSLzPlIIV-Vtg" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_10h74F6UEeSLzPlIIV-Vtg" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_g5-ioF6WEeSLzPlIIV-Vtg" name="getVertices" type="_P6SEIF6SEeSLzPlIIV-Vtg" association="_g5-io16WEeSLzPlIIV-Vtg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_g5-ioV6WEeSLzPlIIV-Vtg" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_g5-iol6WEeSLzPlIIV-Vtg" value="*"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_Wm4e0GDeEeSe9u7L8PUPaQ" name="trap">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Wm4e0WDeEeSe9u7L8PUPaQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Wm4e0mDeEeSe9u7L8PUPaQ" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_P6SEIF6SEeSLzPlIIV-Vtg" name="Vertex" isAbstract="true"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_NcBnEF6UEeSLzPlIIV-Vtg" name="String"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_OiZZQF6UEeSLzPlIIV-Vtg" name="Number"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_8ZuHMF6UEeSLzPlIIV-Vtg" name="TrainSpeedModifier">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_eN9dwF6VEeSLzPlIIV-Vtg" name="speedFactor" type="_OiZZQF6UEeSLzPlIIV-Vtg"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_sAJbEGDhEeSe9u7L8PUPaQ" name="usedOn" visibility="public" type="_NGGsUF6SEeSLzPlIIV-Vtg"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_SRyjUGDdEeSe9u7L8PUPaQ" name="useOn" visibility="public">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_SRyjUWDdEeSe9u7L8PUPaQ" name="train" type="_NGGsUF6SEeSLzPlIIV-Vtg"/>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_8EVQkF6VEeSLzPlIIV-Vtg" name="Boolean"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="_aArIgF6WEeSLzPlIIV-Vtg" memberEnd="_aArIgV6WEeSLzPlIIV-Vtg _aAp6YF6WEeSLzPlIIV-Vtg">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_aArIgV6WEeSLzPlIIV-Vtg" name="player" type="_GIGYYF6SEeSLzPlIIV-Vtg" association="_aArIgF6WEeSLzPlIIV-Vtg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_aArIgl6WEeSLzPlIIV-Vtg" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_aArIg16WEeSLzPlIIV-Vtg" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_bzLA4F6WEeSLzPlIIV-Vtg" memberEnd="_bzLA4V6WEeSLzPlIIV-Vtg _bzKZ0F6WEeSLzPlIIV-Vtg">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_bzLA4V6WEeSLzPlIIV-Vtg" name="game" type="_FDJigF6SEeSLzPlIIV-Vtg" association="_bzLA4F6WEeSLzPlIIV-Vtg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_bzLA4l6WEeSLzPlIIV-Vtg" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_bzLA416WEeSLzPlIIV-Vtg" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_coxzMF6WEeSLzPlIIV-Vtg" memberEnd="_coxzMV6WEeSLzPlIIV-Vtg _coxMIF6WEeSLzPlIIV-Vtg">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_coxzMV6WEeSLzPlIIV-Vtg" name="player" type="_GIGYYF6SEeSLzPlIIV-Vtg" association="_coxzMF6WEeSLzPlIIV-Vtg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_coxzMl6WEeSLzPlIIV-Vtg" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_coxzM16WEeSLzPlIIV-Vtg" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_dcfvIl6WEeSLzPlIIV-Vtg" memberEnd="_dcfvI16WEeSLzPlIIV-Vtg _dcfIEF6WEeSLzPlIIV-Vtg" navigableOwnedEnd="_dcfvI16WEeSLzPlIIV-Vtg">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_dcfvI16WEeSLzPlIIV-Vtg" name="age" type="_L8EiIF6SEeSLzPlIIV-Vtg" association="_dcfvIl6WEeSLzPlIIV-Vtg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_dcfvJF6WEeSLzPlIIV-Vtg" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_dcfvJV6WEeSLzPlIIV-Vtg" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_g5-io16WEeSLzPlIIV-Vtg" memberEnd="_g5-ipF6WEeSLzPlIIV-Vtg _g5-ioF6WEeSLzPlIIV-Vtg" navigableOwnedEnd="_g5-ipF6WEeSLzPlIIV-Vtg">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_g5-ipF6WEeSLzPlIIV-Vtg" name="getEdges" type="_O_gd8F6SEeSLzPlIIV-Vtg" association="_g5-io16WEeSLzPlIIV-Vtg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_g5-ipV6WEeSLzPlIIV-Vtg" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_g5-ipl6WEeSLzPlIIV-Vtg" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_n7Z-AF6WEeSLzPlIIV-Vtg" name="Goal">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_p1ivcF6WEeSLzPlIIV-Vtg" name="description" type="_NcBnEF6UEeSLzPlIIV-Vtg"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_xj_B0F6WEeSLzPlIIV-Vtg" name="age" type="_L8EiIF6SEeSLzPlIIV-Vtg"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_QTHnIGmkEeSQ-_BI5MDphQ" name="startingStation" visibility="public" type="_-GflEGQFEeSEJYpjuCRx3g">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_VCGewGmkEeSQ-_BI5MDphQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_VCHF0GmkEeSQ-_BI5MDphQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_VTxdkGmkEeSQ-_BI5MDphQ" name="endingStation" visibility="public" type="_-GflEGQFEeSEJYpjuCRx3g">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_WZERsGmkEeSQ-_BI5MDphQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_WZFf0GmkEeSQ-_BI5MDphQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_gNdEIKDfEeSMY9t7svOtWg" name="name" type="_NcBnEF6UEeSLzPlIIV-Vtg"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_sH8tMGDWEeSe9u7L8PUPaQ" name="calculateReward"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_Rqjy8GDXEeSe9u7L8PUPaQ" name="hasBeenAccomplished"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_AIPWQGDYEeSe9u7L8PUPaQ" name="canBeAccomplished"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_fdLWgGmkEeSQ-_BI5MDphQ" name="estimateDuration"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_0kQU4F6WEeSLzPlIIV-Vtg" memberEnd="_0kQU4V6WEeSLzPlIIV-Vtg _0kPt0F6WEeSLzPlIIV-Vtg">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_0kQU4V6WEeSLzPlIIV-Vtg" name="player" type="_GIGYYF6SEeSLzPlIIV-Vtg" association="_0kQU4F6WEeSLzPlIIV-Vtg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_0kQU4l6WEeSLzPlIIV-Vtg" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_0kQU416WEeSLzPlIIV-Vtg" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_AwsgkGDcEeSe9u7L8PUPaQ" name="Spendable" isAbstract="true"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_Bs5DEGDcEeSe9u7L8PUPaQ" name="Usable" isAbstract="true">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_ebFF0GDcEeSe9u7L8PUPaQ" name="costInMetal" type="_OiZZQF6UEeSLzPlIIV-Vtg"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_etedYGDcEeSe9u7L8PUPaQ" name="costInGold" type="_OiZZQF6UEeSLzPlIIV-Vtg"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_n7ajkGmjEeSQ-_BI5MDphQ" name="age" type="_L8EiIF6SEeSLzPlIIV-Vtg"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_rTc2YGmjEeSQ-_BI5MDphQ" name="age" visibility="public" type="_L8EiIF6SEeSLzPlIIV-Vtg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_vTuN4GmjEeSQ-_BI5MDphQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_vTvcAGmjEeSQ-_BI5MDphQ" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_IaYOwGDcEeSe9u7L8PUPaQ" name="Gold"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_ItpwEGDcEeSe9u7L8PUPaQ" name="Metal"/>
+    <packagedElement xmi:type="uml:Abstraction" xmi:id="_M5k98GDcEeSe9u7L8PUPaQ" client="_IaYOwGDcEeSe9u7L8PUPaQ" supplier="_AwsgkGDcEeSe9u7L8PUPaQ"/>
+    <packagedElement xmi:type="uml:Abstraction" xmi:id="_NTWI0GDcEeSe9u7L8PUPaQ" client="_ItpwEGDcEeSe9u7L8PUPaQ" supplier="_AwsgkGDcEeSe9u7L8PUPaQ"/>
+    <packagedElement xmi:type="uml:Abstraction" xmi:id="_NxxKMGDcEeSe9u7L8PUPaQ" client="_AwsgkGDcEeSe9u7L8PUPaQ" supplier="_G3rbMF6SEeSLzPlIIV-Vtg"/>
+    <packagedElement xmi:type="uml:Abstraction" xmi:id="_O9SiIGDcEeSe9u7L8PUPaQ" client="_Bs5DEGDcEeSe9u7L8PUPaQ" supplier="_G3rbMF6SEeSLzPlIIV-Vtg"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_5CeJQGDeEeSe9u7L8PUPaQ" name="Store">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_6fN0EGDeEeSe9u7L8PUPaQ" name="usable" type="_Bs5DEGDcEeSe9u7L8PUPaQ" association="_6fQQUGDeEeSe9u7L8PUPaQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6fN0EWDeEeSe9u7L8PUPaQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6fN0EmDeEeSe9u7L8PUPaQ" value="*"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mwUv4GQFEeSEJYpjuCRx3g" name="train" type="_NGGsUF6SEeSLzPlIIV-Vtg" association="_mwVW8GQFEeSEJYpjuCRx3g">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mwUv4WQFEeSEJYpjuCRx3g" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mwUv4mQFEeSEJYpjuCRx3g" value="*"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_6fQQUGDeEeSe9u7L8PUPaQ" memberEnd="_6fQQUWDeEeSe9u7L8PUPaQ _6fN0EGDeEeSe9u7L8PUPaQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_6fQQUWDeEeSe9u7L8PUPaQ" name="store" type="_5CeJQGDeEeSe9u7L8PUPaQ" association="_6fQQUGDeEeSe9u7L8PUPaQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6fQQUmDeEeSe9u7L8PUPaQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6fQQU2DeEeSe9u7L8PUPaQ" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_DBru8GDgEeSe9u7L8PUPaQ" name="Journey">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_GBbdkGDgEeSe9u7L8PUPaQ" name="getEdges" type="_O_gd8F6SEeSLzPlIIV-Vtg" association="_GBdSwGDgEeSe9u7L8PUPaQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_GBbdkWDgEeSe9u7L8PUPaQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_GBbdkmDgEeSe9u7L8PUPaQ" value="*"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_QnigoGDgEeSe9u7L8PUPaQ" name="currentEdge" visibility="public" type="_OiZZQF6UEeSLzPlIIV-Vtg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_U1OCAGDgEeSe9u7L8PUPaQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_U1QeQGDgEeSe9u7L8PUPaQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_VR7MIGDgEeSe9u7L8PUPaQ" name="progressOnEdge" visibility="public" type="_OiZZQF6UEeSLzPlIIV-Vtg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_XSQFIGDgEeSe9u7L8PUPaQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_XSR6UGDgEeSe9u7L8PUPaQ" value="1"/>
+      </ownedAttribute>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_vqHA0GDgEeSe9u7L8PUPaQ" name="calculateEarningsSoFar"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_zOsh4GDgEeSe9u7L8PUPaQ" name="hasFinished"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_LI-aMKDeEeSMY9t7svOtWg" name="moveForward"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_GBdSwGDgEeSe9u7L8PUPaQ" memberEnd="_GBdSwWDgEeSe9u7L8PUPaQ _GBbdkGDgEeSe9u7L8PUPaQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_GBdSwWDgEeSe9u7L8PUPaQ" name="journey" type="_DBru8GDgEeSe9u7L8PUPaQ" association="_GBdSwGDgEeSe9u7L8PUPaQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_GBdSwmDgEeSe9u7L8PUPaQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_GBdSw2DgEeSe9u7L8PUPaQ" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_KWfZUGDgEeSe9u7L8PUPaQ" memberEnd="_KWfZUWDgEeSe9u7L8PUPaQ _KWeyQGDgEeSe9u7L8PUPaQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_KWfZUWDgEeSe9u7L8PUPaQ" name="train" type="_NGGsUF6SEeSLzPlIIV-Vtg" association="_KWfZUGDgEeSe9u7L8PUPaQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_KWfZUmDgEeSe9u7L8PUPaQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_KWfZU2DgEeSe9u7L8PUPaQ" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_mwVW8GQFEeSEJYpjuCRx3g" memberEnd="_mwVW8WQFEeSEJYpjuCRx3g _mwUv4GQFEeSEJYpjuCRx3g">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_mwVW8WQFEeSEJYpjuCRx3g" name="store" type="_5CeJQGDeEeSe9u7L8PUPaQ" association="_mwVW8GQFEeSEJYpjuCRx3g">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mwVW8mQFEeSEJYpjuCRx3g" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mwVW82QFEeSEJYpjuCRx3g" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_-GflEGQFEeSEJYpjuCRx3g" name="Station">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_Aj4agF6VEeSLzPlIIV-Vtg" name="name" type="_NcBnEF6UEeSLzPlIIV-Vtg" isUnique="false"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_-Z8skGQFEeSEJYpjuCRx3g" name="Junction"/>
+    <packagedElement xmi:type="uml:Abstraction" xmi:id="_CkezUGQGEeSEJYpjuCRx3g" client="_-Z8skGQFEeSEJYpjuCRx3g" supplier="_P6SEIF6SEeSLzPlIIV-Vtg"/>
+    <packagedElement xmi:type="uml:Abstraction" xmi:id="_C9lP0GQGEeSEJYpjuCRx3g" client="_-GflEGQFEeSEJYpjuCRx3g" supplier="_P6SEIF6SEeSLzPlIIV-Vtg"/>
+    <packagedElement xmi:type="uml:Abstraction" xmi:id="_ZAeDsGmiEeSQ-_BI5MDphQ" name="" client="_8ZuHMF6UEeSLzPlIIV-Vtg" supplier="_Bs5DEGDcEeSe9u7L8PUPaQ"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="_DVLGsKDeEeSMY9t7svOtWg" memberEnd="_DVLGsaDeEeSMY9t7svOtWg _DVG1QKDeEeSMY9t7svOtWg">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_DVLGsaDeEeSMY9t7svOtWg" name="game" type="_FDJigF6SEeSLzPlIIV-Vtg" association="_DVLGsKDeEeSMY9t7svOtWg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_DVLGsqDeEeSMY9t7svOtWg" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_DVLGs6DeEeSMY9t7svOtWg" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_lUw90F6UEeSLzPlIIV-Vtg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_lU8kAF6UEeSLzPlIIV-Vtg" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#_sYse0YZLEeKyw49uR6nx3g"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#ActionLanguage"/>
+    </profileApplication>
+  </uml:Model>
+  <ActionLanguage:TextualRepresentation xmi:id="_lU-ZMF6UEeSLzPlIIV-Vtg" language="org.eclipse.papyrus.uml.textedit.property.xtext.UmlProperty"/>
+  <ActionLanguage:TextualRepresentation xmi:id="_5kHWkF6VEeSLzPlIIV-Vtg" language="org.eclipse.papyrus.uml.textedit.property.xtext.UmlProperty"/>
+</xmi:XMI>
