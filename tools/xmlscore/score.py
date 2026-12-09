@@ -105,19 +105,27 @@ def score(output_path, task, finish_reason=None, pair_by="type"):
     except Exception as e:  # noqa: BLE001
         row["fail_reason"] = f"cannot read as {language}: {type(e).__name__}: {e}"[:300]
         return row, detail
-    best, best_ref = None, None
-    for ref in reference_graphs(task):
+    best, best_ref, best_i = None, None, 0
+    for k, ref in enumerate(reference_graphs(task)):
         m = compare(g, ref, pair_by)
         m["match"] = _headline(m)
         if best is None or m["match"] > best["match"]:
-            best, best_ref = m, ref
+            best, best_ref, best_i = m, ref, k
     for k in ("element_f1", "relation_f1", "nesting_f1", "layout_match", "match"):
         row[k] = best[k]
     syn = syntactic_accuracy(language, p, g)
     row["syntax"] = syn["score"]
     detail.update(match={k: v for k, v in best.items()}, readable=readable(best, g, best_ref), syntax=syn,
-                  reader_notes=g.notes[:50])
+                  reader_notes=g.notes[:50], reference=task["references"][best_i], output_graph=compact(g))
     return row, detail
+
+
+def compact(g):
+    """The drawn graph in a small form for the leaderboard's side-by-side view."""
+    r = lambda b: [round(v, 1) for v in b] if b else None  # noqa: E731
+    return {"nodes": {i: [n["type"], n["label"], r(n.get("bounds"))] for i, n in g.nodes.items()},
+            "edges": [[e["id"], e["type"], e["source"], e["target"], e["label"]] for e in g.edges],
+            "nesting": sorted([list(x) for x in g.nesting])}
 
 
 def readable(m, out, ref):
@@ -130,7 +138,11 @@ def readable(m, out, ref):
         x = next((y for y in g.edges if y["id"] == i), None)
         if x is None:
             return ["?", "", ""]
-        label = lambda end: (g.nodes.get(end) or {}).get("label") or end  # noqa: E731
+        def label(end):
+            n = g.nodes.get(end)
+            if n is None:
+                return end
+            return n["label"] or f"({n['type'].split('|')[0]})"
         return [x["type"], label(x["source"]), label(x["target"])]
     return {"paired": [[*n(ref, r), out.nodes[o]["label"]] for r, o in m["node_map"].items()],
             "missed_elements": [n(ref, i) for i in m["missed_elements"]],
