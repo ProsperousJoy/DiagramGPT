@@ -2,6 +2,8 @@ name: baseline
 
 # Runs the 3 control baselines on free GitHub runners (4 vCPU, 16 GB RAM, no GPU = cpu profile),
 # split into 20 shards per method, then commits runs/<run_id>/ to main and triggers the leaderboard.
+# Each job stops starting prompts after max_minutes; while prompts remain, the workflow dispatches itself again
+# (resuming from the outputs committed to main), at most `rounds` times.
 # Manual only: Actions tab -> baseline -> Run workflow.
 on:
   workflow_dispatch:
@@ -17,7 +19,16 @@ on:
         description: 'Name logged in run.json and used in the run_id'
         default: gemma-4-12b-it-qat-q4_0
       split:
-        default: dev
+        default: test
+      langs:
+        description: 'Prompt languages (en,id = template prompts; en-text,de-text = source descriptions)'
+        default: 'en,id'
+      max_minutes:
+        description: 'Per job: stop starting new prompts after this many minutes'
+        default: '320'
+      rounds:
+        description: 'How many more times the workflow may re-dispatch itself while prompts remain'
+        default: '8'
       timeout:
         description: 'Seconds per LLM request'
         default: '10800'
@@ -56,8 +67,9 @@ jobs:
       - name: Check shard has tasks
         id: work
         run: |
-          n=$(python -c "import fnmatch,json;t=[x for x in map(json.loads,open('data/tasks/manifest.jsonl')) if x['split']=='${{ inputs.split }}' and fnmatch.fnmatch(x['id'],'${{ inputs.tasks }}')];print(len(t[${{ matrix.shard }}::20]))")
-          echo "tasks in shard: $n"; echo "n=$n" >> "$GITHUB_OUTPUT"
+          n=$(python baselines/remaining.py --split ${{ inputs.split }} --tasks '${{ inputs.tasks }}' --langs ${{ inputs.langs }} \
+                --model "${{ inputs.model_name }}" --methods ${{ matrix.method }} --shard ${{ matrix.shard }}/20)
+          echo "prompts left in shard: $n"; echo "n=$n" >> "$GITHUB_OUTPUT"
 
       - name: Install
         if: steps.work.outputs.n != '0'
@@ -89,7 +101,8 @@ jobs:
             python baselines/run_baseline.py --method ${{ matrix.method }} --endpoint http://localhost:8080/v1 \
               --model "${{ inputs.model_name }}" --person control --profile cpu \
               --runtime "llama.cpp $LLAMA_TAG (CPU, $(nproc) threads, GitHub ubuntu-latest)" \
-              --split ${{ inputs.split }} --tasks '${{ inputs.tasks }}' --shard ${{ matrix.shard }}/20 --timeout ${{ inputs.timeout }}
+              --split ${{ inputs.split }} --tasks '${{ inputs.tasks }}' --shard ${{ matrix.shard }}/20 --timeout ${{ inputs.timeout }} \
+              --langs ${{ inputs.langs }} --max-minutes ${{ inputs.max_minutes }}
           done
 
       - name: Record peak memory
@@ -165,3 +178,19 @@ jobs:
           for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 10; done
           # pushes made with GITHUB_TOKEN do not trigger other workflows, so dispatch the leaderboard explicitly
           gh workflow run leaderboard.yml --ref main
+
+      - name: Continue while prompts remain
+        if: inputs.tasks == '*' && inputs.rounds != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git pull -q origin main || true
+          left=$(python baselines/remaining.py --split ${{ inputs.split }} --tasks '*' --langs ${{ inputs.langs }} \
+                 --model "${{ inputs.model_name }}" --methods '${{ join(fromJSON(inputs.methods), ',') }}')
+          echo "prompts left: $left"
+          if [ "$left" != "0" ]; then
+            gh workflow run baseline.yml --ref main -f methods='${{ inputs.methods }}' -f model_repo='${{ inputs.model_repo }}' \
+              -f model_file='${{ inputs.model_file }}' -f model_name='${{ inputs.model_name }}' -f split='${{ inputs.split }}' \
+              -f timeout='${{ inputs.timeout }}' -f tasks='*' -f langs='${{ inputs.langs }}' \
+              -f max_minutes='${{ inputs.max_minutes }}' -f rounds="$(( ${{ inputs.rounds }} - 1 ))"
+          fi

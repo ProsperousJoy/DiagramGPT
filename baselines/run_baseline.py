@@ -82,6 +82,8 @@ def main(argv=None):
     ap.add_argument("--peak-mem-gb", type=float, default=None, help="logged only; measure on your machine")
     ap.add_argument("--timeout", type=int, default=1800, help="seconds per LLM request (raise on slow CPUs)")
     ap.add_argument("--no-schema", action="store_true", help="json method without response_format")
+    ap.add_argument("--max-minutes", type=float, default=None,
+                    help="stop starting new prompts after this many minutes (resume later by re-running)")
     ap.add_argument("--run-id")
     ap.add_argument("--runs-dir", default=str(C.ROOT / "runs"))
     a = ap.parse_args(argv)
@@ -100,10 +102,15 @@ def main(argv=None):
     tasks = [t for t in load_tasks().values() if t["split"] == a.split and fnmatch.fnmatch(t["id"], a.tasks)
              and (a.language is None or t["language"] == a.language)]
     tasks = [t for k, t in enumerate(tasks) if k % sn == si]
+    start = C.now()
     for k, t in enumerate(tasks):
         for lang in langs:
             if lang not in t["prompts"] or w.done(t, lang):
                 continue
+            if a.max_minutes and (C.now() - start) / 60 > a.max_minutes:
+                print(f"time budget of {a.max_minutes} min used; stopping (re-run to resume)", flush=True)
+                print(f"done: {w.dir}")
+                return
             prompt = (C.ROOT / t["prompts"][lang]).read_text()
             t0 = C.now()
             try:
