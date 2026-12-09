@@ -7,7 +7,7 @@ Metrics (0-1; cutoff: lower is better):
   relation_f1    relationships paired (same type, both ends paired)
   nesting_f1     parent/child containment reproduced (None when neither diagram nests anything)
   layout_match   reference's left/right and above/below relations reproduced (None without reference positions)
-  syntax         syntactic accuracy: official XSD + rules quoted from the specifications
+  syntax         syntactic accuracy: official XSD + rules quoted from the specifications (None when no check applies)
   match          headline: mean of element_f1 and relation_f1
 A task with several references (e.g. several solutions graded best by an expert) is scored against each and keeps
 the best by match.

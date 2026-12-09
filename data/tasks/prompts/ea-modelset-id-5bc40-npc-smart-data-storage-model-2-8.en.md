@@ -1,0 +1,30 @@
+Draw the following ArchiMate diagram in ArchiMate Model Exchange File Format. It has 15 elements and 9 relationships.
+Title: NPC Smart Data Storage Model 2.8
+
+Elements:
+E1. Container "NPC Structured Storage Conceptual Architecture"
+E2. Container "NPC Key-Entity Storage Model" (inside E1)
+E3. Container "NPC Named Domain Storage Model" (inside E1)
+E4. Container "NPC Named Parent Domain" (inside E3)
+E5. Container "NPC Indexed Collections Storage Model" (inside E4)
+E6. TechnologyInterface "NPC Level 3 Deletable Entities (Tombstoneable Keyed Non-Fungible Entity Model)" (inside E2)
+E7. TechnologyInterface "NPC Level 4 Collectible Entities (Named Domains of Indexed Collections of Non-Fungible Entities)" (inside E5)
+E8. TechnologyInterface "NPC Level 2 Persistable Entities (Keyed Non-Fungible Entity Model)" (inside E2)
+E9. TechnologyInterface "NPC Level 4 Collectible Entities (Named Domains of Non-Fungible Entities)" (inside E4)
+E10. TechnologyInterface "NPC Level 1 Managed Entity Model" (inside E1)
+E11. TechnologyInterface "NPC Storage Keys" (inside E1)
+E12. TechnologyInterface "NPC Level 0 Basic Entity Model" (inside E1)
+E13. TechnologyInterface "NPC-KONG (Keyed Object Notation for Geeks)" (inside E1)
+E14. Container "NEO Storage Model"
+E15. TechnologyInterface "NEO Hashtable (Key-Value Pair) Storage Model" (inside E14)
+
+Relationships:
+R1. Serving from E15 to E8
+R2. Serving from E15 to E9
+R3. Serving from E8 to E6
+R4. Serving from E9 to E7
+R5. Serving from E11 to E9
+R6. Serving from E10 to E9
+R7. Serving from E10 to E8
+R8. Serving from E13 to E11
+R9. Serving from E12 to E10

@@ -1,0 +1,36 @@
+Gambarlah diagram ArchiMate berikut dalam ArchiMate Model Exchange File Format. Diagram ini memiliki 30 elemen dan 0 hubungan.
+Judul: Flight Ops Activity Map
+
+Elemen:
+E1. BusinessProcess "Crew Roster Publication"
+E2. BusinessProcess "Fleet Assignment"
+E3. BusinessProcess "Crew Pairing"
+E4. BusinessProcess "Aircraft Rotation Refinement"
+E5. BusinessProcess "Crew Rostering"
+E6. BusinessProcess "Long-term Maintenance Planning"
+E7. BusinessProcess "Ops Control Period Preparation"
+E8. BusinessProcess "Flight Crew Process"
+E9. BusinessProcess "Crew Tracking"
+E10. BusinessProcess "Tail Assignment"
+E11. BusinessProcess "Short-term Maintenance Planning and Tracking"
+E12. BusinessProcess "Preparing the day of Operation"
+E13. BusinessProcess "Disruption Management"
+E14. BusinessService "Calculate Flight Plan"
+E15. BusinessService "Prepare Flight"
+E16. BusinessService "Manage Flight Plan"
+E17. BusinessService "Manage Crew Resources"
+E18. BusinessService "Report Flight And Incidents"
+E19. BusinessService "Distribute Operational Flight Plan"
+E20. BusinessService "Slots Management"
+E21. BusinessService "Communication With Crew"
+E22. BusinessService "Provide Onboard Communication"
+E23. BusinessService "Handle Flight Irregularities"
+E24. BusinessService "Provide Crew Briefing"
+E25. BusinessService "Provide Payload And Fuel"
+E26. BusinessService "Support Passenger Onboard"
+E27. BusinessService "Flight Dispatch Management"
+E28. BusinessService "Provide Navigation And Flight Information"
+E29. BusinessService "Sign Load Sheet"
+E30. BusinessService "Optimize Fuel"
+
+Hubungan:

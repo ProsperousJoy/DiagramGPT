@@ -56,7 +56,7 @@ jobs:
       - name: Check shard has tasks
         id: work
         run: |
-          n=$(python -c "import fnmatch,pathlib;b=pathlib.Path('data/dev' if '${{ inputs.split }}'=='dev' else 'data/tasks');t=sorted(p for p in b.iterdir() if p.is_dir() and fnmatch.fnmatch(p.name,'${{ inputs.tasks }}'));print(len(t[${{ matrix.shard }}::20]))")
+          n=$(python -c "import fnmatch,json;t=[x for x in map(json.loads,open('data/tasks/manifest.jsonl')) if x['split']=='${{ inputs.split }}' and fnmatch.fnmatch(x['id'],'${{ inputs.tasks }}')];print(len(t[${{ matrix.shard }}::20]))")
           echo "tasks in shard: $n"; echo "n=$n" >> "$GITHUB_OUTPUT"
 
       - name: Install
@@ -133,7 +133,7 @@ jobs:
               for rd in (sh / "runs").glob("*/") if (sh / "runs").exists() else sh.glob("*/"):
                   dst = Path("runs") / rd.name
                   (dst / "out").mkdir(parents=True, exist_ok=True)
-                  for f in (rd / "out").glob("*.drawio"):
+                  for f in (rd / "out").glob("*.*"):
                       shutil.copy(f, dst / "out" / f.name)
                   log = (rd / "log.jsonl").read_text() if (rd / "log.jsonl").exists() else ""
                   r = runs.setdefault(rd.name, {"log": [], "peak": 0, "run": None})
@@ -148,7 +148,7 @@ jobs:
               # keep entries already on main when a re-run fills in missing prompts
               old = (dst / "log.jsonl").read_text().splitlines() if (dst / "log.jsonl").exists() else []
               (dst / "log.jsonl").write_text("\n".join([l for l in old if l.strip()] + r["log"]) + "\n")
-              print(rid, len(list((dst / "out").glob("*.drawio"))), "outputs, peak", r["run"]["peak_mem_gb"], "GB")
+              print(rid, len(list((dst / "out").glob("*.*"))), "outputs, peak", r["run"]["peak_mem_gb"], "GB")
           EOF
 
       - name: Commit to main and trigger leaderboard

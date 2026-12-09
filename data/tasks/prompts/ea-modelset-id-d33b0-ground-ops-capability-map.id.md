@@ -1,0 +1,40 @@
+Gambarlah diagram ArchiMate berikut dalam ArchiMate Model Exchange File Format. Diagram ini memiliki 34 elemen dan 0 hubungan.
+Judul: Ground Ops Capability Map
+
+Elemen:
+E1. Capability "Ground Operations"
+E2. Capability "Ground Ops Strategy & Planning" (di dalam E1)
+E3. Capability "Passenger Services" (di dalam E1)
+E4. Capability "Baggage Services" (di dalam E1)
+E5. Capability "Aircraft Services" (di dalam E1)
+E6. Capability "Ground Ops Strategy" (di dalam E2)
+E7. Capability "Passenger Check-In" (di dalam E3)
+E8. Capability "Baggage Check-In & Acceptance" (di dalam E4)
+E9. Capability "Cabin Cleaning" (di dalam E5)
+E10. Capability "Ground Ops Planning & Scheduling" (di dalam E2)
+E11. Capability "Passenger Regulatory & Clearance" (di dalam E3)
+E12. Capability "Baggage Preparation for Departure" (di dalam E4)
+E13. Capability "Fluids Servicing" (di dalam E5)
+E14. Capability "Passenger Movement & Security" (di dalam E3)
+E15. Capability "Baggage Loading/Unloading" (di dalam E4)
+E16. Capability "Aircraft De-icing" (di dalam E5)
+E17. Capability "Station Management" (di dalam E1)
+E18. Capability "Operational Airport Command & Control" (di dalam E17)
+E19. Capability "Passenger Boarding" (di dalam E3)
+E20. Capability "Baggage Arrival Management" (di dalam E4)
+E21. Capability "Catering Operation" (di dalam E5)
+E22. Capability "Airport Facilities" (di dalam E17)
+E23. Capability "Passenger Disruption" (di dalam E3)
+E24. Capability "Manage Bag Problems" (di dalam E4)
+E25. Capability "Load Planning" (di dalam E1)
+E26. Capability "Ramp Activities" (di dalam E17)
+E27. Capability "Plan Load Process" (di dalam E25)
+E28. Capability "Passenger Streams" (di dalam E3)
+E29. Capability "Baggage Tracking" (di dalam E4)
+E30. Capability "Manage Ground Transportation" (di dalam E17)
+E31. Capability "Control Load Process" (di dalam E25)
+E32. Capability "Lost Property" (di dalam E17)
+E33. Capability "Provide Load Information" (di dalam E25)
+E34. Capability "Equipment & Assets" (di dalam E17)
+
+Hubungan:

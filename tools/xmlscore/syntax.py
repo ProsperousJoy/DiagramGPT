@@ -1,6 +1,7 @@
 """Syntactic accuracy: how well the output follows the notation's own rules.
 
-Two parts, each a share of checks passed; the score is their mean (UML has no schema part):
+Two parts, each a share of checks passed; the score is their mean (UML has no schema part). When no check applies
+(a UML model none of whose elements a rule covers) the score is None: not applicable, left out of averages.
 - schema: the output against the official XSD (BPMN 2.0.2: BPMN20.xsd + BPMNDI.xsd from the OMG; ArchiMate: the Open
   Group exchange-format XSDs 3.1 + Dublin Core). One check per XML element: it fails when the validator reports an
   error on that element's line. The OMG publishes no XSD for UML models (only UML.xmi), so UML has no schema part.
@@ -59,5 +60,5 @@ def syntactic_accuracy(language, path, graph=None):
             d["passed" if c["ok"] else "failed"] += 1
         res["rules_summary"] = summ
         res["failed"] = [{k: c[k] for k in ("rule", "element", "detail")} for c in checks if not c["ok"]][:200]
-    res["score"] = statistics.mean(parts) if parts else 0.0
+    res["score"] = statistics.mean(parts) if parts else None  # nothing to check (e.g. UML without applicable rules)
     return res

@@ -1,0 +1,41 @@
+Gambarlah diagram ArchiMate berikut dalam ArchiMate Model Exchange File Format. Diagram ini memiliki 35 elemen dan 0 hubungan.
+Judul: Capabilitiy Leveling - Agreement Management
+
+Elemen:
+E1. Label (tanpa label)
+E2. Label (tanpa label)
+E3. Capability "L1 Agreement Management"
+E4. Capability "L2 Agreement Structuring" (di dalam E3)
+E5. Capability "L3 Agreement Eligibility Determination" (di dalam E4)
+E6. Capability "L3 Agreement Definition" (di dalam E4)
+E7. Capability "L4 Background Eligibility Determination" (di dalam E5)
+E8. Capability "L4 Geographic Eligibility Determination" (di dalam E5)
+E9. Capability "L4 Financial Eligibility Determination" (di dalam E5)
+E10. Capability "L3 Agreement Terms Management" (di dalam E4)
+E11. Capability "L4 Agreement Terms Definition" (di dalam E10)
+E12. Capability "L4 Agreement Terms/Policy Matching" (di dalam E10)
+E13. Capability "L3 Agreement Nees Determination" (di dalam E4)
+E14. Capability "L4 Agreement Needs Qualification" (di dalam E13)
+E15. Capability "L4 Agreement Request Attribute Determination" (di dalam E13)
+E16. Capability "L4 Agreement Needs Viability Determination" (di dalam E13)
+E17. Capability "L3 Agreement Price Determination" (di dalam E4)
+E18. Capability "L4 Standard Princing Determination" (di dalam E17)
+E19. Capability "L4 Custom Pricing Determination" (di dalam E17)
+E20. Capability "L3 Agreement Risk Determination" (di dalam E4)
+E21. Capability "L4 Agreement/Stakeholder Risk Rating" (di dalam E20)
+E22. Capability "L3 Agreement Finalization" (di dalam E4)
+E23. Capability "L5 Agreement/Partner Risk Determination" (di dalam E21)
+E24. Capability "L5 Agreement/Customer Financial Risk Rating" (di dalam E21)
+E25. Capability "L5 Location/Affiliation Risk Determination" (di dalam E21)
+E26. Capability "L4 Agreement Offer Structuring" (di dalam E22)
+E27. Capability "L5 Agreement Finalization" (di dalam E26)
+E28. Capability "L5 Agreement Acceptance" (di dalam E26)
+E29. Capability "L4 Aggregated Agreement Risk Determination" (di dalam E20)
+E30. Capability "L5 Agreement Offer Issurance" (di dalam E26)
+E31. Capability "L5 Agreement Offer Communication" (di dalam E26)
+E32. Capability "L5 Agreement Payment Default Risk Determination" (di dalam E29)
+E33. Capability "L5 Agreement Default Recourse Risk Determination" (di dalam E29)
+E34. Capability "L4 Agreement Activation" (di dalam E22)
+E35. Capability "L4 Agreement Structure Risk Rating" (di dalam E20)
+
+Hubungan:

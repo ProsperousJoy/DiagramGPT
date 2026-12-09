@@ -1,0 +1,16 @@
+Gambarlah diagram UML berikut dalam UML XMI. Diagram ini memiliki 7 elemen dan 3 hubungan.
+Judul: ActivityDiagram
+
+Elemen:
+E1. Activity "Behavior002_Test$method$1"
+E2. InitialNode "InitialNode1"
+E3. CallBehaviorAction "Call(Target constructor)"
+E4. OutputPin "return" (di dalam E3)
+E5. ReadSelfAction "this"
+E6. OutputPin "this" (di dalam E5)
+E7. ActivityParameterNode "this"
+
+Hubungan:
+R1. ControlFlow dari E2 ke E3
+R2. ObjectFlow dari E6 ke E7
+R3. ControlFlow dari E3 ke E5

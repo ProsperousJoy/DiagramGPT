@@ -1,0 +1,41 @@
+Draw the following ArchiMate diagram in ArchiMate Model Exchange File Format. It has 35 elements and 0 relationships.
+Title: Capabilitiy Leveling - Agreement Management
+
+Elements:
+E1. Label (no label)
+E2. Label (no label)
+E3. Capability "L1 Agreement Management"
+E4. Capability "L2 Agreement Structuring" (inside E3)
+E5. Capability "L3 Agreement Eligibility Determination" (inside E4)
+E6. Capability "L3 Agreement Definition" (inside E4)
+E7. Capability "L4 Background Eligibility Determination" (inside E5)
+E8. Capability "L4 Geographic Eligibility Determination" (inside E5)
+E9. Capability "L4 Financial Eligibility Determination" (inside E5)
+E10. Capability "L3 Agreement Terms Management" (inside E4)
+E11. Capability "L4 Agreement Terms Definition" (inside E10)
+E12. Capability "L4 Agreement Terms/Policy Matching" (inside E10)
+E13. Capability "L3 Agreement Nees Determination" (inside E4)
+E14. Capability "L4 Agreement Needs Qualification" (inside E13)
+E15. Capability "L4 Agreement Request Attribute Determination" (inside E13)
+E16. Capability "L4 Agreement Needs Viability Determination" (inside E13)
+E17. Capability "L3 Agreement Price Determination" (inside E4)
+E18. Capability "L4 Standard Princing Determination" (inside E17)
+E19. Capability "L4 Custom Pricing Determination" (inside E17)
+E20. Capability "L3 Agreement Risk Determination" (inside E4)
+E21. Capability "L4 Agreement/Stakeholder Risk Rating" (inside E20)
+E22. Capability "L3 Agreement Finalization" (inside E4)
+E23. Capability "L5 Agreement/Partner Risk Determination" (inside E21)
+E24. Capability "L5 Agreement/Customer Financial Risk Rating" (inside E21)
+E25. Capability "L5 Location/Affiliation Risk Determination" (inside E21)
+E26. Capability "L4 Agreement Offer Structuring" (inside E22)
+E27. Capability "L5 Agreement Finalization" (inside E26)
+E28. Capability "L5 Agreement Acceptance" (inside E26)
+E29. Capability "L4 Aggregated Agreement Risk Determination" (inside E20)
+E30. Capability "L5 Agreement Offer Issurance" (inside E26)
+E31. Capability "L5 Agreement Offer Communication" (inside E26)
+E32. Capability "L5 Agreement Payment Default Risk Determination" (inside E29)
+E33. Capability "L5 Agreement Default Recourse Risk Determination" (inside E29)
+E34. Capability "L4 Agreement Activation" (inside E22)
+E35. Capability "L4 Agreement Structure Risk Rating" (inside E20)
+
+Relationships:

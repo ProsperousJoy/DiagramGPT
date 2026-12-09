@@ -25,9 +25,15 @@ written or converted by us.
   An ArchiMate reference is a view: `{"file": ..., "view": "<view identifier>"}`. A UML reference is a Papyrus diagram:
   `{"notation": "....notation", "diagram": "<diagram xmi:id>"}`. A task may have several references (e.g. all models an
   expert graded best); the output is scored against each and keeps the best.
-- `data/tasks/prompts/<task_id>.<lang>.md` — prompts. **Only where the source itself provides the text:** the 24 Mangler
-  et al. descriptions (copied unchanged) and the 4 Camunda exercise sheets in English and German (text extracted from
-  the PDF with `pdftotext -layout`, unchanged). The other tasks have no prompt yet (open decision, section 6).
+- `data/tasks/prompts/<task_id>.<lang>.md` — prompts, two kinds that are never mixed:
+  - `en`, `id` (every task): generated from the task's first reference diagram by one fixed template
+    (`template_prompt` in `tools/make_tasks.py`): every element with a number, its standard type and its exact label
+    ("(no label)" when it has none), the element it is drawn inside, and every relationship with its type and ends.
+    Elements are listed in reading order of the drawing (top to bottom, left to right) when it has positions.
+    No wording by hand; scored against the reference they describe.
+  - `en-text`, `de-text` (32 tasks): the source's own description: the 24 Mangler et al. process descriptions (copied
+    unchanged) and the 4 Camunda exercise sheets in English and German (text extracted from the PDF with
+    `pdftotext -layout`, unchanged); scored against all the task's references.
 - Splits: `test` = curated sources (BPMN: MIWG, OMG "BPMN 2.0 by Example", Mangler et al., Camunda, Process Model
   Matching Contest; ArchiMate: Open Group ArchiSurance 3.1 and ArchiMetal 3.1, EIRA v5, GEMMA; UML: PSSM test suite,
   uml-diagrams.org examples in Papyrus, Papyrus ProjectManagement). `dev` = openly licensed models of the large
@@ -88,14 +94,25 @@ expert grades (Spearman 0.35 vs 0.25 on 219 graded models, `docs/scoring-validat
 
 Every failed check is reported with its rule, the quoted source and the element.
 
-## 6. Open decisions
+## 6. Control baselines (`baselines/`)
 
-- Prompts for the tasks whose source has no text (all but 32): someone has to write them from the real diagram. The
-  diagram stays untouched; the prompt text would be ours.
-- The dev split (currently the openly licensed part of EA ModelSet and Lindholmen).
-- The control baselines still emit draw.io and need to emit the formats of section 3.
+One LLM call per prompt, against any local OpenAI-compatible server. Type names come from the official schemas (BPMN
+XSD, Archi's exchange-format mapping) or the real diagrams (UML), never from a list written by us.
 
-## 7. Checks of the scorer
+| `--method` | What it does |
+|---|---|
+| `plain` | prompt + the format's rules and type names; the model writes the XML |
+| `constrained` | same, but a GBNF grammar (llama.cpp) forces well-formed XML whose element names are the format's own (from the XSDs / UML.xmi) |
+| `json` | the model lists elements and relationships as JSON (schema-constrained); `baselines/build.py` writes the XML with an automatic layered layout |
+
+## 7. Known limitations
+
+- The dev split is a choice (the openly licensed part of EA ModelSet and Lindholmen).
+- UML diagram elements are the metaclasses real diagrams draw in most models; Property is out (most Properties are
+  undrawn association ends), so the parts of composite-structure diagrams and their connectors are not compared.
+- The JSON baseline cannot write BPMN choreography tasks validly (they need participant references the JSON lacks).
+
+## 8. Checks of the scorer
 
 `docs/scoring-validation.md` (from `tools/validate_scoring.py`): every reference compared with itself, agreement with
 expert grades (Mangler et al.: 223 BPMN models graded 0-5), and Camunda training participants scored against

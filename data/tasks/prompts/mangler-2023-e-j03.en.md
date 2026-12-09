@@ -1,78 +1,96 @@
-Category: E-Government
-Title: Work Accident
+Draw the following BPMN diagram in BPMN 2.0 XML. It has 42 elements and 48 relationships.
+Title: E_j03
 
-Create a process that helps in gathering information about work accidents (and almost work accidents):
+Elements:
+E1. participant "Work Accirdent"
+E2. lane "Human Action" (inside E1)
+E3. textAnnotation "while there is another proposed task" (inside E1)
+E4. textAnnotation "for each person involved" (inside E1)
+E5. task "start assesment tool" (inside E2)
+E6. task "enter incident type" (inside E2)
+E7. task "further specify incident" (inside E2)
+E8. task "enter victim's data" (inside E2)
+E9. task "execute proposed task" (inside E2)
+E10. exclusiveGateway "victim is student?" (inside E2)
+E11. exclusiveGateway (no label) (inside E2)
+E12. startEvent "incident happens" (inside E2)
+E13. endEvent "everything done" (inside E2)
+E14. task "enter own data" (inside E2)
+E15. exclusiveGateway "self employed & accident happened to you ?" (inside E2)
+E16. lane "Computerized Action" (inside E1)
+E17. task "add task: contact superiors" (inside E16)
+E18. task "Accident" (inside E16)
+E19. exclusiveGateway (no label) (inside E16)
+E20. exclusiveGateway "person killed/ severely injured?" (inside E16)
+E21. exclusiveGateway (no label) (inside E16)
+E22. task "tool starts" (inside E16)
+E23. task "add task: contact Labour Inspectorate" (inside E16)
+E24. task "almost accident" (inside E16)
+E25. task "propose tasks to user" (inside E2)
+E26. parallelGateway (no label) (inside E16)
+E27. exclusiveGateway "already reported to safety authorities?" (inside E16)
+E28. exclusiveGateway (no label) (inside E16)
+E29. parallelGateway (no label) (inside E16)
+E30. exclusiveGateway (no label) (inside E16)
+E31. exclusiveGateway (no label) (inside E16)
+E32. exclusiveGateway "victim has private insurance?" (inside E16)
+E33. exclusiveGateway (no label) (inside E16)
+E34. task "severe safety risk / helth risk" (inside E16)
+E35. task "add task: contact priavte insurance" (inside E16)
+E36. task "add task; contact accident insurance" (inside E16)
+E37. task "defective protective equipment" (inside E16)
+E38. task "add task: contact accident insurance" (inside E16)
+E39. parallelGateway (no label) (inside E16)
+E40. parallelGateway (no label) (inside E16)
+E41. task "add task: contact principal" (inside E16)
+E42. textAnnotation "Suppose there is a tool that is used after an incident to collect information about the incident and give instructions on how to proceed" (inside E1)
 
-For insured gainful employment, a work accident is considered to be an accident that occurs in the following circumstances, by way of example:
-
-* the accident occurs in a location, at a time and with a cause that correlates to the insured employment
-* when working from home
-* on the direct route from the permanent place of residence to work, to lunch or on the way home, whereby carpools are also protected
-* for training sessions that serve to provide specific professional knowledge, whereby an accident on to way to or from the training centre is considered a work accident
-* on the direct route from home, or from the workplace or training centre to a doctor and back, if this interrupts the direct route from the permanent place of residence to work or the route home (the doctor’s visit must be notified to the employer in advance)
-* on the way to or from the workplace or training centre with the purpose of taking a child to or collecting them from a childcare facility, a daycare facility, external care or a school, insofar as they have a supervisory responsibility for the child
-* when making use of advocacy groups or professional associations (e.g. Chamber of Labour, trade union federation, guild etc.)
-
-For kindergarten children, schoolchildren and students, an accident is considered to be a work accident if, amongst other things
-
-* the accident occurs in a location, at a time and with a cause that correlates to the school or university education or the compulsory kindergarten year that forms the basis of the insurance
-* when taking part in a school event or school-related event
-* on the direct route from the child’s place of residence or permanent accommodation to kindergarten or a school visit or on the way home
-* when performing a practical task prescribed as part of the curriculum and/or the study regulations or
-* in certain professional (training) orientations.
-
-In an agricultural or forestry establishment, accidents can be considered work accidents if they do not occur directly while performing the insured employment. Depending on the protected group of people, the following tasks are covered by accident insurance:
-
-* working in the household of the owner of the company and/or the employee, if the household serves the company to a considerable extent
-* working in connection with providing accommodation for guests
-* secondary occupations for the sale of agricultural products from the farm
-* working in the context of erecting, converting and repairing buildings that serve the agricultural and forestry establishment
-* working in the context of neighbourhood assistance for another agricultural and forestry establishment
-
-Certain accidents are considered the same as work accidents and in many cases can also affect people who do not have accident insurance. Accidents that occur in one of the following situations, among others, are considered to be work accidents outside of professional activity:
-
-* for activities with which services from the Arbeitslosenversicherungsgestez/Arbeitsmarktförderungsgesetz are being made use of (e.g. on the way to an arranged job interview)
-* when assisting with an accident or donating blood
-* when receiving training, taking part in exercises or serving as a member of one of the following aid organisations:
-  * Volunteer fire brigade
-  * Volunteer water rescue service
-  * Volunteer rescue organisations
-  * Austrian Red Cross
-  * Austrian Alpine Rescue Service
-  * Austrian Water Rescue
-  * Austrian Rescue Dog Brigade
-  * Avalanche warning committees
-  * Air rescue service
-  * Radiation detection and survey crews
-
-The employees must inform the employer immediately of:
-
-* any work accident
-* any incident that would almost have led to an accident
-* any serious and immediate risk to safety and health that they discover
-* any defect discovered in protection systems.
-
-The employer must, in turn, immediately report any work accident that leads to
-a fatality or serious injury to the Labour Inspectorate, if it has not been
-reported to the emergency services.
-
-Independent of this, every work accident in which a person with accident
-insurance has been killed, or injured in such a way that they are unable to
-work for three days, in full or in part, must be reported to the responsible
-accident insurance provider within five days.
-
-As a self-employed person, please ensure that you not only report accidents
-involving people you employ but also those that involve you to the accident
-insurance provider in good time.
-
-Students and schoolchildren should report accidents to the competent
-directorate. Schools, educational facilities and universities are obliged to
-report every work accident through which a person with accident insurance is
-physically injured or killed within a maximum of five days to the responsible
-accident insurance provider in triplicate.
-
-In the case of private insurance, the insured party must report an accident in
-writing immediately in line with the conditions and to avoid the provider from
-being released from the obligation to perform. If there are fatalities, this
-must be reported within three days, even if the accident has already been
-reported.
+Relationships:
+R1. sequenceFlow from E5 to E22
+R2. sequenceFlow from E22 to E6
+R3. sequenceFlow from E6 to E21
+R4. sequenceFlow from E21 to E18
+R5. sequenceFlow from E21 to E24
+R6. sequenceFlow from E21 to E34
+R7. sequenceFlow from E21 to E37
+R8. sequenceFlow from E7 to E10
+R9. sequenceFlow from E27 to E23 "no"
+R10. sequenceFlow from E26 to E36
+R11. sequenceFlow from E26 to E27
+R12. sequenceFlow from E8 to E15
+R13. sequenceFlow from E20 to E26 "yes"
+R14. sequenceFlow from E23 to E28
+R15. sequenceFlow from E27 to E28 "yes"
+R16. sequenceFlow from E36 to E29
+R17. sequenceFlow from E28 to E29
+R18. sequenceFlow from E29 to E30
+R19. sequenceFlow from E25 to E9
+R20. sequenceFlow from E20 to E17 "no"
+R21. sequenceFlow from E17 to E30
+R22. sequenceFlow from E30 to E31
+R23. sequenceFlow from E15 to E20
+R24. sequenceFlow from E11 to E14 "yes"
+R25. sequenceFlow from E14 to E15
+R26. sequenceFlow from E11 to E8 "no"
+R27. sequenceFlow from E19 to E7
+R28. sequenceFlow from E18 to E19
+R29. sequenceFlow from E24 to E19
+R30. sequenceFlow from E34 to E19
+R31. sequenceFlow from E37 to E19
+R32. sequenceFlow from E10 to E11 "no"
+R33. sequenceFlow from E39 to E38
+R34. sequenceFlow from E39 to E41
+R35. sequenceFlow from E10 to E39 "yes"
+R36. sequenceFlow from E38 to E40
+R37. sequenceFlow from E41 to E40
+R38. sequenceFlow from E31 to E32
+R39. sequenceFlow from E40 to E31
+R40. sequenceFlow from E32 to E33 "no"
+R41. sequenceFlow from E33 to E25
+R42. sequenceFlow from E35 to E33
+R43. sequenceFlow from E32 to E35 "yes"
+R44. sequenceFlow from E9 to E13
+R45. sequenceFlow from E12 to E5
+R46. association from E42 to E16
+R47. association from E6 to E4
+R48. association from E9 to E3

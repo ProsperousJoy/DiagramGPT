@@ -1,0 +1,40 @@
+Draw the following ArchiMate diagram in ArchiMate Model Exchange File Format. It has 34 elements and 0 relationships.
+Title: Ground Ops Capability Map
+
+Elements:
+E1. Capability "Ground Operations"
+E2. Capability "Ground Ops Strategy & Planning" (inside E1)
+E3. Capability "Passenger Services" (inside E1)
+E4. Capability "Baggage Services" (inside E1)
+E5. Capability "Aircraft Services" (inside E1)
+E6. Capability "Ground Ops Strategy" (inside E2)
+E7. Capability "Passenger Check-In" (inside E3)
+E8. Capability "Baggage Check-In & Acceptance" (inside E4)
+E9. Capability "Cabin Cleaning" (inside E5)
+E10. Capability "Ground Ops Planning & Scheduling" (inside E2)
+E11. Capability "Passenger Regulatory & Clearance" (inside E3)
+E12. Capability "Baggage Preparation for Departure" (inside E4)
+E13. Capability "Fluids Servicing" (inside E5)
+E14. Capability "Passenger Movement & Security" (inside E3)
+E15. Capability "Baggage Loading/Unloading" (inside E4)
+E16. Capability "Aircraft De-icing" (inside E5)
+E17. Capability "Station Management" (inside E1)
+E18. Capability "Operational Airport Command & Control" (inside E17)
+E19. Capability "Passenger Boarding" (inside E3)
+E20. Capability "Baggage Arrival Management" (inside E4)
+E21. Capability "Catering Operation" (inside E5)
+E22. Capability "Airport Facilities" (inside E17)
+E23. Capability "Passenger Disruption" (inside E3)
+E24. Capability "Manage Bag Problems" (inside E4)
+E25. Capability "Load Planning" (inside E1)
+E26. Capability "Ramp Activities" (inside E17)
+E27. Capability "Plan Load Process" (inside E25)
+E28. Capability "Passenger Streams" (inside E3)
+E29. Capability "Baggage Tracking" (inside E4)
+E30. Capability "Manage Ground Transportation" (inside E17)
+E31. Capability "Control Load Process" (inside E25)
+E32. Capability "Lost Property" (inside E17)
+E33. Capability "Provide Load Information" (inside E25)
+E34. Capability "Equipment & Assets" (inside E17)
+
+Relationships:

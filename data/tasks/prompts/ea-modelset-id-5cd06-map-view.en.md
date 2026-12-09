@@ -1,0 +1,37 @@
+Draw the following ArchiMate diagram in ArchiMate Model Exchange File Format. It has 31 elements and 0 relationships.
+Title: Map View
+
+Elements:
+E1. Label "ArchiMate 3.0 Notation Overview - Low saturation color scheme"
+E2. Label "Main"
+E3. Label "Generated View for Portal Application"
+E4. Label "Generated View for Primitive Data Object"
+E5. Label "Generated View for Ecosystem Node"
+E6. Label "Generated View for Front End Application Service"
+E7. Label "Generated View for Business Object"
+E8. Label "Generated View for Trading Channel"
+E9. Label "Generated View for Blockchain Business Service"
+E10. Label "Generated View for Customer Business Role"
+E11. Label "Generated View for Network Process"
+E12. Label "Generated View for Business Object"
+E13. Label "Generated View for Delivery"
+E14. Label "Generated View for Parser Application"
+E15. Label "Generated View for Data Application Service"
+E16. Label "Generated View for Primitive Data Object"
+E17. Label "Generated View for Reject Process"
+E18. Label "Generated View for Application Component"
+E19. Label "Generated View for Global Chain Stream"
+E20. Label "Generated View for Solidity Kernel"
+E21. Label "Generated View for Smart Contract Process"
+E22. Label "Generated View for Solidity Kernel"
+E23. Label "Generated View for Contract Module"
+E24. Label "Generated View for Factory Module"
+E25. Label "Generated View for Contract Artifact"
+E26. Label "Generated View for OpenZeppelin Library"
+E27. Label "Generated View for Technology Interaction"
+E28. Label "Generated View for Application Logic"
+E29. Label "Generated View for Container Application"
+E30. Label "Generated View for Software Requirement"
+E31. Label "New Sketch"
+
+Relationships:

@@ -114,8 +114,8 @@ def test_uml_papyrus_reference_against_its_own_model():
     did = uml.diagrams(nf)[0][0]
     task = {"id": "atm", "language": "uml", "references": [{"notation": str(nf), "diagram": did}]}
     row, det = score(Path(str(ATM) + ".uml"), task)
-    assert row["relation_f1"] == 1.0 and row["element_f1"] > 0.95  # the model also holds one undrawn comment
-    assert det["readable"]["extra_elements"][0][0] == "Comment"
+    assert row["relation_f1"] == 1.0 and row["element_f1"] == 1.0  # its one undrawn Comment is not a diagram metaclass
+    assert det["readable"]["extra_elements"] == []
     assert row["syntax"] == 1.0
 
 
@@ -135,6 +135,25 @@ def test_uml_rule_final_state_outgoing():
     g = uml.read_xmi(write(t, ".uml"))
     bad = {c["rule"] for c in uml.rules(g) if not c["ok"]}
     assert "FinalState-no_outgoing_transitions" in bad
+
+
+def test_json_baseline_builder_round_trip():
+    """The JSON baseline's builder, fed the reference's own content, writes a schema-valid file that matches it."""
+    sys.path.insert(0, str(ROOT / "baselines"))
+    import build
+    for ref, language, view in ((A10, "bpmn", None), (ARCHI, "archimate", archimate.views(ARCHI)[0][0])):
+        g = bpmn.read(ref) if language == "bpmn" else archimate.read(ref, view)
+        parent = {c: p for p, c in g.nesting}
+        d = {"elements": [{"id": i, "type": n["type"].split("|")[0], "details": n["type"].split("|")[1:],
+                           "label": n["label"], "parent": parent.get(i)} for i, n in g.nodes.items()],
+             "relationships": [{"id": e["id"], "type": e["type"].split("|")[0], "details": e["type"].split("|")[1:],
+                                "source": e["source"], "target": e["target"], "label": e["label"]} for e in g.edges]}
+        f = tempfile.NamedTemporaryFile(suffix=".xml", delete=False)
+        f.write(build.build(language, d, "t").encode())
+        f.close()
+        task = {"id": "t", "language": language, "references": [{"file": str(ref), "view": view}]}
+        row, _ = score(f.name, task)
+        assert row["valid"] == 1 and row["element_f1"] == 1.0 and row["relation_f1"] == 1.0
 
 
 if __name__ == "__main__":

@@ -2,7 +2,7 @@
 
 ## 1. Every reference compared with itself
 
-781 of 781 test references score 1.0 on elements, relationships, nesting and layout.
+780 of 780 test references score 1.0 on elements, relationships, nesting and layout.
 
 ## 2. Agreement with expert grades (Mangler et al. 2023)
 
@@ -20,7 +20,7 @@
 | kind_match | 219 | 0.245 | 0.00025 |
 | kind_type_accuracy | 219 | 0.177 | 0.0086 |
 
-`kind_match` is the alternative pairing rule (BPMN activities pair with activities, events with events, gateways with gateways, by the supertype directly below tFlowNode in Semantic.xsd; exact type counted separately as `kind_type_accuracy`). It agrees less with the expert grades than pairing by exact type, so the scorer pairs by exact type.
+`kind_match` is the alternative pairing rule (BPMN activities pair with activities, events with events, gateways with gateways, by the supertype directly below tFlowNode in Semantic.xsd; exact type counted separately as `kind_type_accuracy`). It agrees less with the expert grades than pairing by exact type (the scorer's rule).
 
 Mean scores per expert grade:
 

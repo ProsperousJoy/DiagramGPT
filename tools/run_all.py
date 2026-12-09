@@ -4,8 +4,10 @@
   runs/<run_id>/run.json, log.jsonl
   runs/<run_id>/out/<task_id>.<lang>.<ext>   ext: .bpmn (BPMN 2.0 XML), .xml (ArchiMate exchange XML), .uml or .xmi (UML)
 
-The tasks are data/tasks/manifest.jsonl. Only tasks with a prompt in one of the run's languages (run.json "langs",
-default ["en"]) are part of the benchmark: a missing output for one of them scores 0 on everything. --all-tasks also
+The tasks are data/tasks/manifest.jsonl. Prompt languages (run.json "langs", default ["en"]): "en" and "id" are the
+template prompts every task has (scored against the reference they describe); "en-text" and "de-text" are the source
+descriptions some tasks have (scored against all their references). Every task with a prompt in one of the run's
+languages is part of the benchmark: a missing output scores 0 on everything. --all-tasks also
 scores outputs for tasks without a prompt (e.g. your own prompts). More than 5 LLM calls on a prompt = failure (all 0).
 
 Usage: python3 tools/run_all.py runs/<run_id> [--split test|dev] [--tasks GLOB] [--all-tasks]
@@ -59,7 +61,9 @@ def score_one(run, task, lang, log_entry):
     if isinstance(calls, (int, float)) and calls > MAX_CALLS:
         row.update({m: 0.0 for m in METRICS}, exists=True, failed=True, fail_reason=f"{calls} LLM calls > {MAX_CALLS}")
         return row, {}
-    r, detail = score(output_file(run, task, lang), task, log_entry.get("finish_reason"))
+    # a template prompt ("en", "id") describes the first reference; a source text ("en-text", ...) any of them
+    scored_task = task if lang.endswith("-text") else dict(task, references=task["references"][:1])
+    r, detail = score(output_file(run, task, lang), scored_task, log_entry.get("finish_reason"))
     row.update(r)
     m = detail.get("match") or {}
     row.update(n_out_elements=m.get("n_out_elements"), n_ref_elements=m.get("n_ref_elements"))

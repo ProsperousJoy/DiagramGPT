@@ -1,9 +1,14 @@
 #!/usr/bin/env python3
 """Build data/tasks/manifest.jsonl: one task per real reference diagram in data/sources.
 
-A task = a reference diagram (file + view/diagram), its source and licence, and a prompt only where the source itself
-provides the text: Mangler et al. 2023 (the process descriptions, copied unchanged) and Camunda BPMN for Research (the
-exercise sheets, text extracted from the PDF with pdftotext -layout, unchanged). No prompt is written by us.
+A task = a reference diagram (file + view/diagram), its source and licence, and its prompts:
+  "en", "id"            generated from the task's first reference diagram by one fixed template (template_prompt):
+                        every element with a number, its standard type and exact label, its container, and every
+                        relationship with its type and ends. Elements in reading order of the drawing (top to bottom,
+                        left to right) when it has positions, else in file order. No wording by hand.
+  "en-text", "de-text"  only where the source provides a description: Mangler et al. 2023 (copied unchanged) and
+                        Camunda BPMN for Research (exercise sheets, text from the PDF with pdftotext -layout, unchanged).
+Template prompts are scored against the first reference only (the one they describe); text prompts against all.
 
 split: "test" = curated sources; "dev" = the large collected pools (EA ModelSet and Lindholmen GitHub models), only
 models whose project carries an open licence.
@@ -45,8 +50,8 @@ def valid(language, path):
 tasks, used = [], set()
 
 
-def add(source, title, language, split, licence, references, g, prompts=None, extra=None):
-    tid = f"{source.split('/')[-1]}-{slug(title)}"
+def add(source, title, language, split, licence, references, g, prompts=None, extra=None, id_prefix=""):
+    tid = f"{source.split('/')[-1]}-{slug((id_prefix + '-' if id_prefix else '') + title)}"
     base, k = tid, 2
     while tid in used:
         tid, k = f"{base}-{k}", k + 1
@@ -55,8 +60,49 @@ def add(source, title, language, split, licence, references, g, prompts=None, ex
          "references": references, "prompts": prompts or {},
          "size": {"elements": len(g.nodes), "relationships": len(g.edges)}}
     t.update(extra or {})
+    for lang in ("en", "id"):
+        t["prompts"][lang] = prompt_file(tid, lang, template_prompt(g, language, title, lang))
     tasks.append(t)
     return tid
+
+
+FORMAT_NAME = {"bpmn": "BPMN 2.0 XML", "archimate": "ArchiMate Model Exchange File Format", "uml": "UML XMI"}
+TEMPLATE = {
+    "en": {"intro": "Draw the following {lang} diagram in {fmt}. It has {n} elements and {m} relationships.",
+           "title": "Title: {title}", "elements": "Elements:", "relationships": "Relationships:",
+           "nolabel": "(no label)", "inside": "(inside {p})", "rel": "{type} from {s} to {t}", "with": "with"},
+    "id": {"intro": "Gambarlah diagram {lang} berikut dalam {fmt}. Diagram ini memiliki {n} elemen dan {m} hubungan.",
+           "title": "Judul: {title}", "elements": "Elemen:", "relationships": "Hubungan:",
+           "nolabel": "(tanpa label)", "inside": "(di dalam {p})", "rel": "{type} dari {s} ke {t}", "with": "dengan"},
+}
+LANG_NAME = {"bpmn": "BPMN", "archimate": "ArchiMate", "uml": "UML"}
+
+
+def template_prompt(g, language, title, lang):
+    T = TEMPLATE[lang]
+    def fmt_type(typ):
+        base, *det = typ.split("|")
+        return base + (f" {T['with']} " + ", ".join(det) if det else "")
+    ids = list(g.nodes)
+    if all(g.nodes[i].get("bounds") for i in ids):
+        ids.sort(key=lambda i: (g.nodes[i]["bounds"][1], g.nodes[i]["bounds"][0]))
+    num = {i: f"E{k + 1}" for k, i in enumerate(ids)}
+    edges = [e for e in g.edges]
+    num.update({e["id"]: f"R{k + 1}" for k, e in enumerate(edges)})
+    parent = {c: p for p, c in g.nesting}
+    lines = [T["intro"].format(lang=LANG_NAME[language], fmt=FORMAT_NAME[language], n=len(ids), m=len(edges)),
+             T["title"].format(title=title), "", T["elements"]]
+    for i in ids:
+        n = g.nodes[i]
+        lab = f'"{n["label"]}"' if n["label"] else T["nolabel"]
+        inside = f' {T["inside"].format(p=num[parent[i]])}' if parent.get(i) in num else ""
+        lines.append(f"{num[i]}. {fmt_type(n['type'])} {lab}{inside}")
+    lines += ["", T["relationships"]]
+    for e in edges:
+        s, tg = num.get(e["source"], "?"), num.get(e["target"], "?")
+        lab = f' "{e["label"]}"' if e["label"] else ""
+        lines.append(f"{num[e['id']]}. {T['rel'].format(type=fmt_type(e['type']), s=s, t=tg)}{lab}")
+    return "\n".join(lines) + "\n"
 
 
 def prompt_file(tid, lang, text):
@@ -89,7 +135,7 @@ def main():
         text = (d.parent / f"{d.name}.txt").read_text()
         tid = add("bpmn/mangler-2023", d.name, "bpmn", "test", "CC BY 4.0", [{"file": rel(f)} for f in refs], g,
                   extra={"reference_grade": top, "references_schema_valid": all(valid("bpmn", f) for f in refs)})
-        tasks[-1]["prompts"]["en"] = prompt_file(tid, "en", text)
+        tasks[-1]["prompts"]["en-text"] = prompt_file(tid, "en-text", text)
     cam = S / "bpmn/camunda-bpmn-for-research/files/BPMN for Research"
     for lang, top in (("en", "English"), ("de", "German")):
         for ex in sorted(p for p in (cam / top).iterdir() if p.is_dir()):
@@ -100,7 +146,7 @@ def main():
             g = bpmn.read(sols[0])
             tid = add("bpmn/camunda-bpmn-for-research", f"{ex.name}-{lang}", "bpmn", "test", "research purposes",
                       [{"file": rel(f)} for f in sols], g)
-            tasks[-1]["prompts"][lang] = prompt_file(tid, lang, text)
+            tasks[-1]["prompts"][f"{lang}-text"] = prompt_file(tid, f"{lang}-text", text)
     for f in sorted((S / "bpmn/pmmc-2015/files/dataset1/models").glob("*.bpmn")):
         add("bpmn/pmmc-2015", f.stem, "bpmn", "test", "not stated", [{"file": rel(f)}], bpmn.read(f))
 
@@ -116,8 +162,8 @@ def main():
         prefix = f.stem.split("_")[0].split(" ")[0]
         for vid, g in archimate.read_views(f).items():
             if len(g.nodes) >= 2:
-                add(source, f"{prefix}-{names.get(vid) or vid}", "archimate", "test", lic,
-                    [{"file": rel(f), "view": vid}], g)
+                add(source, names.get(vid) or vid, "archimate", "test", lic,
+                    [{"file": rel(f), "view": vid}], g, id_prefix=prefix)
     meta = json.loads((S / "archimate/ea-modelset/files/dataset/dataset.json").read_text())["modelInfos"]
     lic_of = {m["id"]: m["license"] for m in meta}
     for d in sorted((S / "archimate/ea-modelset/files/dataset/processed-models").iterdir()):
@@ -133,8 +179,8 @@ def main():
             continue
         for vid, g in graphs.items():
             if 3 <= len(g.nodes) <= 120:
-                add("archimate/ea-modelset", f"{d.name[:8]}-{names.get(vid) or vid}", "archimate", "dev", lic,
-                    [{"file": rel(f), "view": vid}], g)
+                add("archimate/ea-modelset", names.get(vid) or vid, "archimate", "dev", lic,
+                    [{"file": rel(f), "view": vid}], g, id_prefix=d.name[:8])
 
     # ---------------- UML (Papyrus diagrams)
     for source, files, lic in [
@@ -164,8 +210,9 @@ def main():
             continue
         for did, g in graphs.items():
             if len(g.nodes) >= 5 and len(g.edges) >= 3:
-                add("uml/lindholmen", f"{owner}-{repo}-{g.extra.get('diagram') or did}", "uml", "dev", lic,
-                    [{"notation": rel(nf), "diagram": did}], g, extra={"diagram_type": g.extra.get("diagram_type")})
+                add("uml/lindholmen", g.extra.get("diagram") or did, "uml", "dev", lic,
+                    [{"notation": rel(nf), "diagram": did}], g, extra={"diagram_type": g.extra.get("diagram_type")},
+                    id_prefix=f"{owner}-{repo}")
 
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "manifest.jsonl").write_text("".join(json.dumps(t, ensure_ascii=False) + "\n" for t in tasks))
@@ -173,7 +220,8 @@ def main():
     c = Counter((t["split"], t["language"], t["source"]) for t in tasks)
     for k, v in sorted(c.items()):
         print(f"{k[0]:5} {k[1]:10} {k[2]:40} {v}")
-    print(len(tasks), "tasks;", sum(1 for t in tasks if t["prompts"]), "with a prompt from the source")
+    print(len(tasks), "tasks;", sum(1 for t in tasks if any(k.endswith("-text") for k in t["prompts"])),
+          "also with a description from the source")
 
 
 if __name__ == "__main__":

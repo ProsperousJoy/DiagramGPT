@@ -1,0 +1,40 @@
+Draw the following ArchiMate diagram in ArchiMate Model Exchange File Format. It has 14 elements and 20 relationships.
+Title: GP03 Dienstverlening naar klanten view
+
+Elements:
+E1. Label "Publiek kanaal voor klanten"
+E2. Label "Gemeentelijke Informatievoorziening"
+E3. ApplicationComponent "Webcontentpublicatie- en beheercomponent"
+E4. ApplicationComponent "Bestuur- en Raadsinformatiecomponent"
+E5. ApplicationComponent "Open-data-portaalcomponent"
+E6. Label "Besloten kanaal voor klanten"
+E7. ApplicationComponent "Mijngemeentecomponent"
+E8. ApplicationComponent "Zaakregistratiecomponent"
+E9. ApplicationComponent "Specifiek zaakafhandelcomponent"
+E10. ApplicationComponent "Generiek zaakafhandelcomponent"
+E11. ApplicationComponent "E-formulieren publicatie-en-beheercomponent"
+E12. ApplicationComponent "Gemeentelijke servicebuscomponent"
+E13. ApplicationComponent "Gegevensmagazijncomponent"
+E14. ApplicationComponent "Basisregistraties en landelijke voorzieningen"
+
+Relationships:
+R1. Flow from E11 to E12 "3a. aanvraag product of dienst"
+R2. Flow from E10 to E8 "registratie aanvraag product of dienst"
+R3. Flow from E10 to E8 "inzien en bijwerken van zaken"
+R4. Flow from E9 to E12 "publicatie van open data"
+R5. Flow from E9 to E8 "registratie aanvraag product of dienst"
+R6. Flow from E9 to E8 "inzien en bijwerken van zaken"
+R7. Flow from E9 to E12
+R8. Flow from E9 to E12 "inzage en bijwerken van gegevens"
+R9. Flow from E12 to E11 "pre-fill gegevens"
+R10. Flow from E12 to E9 "registratie aanvraag product of dienst"
+R11. Flow from E12 to E10 "3b. aanvraag product of dienst"
+R12. Flow from E12 to E7 "inzage en bijwerken gegevens"
+R13. Flow from E12 to E7 "inzage in lopende zaken en aanvragen"
+R14. Flow from E3 to E3 "publicatie van publlieke ongestructureerde content"
+R15. Flow from E13 to E12 "Levering basisgegevens"
+R16. Flow from E13 to E12 "inzage in gegevens"
+R17. Flow from E8 to E12 "inzage in lopende zaken en aanvragen"
+R18. Flow from E4 to E3 "aanleveren publieke content"
+R19. Flow from E12 to E5 "publicatie van publieke gestructureerde content"
+R20. Flow from E14 to E12 "pre-fill gegevens"

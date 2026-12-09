@@ -117,6 +117,7 @@ def main(argv=None):
                 continue
             splits = splits_present(src)
             print(f"scoring {branch}:{rid} splits={splits}", flush=True)
+            shutil.rmtree(dst, ignore_errors=True)  # no stale summaries from an older harness
             for split in splits:
                 args = [str(src), "--split", split]
                 run_all.main(args)

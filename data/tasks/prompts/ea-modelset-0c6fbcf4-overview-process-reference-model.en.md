@@ -1,0 +1,78 @@
+Draw the following ArchiMate diagram in ArchiMate Model Exchange File Format. It has 72 elements and 0 relationships.
+Title: Overview - Process Reference Model
+
+Elements:
+E1. Container "Acquisition Process Group"
+E2. Container "Systems Engineering Process Group"
+E3. Container "Management Process Group"
+E4. BusinessFunction "ACQ.3 Contract Agreement" (inside E1)
+E5. Label "Overview - ACQ.3 Contract Agreement" (inside E4)
+E6. BusinessFunction "SYS.1 Requirements Elicitation" (inside E2)
+E7. Label "Overview - SYS.1 Requirements Elicitation" (inside E6)
+E8. BusinessFunction "MAN.3 Project Management" (inside E3)
+E9. Label "Overview - MAN.3 Project Management" (inside E8)
+E10. BusinessFunction "MAN.5 Risk Management" (inside E3)
+E11. Label "Overview - MAN.5 Risk Management" (inside E10)
+E12. BusinessFunction "ACQ.4 Supplier Monitoring" (inside E1)
+E13. Label "Overview - ACQ.4 Supplier Monitoring" (inside E12)
+E14. BusinessFunction "SYS.2 System Requirements Analysis" (inside E2)
+E15. Label "Overview - SYS.2 System Requirements Analysis" (inside E14)
+E16. BusinessFunction "SYS.5 System Qualification Test" (inside E2)
+E17. Label "Overview - SYS.5 System Qualification Test" (inside E16)
+E18. BusinessFunction "MAN.6 Measurement" (inside E3)
+E19. Label "Overview - MAN.6 Measurement" (inside E18)
+E20. BusinessFunction "ACQ.11 Technical Requirements" (inside E1)
+E21. Label "Overview - ACQ.11 Technical Requirements" (inside E20)
+E22. BusinessFunction "SYS.3 System Architectural Design" (inside E2)
+E23. Label "Overview - SYS.3 System Architectural Design" (inside E22)
+E24. BusinessFunction "SYS.4 System Integration and Integration Test" (inside E2)
+E25. Label "Overview - SYS.4 System Integration and Integration Test" (inside E24)
+E26. BusinessFunction "ACQ.12 Legal and Administrative Requirements" (inside E1)
+E27. Label "Overview - ACQ.12 Legal and Administrative Requirements" (inside E26)
+E28. Container "Software Engineering Process Group"
+E29. BusinessFunction "SWE.1 Software Requirements Analysis" (inside E28)
+E30. Label "Overview - SWE.1 Software Requirements Analysis" (inside E29)
+E31. BusinessFunction "SWE.6 Software Qualification Test" (inside E28)
+E32. Label "Overview - SWE.6 Software Qualification Test" (inside E31)
+E33. BusinessFunction "ACQ.13 Project Requirements" (inside E1)
+E34. Label "Overview - ACQ.13 Project Requirements" (inside E33)
+E35. BusinessFunction "SWE.2 Software Architectural Design" (inside E28)
+E36. Label "Overview - SWE.2 Software Architectural Design" (inside E35)
+E37. BusinessFunction "SWE.5 Software Integration and Integration Test" (inside E28)
+E38. Label "Overview - SWE.5 Software Integration and Integration Test" (inside E37)
+E39. BusinessFunction "ACQ.14 Request for Proposals" (inside E1)
+E40. Label "Overview - ACQ.14 Request for Proposals" (inside E39)
+E41. Container "Reuse Process Group"
+E42. BusinessFunction "SWE.3 Software Detailed Design and Unit Construction" (inside E28)
+E43. Label "Overview - SWE.3 Software Detailed Design and Unit Construction" (inside E42)
+E44. BusinessFunction "SWE.4 Software Unit Verification" (inside E28)
+E45. Label "Overview - SWE.4 Software Unit Verification" (inside E44)
+E46. BusinessFunction "ACQ.15 Supplier Qualification" (inside E1)
+E47. Label "Overview - ACQ.15 Supplier Qualification" (inside E46)
+E48. BusinessFunction "REU.2 Reuse Program Management" (inside E41)
+E49. Label "Overview - REU.2 Reuse Program Management" (inside E48)
+E50. Container "Supply Process Group"
+E51. Container "Supporting Process Group"
+E52. BusinessFunction "SPL.1 Supplier Tendering" (inside E50)
+E53. Label "Overview - SPL.1 Supplier Tendering" (inside E52)
+E54. BusinessFunction "SUP.1 Quality Assurance" (inside E51)
+E55. Label "Overview - SUP.1 Quality Assurance" (inside E54)
+E56. BusinessFunction "SUP.2 Verification" (inside E51)
+E57. Label "Overview - SUP.2 Verification" (inside E56)
+E58. BusinessFunction "SUP.4 Joint Review" (inside E51)
+E59. Label "Overview - SUP.4 Joint Review" (inside E58)
+E60. BusinessFunction "SUP.7 Documentation" (inside E51)
+E61. Label "Overview - SUP.7 Documentation" (inside E60)
+E62. Container "Process Improvement Process Group"
+E63. BusinessFunction "PIM.3 Process Improvement" (inside E62)
+E64. Label "Overview - PIM.3 Process Improvement" (inside E63)
+E65. BusinessFunction "SPL.2 Product Release" (inside E50)
+E66. Label "Overview - SPL.2 Product Release" (inside E65)
+E67. BusinessFunction "SUP.8 Configuration Management" (inside E51)
+E68. Label "Overview - SUP.8 Configuration Management" (inside E67)
+E69. BusinessFunction "SUP.9 Problem Resolution Management" (inside E51)
+E70. Label "Overview - SUP.9 Problem Resolution Management" (inside E69)
+E71. BusinessFunction "SUP.10 Change Request Management" (inside E51)
+E72. Label "Overview - SUP.10 Change Request Management" (inside E71)
+
+Relationships:

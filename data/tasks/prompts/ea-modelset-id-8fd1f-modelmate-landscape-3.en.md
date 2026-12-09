@@ -1,0 +1,72 @@
+Draw the following ArchiMate diagram in ArchiMate Model Exchange File Format. It has 62 elements and 4 relationships.
+Title: ModelMate Landscape 3
+
+Elements:
+E1. Container "Ingestion"
+E2. Container "Pure Modeling & Layout"
+E3. Container "Program & Project Management"
+E4. Container "Operations Management"
+E5. SystemSoftware "CMDB" (inside E1)
+E6. SystemSoftware "PPM Solution" (inside E3)
+E7. SystemSoftware "ITSM Solution" (inside E4)
+E8. SystemSoftware "Archi" (inside E2)
+E9. SystemSoftware "OMS/MSCC" (inside E1)
+E10. SystemSoftware "IT4IT Solution" (inside E3)
+E11. SystemSoftware "ITIL Solution" (inside E4)
+E12. Container "Modeling, Layout & Visualization"
+E13. SystemSoftware "ModelMate Scanners" (inside E1)
+E14. SystemSoftware "BiZZdesign Enteprise Studio" (inside E12)
+E15. SystemSoftware "SPARX Enterprise Architect" (inside E12)
+E16. SystemSoftware "Microsoft SharePoint" (inside E3)
+E17. SystemSoftware "ServiceNow" (inside E4)
+E18. SystemSoftware "SAP Config Manager" (inside E1)
+E19. SystemSoftware "Troux" (inside E12)
+E20. SystemSoftware "Mega" (inside E12)
+E21. SystemSoftware "MAP Toolkit" (inside E1)
+E22. SystemSoftware "Vulture for SharePoint" (inside E1)
+E23. Container "Custom Mobile & Web Apps"
+E24. SystemSoftware "Microsoft PowerApps & PowerFlow" (inside E23)
+E25. SystemSoftware "C#/VB.Net, Java, Node.js" (inside E23)
+E26. SystemSoftware "BP Discovery" (inside E1)
+E27. SystemSoftware "Azure Config Manager/Explorer" (inside E1)
+E28. Container "Data Science"
+E29. SystemSoftware "Salesforce ModelMate Scanner" (inside E1)
+E30. SystemSoftware "Microsoft Power BI" (inside E28)
+E31. SystemSoftware "R Studio" (inside E28)
+E32. SystemSoftware "AWS ModelMate Scanner" (inside E1)
+E33. SystemSoftware "Tableau" (inside E28)
+E34. SystemSoftware "Domo" (inside E28)
+E35. SystemSoftware ".NET Application Scanner" (inside E1)
+E36. SystemSoftware "Microsoft Excel" (inside E28)
+E37. SystemSoftware "Linkurious Graph Viz" (inside E28)
+E38. SystemSoftware "SQL DDL" (inside E1)
+E39. SystemSoftware "Azure Machine Learning" (inside E28)
+E40. SystemSoftware "Neo4j Browser" (inside E28)
+E41. SystemSoftware "ERwin Enterprise Data" (inside E1)
+E42. SystemSoftware "Splunk" (inside E28)
+E43. Container "Continuous Transformation Framework"
+E44. BusinessProcess "1. Listen & Learn" (inside E43)
+E45. BusinessProcess "2. Knowledge > New Designs" (inside E43)
+E46. BusinessProcess "3. Plan & Act" (inside E43)
+E47. BusinessProcess "4. Transformative Change > New Outcomes" (inside E43)
+E48. BusinessProcess "..." (inside E43)
+E49. Container "ModelMate Open Hybrid Repository (MOHR)"
+E50. Artifact "ArchiMate Exchange File Format" (inside E49)
+E51. TechnologyInterface "OData/XML" (inside E49)
+E52. SystemSoftware "C#" (inside E49)
+E53. TechnologyInterface "SQL SPROC" (inside E49)
+E54. SystemSoftware "Python" (inside E49)
+E55. SystemSoftware "R for Statistical Analysis" (inside E49)
+E56. SystemSoftware "Cypher Graph Language" (inside E49)
+E57. TechnologyInterface "ModelMate API" (inside E49)
+E58. TechnologyInterface "Neo4j API" (inside E49)
+E59. TechnologyFunction "ModelMate Entity Manager" (inside E49)
+E60. TechnologyFunction "Neo4j Graph Model" (inside E49)
+E61. SystemSoftware "Microsoft SQL Server" (inside E49)
+E62. SystemSoftware "Neo4j Graph Database Server" (inside E49)
+
+Relationships:
+R1. Flow from E45 to E46
+R2. Flow from E44 to E45
+R3. Flow from E47 to E48
+R4. Flow from E46 to E47

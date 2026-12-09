@@ -7,7 +7,7 @@ Benchmark for local LLMs (16 GB or less) that generate BPMN, ArchiMate and UML d
 | Folder | Contents |
 | --- | --- |
 | `data/sources/` | The real diagrams: original files unchanged, with source, version and licence per folder ([overview](data/sources/README.md)) |
-| `data/tasks/` | `manifest.jsonl` (one task per reference diagram, split test/dev) and `prompts/` (only texts the sources provide) |
+| `data/tasks/` | `manifest.jsonl` (one task per reference diagram, split test/dev) and `prompts/` (`en`/`id` generated from the reference by one fixed template; `en-text`/`de-text` the sources' own descriptions) |
 | `schema/` | Official XSDs (OMG BPMN 2.0.2, Open Group ArchiMate exchange format) and the ArchiMate relationship table ([provenance](schema/README.md)) |
 | `tools/xmlscore/` | The scorer: readers for BPMN / ArchiMate / UML XML, pairing, syntactic accuracy |
 | `tools/` | `run_all.py` (score a run), `make_tasks.py` (build the manifest), `validate_scoring.py`, leaderboard |
@@ -43,8 +43,8 @@ Never commit the PDFs (already in `.gitignore`; the licences forbid it).
 
 ### 4. Score a run
 ```bash
-python3 tools/run_all.py runs/<run_id> --split test          # tasks with a prompt in the run's languages
-python3 tools/run_all.py runs/<run_id> --split dev --all-tasks   # also outputs for tasks without a prompt
+python3 tools/run_all.py runs/<run_id> --split test               # every task, in the run's prompt languages
+python3 tools/run_all.py runs/<run_id> --split dev --tasks 'miwg-*' # a subset
 python3 tools/leaderboard.py --split test
 ```
 Writes `runs/<run_id>/scores.<split>.csv` (one row per prompt), `summary`, `report` and `details` (what paired, what
@@ -64,8 +64,21 @@ embedding model (~240 MB) to `~/.cache/diagramgpt/`.
 A missing output scores 0. More than 5 LLM calls on one prompt is a failure (0 on everything).
 
 ### 5. Control baselines
-`baselines/` still produces draw.io from the old version of this benchmark and has to be updated to the output formats
-above before it can be scored.
+Three fixed approaches every idea should beat, one LLM call per prompt, against any local OpenAI-compatible server
+(llama.cpp `llama-server`, Ollama, LM Studio):
+
+| `--method` | What it does |
+| --- | --- |
+| `plain` | prompt + the format's rules and type names; the model writes the XML |
+| `constrained` | same, but a GBNF grammar forces well-formed XML with the format's own element names (llama.cpp only) |
+| `json` | the model lists elements and relationships as JSON (schema-constrained); code writes the XML and lays it out |
+
+```bash
+llama-server -m <model>.gguf -c 16384 --port 8080
+python3 baselines/run_baseline.py --method plain --model <name> --person A --profile gpu --split dev --langs en,id
+python3 tools/run_all.py runs/A-<name>-plain-greedy --split dev
+```
+Ollama: add `--endpoint http://localhost:11434/v1` (plain and json only). Re-running resumes.
 
 ### 6. Live leaderboard
 Push your run folder (`runs/<run_id>/` with `out/`, `run.json`, `log.jsonl`) to your branch. A GitHub Action scores it

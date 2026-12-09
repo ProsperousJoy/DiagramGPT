@@ -2,12 +2,14 @@
 and well-formedness rules quoted from the OMG's UML.xmi (UML 2.5.1, formal/2017-12-05).
 
 Reading. Metaclass names come from xmi:type ("uml:Class" -> "Class"), ids are xmi:id; nothing is renamed.
-- Reference diagram (Papyrus): nodes = the model elements the diagram's shapes show (notation:Shape/Node with
-  <element href="model.uml#id">); edges = the relationships its connectors show (notation:Connector/Edge).
-- Model output (XMI without a diagram): nodes = elements whose metaclass real diagrams draw as shapes, except the
-  file's top-level Model/Package that contains everything; edges = elements whose metaclass real diagrams draw as
-  connectors. Both lists are counted from every Papyrus diagram in data/sources
-  (schema/rules/uml/drawn_metaclasses.json, written by tools/build_uml_drawn.py).
+- Which metaclasses count as diagram elements (for references and outputs alike): those whose elements real diagrams
+  draw in most models (median share >= 1/2 over the Papyrus models in data/sources, each model one vote;
+  schema/rules/uml/drawn_metaclasses.json, written by tools/build_uml_drawn.py). E.g. State, Lifeline, ControlFlow are
+  in; MessageOccurrenceSpecification and Property (mostly undrawn association ends) are out.
+- Reference diagram (Papyrus): nodes = the model elements of those metaclasses the diagram's shapes show
+  (notation:Shape/Node with <element href="model.uml#id">); edges = the relationships its connectors show.
+- Model output (XMI without a diagram): nodes = all its elements of those metaclasses, except the file's top-level
+  Model/Package; edges = its relationships of those metaclasses.
 - Node type = metaclass; Pseudostate adds its kind (default "initial"), Message adds messageSort (default "synchCall"),
   Association adds the aggregation of its ends when it is not "none" (defaults from UML.xmi): each changes the symbol.
 - Edge ends, from the UML 2.5.1 metamodel properties: Generalization: owner -> general; Association, Extension,
@@ -237,6 +239,7 @@ def read_papyrus_all(notation_path):
     nroot = parse(notation_path).getroot()
     models = _Models(Path(notation_path).parent)
     models.load(Path(notation_path).with_suffix(".uml").name)  # the model with the same name first
+    shapes, connectors = load_drawn()
     out = {}
     for d in (e for e in elements(nroot) if local(e) == "Diagram"):
         g = Graph("uml")
@@ -253,11 +256,11 @@ def read_papyrus_all(notation_path):
                 continue
             mc, i = metaclass(el), xattr(el, "id")
             if vt in ("notation:Shape", "notation:Node"):
-                if mc not in EDGE_METACLASSES and i not in g.nodes:
+                if mc in shapes and i not in g.nodes:
                     g.nodes[i] = {"type": node_type(el, mc), "label": _label(el), "bounds": None}
-            elif mc in EDGE_METACLASSES:
+            elif mc in connectors:
                 rels[i] = el
-            else:
+            elif mc not in EDGE_METACLASSES:
                 g.notes.append(f"connector shows a {mc} ({i}), which is not a relationship; skipped")
         for i, el in rels.items():
             mc = metaclass(el)
@@ -460,14 +463,27 @@ def _is_href(el, prop, r):
 
 
 def build_drawn(notation_files):
-    """Count the metaclasses that Papyrus diagrams draw as shapes and as connectors."""
-    shapes, connectors, n = defaultdict(int), defaultdict(int), 0
+    """For each metaclass and each model (the .uml next to a .notation file): the share of that model's elements of the
+    metaclass that its diagrams draw (as shapes; relationships as connectors). Each model is one vote: a metaclass
+    counts as a diagram element when the median share over the models containing it is at least one half."""
+    import statistics
+    per_s, per_c, n = defaultdict(list), defaultdict(list), 0
     for f in notation_files:
+        model = Path(f).with_suffix(".uml")
+        if not model.exists():
+            continue
         try:
-            root = parse(f).getroot()
+            root, mroot = parse(f).getroot(), parse(model).getroot()
         except etree.XMLSyntaxError:
             continue
         n += 1
+        ids, inst = {}, defaultdict(int)
+        for el in elements(mroot):
+            mc, i = metaclass(el), xattr(el, "id")
+            if mc and i:
+                ids[i] = mc
+                inst[mc] += 1
+        seen_s, seen_c = set(), set()
         for v in root.iter():
             if not isinstance(v.tag, str):
                 continue
@@ -475,13 +491,25 @@ def build_drawn(notation_files):
             e = v.find("element")
             if e is None or vt not in ("notation:Shape", "notation:Node", "notation:Connector", "notation:Edge"):
                 continue
-            t = xattr(e, "type") or ""
-            if not t.startswith("uml:"):
-                continue
-            mc = t[4:]
-            if vt in ("notation:Shape", "notation:Node") and mc not in EDGE_METACLASSES:
-                shapes[mc] += 1
-            elif vt in ("notation:Connector", "notation:Edge") and mc in EDGE_METACLASSES:
-                connectors[mc] += 1
-    return {"files": n, "shapes": dict(sorted(shapes.items(), key=lambda kv: -kv[1])),
-            "connectors": dict(sorted(connectors.items(), key=lambda kv: -kv[1]))}
+            href = e.get("href") or ""
+            if href.startswith(model.name + "#") and href.split("#", 1)[1] in ids:
+                (seen_s if vt in ("notation:Shape", "notation:Node") else seen_c).add(href.split("#", 1)[1])
+        drawn_s, drawn_c = defaultdict(int), defaultdict(int)
+        for i in seen_s:
+            drawn_s[ids[i]] += 1
+        for i in seen_c:
+            drawn_c[ids[i]] += 1
+        for mc, k in inst.items():
+            if mc in EDGE_METACLASSES:
+                per_c[mc].append(drawn_c[mc] / k)
+            else:
+                per_s[mc].append(drawn_s[mc] / k)
+
+    def table(per):
+        rows = {mc: {"models": len(v), "median_share": round(statistics.median(v), 3)} for mc, v in per.items()
+                if any(v)}
+        return dict(sorted(rows.items(), key=lambda kv: -kv[1]["models"]))
+    ts, tc = table(per_s), table(per_c)
+    return {"files": n, "shapes": [mc for mc, v in ts.items() if v["median_share"] >= 0.5],
+            "connectors": [mc for mc, v in tc.items() if v["median_share"] >= 0.5],
+            "counts_shapes": ts, "counts_connectors": tc}
