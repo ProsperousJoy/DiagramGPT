@@ -1,0 +1,5 @@
+Universitas Cahaya Nusantara (UCN) admits new students in three waves each year. Create a BPMN process diagram of how an applicant goes from registration to enrolment.
+
+The process starts when the application is received ("Application received"). The applicant must "Register online" and then "Upload documents". Admissions staff "Verify documents" and then decide "Documents valid?". If the documents are not valid, the application ends with "Application rejected". If they are valid, the applicant "Pay registration fee", and the finance office "Confirm payment".
+
+After payment, the process branches at "Program type?". For a program with an entrance test, the applicant "Take entrance test"; for a creative program, the portfolio is reviewed with "Review portfolio". Both branches join again in an unlabelled merge gateway. The staff then "Announce result" and decide "Accepted?". If the applicant is not accepted, the process ends with "Not accepted". If accepted, the applicant must "Re-register" and the registry then "Issue NIM", which ends with "Student enrolled".

@@ -1,0 +1,151 @@
+{
+ "diagram_type": "bpmn_basic",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "startEvent",
+   "label": "",
+   "parent": null,
+   "label_id": ""
+  },
+  {
+   "id": "n2",
+   "type": "task",
+   "label": "detected a number of personnel requirements",
+   "parent": null,
+   "label_id": "mengidentifikasi sejumlah kebutuhan personel"
+  },
+  {
+   "id": "n3",
+   "type": "task",
+   "label": "report the vacancy",
+   "parent": null,
+   "label_id": "melaporkan lowongan"
+  },
+  {
+   "id": "n4",
+   "type": "task",
+   "label": "get the job description for review",
+   "parent": null,
+   "label_id": "menerima deskripsi pekerjaan untuk ditinjau"
+  },
+  {
+   "id": "n5",
+   "type": "task",
+   "label": "advertized it",
+   "parent": null,
+   "label_id": "mengiklankannya"
+  },
+  {
+   "id": "n6",
+   "type": "exclusiveGateway",
+   "label": "",
+   "parent": null,
+   "label_id": ""
+  },
+  {
+   "id": "n7",
+   "type": "task",
+   "label": "ask corrections",
+   "parent": null,
+   "label_id": "meminta koreksi"
+  },
+  {
+   "id": "n8",
+   "type": "task",
+   "label": "approve the job description",
+   "parent": null,
+   "label_id": "menyetujui deskripsi pekerjaan"
+  },
+  {
+   "id": "n9",
+   "type": "endEvent",
+   "label": "",
+   "parent": null,
+   "label_id": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "sequenceFlow",
+   "source": "n2",
+   "target": "n3",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e2",
+   "type": "sequenceFlow",
+   "source": "n3",
+   "target": "n4",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e3",
+   "type": "sequenceFlow",
+   "source": "n4",
+   "target": "n6",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e4",
+   "type": "sequenceFlow",
+   "source": "n6",
+   "target": "n7",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e5",
+   "type": "sequenceFlow",
+   "source": "n6",
+   "target": "n8",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e6",
+   "type": "sequenceFlow",
+   "source": "n7",
+   "target": "n4",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e7",
+   "type": "sequenceFlow",
+   "source": "n8",
+   "target": "n5",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e8",
+   "type": "sequenceFlow",
+   "source": "n1",
+   "target": "n2",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e9",
+   "type": "sequenceFlow",
+   "source": "n5",
+   "target": "n9",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  }
+ ]
+}

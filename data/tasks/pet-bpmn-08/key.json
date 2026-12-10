@@ -1,0 +1,163 @@
+{
+ "diagram_type": "bpmn_advanced",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "startEvent",
+   "label": "",
+   "parent": "n3",
+   "label_id": ""
+  },
+  {
+   "id": "n2",
+   "type": "pool",
+   "label": "Process",
+   "parent": null,
+   "label_id": "Proses"
+  },
+  {
+   "id": "n3",
+   "type": "lane",
+   "label": "EC",
+   "parent": "n2",
+   "label_id": "EC"
+  },
+  {
+   "id": "n4",
+   "type": "lane",
+   "label": "INQ",
+   "parent": "n2",
+   "label_id": "INQ"
+  },
+  {
+   "id": "n5",
+   "type": "lane",
+   "label": "IP",
+   "parent": "n2",
+   "label_id": "IP"
+  },
+  {
+   "id": "n6",
+   "type": "task",
+   "label": "tells about the change of his master data",
+   "parent": "n3",
+   "label_id": "memberitahukan perubahan data induknya"
+  },
+  {
+   "id": "n7",
+   "type": "task",
+   "label": "notifies the change",
+   "parent": "n4",
+   "label_id": "memberitahukan perubahan"
+  },
+  {
+   "id": "n8",
+   "type": "task",
+   "label": "checks",
+   "parent": "n5",
+   "label_id": "memeriksa"
+  },
+  {
+   "id": "n9",
+   "type": "task",
+   "label": "confirmes the changes of the INQ",
+   "parent": "n5",
+   "label_id": "mengonfirmasi perubahan dari INQ"
+  },
+  {
+   "id": "n10",
+   "type": "exclusiveGateway",
+   "label": "",
+   "parent": "n5",
+   "label_id": ""
+  },
+  {
+   "id": "n11",
+   "type": "task",
+   "label": "rejectes the changes of the INQ",
+   "parent": "n5",
+   "label_id": "menolak perubahan dari INQ"
+  },
+  {
+   "id": "n12",
+   "type": "endEvent",
+   "label": "",
+   "parent": "n5",
+   "label_id": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "sequenceFlow",
+   "source": "n6",
+   "target": "n7",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e2",
+   "type": "sequenceFlow",
+   "source": "n7",
+   "target": "n8",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e3",
+   "type": "sequenceFlow",
+   "source": "n8",
+   "target": "n10",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e4",
+   "type": "sequenceFlow",
+   "source": "n10",
+   "target": "n9",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e5",
+   "type": "sequenceFlow",
+   "source": "n10",
+   "target": "n11",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e6",
+   "type": "sequenceFlow",
+   "source": "n1",
+   "target": "n6",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e7",
+   "type": "sequenceFlow",
+   "source": "n9",
+   "target": "n12",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e8",
+   "type": "sequenceFlow",
+   "source": "n11",
+   "target": "n12",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  }
+ ]
+}

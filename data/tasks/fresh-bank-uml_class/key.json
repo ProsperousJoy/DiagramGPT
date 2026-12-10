@@ -1,0 +1,532 @@
+{
+ "diagram_type": "uml_class",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "abstractClass",
+   "label": "Customer",
+   "label_id": "Nasabah",
+   "parent": null,
+   "attributes": [
+    "nik: String",
+    "name: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n2",
+   "type": "class",
+   "label": "Individual Customer",
+   "label_id": "Nasabah Perorangan",
+   "parent": null,
+   "attributes": [
+    "birthDate: Date"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n3",
+   "type": "class",
+   "label": "Micro Business Owner",
+   "label_id": "Pemilik Usaha Mikro",
+   "parent": null,
+   "attributes": [
+    "businessName: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n4",
+   "type": "class",
+   "label": "Savings Account",
+   "label_id": "Rekening Tabungan",
+   "parent": null,
+   "attributes": [
+    "accountNo: String",
+    "balance: Decimal"
+   ],
+   "operations": [
+    "credit(amount)"
+   ]
+  },
+  {
+   "id": "n5",
+   "type": "class",
+   "label": "Loan Application",
+   "label_id": "Permohonan Kredit",
+   "parent": null,
+   "attributes": [
+    "applicationId: String",
+    "amount: Decimal",
+    "submittedOn: Date"
+   ],
+   "operations": [
+    "submit()"
+   ]
+  },
+  {
+   "id": "n6",
+   "type": "enumeration",
+   "label": "Loan Status",
+   "label_id": "Status Kredit",
+   "parent": null,
+   "attributes": [
+    "DRAFT",
+    "SUBMITTED",
+    "UNDER_REVIEW",
+    "APPROVED",
+    "REJECTED"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n7",
+   "type": "class",
+   "label": "Collateral",
+   "label_id": "Agunan",
+   "parent": null,
+   "attributes": [
+    "type: String",
+    "value: Decimal"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n8",
+   "type": "class",
+   "label": "Credit Score",
+   "label_id": "Skor Kredit",
+   "parent": null,
+   "attributes": [
+    "score: Integer"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n9",
+   "type": "class",
+   "label": "Approval Decision",
+   "label_id": "Keputusan Persetujuan",
+   "parent": null,
+   "attributes": [
+    "approved: Boolean",
+    "decidedOn: Date"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n10",
+   "type": "class",
+   "label": "Loan Contract",
+   "label_id": "Perjanjian Kredit",
+   "parent": null,
+   "attributes": [
+    "contractNo: String",
+    "signedOn: Date"
+   ],
+   "operations": [
+    "sign()"
+   ]
+  },
+  {
+   "id": "n11",
+   "type": "class",
+   "label": "Repayment Schedule",
+   "label_id": "Jadwal Angsuran",
+   "parent": null,
+   "attributes": [
+    "tenorMonths: Integer"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n12",
+   "type": "class",
+   "label": "Installment",
+   "label_id": "Angsuran",
+   "parent": null,
+   "attributes": [
+    "dueDate: Date",
+    "amount: Decimal"
+   ],
+   "operations": [
+    "pay()"
+   ]
+  },
+  {
+   "id": "n13",
+   "type": "class",
+   "label": "Disbursement",
+   "label_id": "Pencairan",
+   "parent": null,
+   "attributes": [
+    "amount: Decimal",
+    "date: Date"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n14",
+   "type": "class",
+   "label": "Insurance Policy",
+   "label_id": "Polis Asuransi",
+   "parent": null,
+   "attributes": [
+    "policyNo: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n15",
+   "type": "abstractClass",
+   "label": "Bank Employee",
+   "label_id": "Pegawai Bank",
+   "parent": null,
+   "attributes": [
+    "employeeId: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n16",
+   "type": "class",
+   "label": "Customer Service",
+   "label_id": "Layanan Nasabah",
+   "parent": null,
+   "attributes": [],
+   "operations": []
+  },
+  {
+   "id": "n17",
+   "type": "class",
+   "label": "Account Officer",
+   "label_id": "Account Officer",
+   "parent": null,
+   "attributes": [],
+   "operations": [
+    "surveyCollateral()"
+   ]
+  },
+  {
+   "id": "n18",
+   "type": "class",
+   "label": "Credit Analyst",
+   "label_id": "Analis Kredit",
+   "parent": null,
+   "attributes": [],
+   "operations": [
+    "scoreCredit()"
+   ]
+  },
+  {
+   "id": "n19",
+   "type": "class",
+   "label": "Branch Manager",
+   "label_id": "Kepala Cabang",
+   "parent": null,
+   "attributes": [
+    "approvalLimit: Decimal"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n20",
+   "type": "class",
+   "label": "Branch",
+   "label_id": "Cabang",
+   "parent": null,
+   "attributes": [
+    "branchCode: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n21",
+   "type": "class",
+   "label": "Credit Committee",
+   "label_id": "Komite Kredit",
+   "parent": null,
+   "attributes": [],
+   "operations": []
+  },
+  {
+   "id": "n22",
+   "type": "interface",
+   "label": "Credit Bureau Service",
+   "label_id": "Layanan Biro Kredit",
+   "parent": null,
+   "operations": [
+    "queryHistory(nik)"
+   ]
+  },
+  {
+   "id": "n23",
+   "type": "class",
+   "label": "SLIK Adapter",
+   "label_id": "Adapter SLIK",
+   "parent": null
+  },
+  {
+   "id": "n24",
+   "type": "interface",
+   "label": "Identity Verification Service",
+   "label_id": "Layanan Verifikasi Identitas",
+   "parent": null,
+   "operations": [
+    "verifyEKtp(nik)"
+   ]
+  },
+  {
+   "id": "n25",
+   "type": "class",
+   "label": "Dukcapil Adapter",
+   "label_id": "Adapter Dukcapil",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "generalization",
+   "source": "n2",
+   "target": "n1",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "generalization",
+   "source": "n3",
+   "target": "n1",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "generalization",
+   "source": "n16",
+   "target": "n15",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "generalization",
+   "source": "n17",
+   "target": "n15",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "generalization",
+   "source": "n18",
+   "target": "n15",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "generalization",
+   "source": "n19",
+   "target": "n15",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "realization",
+   "source": "n23",
+   "target": "n22",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "realization",
+   "source": "n25",
+   "target": "n24",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "composition",
+   "source": "n10",
+   "target": "n11",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "composition",
+   "source": "n11",
+   "target": "n12",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "composition",
+   "source": "n5",
+   "target": "n8",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "aggregation",
+   "source": "n20",
+   "target": "n15",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "aggregation",
+   "source": "n5",
+   "target": "n7",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "aggregation",
+   "source": "n21",
+   "target": "n19",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e15",
+   "type": "association",
+   "source": "n1",
+   "target": "n4",
+   "label": "owns",
+   "label_id": "memiliki",
+   "order": null
+  },
+  {
+   "id": "e16",
+   "type": "association",
+   "source": "n1",
+   "target": "n5",
+   "label": "submits",
+   "label_id": "mengajukan",
+   "order": null
+  },
+  {
+   "id": "e17",
+   "type": "association",
+   "source": "n17",
+   "target": "n5",
+   "label": "surveys",
+   "label_id": "mensurvei",
+   "order": null
+  },
+  {
+   "id": "e18",
+   "type": "association",
+   "source": "n18",
+   "target": "n5",
+   "label": "analyses",
+   "label_id": "menganalisis",
+   "order": null
+  },
+  {
+   "id": "e19",
+   "type": "association",
+   "source": "n5",
+   "target": "n10",
+   "label": "leads to",
+   "label_id": "mengarah ke",
+   "order": null
+  },
+  {
+   "id": "e20",
+   "type": "association",
+   "source": "n5",
+   "target": "n6",
+   "label": "has status",
+   "label_id": "berstatus",
+   "order": null
+  },
+  {
+   "id": "e21",
+   "type": "association",
+   "source": "n10",
+   "target": "n13",
+   "label": "paid out by",
+   "label_id": "dicairkan oleh",
+   "order": null
+  },
+  {
+   "id": "e22",
+   "type": "association",
+   "source": "n13",
+   "target": "n4",
+   "label": "credits",
+   "label_id": "dikreditkan kepada",
+   "order": null
+  },
+  {
+   "id": "e23",
+   "type": "association",
+   "source": "n10",
+   "target": "n14",
+   "label": "covered by",
+   "label_id": "ditanggung oleh",
+   "order": null
+  },
+  {
+   "id": "e24",
+   "type": "association",
+   "source": "n21",
+   "target": "n9",
+   "label": "issues",
+   "label_id": "menerbitkan",
+   "order": null
+  },
+  {
+   "id": "e25",
+   "type": "association",
+   "source": "n9",
+   "target": "n5",
+   "label": "decides",
+   "label_id": "memutuskan",
+   "order": null
+  },
+  {
+   "id": "e26",
+   "type": "dependency",
+   "source": "n16",
+   "target": "n24",
+   "label": "uses",
+   "label_id": "menggunakan",
+   "order": null
+  },
+  {
+   "id": "e27",
+   "type": "dependency",
+   "source": "n18",
+   "target": "n22",
+   "label": "queries",
+   "label_id": "menanyakan",
+   "order": null
+  }
+ ]
+}

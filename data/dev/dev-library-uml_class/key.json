@@ -1,0 +1,208 @@
+{
+ "diagram_type": "uml_class",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "abstractClass",
+   "label": "Person",
+   "label_id": "Orang",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "class",
+   "label": "Member",
+   "label_id": "Anggota",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "class",
+   "label": "Librarian",
+   "label_id": "Pustakawan",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "class",
+   "label": "Book",
+   "label_id": "Buku",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "class",
+   "label": "BookCopy",
+   "label_id": "Eksemplar",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "class",
+   "label": "Loan",
+   "label_id": "Peminjaman",
+   "parent": null
+  },
+  {
+   "id": "n7",
+   "type": "class",
+   "label": "Reservation",
+   "label_id": "Pemesanan",
+   "parent": null
+  },
+  {
+   "id": "n8",
+   "type": "class",
+   "label": "Fine",
+   "label_id": "Denda",
+   "parent": null
+  },
+  {
+   "id": "n9",
+   "type": "class",
+   "label": "Author",
+   "label_id": "Penulis",
+   "parent": null
+  },
+  {
+   "id": "n10",
+   "type": "class",
+   "label": "Category",
+   "label_id": "Kategori",
+   "parent": null
+  },
+  {
+   "id": "n11",
+   "type": "class",
+   "label": "Branch",
+   "label_id": "Cabang",
+   "parent": null
+  },
+  {
+   "id": "n12",
+   "type": "enumeration",
+   "label": "LoanStatus",
+   "label_id": "Status peminjaman",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "generalization",
+   "source": "n2",
+   "target": "n1",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "generalization",
+   "source": "n3",
+   "target": "n1",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "association",
+   "source": "n4",
+   "target": "n9",
+   "label": "written by",
+   "label_id": "ditulis oleh",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "association",
+   "source": "n4",
+   "target": "n10",
+   "label": "belongs to",
+   "label_id": "termasuk dalam",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "association",
+   "source": "n5",
+   "target": "n4",
+   "label": "copy of",
+   "label_id": "salinan dari",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "aggregation",
+   "source": "n11",
+   "target": "n5",
+   "label": "holds",
+   "label_id": "menyimpan",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "association",
+   "source": "n6",
+   "target": "n2",
+   "label": "borrowed by",
+   "label_id": "dipinjam oleh",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "association",
+   "source": "n6",
+   "target": "n5",
+   "label": "covers",
+   "label_id": "mencakup",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "association",
+   "source": "n7",
+   "target": "n2",
+   "label": "made by",
+   "label_id": "dibuat oleh",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "association",
+   "source": "n7",
+   "target": "n4",
+   "label": "for",
+   "label_id": "untuk",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "association",
+   "source": "n8",
+   "target": "n6",
+   "label": "charged for",
+   "label_id": "dikenai untuk",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "association",
+   "source": "n3",
+   "target": "n6",
+   "label": "processes",
+   "label_id": "memproses",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "association",
+   "source": "n6",
+   "target": "n12",
+   "label": "status",
+   "label_id": "status",
+   "order": null
+  }
+ ]
+}

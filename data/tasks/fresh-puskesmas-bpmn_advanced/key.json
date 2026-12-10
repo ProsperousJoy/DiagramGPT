@@ -1,0 +1,220 @@
+{
+ "diagram_type": "bpmn_advanced",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "pool",
+   "label": "Puskesmas",
+   "label_id": "Puskesmas",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "pool",
+   "label": "BPJS Kesehatan",
+   "label_id": "BPJS Kesehatan",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "lane",
+   "label": "Registration Officer",
+   "label_id": "Petugas pendaftaran",
+   "parent": "n1"
+  },
+  {
+   "id": "n4",
+   "type": "lane",
+   "label": "Doctor",
+   "label_id": "Dokter",
+   "parent": "n1"
+  },
+  {
+   "id": "n5",
+   "type": "lane",
+   "label": "Pharmacist",
+   "label_id": "Apoteker",
+   "parent": "n1"
+  },
+  {
+   "id": "n6",
+   "type": "startEvent",
+   "label": "Patient arrives",
+   "label_id": "Pasien datang",
+   "parent": "n3"
+  },
+  {
+   "id": "n7",
+   "type": "sendTask",
+   "label": "Request eligibility check",
+   "label_id": "Minta pemeriksaan kelayakan",
+   "parent": "n3"
+  },
+  {
+   "id": "n8",
+   "type": "receiveTask",
+   "label": "Receive eligibility result",
+   "label_id": "Terima hasil kelayakan",
+   "parent": "n3"
+  },
+  {
+   "id": "n9",
+   "type": "task",
+   "label": "Examine patient",
+   "label_id": "Periksa pasien",
+   "parent": "n4"
+  },
+  {
+   "id": "n10",
+   "type": "parallelGateway",
+   "label": "",
+   "label_id": "",
+   "parent": "n4"
+  },
+  {
+   "id": "n11",
+   "type": "task",
+   "label": "Write prescription",
+   "label_id": "Tulis resep",
+   "parent": "n4"
+  },
+  {
+   "id": "n12",
+   "type": "task",
+   "label": "Record diagnosis",
+   "label_id": "Catat diagnosis",
+   "parent": "n4"
+  },
+  {
+   "id": "n13",
+   "type": "parallelGateway",
+   "label": "",
+   "label_id": "",
+   "parent": "n4"
+  },
+  {
+   "id": "n14",
+   "type": "task",
+   "label": "Dispense medicine",
+   "label_id": "Serahkan obat",
+   "parent": "n5"
+  },
+  {
+   "id": "n15",
+   "type": "endEvent",
+   "label": "Visit completed",
+   "label_id": "Kunjungan selesai",
+   "parent": "n5"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "sequenceFlow",
+   "source": "n6",
+   "target": "n7",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "sequenceFlow",
+   "source": "n7",
+   "target": "n8",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "sequenceFlow",
+   "source": "n8",
+   "target": "n9",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "sequenceFlow",
+   "source": "n9",
+   "target": "n10",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "sequenceFlow",
+   "source": "n10",
+   "target": "n11",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "sequenceFlow",
+   "source": "n10",
+   "target": "n12",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "sequenceFlow",
+   "source": "n11",
+   "target": "n13",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "sequenceFlow",
+   "source": "n12",
+   "target": "n13",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "sequenceFlow",
+   "source": "n13",
+   "target": "n14",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "sequenceFlow",
+   "source": "n14",
+   "target": "n15",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "messageFlow",
+   "source": "n7",
+   "target": "n2",
+   "label": "eligibility request",
+   "label_id": "permintaan kelayakan",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "messageFlow",
+   "source": "n2",
+   "target": "n8",
+   "label": "eligibility result",
+   "label_id": "hasil kelayakan",
+   "order": null
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+Create a UML class diagram for the contact and address records of a bicycle and outdoor-gear company. The company keeps records of people and businesses, their email addresses and phone numbers, their postal addresses, and how each person relates to the company.
+
+Each "BusinessEntity" is a generic record for a person or a business that other records refer to. Each "Person" refers to one "BusinessEntity" and has a person type, title, first name, last name and suffix. Each "Password" record holds a password hash and salt for one "Person". Each "EmailAddress" is an email address belonging to one "Person". Each "PersonPhone" is a phone number of one "Person", and refers to one "PhoneNumberType" (for example mobile or work); each "PhoneNumberType" has a name.
+
+Each "BusinessEntityContact" links one "Person" to one "BusinessEntity" in a role, and refers to one "ContactType"; each "ContactType" has a name. Each "CreditCard" has a card type, card number and expiry month and year, and each "Person" can be linked to several "CreditCard" records through the "PersonCreditCard" association.
+
+Each "BusinessEntityAddress" links one "BusinessEntity" to one "Address" in one "AddressType" (for example home or billing); each "AddressType" has a name. Each "Address" has address lines, a city and a postal code, and belongs to one "StateProvince". Each "StateProvince" has a code and a name and belongs to one "CountryRegion", which has a code and a name.

@@ -1,0 +1,290 @@
+{
+ "diagram_type": "bpmn_basic",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "startEvent",
+   "label": "",
+   "parent": null,
+   "label_id": ""
+  },
+  {
+   "id": "n2",
+   "type": "task",
+   "label": "backed up the database",
+   "parent": null,
+   "label_id": "mencadangkan basis data"
+  },
+  {
+   "id": "n3",
+   "type": "task",
+   "label": "checked it",
+   "parent": null,
+   "label_id": "memeriksanya"
+  },
+  {
+   "id": "n4",
+   "type": "exclusiveGateway",
+   "label": "",
+   "parent": null,
+   "label_id": ""
+  },
+  {
+   "id": "n5",
+   "type": "task",
+   "label": "check the CRM system",
+   "parent": null,
+   "label_id": "memeriksa sistem CRM"
+  },
+  {
+   "id": "n6",
+   "type": "task",
+   "label": "register all defaulting accounts and customers",
+   "parent": null,
+   "label_id": "mencatat semua rekening dan pelanggan yang menunggak"
+  },
+  {
+   "id": "n7",
+   "type": "task",
+   "label": "produce another table of defaulting accounts",
+   "parent": null,
+   "label_id": "membuat tabel rekening menunggak lainnya"
+  },
+  {
+   "id": "n8",
+   "type": "task",
+   "label": "send another table of defaulting accounts",
+   "parent": null,
+   "label_id": "mengirimkan tabel rekening menunggak lainnya"
+  },
+  {
+   "id": "n9",
+   "type": "exclusiveGateway",
+   "label": "",
+   "parent": null,
+   "label_id": ""
+  },
+  {
+   "id": "n10",
+   "type": "task",
+   "label": "sent an alert",
+   "parent": null,
+   "label_id": "mengirimkan peringatan"
+  },
+  {
+   "id": "n11",
+   "type": "task",
+   "label": "check the CRM system (2)",
+   "parent": null,
+   "label_id": "memeriksa sistem CRM (2)"
+  },
+  {
+   "id": "n12",
+   "type": "exclusiveGateway",
+   "label": "",
+   "parent": null,
+   "label_id": ""
+  },
+  {
+   "id": "n13",
+   "type": "task",
+   "label": "reconcile with the existing account defaulters table",
+   "parent": null,
+   "label_id": "merekonsiliasi dengan tabel rekening penunggak yang ada"
+  },
+  {
+   "id": "n14",
+   "type": "exclusiveGateway",
+   "label": "",
+   "parent": null,
+   "label_id": ""
+  },
+  {
+   "id": "n15",
+   "type": "task",
+   "label": "sent a message",
+   "parent": null,
+   "label_id": "mengirimkan pesan"
+  },
+  {
+   "id": "n16",
+   "type": "endEvent",
+   "label": "",
+   "parent": null,
+   "label_id": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "sequenceFlow",
+   "source": "n2",
+   "target": "n3",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e2",
+   "type": "sequenceFlow",
+   "source": "n3",
+   "target": "n4",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e3",
+   "type": "sequenceFlow",
+   "source": "n4",
+   "target": "n5",
+   "label": "no new records are found",
+   "order": null,
+   "label_id": "tidak ditemukan catatan baru"
+  },
+  {
+   "id": "e4",
+   "type": "sequenceFlow",
+   "source": "n4",
+   "target": "n6",
+   "label": "new returns exist",
+   "order": null,
+   "label_id": "ada pengembalian baru"
+  },
+  {
+   "id": "e5",
+   "type": "sequenceFlow",
+   "source": "n4",
+   "target": "n7",
+   "label": "the defaulting client codes have not been previously advised",
+   "order": null,
+   "label_id": "kode klien yang menunggak belum pernah diberitahukan sebelumnya"
+  },
+  {
+   "id": "e6",
+   "type": "sequenceFlow",
+   "source": "n5",
+   "target": "n9",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e7",
+   "type": "sequenceFlow",
+   "source": "n6",
+   "target": "n9",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e8",
+   "type": "sequenceFlow",
+   "source": "n7",
+   "target": "n8",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e9",
+   "type": "sequenceFlow",
+   "source": "n8",
+   "target": "n9",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e10",
+   "type": "sequenceFlow",
+   "source": "n9",
+   "target": "n10",
+   "label": "it is not",
+   "order": null,
+   "label_id": "tidak"
+  },
+  {
+   "id": "e11",
+   "type": "sequenceFlow",
+   "source": "n9",
+   "target": "n11",
+   "label": "completed by 2: 30 pm",
+   "order": null,
+   "label_id": "diselesaikan sebelum pukul 14.30"
+  },
+  {
+   "id": "e12",
+   "type": "sequenceFlow",
+   "source": "n10",
+   "target": "n11",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e13",
+   "type": "sequenceFlow",
+   "source": "n11",
+   "target": "n12",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e14",
+   "type": "sequenceFlow",
+   "source": "n12",
+   "target": "n13",
+   "label": "new returns have been filed",
+   "order": null,
+   "label_id": "pengembalian baru telah diajukan"
+  },
+  {
+   "id": "e15",
+   "type": "sequenceFlow",
+   "source": "n12",
+   "target": "n14",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e16",
+   "type": "sequenceFlow",
+   "source": "n13",
+   "target": "n14",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e17",
+   "type": "sequenceFlow",
+   "source": "n14",
+   "target": "n15",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e18",
+   "type": "sequenceFlow",
+   "source": "n1",
+   "target": "n2",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e19",
+   "type": "sequenceFlow",
+   "source": "n15",
+   "target": "n16",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  }
+ ]
+}

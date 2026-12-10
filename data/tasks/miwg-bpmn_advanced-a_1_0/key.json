@@ -1,0 +1,78 @@
+{
+ "diagram_type": "bpmn_advanced",
+ "nodes": [
+  {
+   "id": "_93c466ab-b271-4376-a427-f4c353d55ce8",
+   "type": "startEvent",
+   "label": "Start Event",
+   "label_id": "Event Mulai",
+   "parent": null
+  },
+  {
+   "id": "_ec59e164-68b4-4f94-98de-ffb1c58a84af",
+   "type": "task",
+   "label": "Task 1",
+   "label_id": "Tugas 1",
+   "parent": null
+  },
+  {
+   "id": "_820c21c0-45f3-473b-813f-06381cc637cd",
+   "type": "task",
+   "label": "Task 2",
+   "label_id": "Tugas 2",
+   "parent": null
+  },
+  {
+   "id": "_e70a6fcb-913c-4a7b-a65d-e83adc73d69c",
+   "type": "task",
+   "label": "Task 3",
+   "label_id": "Tugas 3",
+   "parent": null
+  },
+  {
+   "id": "_a47df184-085b-49f7-bb82-031c84625821",
+   "type": "endEvent",
+   "label": "End Event",
+   "label_id": "Event Selesai",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "_e16564d7-0c4c-413e-95f6-f668a3f851fb",
+   "type": "sequenceFlow",
+   "source": "_93c466ab-b271-4376-a427-f4c353d55ce8",
+   "target": "_ec59e164-68b4-4f94-98de-ffb1c58a84af",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "_d77dd5ec-e4e7-420e-bbe7-8ac9cd1df599",
+   "type": "sequenceFlow",
+   "source": "_ec59e164-68b4-4f94-98de-ffb1c58a84af",
+   "target": "_820c21c0-45f3-473b-813f-06381cc637cd",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "_2aa47410-1b0e-4f8b-ad54-d6f798080cb4",
+   "type": "sequenceFlow",
+   "source": "_820c21c0-45f3-473b-813f-06381cc637cd",
+   "target": "_e70a6fcb-913c-4a7b-a65d-e83adc73d69c",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "_8e8fe679-eb3b-4c43-a4d6-891e7087ff80",
+   "type": "sequenceFlow",
+   "source": "_e70a6fcb-913c-4a7b-a65d-e83adc73d69c",
+   "target": "_a47df184-085b-49f7-bb82-031c84625821",
+   "label": "",
+   "label_id": "",
+   "order": null
+  }
+ ]
+}

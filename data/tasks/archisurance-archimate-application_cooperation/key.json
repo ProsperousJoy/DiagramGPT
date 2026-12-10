@@ -1,0 +1,151 @@
+{
+ "diagram_type": "archimate",
+ "nodes": [
+  {
+   "id": "id-1813",
+   "type": "ApplicationComponent",
+   "label": "Bank System",
+   "label_id": "Sistem Bank",
+   "parent": null
+  },
+  {
+   "id": "id-843",
+   "type": "ApplicationComponent",
+   "label": "Home & Away Policy Administration",
+   "label_id": "Administrasi Polis Home & Away",
+   "parent": null
+  },
+  {
+   "id": "id-861",
+   "type": "ApplicationComponent",
+   "label": "Policy Data Management",
+   "label_id": "Manajemen Data Polis",
+   "parent": null
+  },
+  {
+   "id": "id-1399",
+   "type": "ApplicationComponent",
+   "label": "Financial Application",
+   "label_id": "Aplikasi Keuangan",
+   "parent": null
+  },
+  {
+   "id": "id-855",
+   "type": "ApplicationComponent",
+   "label": "Customer Data Access",
+   "label_id": "Akses Data Nasabah",
+   "parent": null
+  },
+  {
+   "id": "id-1793",
+   "type": "ApplicationComponent",
+   "label": "Call center application",
+   "label_id": "Aplikasi pusat panggilan",
+   "parent": null
+  },
+  {
+   "id": "id-1800",
+   "type": "ApplicationComponent",
+   "label": "Web portal",
+   "label_id": "Portal web",
+   "parent": null
+  },
+  {
+   "id": "id-1393",
+   "type": "ApplicationComponent",
+   "label": "CRM System",
+   "label_id": "Sistem CRM",
+   "parent": null
+  },
+  {
+   "id": "id-849",
+   "type": "ApplicationComponent",
+   "label": "Risk Assessment",
+   "label_id": "Penilaian Risiko",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "id-853128f7",
+   "type": "Serving",
+   "source": "id-1813",
+   "target": "id-1399",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1831",
+   "type": "Composition",
+   "source": "id-843",
+   "target": "id-855",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1833",
+   "type": "Composition",
+   "source": "id-843",
+   "target": "id-861",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1829",
+   "type": "Serving",
+   "source": "id-1399",
+   "target": "id-843",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1835",
+   "type": "Serving",
+   "source": "id-855",
+   "target": "id-1793",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1827",
+   "type": "Serving",
+   "source": "id-855",
+   "target": "id-849",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1821",
+   "type": "Serving",
+   "source": "id-1793",
+   "target": "id-1800",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1823",
+   "type": "Serving",
+   "source": "id-1393",
+   "target": "id-1800",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1825",
+   "type": "Serving",
+   "source": "id-849",
+   "target": "id-1800",
+   "label": "",
+   "label_id": "",
+   "order": null
+  }
+ ]
+}

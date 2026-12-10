@@ -1,0 +1,141 @@
+{
+ "diagram_type": "uml_sequence",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "actor",
+   "label": "Passenger",
+   "label_id": "Penumpang",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "lifeline",
+   "label": "Ride App",
+   "label_id": "Aplikasi perjalanan",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "lifeline",
+   "label": "Matching Service",
+   "label_id": "Layanan pencocokan",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "actor",
+   "label": "Driver",
+   "label_id": "Pengemudi",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "lifeline",
+   "label": "Wallet",
+   "label_id": "Dompet",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "syncMessage",
+   "source": "n1",
+   "target": "n2",
+   "label": "requestRide",
+   "label_id": "minta perjalanan",
+   "order": 1
+  },
+  {
+   "id": "e2",
+   "type": "syncMessage",
+   "source": "n2",
+   "target": "n3",
+   "label": "findDriver",
+   "label_id": "cari pengemudi",
+   "order": 2
+  },
+  {
+   "id": "e3",
+   "type": "asyncMessage",
+   "source": "n3",
+   "target": "n4",
+   "label": "offerRide",
+   "label_id": "tawarkan perjalanan",
+   "order": 3
+  },
+  {
+   "id": "e4",
+   "type": "replyMessage",
+   "source": "n4",
+   "target": "n3",
+   "label": "accept",
+   "label_id": "terima",
+   "order": 4
+  },
+  {
+   "id": "e5",
+   "type": "replyMessage",
+   "source": "n3",
+   "target": "n2",
+   "label": "driverAssigned",
+   "label_id": "pengemudi ditugaskan",
+   "order": 5
+  },
+  {
+   "id": "e6",
+   "type": "replyMessage",
+   "source": "n2",
+   "target": "n1",
+   "label": "driverDetails",
+   "label_id": "detail pengemudi",
+   "order": 6
+  },
+  {
+   "id": "e7",
+   "type": "syncMessage",
+   "source": "n4",
+   "target": "n2",
+   "label": "startTrip",
+   "label_id": "mulai perjalanan",
+   "order": 7
+  },
+  {
+   "id": "e8",
+   "type": "syncMessage",
+   "source": "n4",
+   "target": "n2",
+   "label": "endTrip",
+   "label_id": "akhiri perjalanan",
+   "order": 8
+  },
+  {
+   "id": "e9",
+   "type": "syncMessage",
+   "source": "n2",
+   "target": "n5",
+   "label": "debitFare",
+   "label_id": "debet tarif",
+   "order": 9
+  },
+  {
+   "id": "e10",
+   "type": "replyMessage",
+   "source": "n5",
+   "target": "n2",
+   "label": "paid",
+   "label_id": "sudah dibayar",
+   "order": 10
+  },
+  {
+   "id": "e11",
+   "type": "asyncMessage",
+   "source": "n2",
+   "target": "n1",
+   "label": "sendReceipt",
+   "label_id": "kirim struk",
+   "order": 11
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "diagram_type": "uml_activity",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "initialNode",
+   "label": "",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "action",
+   "label": "Receive order",
+   "label_id": "Terima pesanan",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "action",
+   "label": "Verify payment",
+   "label_id": "Verifikasi pembayaran",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "decision",
+   "label": "Payment received?",
+   "label_id": "Pembayaran diterima?",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "action",
+   "label": "Pack order",
+   "label_id": "Kemas pesanan",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "action",
+   "label": "Ship order",
+   "label_id": "Kirim pesanan",
+   "parent": null
+  },
+  {
+   "id": "n7",
+   "type": "action",
+   "label": "Cancel order",
+   "label_id": "Batalkan pesanan",
+   "parent": null
+  },
+  {
+   "id": "n8",
+   "type": "merge",
+   "label": "",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "n9",
+   "type": "activityFinal",
+   "label": "",
+   "label_id": "",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "controlFlow",
+   "source": "n1",
+   "target": "n2",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "controlFlow",
+   "source": "n2",
+   "target": "n3",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "controlFlow",
+   "source": "n3",
+   "target": "n4",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "controlFlow",
+   "source": "n4",
+   "target": "n5",
+   "label": "paid",
+   "label_id": "sudah dibayar",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "controlFlow",
+   "source": "n4",
+   "target": "n7",
+   "label": "not paid in 24 h",
+   "label_id": "belum dibayar dalam 24 jam",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "controlFlow",
+   "source": "n5",
+   "target": "n6",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "controlFlow",
+   "source": "n6",
+   "target": "n8",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "controlFlow",
+   "source": "n7",
+   "target": "n8",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "controlFlow",
+   "source": "n8",
+   "target": "n9",
+   "label": "",
+   "label_id": "",
+   "order": null
+  }
+ ]
+}

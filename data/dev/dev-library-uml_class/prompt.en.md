@@ -1,0 +1,5 @@
+Perpustakaan Daerah Mekar Jaya is a small public library in a district town in Indonesia. It keeps one record per title and one record per physical copy, because several copies of a popular title may exist. Members can reserve a title that is out on loan, and a late return carries a small daily fine.
+
+Create a UML class diagram of the catalogue and loan data of the library.
+
+The abstract class "Person" is the general class for people. "Member" and "Librarian" are both subclasses of "Person", so each has a generalization arrow pointing from itself up to "Person". A "Book" is "written by" an "Author" and "belongs to" a "Category", two association lines that both start at "Book". A "BookCopy" is a "copy of" a "Book", an association from "BookCopy" to "Book". A "Branch" "holds" "BookCopy" objects, drawn as an aggregation where "Branch" is the whole and "BookCopy" is the part. A "Loan" is "borrowed by" a "Member" and "covers" a "BookCopy". A "Reservation" is "made by" a "Member" and is "for" a "Book". A "Fine" is "charged for" a "Loan", and the "Librarian" "processes" the "Loan". Finally, the "Loan" has a "status" association to the enumeration "LoanStatus".

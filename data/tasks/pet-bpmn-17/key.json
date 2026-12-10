@@ -1,0 +1,426 @@
+{
+ "diagram_type": "bpmn_advanced",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "startEvent",
+   "label": "",
+   "parent": "n9",
+   "label_id": ""
+  },
+  {
+   "id": "n2",
+   "type": "pool",
+   "label": "Process",
+   "parent": null,
+   "label_id": "Proses"
+  },
+  {
+   "id": "n3",
+   "type": "lane",
+   "label": "Call center staff",
+   "parent": "n2",
+   "label_id": "Staf call center"
+  },
+  {
+   "id": "n4",
+   "type": "lane",
+   "label": "Head of development",
+   "parent": "n2",
+   "label_id": "Kepala pengembangan"
+  },
+  {
+   "id": "n5",
+   "type": "lane",
+   "label": "Our marketing staff",
+   "parent": "n2",
+   "label_id": "Staf pemasaran kami"
+  },
+  {
+   "id": "n6",
+   "type": "lane",
+   "label": "Sales representative",
+   "parent": "n2",
+   "label_id": "Perwakilan penjualan"
+  },
+  {
+   "id": "n7",
+   "type": "lane",
+   "label": "Sales representative or by a pre-sales employee",
+   "parent": "n2",
+   "label_id": "Perwakilan penjualan atau karyawan pra-penjualan"
+  },
+  {
+   "id": "n8",
+   "type": "lane",
+   "label": "They",
+   "parent": "n2",
+   "label_id": "Mereka"
+  },
+  {
+   "id": "n9",
+   "type": "lane",
+   "label": "We",
+   "parent": "n2",
+   "label_id": "Kami"
+  },
+  {
+   "id": "n10",
+   "type": "lane",
+   "label": "You",
+   "parent": "n2",
+   "label_id": "Anda"
+  },
+  {
+   "id": "n11",
+   "type": "task",
+   "label": "determine contact details",
+   "parent": "n9",
+   "label_id": "menentukan detail kontak"
+  },
+  {
+   "id": "n12",
+   "type": "exclusiveGateway",
+   "label": "",
+   "parent": "n9",
+   "label_id": ""
+  },
+  {
+   "id": "n13",
+   "type": "task",
+   "label": "buy details for cold calls",
+   "parent": "n9",
+   "label_id": "membeli detail untuk cold call"
+  },
+  {
+   "id": "n14",
+   "type": "task",
+   "label": "participates in exhibitions",
+   "parent": "n5",
+   "label_id": "berpartisipasi dalam pameran"
+  },
+  {
+   "id": "n15",
+   "type": "task",
+   "label": "know somebody, who is interested in the product",
+   "parent": "n10",
+   "label_id": "mengenal seseorang yang tertarik pada produk"
+  },
+  {
+   "id": "n16",
+   "type": "task",
+   "label": "calling",
+   "parent": "n3",
+   "label_id": "menelepon"
+  },
+  {
+   "id": "n17",
+   "type": "task",
+   "label": "determining the contact person the budget",
+   "parent": "n8",
+   "label_id": "menentukan orang kontak dan anggaran"
+  },
+  {
+   "id": "n18",
+   "type": "task",
+   "label": "asking",
+   "parent": "n8",
+   "label_id": "menanyakan"
+  },
+  {
+   "id": "n19",
+   "type": "exclusiveGateway",
+   "label": "",
+   "parent": "n8",
+   "label_id": ""
+  },
+  {
+   "id": "n20",
+   "type": "task",
+   "label": "leave him",
+   "parent": "n9",
+   "label_id": "membiarkannya"
+  },
+  {
+   "id": "n21",
+   "type": "exclusiveGateway",
+   "label": "",
+   "parent": "n8",
+   "label_id": ""
+  },
+  {
+   "id": "n22",
+   "type": "task",
+   "label": "acquire the customer",
+   "parent": "n4",
+   "label_id": "mengakuisisi pelanggan"
+  },
+  {
+   "id": "n23",
+   "type": "exclusiveGateway",
+   "label": "",
+   "parent": "n8",
+   "label_id": ""
+  },
+  {
+   "id": "n24",
+   "type": "task",
+   "label": "given a detailed online presentation",
+   "parent": "n7",
+   "label_id": "memberikan presentasi daring yang rinci"
+  },
+  {
+   "id": "n25",
+   "type": "task",
+   "label": "waiting for the customer to come back to us",
+   "parent": "n9",
+   "label_id": "menunggu pelanggan menghubungi kembali"
+  },
+  {
+   "id": "n26",
+   "type": "exclusiveGateway",
+   "label": "",
+   "parent": "n9",
+   "label_id": ""
+  },
+  {
+   "id": "n27",
+   "type": "task",
+   "label": "calling (2)",
+   "parent": "n6",
+   "label_id": "menelepon (2)"
+  },
+  {
+   "id": "n28",
+   "type": "task",
+   "label": "creation a quotation",
+   "parent": "n9",
+   "label_id": "membuat penawaran harga"
+  },
+  {
+   "id": "n29",
+   "type": "endEvent",
+   "label": "",
+   "parent": "n9",
+   "label_id": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "sequenceFlow",
+   "source": "n11",
+   "target": "n12",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e2",
+   "type": "sequenceFlow",
+   "source": "n12",
+   "target": "n13",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e3",
+   "type": "sequenceFlow",
+   "source": "n12",
+   "target": "n14",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e4",
+   "type": "sequenceFlow",
+   "source": "n12",
+   "target": "n15",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e5",
+   "type": "sequenceFlow",
+   "source": "n13",
+   "target": "n16",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e6",
+   "type": "sequenceFlow",
+   "source": "n14",
+   "target": "n16",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e7",
+   "type": "sequenceFlow",
+   "source": "n15",
+   "target": "n16",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e8",
+   "type": "sequenceFlow",
+   "source": "n16",
+   "target": "n17",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e9",
+   "type": "sequenceFlow",
+   "source": "n17",
+   "target": "n18",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e10",
+   "type": "sequenceFlow",
+   "source": "n18",
+   "target": "n19",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e11",
+   "type": "sequenceFlow",
+   "source": "n19",
+   "target": "n21",
+   "label": "this is not the case",
+   "order": null,
+   "label_id": "hal ini tidak demikian"
+  },
+  {
+   "id": "e12",
+   "type": "sequenceFlow",
+   "source": "n19",
+   "target": "n23",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e13",
+   "type": "sequenceFlow",
+   "source": "n21",
+   "target": "n20",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e14",
+   "type": "sequenceFlow",
+   "source": "n21",
+   "target": "n22",
+   "label": "the potential project budget is huge",
+   "order": null,
+   "label_id": "anggaran proyek potensial sangat besar"
+  },
+  {
+   "id": "e15",
+   "type": "sequenceFlow",
+   "source": "n22",
+   "target": "n23",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e16",
+   "type": "sequenceFlow",
+   "source": "n23",
+   "target": "n24",
+   "label": "the customer is interested in the end",
+   "order": null,
+   "label_id": "pelanggan akhirnya tertarik"
+  },
+  {
+   "id": "e17",
+   "type": "sequenceFlow",
+   "source": "n24",
+   "target": "n25",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e18",
+   "type": "sequenceFlow",
+   "source": "n25",
+   "target": "n26",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e19",
+   "type": "sequenceFlow",
+   "source": "n26",
+   "target": "n27",
+   "label": "we are not contacted within 2 weeks",
+   "order": null,
+   "label_id": "kami tidak dihubungi dalam 2 minggu"
+  },
+  {
+   "id": "e20",
+   "type": "sequenceFlow",
+   "source": "n26",
+   "target": "n28",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e21",
+   "type": "sequenceFlow",
+   "source": "n27",
+   "target": "n28",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e22",
+   "type": "sequenceFlow",
+   "source": "n1",
+   "target": "n11",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e23",
+   "type": "sequenceFlow",
+   "source": "n20",
+   "target": "n29",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e24",
+   "type": "sequenceFlow",
+   "source": "n28",
+   "target": "n29",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  }
+ ]
+}

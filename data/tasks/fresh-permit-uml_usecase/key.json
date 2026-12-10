@@ -1,0 +1,296 @@
+{
+ "diagram_type": "uml_usecase",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "systemBoundary",
+   "label": "Permit Portal",
+   "label_id": "Permit Portal",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "actor",
+   "label": "Applicant",
+   "label_id": "Pemohon",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "actor",
+   "label": "Front-desk officer",
+   "label_id": "Petugas loket",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "actor",
+   "label": "Technical verifier",
+   "label_id": "Verifikator teknis",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "actor",
+   "label": "Field inspector",
+   "label_id": "Pemeriksa lapangan",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "actor",
+   "label": "Head of office",
+   "label_id": "Kepala kantor",
+   "parent": null
+  },
+  {
+   "id": "n7",
+   "type": "actor",
+   "label": "OSS System",
+   "label_id": "OSS System",
+   "parent": null
+  },
+  {
+   "id": "n8",
+   "type": "actor",
+   "label": "Regional Bank",
+   "label_id": "Bank Pembangunan Daerah",
+   "parent": null
+  },
+  {
+   "id": "n9",
+   "type": "actor",
+   "label": "Dinas PUPR",
+   "label_id": "Dinas PUPR",
+   "parent": null
+  },
+  {
+   "id": "n10",
+   "type": "useCase",
+   "label": "Submit application",
+   "label_id": "Ajukan permohonan",
+   "parent": "n1"
+  },
+  {
+   "id": "n11",
+   "type": "useCase",
+   "label": "Upload documents",
+   "label_id": "Unggah dokumen",
+   "parent": "n1"
+  },
+  {
+   "id": "n12",
+   "type": "useCase",
+   "label": "Track application status",
+   "label_id": "Lacak status permohonan",
+   "parent": "n1"
+  },
+  {
+   "id": "n13",
+   "type": "useCase",
+   "label": "Check documents",
+   "label_id": "Periksa dokumen",
+   "parent": "n1"
+  },
+  {
+   "id": "n14",
+   "type": "useCase",
+   "label": "Request revision",
+   "label_id": "Minta revisi",
+   "parent": "n1"
+  },
+  {
+   "id": "n15",
+   "type": "useCase",
+   "label": "Verify technical plan",
+   "label_id": "Verifikasi rencana teknis",
+   "parent": "n1"
+  },
+  {
+   "id": "n16",
+   "type": "useCase",
+   "label": "Record inspection result",
+   "label_id": "Catat hasil pemeriksaan",
+   "parent": "n1"
+  },
+  {
+   "id": "n17",
+   "type": "useCase",
+   "label": "Issue payment bill",
+   "label_id": "Terbitkan tagihan pembayaran",
+   "parent": "n1"
+  },
+  {
+   "id": "n18",
+   "type": "useCase",
+   "label": "Calculate retribution",
+   "label_id": "Hitung retribusi",
+   "parent": "n1"
+  },
+  {
+   "id": "n19",
+   "type": "useCase",
+   "label": "Pay retribution",
+   "label_id": "Bayar retribusi",
+   "parent": "n1"
+  },
+  {
+   "id": "n20",
+   "type": "useCase",
+   "label": "Sign permit",
+   "label_id": "Tanda tangani izin",
+   "parent": "n1"
+  },
+  {
+   "id": "n21",
+   "type": "useCase",
+   "label": "Download permit",
+   "label_id": "Unduh izin",
+   "parent": "n1"
+  },
+  {
+   "id": "n22",
+   "type": "useCase",
+   "label": "Sync status with OSS",
+   "label_id": "Sinkronkan status dengan OSS",
+   "parent": "n1"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "association",
+   "source": "n2",
+   "target": "n10",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "association",
+   "source": "n2",
+   "target": "n12",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "association",
+   "source": "n2",
+   "target": "n19",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "association",
+   "source": "n2",
+   "target": "n21",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "association",
+   "source": "n3",
+   "target": "n13",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "association",
+   "source": "n3",
+   "target": "n17",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "association",
+   "source": "n4",
+   "target": "n15",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "association",
+   "source": "n9",
+   "target": "n15",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "association",
+   "source": "n5",
+   "target": "n16",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "association",
+   "source": "n6",
+   "target": "n20",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "association",
+   "source": "n7",
+   "target": "n22",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "association",
+   "source": "n8",
+   "target": "n19",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "include",
+   "source": "n10",
+   "target": "n11",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "include",
+   "source": "n17",
+   "target": "n18",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e15",
+   "type": "extend",
+   "source": "n14",
+   "target": "n13",
+   "label": "",
+   "label_id": "",
+   "order": null
+  }
+ ]
+}

@@ -1,0 +1,279 @@
+{
+ "diagram_type": "archimate",
+ "nodes": [
+  {
+   "id": "id-1407",
+   "type": "ApplicationService",
+   "label": "CIS",
+   "label_id": "CIS",
+   "parent": null
+  },
+  {
+   "id": "id-1196",
+   "type": "BusinessService",
+   "label": "Insurance Application Service",
+   "label_id": "Layanan Aplikasi Asuransi",
+   "parent": null
+  },
+  {
+   "id": "id-1226",
+   "type": "BusinessService",
+   "label": "Claims Payment Service",
+   "label_id": "Layanan Pembayaran Klaim",
+   "parent": null
+  },
+  {
+   "id": "id-1414",
+   "type": "ApplicationService",
+   "label": "Claim InfoServ",
+   "label_id": "Claim InfoServ",
+   "parent": null
+  },
+  {
+   "id": "id-556",
+   "type": "BusinessProcess",
+   "label": "Handle Claim",
+   "label_id": "Tangani Klaim",
+   "parent": null
+  },
+  {
+   "id": "id-564",
+   "type": "BusinessProcess",
+   "label": "Register",
+   "label_id": "Daftarkan",
+   "parent": "id-556"
+  },
+  {
+   "id": "id-588",
+   "type": "BusinessProcess",
+   "label": "Pay",
+   "label_id": "Bayar",
+   "parent": "id-556"
+  },
+  {
+   "id": "id-572",
+   "type": "BusinessProcess",
+   "label": "Accept",
+   "label_id": "Terima",
+   "parent": "id-556"
+  },
+  {
+   "id": "id-580",
+   "type": "BusinessProcess",
+   "label": "Valuate",
+   "label_id": "Nilai",
+   "parent": "id-556"
+  },
+  {
+   "id": "id-1202",
+   "type": "BusinessService",
+   "label": "Claim Registration Service",
+   "label_id": "Layanan Pendaftaran Klaim",
+   "parent": null
+  },
+  {
+   "id": "id-521",
+   "type": "BusinessRole",
+   "label": "Customer",
+   "label_id": "Nasabah",
+   "parent": null
+  },
+  {
+   "id": "id-1214",
+   "type": "BusinessService",
+   "label": "Customer Information Service",
+   "label_id": "Layanan Informasi Nasabah",
+   "parent": null
+  },
+  {
+   "id": "id-935",
+   "type": "ApplicationService",
+   "label": "Policy Creation Service",
+   "label_id": "Layanan Pembuatan Polis",
+   "parent": null
+  },
+  {
+   "id": "id-596",
+   "type": "BusinessProcess",
+   "label": "Close Contract",
+   "label_id": "Tutup Kontrak",
+   "parent": null
+  },
+  {
+   "id": "id-721",
+   "type": "BusinessInteraction",
+   "label": "Formalise Request",
+   "label_id": "Formalkan Permintaan",
+   "parent": "id-596"
+  },
+  {
+   "id": "id-612",
+   "type": "BusinessProcess",
+   "label": "Create Contract",
+   "label_id": "Buat Kontrak",
+   "parent": "id-596"
+  },
+  {
+   "id": "id-722",
+   "type": "BusinessInteraction",
+   "label": "Check and Sign Contract",
+   "label_id": "Periksa dan Tandatangani Kontrak",
+   "parent": "id-596"
+  }
+ ],
+ "edges": [
+  {
+   "id": "id-b74a5ecd",
+   "type": "Serving",
+   "source": "id-1407",
+   "target": "id-612",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1282",
+   "type": "Serving",
+   "source": "id-1196",
+   "target": "id-521",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1444",
+   "type": "Serving",
+   "source": "id-1196",
+   "target": "id-564",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1295",
+   "type": "Serving",
+   "source": "id-1226",
+   "target": "id-521",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1733",
+   "type": "Serving",
+   "source": "id-1414",
+   "target": "id-721",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1430",
+   "type": "Realization",
+   "source": "id-564",
+   "target": "id-1202",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-657",
+   "type": "Triggering",
+   "source": "id-564",
+   "target": "id-572",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1434",
+   "type": "Realization",
+   "source": "id-588",
+   "target": "id-1226",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-659",
+   "type": "Triggering",
+   "source": "id-572",
+   "target": "id-580",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1432",
+   "type": "Realization",
+   "source": "id-572",
+   "target": "id-1214",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-661",
+   "type": "Triggering",
+   "source": "id-580",
+   "target": "id-588",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1293",
+   "type": "Serving",
+   "source": "id-1202",
+   "target": "id-521",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1297",
+   "type": "Serving",
+   "source": "id-1214",
+   "target": "id-521",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1731",
+   "type": "Serving",
+   "source": "id-935",
+   "target": "id-722",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-1321",
+   "type": "Realization",
+   "source": "id-596",
+   "target": "id-1196",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-728",
+   "type": "Triggering",
+   "source": "id-721",
+   "target": "id-612",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "id-2d89d4e7",
+   "type": "Triggering",
+   "source": "id-612",
+   "target": "id-722",
+   "label": "",
+   "label_id": "",
+   "order": null
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+Kantor DPMPTSP Kabupaten Sleman menjalankan Permit Portal untuk pemohon dan petugas. Buatlah diagram use case UML dari portal, yang menampilkan aktor mana yang terlibat dalam use case mana.
+
+Batas sistem "Permit Portal" berisi tiga belas use case. Di luarnya, aktor "Pemohon" berasosiasi dengan "Ajukan permohonan", "Lacak status permohonan", "Bayar retribusi", dan "Unduh izin". "Petugas loket" berasosiasi dengan "Periksa dokumen" dan "Terbitkan tagihan pembayaran", dan "Verifikator teknis" dengan "Verifikasi rencana teknis". Aktor eksternal "Dinas PUPR" juga berasosiasi dengan "Verifikasi rencana teknis". "Pemeriksa lapangan" berasosiasi dengan "Catat hasil pemeriksaan", dan "Kepala kantor" dengan "Tanda tangani izin". "OSS System" berasosiasi dengan "Sinkronkan status dengan OSS", dan "Bank Pembangunan Daerah" yang eksternal dengan "Bayar retribusi".
+
+Beberapa use case saling terhubung. "Ajukan permohonan" meng-include "Unggah dokumen". "Terbitkan tagihan pembayaran" meng-include "Hitung retribusi". "Minta revisi" meng-extend "Periksa dokumen", sehingga merupakan tambahan opsional pada use case tersebut.

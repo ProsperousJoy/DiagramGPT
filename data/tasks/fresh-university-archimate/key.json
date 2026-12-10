@@ -1,0 +1,354 @@
+{
+ "diagram_type": "archimate",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "BusinessActor",
+   "label": "Applicant",
+   "label_id": "Calon mahasiswa",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "BusinessRole",
+   "label": "Admissions Staff",
+   "label_id": "Staf PMB",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "BusinessProcess",
+   "label": "Process Admission",
+   "label_id": "Proses penerimaan",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "BusinessProcess",
+   "label": "Enrol Student",
+   "label_id": "Daftarkan mahasiswa",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "BusinessService",
+   "label": "Admission Service",
+   "label_id": "Layanan penerimaan",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "BusinessObject",
+   "label": "Application",
+   "label_id": "Pendaftaran",
+   "parent": null
+  },
+  {
+   "id": "n7",
+   "type": "ApplicationComponent",
+   "label": "PMB Portal",
+   "label_id": "PMB Portal",
+   "parent": null
+  },
+  {
+   "id": "n8",
+   "type": "ApplicationComponent",
+   "label": "SIAKAD",
+   "label_id": "SIAKAD",
+   "parent": null
+  },
+  {
+   "id": "n9",
+   "type": "ApplicationService",
+   "label": "Registration Service",
+   "label_id": "Layanan pendaftaran",
+   "parent": null
+  },
+  {
+   "id": "n10",
+   "type": "ApplicationService",
+   "label": "Student Records Service",
+   "label_id": "Layanan data mahasiswa",
+   "parent": null
+  },
+  {
+   "id": "n11",
+   "type": "ApplicationInterface",
+   "label": "Web Interface",
+   "label_id": "Antarmuka web",
+   "parent": null
+  },
+  {
+   "id": "n12",
+   "type": "DataObject",
+   "label": "Applicant Record",
+   "label_id": "Data calon mahasiswa",
+   "parent": null
+  },
+  {
+   "id": "n13",
+   "type": "DataObject",
+   "label": "Student Record",
+   "label_id": "Data mahasiswa",
+   "parent": null
+  },
+  {
+   "id": "n14",
+   "type": "Node",
+   "label": "Campus Data Centre",
+   "label_id": "Pusat data kampus",
+   "parent": null
+  },
+  {
+   "id": "n15",
+   "type": "Node",
+   "label": "Cloud Server",
+   "label_id": "Server cloud",
+   "parent": null
+  },
+  {
+   "id": "n16",
+   "type": "SystemSoftware",
+   "label": "Web Server",
+   "label_id": "Server web",
+   "parent": null
+  },
+  {
+   "id": "n17",
+   "type": "Node",
+   "label": "Database Server",
+   "label_id": "Server basis data",
+   "parent": null
+  },
+  {
+   "id": "n18",
+   "type": "SystemSoftware",
+   "label": "Database System",
+   "label_id": "Sistem basis data",
+   "parent": null
+  },
+  {
+   "id": "n19",
+   "type": "TechnologyService",
+   "label": "Hosting Service",
+   "label_id": "Layanan hosting",
+   "parent": null
+  },
+  {
+   "id": "n20",
+   "type": "TechnologyService",
+   "label": "Database Service",
+   "label_id": "Layanan basis data",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "Assignment",
+   "source": "n2",
+   "target": "n3",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "Triggering",
+   "source": "n3",
+   "target": "n4",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "Access",
+   "source": "n3",
+   "target": "n6",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "Realization",
+   "source": "n3",
+   "target": "n5",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "Serving",
+   "source": "n5",
+   "target": "n1",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "Composition",
+   "source": "n7",
+   "target": "n11",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "Assignment",
+   "source": "n11",
+   "target": "n9",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "Realization",
+   "source": "n7",
+   "target": "n9",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "Realization",
+   "source": "n8",
+   "target": "n10",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "Flow",
+   "source": "n7",
+   "target": "n8",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "Access",
+   "source": "n9",
+   "target": "n12",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "Access",
+   "source": "n10",
+   "target": "n13",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "Realization",
+   "source": "n12",
+   "target": "n6",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "Serving",
+   "source": "n9",
+   "target": "n3",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e15",
+   "type": "Serving",
+   "source": "n10",
+   "target": "n4",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e16",
+   "type": "Composition",
+   "source": "n14",
+   "target": "n17",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e17",
+   "type": "Composition",
+   "source": "n15",
+   "target": "n16",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e18",
+   "type": "Composition",
+   "source": "n17",
+   "target": "n18",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e19",
+   "type": "Realization",
+   "source": "n15",
+   "target": "n19",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e20",
+   "type": "Realization",
+   "source": "n18",
+   "target": "n20",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e21",
+   "type": "Serving",
+   "source": "n19",
+   "target": "n7",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e22",
+   "type": "Serving",
+   "source": "n20",
+   "target": "n8",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e23",
+   "type": "Serving",
+   "source": "n20",
+   "target": "n7",
+   "label": "",
+   "label_id": "",
+   "order": null
+  }
+ ]
+}

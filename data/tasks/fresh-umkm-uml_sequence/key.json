@@ -1,0 +1,114 @@
+{
+ "diagram_type": "uml_sequence",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "actor",
+   "label": "Customer",
+   "label_id": "Pelanggan",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "lifeline",
+   "label": "Web Shop",
+   "label_id": "Toko Web",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "lifeline",
+   "label": "Inventory App",
+   "label_id": "Aplikasi Inventaris",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "lifeline",
+   "label": "Payment Gateway",
+   "label_id": "Gerbang Pembayaran",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "lifeline",
+   "label": "Courier",
+   "label_id": "Kurir",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "syncMessage",
+   "source": "n1",
+   "target": "n2",
+   "label": "Place order",
+   "label_id": "Buat pesanan",
+   "order": 1
+  },
+  {
+   "id": "e2",
+   "type": "syncMessage",
+   "source": "n2",
+   "target": "n3",
+   "label": "Reserve stock",
+   "label_id": "Cadangkan stok",
+   "order": 2
+  },
+  {
+   "id": "e3",
+   "type": "replyMessage",
+   "source": "n3",
+   "target": "n2",
+   "label": "Stock reserved",
+   "label_id": "Stok dicadangkan",
+   "order": 3
+  },
+  {
+   "id": "e4",
+   "type": "syncMessage",
+   "source": "n2",
+   "target": "n4",
+   "label": "Create payment",
+   "label_id": "Buat pembayaran",
+   "order": 4
+  },
+  {
+   "id": "e5",
+   "type": "asyncMessage",
+   "source": "n4",
+   "target": "n2",
+   "label": "Payment confirmed",
+   "label_id": "Pembayaran dikonfirmasi",
+   "order": 5
+  },
+  {
+   "id": "e6",
+   "type": "syncMessage",
+   "source": "n2",
+   "target": "n5",
+   "label": "Request pickup",
+   "label_id": "Minta penjemputan",
+   "order": 6
+  },
+  {
+   "id": "e7",
+   "type": "replyMessage",
+   "source": "n5",
+   "target": "n2",
+   "label": "Tracking number",
+   "label_id": "Nomor resi",
+   "order": 7
+  },
+  {
+   "id": "e8",
+   "type": "asyncMessage",
+   "source": "n2",
+   "target": "n1",
+   "label": "Send tracking",
+   "label_id": "Kirim info pelacakan",
+   "order": 8
+  }
+ ]
+}

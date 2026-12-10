@@ -1,0 +1,158 @@
+{
+ "diagram_type": "uml_component",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "component",
+   "label": "Web Shop",
+   "label_id": "Toko Web",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "component",
+   "label": "Inventory App",
+   "label_id": "Aplikasi Inventaris",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "component",
+   "label": "Payment Gateway",
+   "label_id": "Gerbang Pembayaran",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "component",
+   "label": "Courier",
+   "label_id": "Kurir",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "providedInterface",
+   "label": "Stock API",
+   "label_id": "API stok",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "requiredInterface",
+   "label": "Stock API",
+   "label_id": "API stok",
+   "parent": null
+  },
+  {
+   "id": "n7",
+   "type": "providedInterface",
+   "label": "Payment API",
+   "label_id": "API pembayaran",
+   "parent": null
+  },
+  {
+   "id": "n8",
+   "type": "requiredInterface",
+   "label": "Payment API",
+   "label_id": "API pembayaran",
+   "parent": null
+  },
+  {
+   "id": "n9",
+   "type": "providedInterface",
+   "label": "Shipping API",
+   "label_id": "API pengiriman",
+   "parent": null
+  },
+  {
+   "id": "n10",
+   "type": "requiredInterface",
+   "label": "Shipping API",
+   "label_id": "API pengiriman",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "provides",
+   "source": "n2",
+   "target": "n5",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "requires",
+   "source": "n1",
+   "target": "n6",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "provides",
+   "source": "n3",
+   "target": "n7",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "requires",
+   "source": "n1",
+   "target": "n8",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "provides",
+   "source": "n4",
+   "target": "n9",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "requires",
+   "source": "n1",
+   "target": "n10",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "assembly",
+   "source": "n1",
+   "target": "n2",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "assembly",
+   "source": "n1",
+   "target": "n3",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "assembly",
+   "source": "n1",
+   "target": "n4",
+   "label": "",
+   "label_id": "",
+   "order": null
+  }
+ ]
+}

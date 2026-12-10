@@ -1,0 +1,108 @@
+{
+ "expect": "pass",
+ "key": {
+  "diagram_type": "bpmn_basic",
+  "nodes": [
+   {
+    "id": "s",
+    "type": "startEvent",
+    "label": "s",
+    "parent": null
+   },
+   {
+    "id": "t",
+    "type": "task",
+    "label": "t",
+    "parent": null
+   },
+   {
+    "id": "x",
+    "type": "exclusiveGateway",
+    "label": "x",
+    "parent": null
+   },
+   {
+    "id": "u",
+    "type": "task",
+    "label": "u",
+    "parent": null
+   },
+   {
+    "id": "v",
+    "type": "task",
+    "label": "v",
+    "parent": null
+   },
+   {
+    "id": "m",
+    "type": "exclusiveGateway",
+    "label": "m",
+    "parent": null
+   },
+   {
+    "id": "e",
+    "type": "endEvent",
+    "label": "e",
+    "parent": null
+   }
+  ],
+  "edges": [
+   {
+    "id": "e1",
+    "type": "sequenceFlow",
+    "source": "s",
+    "target": "t",
+    "label": "",
+    "order": null
+   },
+   {
+    "id": "e2",
+    "type": "sequenceFlow",
+    "source": "t",
+    "target": "x",
+    "label": "",
+    "order": null
+   },
+   {
+    "id": "e3",
+    "type": "sequenceFlow",
+    "source": "x",
+    "target": "u",
+    "label": "y",
+    "order": null
+   },
+   {
+    "id": "e4",
+    "type": "sequenceFlow",
+    "source": "x",
+    "target": "v",
+    "label": "n",
+    "order": null
+   },
+   {
+    "id": "e5",
+    "type": "sequenceFlow",
+    "source": "u",
+    "target": "m",
+    "label": "",
+    "order": null
+   },
+   {
+    "id": "e6",
+    "type": "sequenceFlow",
+    "source": "v",
+    "target": "m",
+    "label": "",
+    "order": null
+   },
+   {
+    "id": "e7",
+    "type": "sequenceFlow",
+    "source": "m",
+    "target": "e",
+    "label": "",
+    "order": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+Bank Pesisir Nusantara adalah bank pembangunan daerah fiktif yang dimiliki pemerintah provinsi. Kantor cabang utamanya menawarkan kredit usaha kecil, seperti Kredit Usaha Rakyat (KUR), kepada pedagang, nelayan dan pemilik bengkel. Setiap permohonan diperiksa, dinilai, disetujui oleh tingkat manajemen yang sesuai, lalu dicairkan, dan bank menyimpan perjanjian kredit dan jadwal angsuran setelah perjanjian ditandatangani.
+
+Buatlah diagram aktivitas UML tentang cara permohonan kredit usaha kecil diproses di kantor cabang, dari saat nasabah membutuhkan modal kerja sampai kredit dicairkan.
+
+Aktivitas dimulai dari simpul awal di dalam partisi "Nasabah". Dari sana, nasabah menjalankan aksi "Ajukan permohonan". Aliran kemudian menuju aksi "Daftarkan permohonan" di partisi "Layanan Nasabah". Setelah pendaftaran, aliran mencapai percabangan tanpa label yang memecah aliran menjadi dua cabang paralel. Satu cabang menuju aksi "Verifikasi e-KTP di Dukcapil" dan cabang lainnya menuju aksi "Periksa SLIK di OJK", keduanya berada di partisi "Layanan Nasabah". Kedua cabang itu kembali bertemu di penggabungan tanpa label di partisi yang sama, yang menunggu sampai kedua aksi selesai.
+
+Dari penggabungan, aliran menuju keputusan "Pemeriksaan lolos?". Jika "ya", aliran menuju aksi "Survei agunan" di partisi "Account Officer". Aliran kemudian menuju aksi "Hitung skor kredit" di partisi "Analis Kredit". Aksi itu menghasilkan simpul objek "Skor kredit", dan aliran objek "Skor kredit" masuk ke aksi "Analisis Kredit", juga di partisi "Analis Kredit". Aksi "Analisis Kredit" memiliki aliran ke keputusan "Jumlah di atas Rp 50 juta?", yang berada di partisi "Kepala Cabang".
+
+Jika "ya" dari "Jumlah di atas Rp 50 juta?", aliran menuju aksi "Persetujuan komite kredit". Jika "tidak", aliran menuju aksi "Persetujuan kepala cabang". Kedua aksi persetujuan itu mengalir ke penggabungan tanpa label di partisi "Kepala Cabang", dan dari sana aliran mencapai keputusan "Disetujui?", yang juga berada di partisi tersebut.
+
+Jika "ya" dari "Disetujui?", aliran menuju aksi "Siapkan perjanjian kredit", yang berada di partisi "Layanan Nasabah". Setelah itu aliran menuju aksi "Tandatangani perjanjian kredit" di partisi "Nasabah", lalu ke aksi "Daftarkan asuransi jiwa kredit" di partisi "Administrasi Kredit". Aliran berlanjut ke aksi "Cairkan kredit" dan kemudian ke aksi "Buat jadwal angsuran", keduanya di partisi "Administrasi Kredit". Aktivitas berakhir pada simpul akhir aktivitas "Kredit dicairkan".
+
+Jika "tidak" dari "Pemeriksaan lolos?" dan jika "tidak" dari "Disetujui?", aliran menuju penggabungan tanpa label di partisi "Layanan Nasabah". Penggabungan ini mengarah ke aksi "Beri tahu penolakan", yang juga berada di "Layanan Nasabah", lalu ke simpul akhir aktivitas "Permohonan ditolak".
+
+Partisi, sesuai urutan lajurnya, adalah "Nasabah", "Layanan Nasabah", "Account Officer", "Analis Kredit", "Kepala Cabang" dan "Administrasi Kredit". Setiap aksi berada di partisi yang disebutkan dalam deskripsinya di atas.

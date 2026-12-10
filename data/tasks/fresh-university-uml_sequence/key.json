@@ -1,0 +1,237 @@
+{
+ "diagram_type": "uml_sequence",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "actor",
+   "label": "Applicant",
+   "label_id": "Calon mahasiswa",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "actor",
+   "label": "Admissions Staff",
+   "label_id": "Staf PMB",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "actor",
+   "label": "Faculty Reviewer",
+   "label_id": "Dosen penilai",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "actor",
+   "label": "Finance Officer",
+   "label_id": "Petugas keuangan",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "lifeline",
+   "label": "PMB Portal",
+   "label_id": "PMB Portal",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "lifeline",
+   "label": "Payment Gateway",
+   "label_id": "Gerbang pembayaran",
+   "parent": null
+  },
+  {
+   "id": "n7",
+   "type": "lifeline",
+   "label": "Bank",
+   "label_id": "Bank",
+   "parent": null
+  },
+  {
+   "id": "n8",
+   "type": "lifeline",
+   "label": "SIAKAD",
+   "label_id": "SIAKAD",
+   "parent": null
+  },
+  {
+   "id": "n9",
+   "type": "lifeline",
+   "label": "PDDikti",
+   "label_id": "PDDikti",
+   "parent": null
+  },
+  {
+   "id": "n10",
+   "type": "fragmentAlt",
+   "label": "payment confirmed",
+   "label_id": "pembayaran dikonfirmasi",
+   "parent": null
+  },
+  {
+   "id": "n11",
+   "type": "fragmentLoop",
+   "label": "each document",
+   "label_id": "setiap dokumen",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "syncMessage",
+   "source": "n1",
+   "target": "n5",
+   "label": "Submit registration",
+   "label_id": "Kirim formulir pendaftaran",
+   "order": 1
+  },
+  {
+   "id": "e2",
+   "type": "syncMessage",
+   "source": "n5",
+   "target": "n6",
+   "label": "Request virtual account",
+   "label_id": "Minta rekening virtual",
+   "order": 2
+  },
+  {
+   "id": "e3",
+   "type": "syncMessage",
+   "source": "n6",
+   "target": "n7",
+   "label": "Create virtual account",
+   "label_id": "Membuat rekening virtual",
+   "order": 3
+  },
+  {
+   "id": "e4",
+   "type": "replyMessage",
+   "source": "n7",
+   "target": "n6",
+   "label": "VA number",
+   "label_id": "Nomor VA",
+   "order": 4
+  },
+  {
+   "id": "e5",
+   "type": "replyMessage",
+   "source": "n6",
+   "target": "n5",
+   "label": "VA number",
+   "label_id": "Nomor VA",
+   "order": 5
+  },
+  {
+   "id": "e6",
+   "type": "replyMessage",
+   "source": "n5",
+   "target": "n1",
+   "label": "Payment instructions",
+   "label_id": "Instruksi pembayaran",
+   "order": 6
+  },
+  {
+   "id": "e7",
+   "type": "asyncMessage",
+   "source": "n1",
+   "target": "n7",
+   "label": "Transfer fee",
+   "label_id": "Transfer biaya",
+   "order": 7
+  },
+  {
+   "id": "e8",
+   "type": "asyncMessage",
+   "source": "n7",
+   "target": "n6",
+   "label": "Payment notification",
+   "label_id": "notifikasi pembayaran",
+   "order": 8
+  },
+  {
+   "id": "e9",
+   "type": "asyncMessage",
+   "source": "n6",
+   "target": "n5",
+   "label": "Payment confirmed",
+   "label_id": "Pembayaran dikonfirmasi",
+   "order": 9
+  },
+  {
+   "id": "e10",
+   "type": "asyncMessage",
+   "source": "n5",
+   "target": "n4",
+   "label": "Payment record",
+   "label_id": "Catatan pembayaran",
+   "order": 10
+  },
+  {
+   "id": "e11",
+   "type": "syncMessage",
+   "source": "n2",
+   "target": "n5",
+   "label": "Verify document",
+   "label_id": "Periksa dokumen",
+   "order": 11
+  },
+  {
+   "id": "e12",
+   "type": "asyncMessage",
+   "source": "n5",
+   "target": "n3",
+   "label": "Review request",
+   "label_id": "Tinjau permohonan",
+   "order": 12
+  },
+  {
+   "id": "e13",
+   "type": "syncMessage",
+   "source": "n3",
+   "target": "n5",
+   "label": "Enter score",
+   "label_id": "Masukkan nilai",
+   "order": 13
+  },
+  {
+   "id": "e14",
+   "type": "syncMessage",
+   "source": "n1",
+   "target": "n5",
+   "label": "Re-register",
+   "label_id": "Daftar ulang",
+   "order": 14
+  },
+  {
+   "id": "e15",
+   "type": "syncMessage",
+   "source": "n5",
+   "target": "n8",
+   "label": "Create student record",
+   "label_id": "Buat data mahasiswa",
+   "order": 15
+  },
+  {
+   "id": "e16",
+   "type": "replyMessage",
+   "source": "n8",
+   "target": "n5",
+   "label": "NIM",
+   "label_id": "NIM",
+   "order": 16
+  },
+  {
+   "id": "e17",
+   "type": "asyncMessage",
+   "source": "n8",
+   "target": "n9",
+   "label": "Report student data",
+   "label_id": "Laporkan data mahasiswa",
+   "order": 17
+  }
+ ]
+}

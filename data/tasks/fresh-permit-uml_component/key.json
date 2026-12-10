@@ -1,0 +1,295 @@
+{
+ "diagram_type": "uml_component",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "component",
+   "label": "Permit Portal",
+   "label_id": "Permit Portal",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "component",
+   "label": "Document Management System",
+   "label_id": "Document Management System",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "component",
+   "label": "E-Signature Service",
+   "label_id": "E-Signature Service",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "component",
+   "label": "OSS System",
+   "label_id": "OSS System",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "component",
+   "label": "Regional Bank",
+   "label_id": "Bank Pembangunan Daerah",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "component",
+   "label": "Permit Database",
+   "label_id": "Basis data perizinan",
+   "parent": null
+  },
+  {
+   "id": "n7",
+   "type": "providedInterface",
+   "label": "Document Storage API",
+   "label_id": "API penyimpanan dokumen",
+   "parent": null
+  },
+  {
+   "id": "n8",
+   "type": "requiredInterface",
+   "label": "Document Storage API",
+   "label_id": "API penyimpanan dokumen",
+   "parent": null
+  },
+  {
+   "id": "n9",
+   "type": "providedInterface",
+   "label": "Signing API",
+   "label_id": "API penandatanganan",
+   "parent": null
+  },
+  {
+   "id": "n10",
+   "type": "requiredInterface",
+   "label": "Signing API",
+   "label_id": "API penandatanganan",
+   "parent": null
+  },
+  {
+   "id": "n11",
+   "type": "providedInterface",
+   "label": "Payment API",
+   "label_id": "API pembayaran",
+   "parent": null
+  },
+  {
+   "id": "n12",
+   "type": "requiredInterface",
+   "label": "Payment API",
+   "label_id": "API pembayaran",
+   "parent": null
+  },
+  {
+   "id": "n13",
+   "type": "providedInterface",
+   "label": "Permit Status API",
+   "label_id": "API status izin",
+   "parent": null
+  },
+  {
+   "id": "n14",
+   "type": "requiredInterface",
+   "label": "Permit Status API",
+   "label_id": "API status izin",
+   "parent": null
+  },
+  {
+   "id": "n15",
+   "type": "providedInterface",
+   "label": "Permit Data API",
+   "label_id": "API data izin",
+   "parent": null
+  },
+  {
+   "id": "n16",
+   "type": "requiredInterface",
+   "label": "Permit Data API",
+   "label_id": "API data izin",
+   "parent": null
+  },
+  {
+   "id": "n17",
+   "type": "providedInterface",
+   "label": "Application Intake API",
+   "label_id": "API penerimaan permohonan",
+   "parent": null
+  },
+  {
+   "id": "n18",
+   "type": "requiredInterface",
+   "label": "Application Intake API",
+   "label_id": "API penerimaan permohonan",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "provides",
+   "source": "n2",
+   "target": "n7",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "requires",
+   "source": "n1",
+   "target": "n8",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "assembly",
+   "source": "n1",
+   "target": "n2",
+   "label": "Document Storage API",
+   "label_id": "API penyimpanan dokumen",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "provides",
+   "source": "n3",
+   "target": "n9",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "requires",
+   "source": "n1",
+   "target": "n10",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "assembly",
+   "source": "n1",
+   "target": "n3",
+   "label": "Signing API",
+   "label_id": "API penandatanganan",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "provides",
+   "source": "n5",
+   "target": "n11",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "requires",
+   "source": "n1",
+   "target": "n12",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "assembly",
+   "source": "n1",
+   "target": "n5",
+   "label": "Payment API",
+   "label_id": "API pembayaran",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "provides",
+   "source": "n4",
+   "target": "n13",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "requires",
+   "source": "n1",
+   "target": "n14",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "assembly",
+   "source": "n1",
+   "target": "n4",
+   "label": "Permit Status API",
+   "label_id": "API status izin",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "provides",
+   "source": "n6",
+   "target": "n15",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "requires",
+   "source": "n1",
+   "target": "n16",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e15",
+   "type": "assembly",
+   "source": "n1",
+   "target": "n6",
+   "label": "Permit Data API",
+   "label_id": "API data izin",
+   "order": null
+  },
+  {
+   "id": "e16",
+   "type": "provides",
+   "source": "n1",
+   "target": "n17",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e17",
+   "type": "requires",
+   "source": "n4",
+   "target": "n18",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e18",
+   "type": "assembly",
+   "source": "n4",
+   "target": "n1",
+   "label": "Application Intake API",
+   "label_id": "API penerimaan permohonan",
+   "order": null
+  }
+ ]
+}

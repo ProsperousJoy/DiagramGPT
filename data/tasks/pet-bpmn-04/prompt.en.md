@@ -1,0 +1,3 @@
+Create a BPMN process diagram of the following process description.
+
+The MPON requests a device takeover bid of the MPOO. The MPOO sends a tender for the equipment takeover to the MPON. The MPON places an order at the MPOO. The MPOO confirms the order of the MPON and sends the master data.

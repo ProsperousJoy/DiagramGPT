@@ -1,0 +1,176 @@
+{
+ "diagram_type": "bpmn_basic",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "startEvent",
+   "label": "",
+   "parent": null,
+   "label_id": ""
+  },
+  {
+   "id": "n2",
+   "type": "task",
+   "label": "checked the files which have yet to be processed",
+   "parent": null,
+   "label_id": "memeriksa berkas yang belum diproses"
+  },
+  {
+   "id": "n3",
+   "type": "exclusiveGateway",
+   "label": "",
+   "parent": null,
+   "label_id": ""
+  },
+  {
+   "id": "n4",
+   "type": "task",
+   "label": "initiated a search",
+   "parent": null,
+   "label_id": "memulai pencarian"
+  },
+  {
+   "id": "n5",
+   "type": "task",
+   "label": "tracked the files",
+   "parent": null,
+   "label_id": "melacak berkas"
+  },
+  {
+   "id": "n6",
+   "type": "task",
+   "label": "handed these",
+   "parent": null,
+   "label_id": "menyerahkan berkas tersebut"
+  },
+  {
+   "id": "n7",
+   "type": "parallelGateway",
+   "label": "",
+   "parent": null,
+   "label_id": ""
+  },
+  {
+   "id": "n8",
+   "type": "task",
+   "label": "distributed the Judgeis Lawlist",
+   "parent": null,
+   "label_id": "mendistribusikan Judgeis Lawlist"
+  },
+  {
+   "id": "n9",
+   "type": "task",
+   "label": "conducted the directions hearings",
+   "parent": null,
+   "label_id": "melaksanakan sidang pengarahan"
+  },
+  {
+   "id": "n10",
+   "type": "endEvent",
+   "label": "",
+   "parent": null,
+   "label_id": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "sequenceFlow",
+   "source": "n2",
+   "target": "n3",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e2",
+   "type": "sequenceFlow",
+   "source": "n3",
+   "target": "n4",
+   "label": "some files are missing",
+   "order": null,
+   "label_id": "beberapa berkas hilang"
+  },
+  {
+   "id": "e3",
+   "type": "sequenceFlow",
+   "source": "n3",
+   "target": "n5",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e4",
+   "type": "sequenceFlow",
+   "source": "n4",
+   "target": "n7",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e5",
+   "type": "sequenceFlow",
+   "source": "n5",
+   "target": "n7",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e6",
+   "type": "sequenceFlow",
+   "source": "n6",
+   "target": "n9",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e7",
+   "type": "sequenceFlow",
+   "source": "n7",
+   "target": "n6",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e8",
+   "type": "sequenceFlow",
+   "source": "n7",
+   "target": "n8",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e9",
+   "type": "sequenceFlow",
+   "source": "n8",
+   "target": "n9",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e10",
+   "type": "sequenceFlow",
+   "source": "n1",
+   "target": "n2",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  },
+  {
+   "id": "e11",
+   "type": "sequenceFlow",
+   "source": "n9",
+   "target": "n10",
+   "label": "",
+   "order": null,
+   "label_id": ""
+  }
+ ]
+}

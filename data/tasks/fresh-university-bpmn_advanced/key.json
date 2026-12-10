@@ -1,0 +1,346 @@
+{
+ "diagram_type": "bpmn_advanced",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "pool",
+   "label": "Applicant",
+   "label_id": "Calon mahasiswa",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "pool",
+   "label": "University",
+   "label_id": "Universitas",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "pool",
+   "label": "Bank",
+   "label_id": "Bank",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "lane",
+   "label": "Admissions Staff",
+   "label_id": "Staf PMB",
+   "parent": "n2"
+  },
+  {
+   "id": "n5",
+   "type": "lane",
+   "label": "Finance Officer",
+   "label_id": "Petugas keuangan",
+   "parent": "n2"
+  },
+  {
+   "id": "n6",
+   "type": "lane",
+   "label": "Faculty Reviewer",
+   "label_id": "Dosen penilai",
+   "parent": "n2"
+  },
+  {
+   "id": "n7",
+   "type": "startEvent",
+   "label": "Decides to apply",
+   "label_id": "Memutuskan mendaftar",
+   "parent": "n1"
+  },
+  {
+   "id": "n8",
+   "type": "task",
+   "label": "Submit application",
+   "label_id": "Kirim pendaftaran",
+   "parent": "n1"
+  },
+  {
+   "id": "n9",
+   "type": "task",
+   "label": "Pay registration fee",
+   "label_id": "Bayar biaya pendaftaran",
+   "parent": "n1"
+  },
+  {
+   "id": "n10",
+   "type": "receiveTask",
+   "label": "Receive result",
+   "label_id": "Terima hasil",
+   "parent": "n1"
+  },
+  {
+   "id": "n11",
+   "type": "endEvent",
+   "label": "Result received",
+   "label_id": "Hasil diterima",
+   "parent": "n1"
+  },
+  {
+   "id": "n12",
+   "type": "messageStartEvent",
+   "label": "Application received",
+   "label_id": "Pendaftaran diterima",
+   "parent": "n4"
+  },
+  {
+   "id": "n13",
+   "type": "task",
+   "label": "Verify documents",
+   "label_id": "Verifikasi dokumen",
+   "parent": "n4"
+  },
+  {
+   "id": "n14",
+   "type": "parallelGateway",
+   "label": "",
+   "label_id": "",
+   "parent": "n4"
+  },
+  {
+   "id": "n15",
+   "type": "task",
+   "label": "Confirm payment",
+   "label_id": "Konfirmasi pembayaran",
+   "parent": "n5"
+  },
+  {
+   "id": "n16",
+   "type": "boundaryEvent",
+   "label": "Payment deadline",
+   "label_id": "Batas waktu pembayaran",
+   "parent": "n15"
+  },
+  {
+   "id": "n17",
+   "type": "task",
+   "label": "Score applicant",
+   "label_id": "Nilai calon mahasiswa",
+   "parent": "n6"
+  },
+  {
+   "id": "n18",
+   "type": "parallelGateway",
+   "label": "",
+   "label_id": "",
+   "parent": "n4"
+  },
+  {
+   "id": "n19",
+   "type": "sendTask",
+   "label": "Announce result",
+   "label_id": "Umumkan hasil",
+   "parent": "n4"
+  },
+  {
+   "id": "n20",
+   "type": "endEvent",
+   "label": "Admission closed",
+   "label_id": "Penerimaan ditutup",
+   "parent": "n4"
+  },
+  {
+   "id": "n21",
+   "type": "endEvent",
+   "label": "Application expired",
+   "label_id": "Pendaftaran kedaluwarsa",
+   "parent": "n5"
+  },
+  {
+   "id": "n22",
+   "type": "messageStartEvent",
+   "label": "Transfer received",
+   "label_id": "Transfer diterima",
+   "parent": "n3"
+  },
+  {
+   "id": "n23",
+   "type": "serviceTask",
+   "label": "Post payment",
+   "label_id": "Catat pembayaran",
+   "parent": "n3"
+  },
+  {
+   "id": "n24",
+   "type": "messageEndEvent",
+   "label": "Payment notified",
+   "label_id": "Pembayaran diberitahukan",
+   "parent": "n3"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "sequenceFlow",
+   "source": "n7",
+   "target": "n8",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "sequenceFlow",
+   "source": "n8",
+   "target": "n9",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "sequenceFlow",
+   "source": "n9",
+   "target": "n10",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "sequenceFlow",
+   "source": "n10",
+   "target": "n11",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "sequenceFlow",
+   "source": "n12",
+   "target": "n13",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "sequenceFlow",
+   "source": "n13",
+   "target": "n14",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "sequenceFlow",
+   "source": "n14",
+   "target": "n15",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "sequenceFlow",
+   "source": "n14",
+   "target": "n17",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "sequenceFlow",
+   "source": "n15",
+   "target": "n18",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "sequenceFlow",
+   "source": "n17",
+   "target": "n18",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "sequenceFlow",
+   "source": "n18",
+   "target": "n19",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "sequenceFlow",
+   "source": "n19",
+   "target": "n20",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "sequenceFlow",
+   "source": "n16",
+   "target": "n21",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "sequenceFlow",
+   "source": "n22",
+   "target": "n23",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e15",
+   "type": "sequenceFlow",
+   "source": "n23",
+   "target": "n24",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e16",
+   "type": "messageFlow",
+   "source": "n8",
+   "target": "n12",
+   "label": "application",
+   "label_id": "pendaftaran",
+   "order": null
+  },
+  {
+   "id": "e17",
+   "type": "messageFlow",
+   "source": "n9",
+   "target": "n22",
+   "label": "transfer",
+   "label_id": "transfer",
+   "order": null
+  },
+  {
+   "id": "e18",
+   "type": "messageFlow",
+   "source": "n24",
+   "target": "n15",
+   "label": "payment notification",
+   "label_id": "notifikasi pembayaran",
+   "order": null
+  },
+  {
+   "id": "e19",
+   "type": "messageFlow",
+   "source": "n19",
+   "target": "n10",
+   "label": "result",
+   "label_id": "hasil",
+   "order": null
+  }
+ ]
+}

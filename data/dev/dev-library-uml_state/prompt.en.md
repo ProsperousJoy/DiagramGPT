@@ -1,0 +1,7 @@
+Perpustakaan Daerah Mekar Jaya is a small public library in a district town in Indonesia. It has one main building and a branch in a nearby village. A copy that is not borrowed and not reserved sits on the shelf, while a borrowed copy has a due date. A copy that has not come back after sixty days is written off as lost.
+
+Create a UML state machine diagram of the life cycle of a single book copy.
+
+The diagram starts from an unlabelled initial state that leads into the state "Available". From "Available" a copy moves to "Borrowed" on the transition labelled "borrow [member valid] / create loan", and from "Borrowed" it returns to "Available" on the transition labelled "return". If the due date passes while the copy is still out, the transition labelled "dueDatePassed" moves it from "Borrowed" to "Overdue". From "Overdue" the copy goes back to "Available" on the transition labelled "return / charge fine". From "Overdue" a second transition labelled "60 days passed [not returned]" leads to "Lost", and from "Lost" the transition labelled "write off" leads to the unlabelled final state.
+
+A copy can also be held for a member. From "Available" the transition labelled "reserve" moves the copy to "Reserved". From "Reserved" the transition labelled "pickUp / create loan" moves it to "Borrowed", while the transition labelled "holdExpired" moves it back to "Available" when the hold runs out.

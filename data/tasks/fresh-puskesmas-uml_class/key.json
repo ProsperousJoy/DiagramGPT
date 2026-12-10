@@ -1,0 +1,181 @@
+{
+ "diagram_type": "uml_class",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "class",
+   "label": "Patient",
+   "label_id": "Pasien",
+   "parent": null,
+   "attributes": [
+    "nik: String",
+    "name: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n2",
+   "type": "class",
+   "label": "Visit",
+   "label_id": "Kunjungan",
+   "parent": null,
+   "attributes": [
+    "date: Date",
+    "diagnosis: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n3",
+   "type": "class",
+   "label": "BPJS Membership",
+   "label_id": "Keanggotaan BPJS",
+   "parent": null,
+   "attributes": [
+    "cardNumber: String",
+    "status: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n4",
+   "type": "class",
+   "label": "Prescription",
+   "label_id": "Resep",
+   "parent": null,
+   "attributes": [
+    "issuedAt: Date",
+    "status: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n5",
+   "type": "class",
+   "label": "Prescription Item",
+   "label_id": "Item resep",
+   "parent": null,
+   "attributes": [
+    "dose: String",
+    "quantity: int"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n6",
+   "type": "class",
+   "label": "Medicine",
+   "label_id": "Obat",
+   "parent": null,
+   "attributes": [
+    "name: String",
+    "stock: int"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n7",
+   "type": "class",
+   "label": "Staff",
+   "label_id": "Staf",
+   "parent": null,
+   "attributes": [
+    "staffId: String",
+    "name: String"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n8",
+   "type": "class",
+   "label": "Doctor",
+   "label_id": "Dokter",
+   "parent": null,
+   "attributes": [],
+   "operations": []
+  },
+  {
+   "id": "n9",
+   "type": "class",
+   "label": "Pharmacist",
+   "label_id": "Apoteker",
+   "parent": null,
+   "attributes": [],
+   "operations": []
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "generalization",
+   "source": "n8",
+   "target": "n7",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "generalization",
+   "source": "n9",
+   "target": "n7",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "association",
+   "source": "n1",
+   "target": "n2",
+   "label": "has",
+   "label_id": "memiliki",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "association",
+   "source": "n1",
+   "target": "n3",
+   "label": "holds",
+   "label_id": "menyimpan",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "association",
+   "source": "n8",
+   "target": "n2",
+   "label": "examines",
+   "label_id": "memeriksa",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "association",
+   "source": "n2",
+   "target": "n4",
+   "label": "results in",
+   "label_id": "menghasilkan",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "composition",
+   "source": "n4",
+   "target": "n5",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "association",
+   "source": "n5",
+   "target": "n6",
+   "label": "refers to",
+   "label_id": "merujuk ke",
+   "order": null
+  }
+ ]
+}

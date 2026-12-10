@@ -1,0 +1,199 @@
+{
+ "diagram_type": "archimate",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "BusinessActor",
+   "label": "Customer",
+   "label_id": "Pelanggan",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "BusinessActor",
+   "label": "Admin",
+   "label_id": "Admin",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "BusinessRole",
+   "label": "Order Handler",
+   "label_id": "Penangan pesanan",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "BusinessProcess",
+   "label": "Order Fulfilment",
+   "label_id": "Pemenuhan pesanan",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "BusinessService",
+   "label": "Online Ordering",
+   "label_id": "Layanan pemesanan daring",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "BusinessObject",
+   "label": "Order",
+   "label_id": "Pesanan",
+   "parent": null
+  },
+  {
+   "id": "n7",
+   "type": "ApplicationComponent",
+   "label": "Web Shop",
+   "label_id": "Toko Web",
+   "parent": null
+  },
+  {
+   "id": "n8",
+   "type": "ApplicationService",
+   "label": "Order Management",
+   "label_id": "Manajemen pesanan",
+   "parent": null
+  },
+  {
+   "id": "n9",
+   "type": "DataObject",
+   "label": "Order Record",
+   "label_id": "Catatan pesanan",
+   "parent": null
+  },
+  {
+   "id": "n10",
+   "type": "Node",
+   "label": "Cloud Server",
+   "label_id": "Server awan",
+   "parent": null
+  },
+  {
+   "id": "n11",
+   "type": "SystemSoftware",
+   "label": "MySQL Database",
+   "label_id": "Basis data MySQL",
+   "parent": null
+  },
+  {
+   "id": "n12",
+   "type": "TechnologyService",
+   "label": "Database Service",
+   "label_id": "Layanan basis data",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "Assignment",
+   "source": "n2",
+   "target": "n3",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "Assignment",
+   "source": "n3",
+   "target": "n4",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "Realization",
+   "source": "n4",
+   "target": "n5",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "Serving",
+   "source": "n5",
+   "target": "n1",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "Access",
+   "source": "n4",
+   "target": "n6",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "Serving",
+   "source": "n8",
+   "target": "n4",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "Realization",
+   "source": "n7",
+   "target": "n8",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "Access",
+   "source": "n8",
+   "target": "n9",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "Realization",
+   "source": "n9",
+   "target": "n6",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "Serving",
+   "source": "n12",
+   "target": "n7",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "Realization",
+   "source": "n11",
+   "target": "n12",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "Composition",
+   "source": "n10",
+   "target": "n11",
+   "label": "",
+   "label_id": "",
+   "order": null
+  }
+ ]
+}

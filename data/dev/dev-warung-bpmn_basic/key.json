@@ -1,0 +1,183 @@
+{
+ "diagram_type": "bpmn_basic",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "startEvent",
+   "label": "Customer sits down",
+   "label_id": "Pelanggan duduk",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "task",
+   "label": "Take order",
+   "label_id": "Catat pesanan",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "exclusiveGateway",
+   "label": "Item in stock?",
+   "label_id": "Barang tersedia?",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "task",
+   "label": "Suggest alternative",
+   "label_id": "Tawarkan alternatif",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "exclusiveGateway",
+   "label": "",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "task",
+   "label": "Cook meal",
+   "label_id": "Masak hidangan",
+   "parent": null
+  },
+  {
+   "id": "n7",
+   "type": "task",
+   "label": "Serve meal",
+   "label_id": "Sajikan hidangan",
+   "parent": null
+  },
+  {
+   "id": "n8",
+   "type": "task",
+   "label": "Present bill",
+   "label_id": "Sajikan tagihan",
+   "parent": null
+  },
+  {
+   "id": "n9",
+   "type": "task",
+   "label": "Receive payment",
+   "label_id": "Terima pembayaran",
+   "parent": null
+  },
+  {
+   "id": "n10",
+   "type": "task",
+   "label": "Clean table",
+   "label_id": "Bersihkan meja",
+   "parent": null
+  },
+  {
+   "id": "n11",
+   "type": "endEvent",
+   "label": "Table free",
+   "label_id": "Meja kosong",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "sequenceFlow",
+   "source": "n1",
+   "target": "n2",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "sequenceFlow",
+   "source": "n2",
+   "target": "n3",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "sequenceFlow",
+   "source": "n3",
+   "target": "n5",
+   "label": "yes",
+   "label_id": "ya",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "sequenceFlow",
+   "source": "n3",
+   "target": "n4",
+   "label": "no",
+   "label_id": "tidak",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "sequenceFlow",
+   "source": "n4",
+   "target": "n5",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "sequenceFlow",
+   "source": "n5",
+   "target": "n6",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "sequenceFlow",
+   "source": "n6",
+   "target": "n7",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "sequenceFlow",
+   "source": "n7",
+   "target": "n8",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "sequenceFlow",
+   "source": "n8",
+   "target": "n9",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "sequenceFlow",
+   "source": "n9",
+   "target": "n10",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "sequenceFlow",
+   "source": "n10",
+   "target": "n11",
+   "label": "",
+   "label_id": "",
+   "order": null
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "diagram_type": "uml_sequence",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "actor",
+   "label": "Guest",
+   "label_id": "Tamu",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "lifeline",
+   "label": "Booking App",
+   "label_id": "Aplikasi pemesanan",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "lifeline",
+   "label": "Host",
+   "label_id": "Tuan rumah",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "lifeline",
+   "label": "Payment Gateway",
+   "label_id": "Gerbang pembayaran",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "syncMessage",
+   "source": "n1",
+   "target": "n2",
+   "label": "searchRooms",
+   "label_id": "cari kamar",
+   "order": 1
+  },
+  {
+   "id": "e2",
+   "type": "replyMessage",
+   "source": "n2",
+   "target": "n1",
+   "label": "availableRooms",
+   "label_id": "kamar tersedia",
+   "order": 2
+  },
+  {
+   "id": "e3",
+   "type": "syncMessage",
+   "source": "n1",
+   "target": "n2",
+   "label": "bookRoom",
+   "label_id": "pesan kamar",
+   "order": 3
+  },
+  {
+   "id": "e4",
+   "type": "asyncMessage",
+   "source": "n2",
+   "target": "n3",
+   "label": "notifyBooking",
+   "label_id": "beri tahu pemesanan",
+   "order": 4
+  },
+  {
+   "id": "e5",
+   "type": "syncMessage",
+   "source": "n3",
+   "target": "n2",
+   "label": "confirmBooking",
+   "label_id": "konfirmasi pemesanan",
+   "order": 5
+  },
+  {
+   "id": "e6",
+   "type": "syncMessage",
+   "source": "n2",
+   "target": "n4",
+   "label": "chargeDeposit",
+   "label_id": "tagih uang muka",
+   "order": 6
+  },
+  {
+   "id": "e7",
+   "type": "replyMessage",
+   "source": "n4",
+   "target": "n2",
+   "label": "paymentOk",
+   "label_id": "pembayaran berhasil",
+   "order": 7
+  },
+  {
+   "id": "e8",
+   "type": "replyMessage",
+   "source": "n2",
+   "target": "n1",
+   "label": "bookingConfirmation",
+   "label_id": "bukti konfirmasi pemesanan",
+   "order": 8
+  }
+ ]
+}

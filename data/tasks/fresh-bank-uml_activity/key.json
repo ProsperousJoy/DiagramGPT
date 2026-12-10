@@ -1,0 +1,483 @@
+{
+ "diagram_type": "uml_activity",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "partition",
+   "label": "Customer",
+   "label_id": "Nasabah",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "partition",
+   "label": "Customer Service",
+   "label_id": "Layanan Nasabah",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "partition",
+   "label": "Account Officer",
+   "label_id": "Account Officer",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "partition",
+   "label": "Credit Analyst",
+   "label_id": "Analis Kredit",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "partition",
+   "label": "Branch Manager",
+   "label_id": "Kepala Cabang",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "partition",
+   "label": "Loan Administration",
+   "label_id": "Administrasi Kredit",
+   "parent": null
+  },
+  {
+   "id": "n7",
+   "type": "initialNode",
+   "label": "",
+   "label_id": "",
+   "parent": "n1"
+  },
+  {
+   "id": "n8",
+   "type": "action",
+   "label": "Submit application",
+   "label_id": "Ajukan permohonan",
+   "parent": "n1"
+  },
+  {
+   "id": "n9",
+   "type": "action",
+   "label": "Register application",
+   "label_id": "Daftarkan permohonan",
+   "parent": "n2"
+  },
+  {
+   "id": "n10",
+   "type": "fork",
+   "label": "",
+   "label_id": "",
+   "parent": "n2"
+  },
+  {
+   "id": "n11",
+   "type": "action",
+   "label": "Verify e-KTP at Dukcapil",
+   "label_id": "Verifikasi e-KTP di Dukcapil",
+   "parent": "n2"
+  },
+  {
+   "id": "n12",
+   "type": "action",
+   "label": "Check SLIK at OJK",
+   "label_id": "Periksa SLIK di OJK",
+   "parent": "n2"
+  },
+  {
+   "id": "n13",
+   "type": "join",
+   "label": "",
+   "label_id": "",
+   "parent": "n2"
+  },
+  {
+   "id": "n14",
+   "type": "decision",
+   "label": "Checks passed?",
+   "label_id": "Pemeriksaan lolos?",
+   "parent": "n2"
+  },
+  {
+   "id": "n15",
+   "type": "merge",
+   "label": "",
+   "label_id": "",
+   "parent": "n2"
+  },
+  {
+   "id": "n16",
+   "type": "action",
+   "label": "Notify rejection",
+   "label_id": "Beri tahu penolakan",
+   "parent": "n2"
+  },
+  {
+   "id": "n17",
+   "type": "activityFinal",
+   "label": "Application rejected",
+   "label_id": "Permohonan ditolak",
+   "parent": "n2"
+  },
+  {
+   "id": "n18",
+   "type": "action",
+   "label": "Survey collateral",
+   "label_id": "Survei agunan",
+   "parent": "n3"
+  },
+  {
+   "id": "n19",
+   "type": "action",
+   "label": "Calculate credit score",
+   "label_id": "Hitung skor kredit",
+   "parent": "n4"
+  },
+  {
+   "id": "n20",
+   "type": "objectNode",
+   "label": "Credit score",
+   "label_id": "Skor kredit",
+   "parent": "n4"
+  },
+  {
+   "id": "n21",
+   "type": "action",
+   "label": "Analyse credit",
+   "label_id": "Analisis Kredit",
+   "parent": "n4"
+  },
+  {
+   "id": "n22",
+   "type": "decision",
+   "label": "Amount above Rp 50 million?",
+   "label_id": "Jumlah di atas Rp 50 juta?",
+   "parent": "n5"
+  },
+  {
+   "id": "n23",
+   "type": "action",
+   "label": "Credit committee approval",
+   "label_id": "Persetujuan komite kredit",
+   "parent": "n5"
+  },
+  {
+   "id": "n24",
+   "type": "action",
+   "label": "Branch manager approval",
+   "label_id": "Persetujuan kepala cabang",
+   "parent": "n5"
+  },
+  {
+   "id": "n25",
+   "type": "merge",
+   "label": "",
+   "label_id": "",
+   "parent": "n5"
+  },
+  {
+   "id": "n26",
+   "type": "decision",
+   "label": "Approved?",
+   "label_id": "Disetujui?",
+   "parent": "n5"
+  },
+  {
+   "id": "n27",
+   "type": "action",
+   "label": "Prepare loan contract",
+   "label_id": "Siapkan perjanjian kredit",
+   "parent": "n2"
+  },
+  {
+   "id": "n28",
+   "type": "action",
+   "label": "Sign loan contract",
+   "label_id": "Tandatangani perjanjian kredit",
+   "parent": "n1"
+  },
+  {
+   "id": "n29",
+   "type": "action",
+   "label": "Register credit life insurance",
+   "label_id": "Daftarkan asuransi jiwa kredit",
+   "parent": "n6"
+  },
+  {
+   "id": "n30",
+   "type": "action",
+   "label": "Disburse loan",
+   "label_id": "Cairkan kredit",
+   "parent": "n6"
+  },
+  {
+   "id": "n31",
+   "type": "action",
+   "label": "Generate repayment schedule",
+   "label_id": "Buat jadwal angsuran",
+   "parent": "n6"
+  },
+  {
+   "id": "n32",
+   "type": "activityFinal",
+   "label": "Loan disbursed",
+   "label_id": "Kredit dicairkan",
+   "parent": "n6"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "controlFlow",
+   "source": "n7",
+   "target": "n8",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "controlFlow",
+   "source": "n8",
+   "target": "n9",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "controlFlow",
+   "source": "n9",
+   "target": "n10",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "controlFlow",
+   "source": "n10",
+   "target": "n11",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "controlFlow",
+   "source": "n10",
+   "target": "n12",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "controlFlow",
+   "source": "n11",
+   "target": "n13",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "controlFlow",
+   "source": "n12",
+   "target": "n13",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "controlFlow",
+   "source": "n13",
+   "target": "n14",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "controlFlow",
+   "source": "n14",
+   "target": "n18",
+   "label": "yes",
+   "label_id": "ya",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "controlFlow",
+   "source": "n14",
+   "target": "n15",
+   "label": "no",
+   "label_id": "tidak",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "controlFlow",
+   "source": "n18",
+   "target": "n19",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "controlFlow",
+   "source": "n21",
+   "target": "n22",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "controlFlow",
+   "source": "n22",
+   "target": "n23",
+   "label": "yes",
+   "label_id": "ya",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "controlFlow",
+   "source": "n22",
+   "target": "n24",
+   "label": "no",
+   "label_id": "tidak",
+   "order": null
+  },
+  {
+   "id": "e15",
+   "type": "controlFlow",
+   "source": "n23",
+   "target": "n25",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e16",
+   "type": "controlFlow",
+   "source": "n24",
+   "target": "n25",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e17",
+   "type": "controlFlow",
+   "source": "n25",
+   "target": "n26",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e18",
+   "type": "controlFlow",
+   "source": "n26",
+   "target": "n27",
+   "label": "yes",
+   "label_id": "ya",
+   "order": null
+  },
+  {
+   "id": "e19",
+   "type": "controlFlow",
+   "source": "n26",
+   "target": "n15",
+   "label": "no",
+   "label_id": "tidak",
+   "order": null
+  },
+  {
+   "id": "e20",
+   "type": "controlFlow",
+   "source": "n15",
+   "target": "n16",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e21",
+   "type": "controlFlow",
+   "source": "n16",
+   "target": "n17",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e22",
+   "type": "controlFlow",
+   "source": "n27",
+   "target": "n28",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e23",
+   "type": "controlFlow",
+   "source": "n28",
+   "target": "n29",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e24",
+   "type": "controlFlow",
+   "source": "n29",
+   "target": "n30",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e25",
+   "type": "controlFlow",
+   "source": "n30",
+   "target": "n31",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e26",
+   "type": "controlFlow",
+   "source": "n31",
+   "target": "n32",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e27",
+   "type": "objectFlow",
+   "source": "n19",
+   "target": "n20",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e28",
+   "type": "objectFlow",
+   "source": "n20",
+   "target": "n21",
+   "label": "",
+   "label_id": "",
+   "order": null
+  }
+ ]
+}

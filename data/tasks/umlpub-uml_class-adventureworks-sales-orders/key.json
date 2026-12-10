@@ -1,0 +1,370 @@
+{
+ "diagram_type": "uml_class",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "class",
+   "label": "CreditCard",
+   "label_id": "Kartu Kredit",
+   "parent": null,
+   "attributes": [
+    "CreditCardID: int",
+    "CardType: nvarchar(50)",
+    "CardNumber: nvarchar(25)",
+    "ExpMonth: tinyint",
+    "ExpYear: smallint",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n2",
+   "type": "class",
+   "label": "Currency",
+   "label_id": "Mata Uang",
+   "parent": null,
+   "attributes": [
+    "CurrencyCode: nchar(3)",
+    "Name: Name",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n3",
+   "type": "class",
+   "label": "CurrencyRate",
+   "label_id": "Kurs Mata Uang",
+   "parent": null,
+   "attributes": [
+    "CurrencyRateID: int",
+    "CurrencyRateDate: datetime",
+    "AverageRate: money",
+    "EndOfDayRate: money",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n4",
+   "type": "class",
+   "label": "Customer",
+   "label_id": "Pelanggan",
+   "parent": null,
+   "attributes": [
+    "CustomerID: int",
+    "AccountNumber: computed",
+    "rowguid: uniqueidentifier ROWGUIDCOL",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n5",
+   "type": "class",
+   "label": "Product",
+   "label_id": "Produk",
+   "parent": null,
+   "attributes": [
+    "ProductID: int",
+    "Name: Name",
+    "ProductNumber: nvarchar(25)",
+    "MakeFlag: Flag",
+    "FinishedGoodsFlag: Flag",
+    "Color: nvarchar(15)",
+    "SafetyStockLevel: smallint",
+    "ReorderPoint: smallint",
+    "StandardCost: money",
+    "ListPrice: money",
+    "Size: nvarchar(5)",
+    "Weight: decimal(8, 2)",
+    "DaysToManufacture: int",
+    "ProductLine: nchar(2)",
+    "Class: nchar(2)",
+    "Style: nchar(2)",
+    "SellStartDate: datetime",
+    "SellEndDate: datetime",
+    "DiscontinuedDate: datetime",
+    "rowguid: uniqueidentifier ROWGUIDCOL",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n6",
+   "type": "class",
+   "label": "SalesOrderDetail",
+   "label_id": "Detail Pesanan Penjualan",
+   "parent": null,
+   "attributes": [
+    "SalesOrderDetailID: int",
+    "CarrierTrackingNumber: nvarchar(25)",
+    "OrderQty: smallint",
+    "UnitPrice: money",
+    "UnitPriceDiscount: money",
+    "LineTotal: computed",
+    "rowguid: uniqueidentifier ROWGUIDCOL",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n7",
+   "type": "class",
+   "label": "SalesOrderHeader",
+   "label_id": "Header Pesanan Penjualan",
+   "parent": null,
+   "attributes": [
+    "SalesOrderID: int",
+    "RevisionNumber: tinyint",
+    "OrderDate: datetime",
+    "DueDate: datetime",
+    "ShipDate: datetime",
+    "Status: tinyint",
+    "OnlineOrderFlag: Flag",
+    "SalesOrderNumber: computed",
+    "PurchaseOrderNumber: OrderNumber",
+    "AccountNumber: AccountNumber",
+    "CreditCardApprovalCode: varchar(15)",
+    "SubTotal: money",
+    "TaxAmt: money",
+    "Freight: money",
+    "TotalDue: computed",
+    "Comment: nvarchar(128)",
+    "rowguid: uniqueidentifier ROWGUIDCOL",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n8",
+   "type": "class",
+   "label": "SalesReason",
+   "label_id": "Alasan Penjualan",
+   "parent": null,
+   "attributes": [
+    "SalesReasonID: int",
+    "Name: Name",
+    "ReasonType: Name",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n9",
+   "type": "class",
+   "label": "SalesTaxRate",
+   "label_id": "Tarif Pajak Penjualan",
+   "parent": null,
+   "attributes": [
+    "SalesTaxRateID: int",
+    "TaxType: tinyint",
+    "TaxRate: smallmoney",
+    "Name: Name",
+    "rowguid: uniqueidentifier ROWGUIDCOL",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n10",
+   "type": "class",
+   "label": "SalesTerritory",
+   "label_id": "Wilayah Penjualan",
+   "parent": null,
+   "attributes": [
+    "TerritoryID: int",
+    "Name: Name",
+    "Group: nvarchar(50)",
+    "SalesYTD: money",
+    "SalesLastYear: money",
+    "CostYTD: money",
+    "CostLastYear: money",
+    "rowguid: uniqueidentifier ROWGUIDCOL",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n11",
+   "type": "class",
+   "label": "ShoppingCartItem",
+   "label_id": "Item Keranjang Belanja",
+   "parent": null,
+   "attributes": [
+    "ShoppingCartItemID: int",
+    "ShoppingCartID: nvarchar(50)",
+    "Quantity: int",
+    "DateCreated: datetime",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n12",
+   "type": "class",
+   "label": "SpecialOffer",
+   "label_id": "Penawaran Khusus",
+   "parent": null,
+   "attributes": [
+    "SpecialOfferID: int",
+    "Description: nvarchar(255)",
+    "DiscountPct: smallmoney",
+    "Type: nvarchar(50)",
+    "Category: nvarchar(50)",
+    "StartDate: datetime",
+    "EndDate: datetime",
+    "MinQty: int",
+    "MaxQty: int",
+    "rowguid: uniqueidentifier ROWGUIDCOL",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n13",
+   "type": "class",
+   "label": "SpecialOfferProduct",
+   "label_id": "Produk Penawaran Khusus",
+   "parent": null,
+   "attributes": [
+    "rowguid: uniqueidentifier ROWGUIDCOL",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  },
+  {
+   "id": "n14",
+   "type": "class",
+   "label": "Store",
+   "label_id": "Toko",
+   "parent": null,
+   "attributes": [
+    "Name: Name",
+    "Demographics: XML(Sales.StoreSurveySchemaCollection)",
+    "rowguid: uniqueidentifier ROWGUIDCOL",
+    "ModifiedDate: datetime"
+   ],
+   "operations": []
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "association",
+   "source": "n3",
+   "target": "n2",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "association",
+   "source": "n4",
+   "target": "n14",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "association",
+   "source": "n4",
+   "target": "n10",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "association",
+   "source": "n6",
+   "target": "n7",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "association",
+   "source": "n6",
+   "target": "n13",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "association",
+   "source": "n7",
+   "target": "n1",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "association",
+   "source": "n7",
+   "target": "n3",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "association",
+   "source": "n7",
+   "target": "n4",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "association",
+   "source": "n7",
+   "target": "n10",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "association",
+   "source": "n8",
+   "target": "n7",
+   "label": "SalesOrderHeaderSalesReason",
+   "label_id": "Alasan Header Pesanan Penjualan",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "association",
+   "source": "n11",
+   "target": "n5",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "association",
+   "source": "n13",
+   "target": "n5",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "association",
+   "source": "n13",
+   "target": "n12",
+   "label": "",
+   "label_id": "",
+   "order": null
+  }
+ ]
+}

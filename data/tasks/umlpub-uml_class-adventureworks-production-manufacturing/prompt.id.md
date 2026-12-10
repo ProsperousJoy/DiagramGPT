@@ -1,0 +1,9 @@
+Buatlah diagram kelas UML untuk sisi manufaktur dan inventaris dari sebuah perusahaan sepeda. Perusahaan ini membangun produk dari suku cadang yang tercantum dalam daftar material, menyimpan stok di lokasi dan rak, menjalankan pesanan kerja melalui rute, dan mencatat setiap pergerakan stok.
+
+Setiap "Daftar Material" menjelaskan bagaimana suatu suku cadang dirakit menjadi produk induk: ia memiliki tanggal mulai, tanggal berakhir, tingkat, dan jumlah per perakitan, serta mengacu pada satu "Produk" dan satu "Satuan Ukur". Setiap "Produk" memiliki nama, nomor produk, warna, tingkat stok pengaman, titik pemesanan ulang, biaya standar, dan harga jual. Setiap "Produk" dapat termasuk dalam satu "Model Produk" dan satu "Subkategori Produk"; setiap "Subkategori Produk" memiliki nama, dan setiap "Model Produk" memiliki nama serta deskripsi katalog. Setiap "Produk" diukur dalam satu "Satuan Ukur", yang memiliki kode dan nama.
+
+Setiap catatan "Riwayat Biaya Produk" memberikan biaya standar dari satu "Produk" untuk suatu periode. Setiap catatan "Inventaris Produk" memberikan jumlah dari satu "Produk" yang disimpan di satu "Lokasi", dengan rak dan bin. Setiap "Lokasi" memiliki nama, tarif biaya, dan ketersediaan.
+
+Setiap "Pesanan Kerja" adalah pesanan untuk membangun sejumlah "Produk" tertentu dan dapat dimusnahkan karena satu "Alasan Pemusnahan", yang memiliki nama. Setiap "Rute Pesanan Kerja" adalah satu langkah dari pesanan kerja: ia mengacu pada satu "Pesanan Kerja" dan satu "Lokasi", serta mencatat tanggal dan biaya yang dijadwalkan, aktual, dan direncanakan.
+
+Setiap "Riwayat Transaksi" mencatat satu pergerakan stok dari satu "Produk", misalnya penjualan, pembelian, atau pesanan kerja, dengan tanggal, jenis, jumlah, dan biaya aktualnya. Setiap "Arsip Riwayat Transaksi" menyimpan pergerakan lama dari satu "Produk" dalam bentuk yang sama dan tidak memiliki relasi ke kelas lain.

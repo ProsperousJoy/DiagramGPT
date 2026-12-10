@@ -1,0 +1,217 @@
+{
+ "diagram_type": "uml_state",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "initialState",
+   "label": "",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "state",
+   "label": "Draft",
+   "label_id": "Draf",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "state",
+   "label": "Submitted",
+   "label_id": "Diajukan",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "state",
+   "label": "Document check",
+   "label_id": "Pemeriksaan dokumen",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "state",
+   "label": "Revision requested",
+   "label_id": "Revisi diminta",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "state",
+   "label": "Technical verification",
+   "label_id": "Verifikasi teknis",
+   "parent": null
+  },
+  {
+   "id": "n7",
+   "type": "choice",
+   "label": "",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "n8",
+   "type": "state",
+   "label": "Awaiting payment",
+   "label_id": "Menunggu pembayaran",
+   "parent": null
+  },
+  {
+   "id": "n9",
+   "type": "state",
+   "label": "Awaiting signature",
+   "label_id": "Menunggu tanda tangan",
+   "parent": null
+  },
+  {
+   "id": "n10",
+   "type": "state",
+   "label": "Permit issued",
+   "label_id": "Izin terbit",
+   "parent": null
+  },
+  {
+   "id": "n11",
+   "type": "state",
+   "label": "Rejected",
+   "label_id": "Ditolak",
+   "parent": null
+  },
+  {
+   "id": "n12",
+   "type": "finalState",
+   "label": "",
+   "label_id": "",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "transition",
+   "source": "n1",
+   "target": "n2",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "transition",
+   "source": "n2",
+   "target": "n3",
+   "label": "submit",
+   "label_id": "ajukan",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "transition",
+   "source": "n3",
+   "target": "n4",
+   "label": "assign officer",
+   "label_id": "tugaskan petugas",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "transition",
+   "source": "n4",
+   "target": "n5",
+   "label": "check done [documents incomplete] / notify applicant",
+   "label_id": "pemeriksaan selesai [dokumen belum lengkap] / beri tahu pemohon",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "transition",
+   "source": "n5",
+   "target": "n4",
+   "label": "resubmit",
+   "label_id": "ajukan ulang",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "transition",
+   "source": "n5",
+   "target": "n11",
+   "label": "30 days expired / send rejection notice",
+   "label_id": "30 hari terlewati / kirim surat penolakan",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "transition",
+   "source": "n4",
+   "target": "n6",
+   "label": "check done [documents complete]",
+   "label_id": "pemeriksaan selesai [dokumen lengkap]",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "transition",
+   "source": "n6",
+   "target": "n7",
+   "label": "verification done",
+   "label_id": "verifikasi selesai",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "transition",
+   "source": "n7",
+   "target": "n8",
+   "label": "[compliant] / issue payment bill",
+   "label_id": "[memenuhi] / terbitkan tagihan pembayaran",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "transition",
+   "source": "n7",
+   "target": "n11",
+   "label": "[not compliant] / send rejection notice",
+   "label_id": "[tidak memenuhi] / kirim surat penolakan",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "transition",
+   "source": "n8",
+   "target": "n9",
+   "label": "payment confirmed",
+   "label_id": "pembayaran dikonfirmasi",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "transition",
+   "source": "n9",
+   "target": "n10",
+   "label": "sign / issue permit",
+   "label_id": "tanda tangani / terbitkan izin",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "transition",
+   "source": "n10",
+   "target": "n12",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "transition",
+   "source": "n11",
+   "target": "n12",
+   "label": "",
+   "label_id": "",
+   "order": null
+  }
+ ]
+}

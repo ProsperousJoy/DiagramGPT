@@ -1,0 +1,227 @@
+{
+ "diagram_type": "uml_usecase",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "systemBoundary",
+   "label": "Homestay Booking System",
+   "label_id": "Sistem Pemesanan Homestay",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "actor",
+   "label": "Guest",
+   "label_id": "Tamu",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "actor",
+   "label": "Host",
+   "label_id": "Tuan rumah",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "actor",
+   "label": "Cleaner",
+   "label_id": "Petugas kebersihan",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "actor",
+   "label": "Payment Gateway",
+   "label_id": "Gerbang pembayaran",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "useCase",
+   "label": "Search rooms",
+   "label_id": "Cari kamar",
+   "parent": "n1"
+  },
+  {
+   "id": "n7",
+   "type": "useCase",
+   "label": "Book room",
+   "label_id": "Pesan kamar",
+   "parent": "n1"
+  },
+  {
+   "id": "n8",
+   "type": "useCase",
+   "label": "Pay deposit",
+   "label_id": "Bayar uang muka",
+   "parent": "n1"
+  },
+  {
+   "id": "n9",
+   "type": "useCase",
+   "label": "Cancel booking",
+   "label_id": "Batalkan pemesanan",
+   "parent": "n1"
+  },
+  {
+   "id": "n10",
+   "type": "useCase",
+   "label": "Apply cancellation fee",
+   "label_id": "Terapkan biaya pembatalan",
+   "parent": "n1"
+  },
+  {
+   "id": "n11",
+   "type": "useCase",
+   "label": "Check in",
+   "label_id": "Check-in",
+   "parent": "n1"
+  },
+  {
+   "id": "n12",
+   "type": "useCase",
+   "label": "Rate stay",
+   "label_id": "Beri nilai menginap",
+   "parent": "n1"
+  },
+  {
+   "id": "n13",
+   "type": "useCase",
+   "label": "Confirm booking",
+   "label_id": "Konfirmasi pemesanan",
+   "parent": "n1"
+  },
+  {
+   "id": "n14",
+   "type": "useCase",
+   "label": "Manage room prices",
+   "label_id": "Kelola harga kamar",
+   "parent": "n1"
+  },
+  {
+   "id": "n15",
+   "type": "useCase",
+   "label": "Assign cleaning",
+   "label_id": "Tugaskan pembersihan",
+   "parent": "n1"
+  },
+  {
+   "id": "n16",
+   "type": "useCase",
+   "label": "Mark room clean",
+   "label_id": "Tandai kamar bersih",
+   "parent": "n1"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "association",
+   "source": "n2",
+   "target": "n6",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "association",
+   "source": "n2",
+   "target": "n7",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "association",
+   "source": "n2",
+   "target": "n9",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "association",
+   "source": "n2",
+   "target": "n11",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "association",
+   "source": "n2",
+   "target": "n12",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "association",
+   "source": "n3",
+   "target": "n13",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "association",
+   "source": "n3",
+   "target": "n14",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "association",
+   "source": "n3",
+   "target": "n15",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "association",
+   "source": "n4",
+   "target": "n16",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "association",
+   "source": "n5",
+   "target": "n8",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "include",
+   "source": "n7",
+   "target": "n8",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "extend",
+   "source": "n10",
+   "target": "n9",
+   "label": "",
+   "label_id": "",
+   "order": null
+  }
+ ]
+}

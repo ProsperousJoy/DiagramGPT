@@ -1,0 +1,295 @@
+{
+ "diagram_type": "bpmn_basic",
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "startEvent",
+   "label": "Application received",
+   "label_id": "Pendaftaran diterima",
+   "parent": null
+  },
+  {
+   "id": "n2",
+   "type": "task",
+   "label": "Register online",
+   "label_id": "Daftar secara daring",
+   "parent": null
+  },
+  {
+   "id": "n3",
+   "type": "task",
+   "label": "Upload documents",
+   "label_id": "Unggah dokumen",
+   "parent": null
+  },
+  {
+   "id": "n4",
+   "type": "task",
+   "label": "Verify documents",
+   "label_id": "Verifikasi dokumen",
+   "parent": null
+  },
+  {
+   "id": "n5",
+   "type": "exclusiveGateway",
+   "label": "Documents valid?",
+   "label_id": "Dokumen valid?",
+   "parent": null
+  },
+  {
+   "id": "n6",
+   "type": "endEvent",
+   "label": "Application rejected",
+   "label_id": "Pendaftaran ditolak",
+   "parent": null
+  },
+  {
+   "id": "n7",
+   "type": "task",
+   "label": "Pay registration fee",
+   "label_id": "Bayar biaya pendaftaran",
+   "parent": null
+  },
+  {
+   "id": "n8",
+   "type": "task",
+   "label": "Confirm payment",
+   "label_id": "Konfirmasi pembayaran",
+   "parent": null
+  },
+  {
+   "id": "n9",
+   "type": "exclusiveGateway",
+   "label": "Program type?",
+   "label_id": "Jenis program?",
+   "parent": null
+  },
+  {
+   "id": "n10",
+   "type": "task",
+   "label": "Take entrance test",
+   "label_id": "Ikuti tes masuk",
+   "parent": null
+  },
+  {
+   "id": "n11",
+   "type": "task",
+   "label": "Review portfolio",
+   "label_id": "Tinjau portofolio",
+   "parent": null
+  },
+  {
+   "id": "n12",
+   "type": "exclusiveGateway",
+   "label": "",
+   "label_id": "",
+   "parent": null
+  },
+  {
+   "id": "n13",
+   "type": "task",
+   "label": "Announce result",
+   "label_id": "Umumkan hasil",
+   "parent": null
+  },
+  {
+   "id": "n14",
+   "type": "exclusiveGateway",
+   "label": "Accepted?",
+   "label_id": "Diterima?",
+   "parent": null
+  },
+  {
+   "id": "n15",
+   "type": "endEvent",
+   "label": "Not accepted",
+   "label_id": "Tidak diterima",
+   "parent": null
+  },
+  {
+   "id": "n16",
+   "type": "task",
+   "label": "Re-register",
+   "label_id": "Daftar ulang",
+   "parent": null
+  },
+  {
+   "id": "n17",
+   "type": "task",
+   "label": "Issue NIM",
+   "label_id": "Terbitkan NIM",
+   "parent": null
+  },
+  {
+   "id": "n18",
+   "type": "endEvent",
+   "label": "Student enrolled",
+   "label_id": "Mahasiswa terdaftar",
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "type": "sequenceFlow",
+   "source": "n1",
+   "target": "n2",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e2",
+   "type": "sequenceFlow",
+   "source": "n2",
+   "target": "n3",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e3",
+   "type": "sequenceFlow",
+   "source": "n3",
+   "target": "n4",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e4",
+   "type": "sequenceFlow",
+   "source": "n4",
+   "target": "n5",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e5",
+   "type": "sequenceFlow",
+   "source": "n5",
+   "target": "n6",
+   "label": "no",
+   "label_id": "tidak",
+   "order": null
+  },
+  {
+   "id": "e6",
+   "type": "sequenceFlow",
+   "source": "n5",
+   "target": "n7",
+   "label": "yes",
+   "label_id": "ya",
+   "order": null
+  },
+  {
+   "id": "e7",
+   "type": "sequenceFlow",
+   "source": "n7",
+   "target": "n8",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e8",
+   "type": "sequenceFlow",
+   "source": "n8",
+   "target": "n9",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e9",
+   "type": "sequenceFlow",
+   "source": "n9",
+   "target": "n10",
+   "label": "test",
+   "label_id": "tes",
+   "order": null
+  },
+  {
+   "id": "e10",
+   "type": "sequenceFlow",
+   "source": "n9",
+   "target": "n11",
+   "label": "portfolio",
+   "label_id": "portofolio",
+   "order": null
+  },
+  {
+   "id": "e11",
+   "type": "sequenceFlow",
+   "source": "n10",
+   "target": "n12",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e12",
+   "type": "sequenceFlow",
+   "source": "n11",
+   "target": "n12",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e13",
+   "type": "sequenceFlow",
+   "source": "n12",
+   "target": "n13",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e14",
+   "type": "sequenceFlow",
+   "source": "n13",
+   "target": "n14",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e15",
+   "type": "sequenceFlow",
+   "source": "n14",
+   "target": "n15",
+   "label": "no",
+   "label_id": "tidak",
+   "order": null
+  },
+  {
+   "id": "e16",
+   "type": "sequenceFlow",
+   "source": "n14",
+   "target": "n16",
+   "label": "yes",
+   "label_id": "ya",
+   "order": null
+  },
+  {
+   "id": "e17",
+   "type": "sequenceFlow",
+   "source": "n16",
+   "target": "n17",
+   "label": "",
+   "label_id": "",
+   "order": null
+  },
+  {
+   "id": "e18",
+   "type": "sequenceFlow",
+   "source": "n17",
+   "target": "n18",
+   "label": "",
+   "label_id": "",
+   "order": null
+  }
+ ]
+}
