@@ -1,5 +1,0 @@
-Warung Bu Sari is a family-run eating place with about twelve tables. One waiter takes orders at the table, and the owner handles the cash box. A bill belongs to one order, and payment is either in cash or by QRIS, the national QR payment standard. Each order is made of order items, and each item refers to a menu item that uses several ingredients.
-
-Create a UML class diagram of the data model of the warung.
-
-The class "Customer" places an "Order", and the "Waiter" takes that order. The "Order" is served at a "Table", an association from "Order" to "Table". An "Order" is composed of "OrderItem" objects, drawn as a composition with the diamond on the "Order" side. Each "OrderItem" refers to a "MenuItem", and "MenuItem" uses "Ingredient", drawn as an aggregation with the diamond on the "MenuItem" side. A "Bill" is "for" an "Order", an association from "Bill" to "Order". The abstract class "Payment" "settles" a "Bill". "CashPayment" and "QrisPayment" are both subclasses of "Payment", each with a generalization arrow pointing up to it. Finally, the "Order" has a "status" association to the enumeration "OrderStatus".

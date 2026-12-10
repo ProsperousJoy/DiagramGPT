@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_TY70gOB0EeS2_M5ru1QeQw" name="Model">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_TY70geB0EeS2_M5ru1QeQw">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Class" xmi:id="_uopuIOB0EeS2_M5ru1QeQw" name="Framework">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_w2A9kOB0EeS2_M5ru1QeQw" name=" frameWidth" isStatic="true">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EInt"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_zyJ-kOB0EeS2_M5ru1QeQw" name="frameHeight" isStatic="true">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EInt"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_4RIEQOB0EeS2_M5ru1QeQw" name="secInNanosec" isStatic="true">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#ELong"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_A-EmQOB1EeS2_M5ru1QeQw" name="milisecInNanosec" isStatic="true">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#ELong"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_KU6Z0OB1EeS2_M5ru1QeQw" name="GAME_FPS" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EInt"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_QsJBoOB1EeS2_M5ru1QeQw" name="GAME_UPDATE_PERIOD" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#ELong"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_UCwYIOB1EeS2_M5ru1QeQw" name="GAME_UPDATE_PERIOD" isStatic="true">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EEnumerator"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_YZ9o8OB1EeS2_M5ru1QeQw" name="gameState" isStatic="true">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EJavaObject"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_mhmSAOB1EeS2_M5ru1QeQw" name="gameTime" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#ELong"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_o8xT8OB1EeS2_M5ru1QeQw" name="lastTime" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#ELong"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_s38wEOB1EeS2_M5ru1QeQw" name="&lt;&lt;create>>"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_wcnJoOB1EeS2_M5ru1QeQw" name="Initialize" visibility="private"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_1ZBZQOB1EeS2_M5ru1QeQw" name="LoadContent" visibility="private"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_6ekWwOB1EeS2_M5ru1QeQw" name="GameLoop" visibility="private"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_9t5ZgOB1EeS2_M5ru1QeQw" name="Draw">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_DydkAOB2EeS2_M5ru1QeQw" name="g2d">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EJavaObject"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_I_ozgOB2EeS2_M5ru1QeQw" name="newGame" visibility="private"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_LnBsgOB2EeS2_M5ru1QeQw" name="keyReleasedFramework">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_S0djkOB2EeS2_M5ru1QeQw" name="e">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EJavaObject"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_VSKUQOCmEeSRjrxxP2BJqw" name="Canvas">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_akOq0OCmEeSRjrxxP2BJqw" name="keyboardState" visibility="private" isStatic="true">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EBoolean"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_xNiaAOCmEeSRjrxxP2BJqw" name="&lt;&lt;create>>"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_0oy_8OCmEeSRjrxxP2BJqw" name="Draw" isAbstract="true">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_DaQpIOCnEeSRjrxxP2BJqw" name="g2d">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EJavaObject"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_8uLysOCmEeSRjrxxP2BJqw" name=" paintComponent">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_J6ifQOCnEeSRjrxxP2BJqw" name="g">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EJavaObject"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_KcOQAOCnEeSRjrxxP2BJqw" name=" keyboardKeyState" isStatic="true">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_UJXDsOCnEeSRjrxxP2BJqw" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EBoolean"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_ZZW9sOCnEeSRjrxxP2BJqw" name="key">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EInt"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_aE3_4OCnEeSRjrxxP2BJqw" name="keyPressed">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_ec1eoOCnEeSRjrxxP2BJqw" name="e">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EJavaObject"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_fKz-8OCnEeSRjrxxP2BJqw" name="keyReleased">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_kBR-oOCnEeSRjrxxP2BJqw" name="e">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EJavaObject"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_lw_owOCnEeSRjrxxP2BJqw" name="keyTyped">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_qvY1YOCnEeSRjrxxP2BJqw" name="e">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EJavaObject"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_tQYygOCnEeSRjrxxP2BJqw" name="keyReleasedFramework" isAbstract="true">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_1mF5MOCnEeSRjrxxP2BJqw" name="e">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EJavaObject"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_33TG0OCnEeSRjrxxP2BJqw" name="Game">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="__JBoAOCnEeSRjrxxP2BJqw" name="player">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EJavaObject"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_Cgdd4OCoEeSRjrxxP2BJqw" name="npc">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EJavaObject"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_HmHJEOCoEeSRjrxxP2BJqw" name="city">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EJavaObject"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_NuCwoOCoEeSRjrxxP2BJqw" name="&lt;&lt;create>>"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_QEuUIOCoEeSRjrxxP2BJqw" name="Initialize" visibility="private"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_UZjmYOCoEeSRjrxxP2BJqw" name=" LoadContent" visibility="private"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_XkaY0OCoEeSRjrxxP2BJqw" name=" UpdateGame">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_dlqJkOCoEeSRjrxxP2BJqw" name="gametime">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#ELong"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_gB2fMOCoEeSRjrxxP2BJqw" name="Draw">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_jLE58OCoEeSRjrxxP2BJqw" name="g2d">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EJavaObject"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_pTu6QOCoEeSRjrxxP2BJqw" name="Window">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_tSKesOCoEeSRjrxxP2BJqw" name="&lt;&lt;create>>"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_vKSd8OCoEeSRjrxxP2BJqw" name="main" isStatic="true">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_J6MPEOCpEeSRjrxxP2BJqw" name="args[]">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+</uml:Model>

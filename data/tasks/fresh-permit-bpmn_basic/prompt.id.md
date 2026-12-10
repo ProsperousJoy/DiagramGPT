@@ -1,5 +1,0 @@
-Kantor Penanaman Modal dan Pelayanan Terpadu Satu Pintu (DPMPTSP) Kabupaten Sleman menerbitkan persetujuan bangunan gedung (PBG). Buatlah diagram proses BPMN tentang cara permohonan izin diperiksa, diverifikasi, lalu disetujui atau ditolak.
-
-Proses dimulai ketika permohonan diajukan ("Permohonan diajukan") dan melewati gateway penggabung tanpa label. Tugas "Periksa dokumen" diikuti oleh gateway "Dokumen lengkap?". Jika "ya", alur menuju "Verifikasi rencana teknis"; jika "tidak", alur menuju "Minta revisi", yang kembali ke gateway penggabung.
-
-Setelah verifikasi, "Perlu peninjauan lokasi?" menentukan apakah "Periksa lokasi" dilakukan. Jika ya, pemeriksaan mengalir ke gateway penggabung tanpa label; jika tidak, alur langsung menuju gateway penggabung tersebut. Dari sana proses sampai ke "Memenuhi teknis?". Jika "tidak", tugas "Kirim surat penolakan" berakhir pada "Permohonan ditolak". Jika "ya", alur menuju "Terbitkan tagihan pembayaran", lalu "Konfirmasi pembayaran", "Tanda tangani izin", dan "Terbitkan izin", yang berakhir pada "Izin terbit".

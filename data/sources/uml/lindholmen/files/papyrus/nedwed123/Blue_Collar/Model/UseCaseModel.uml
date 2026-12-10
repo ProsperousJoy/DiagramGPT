@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_EDflgI0QEeWtmqu6lmHsTA" name="RootElement">
+  <packagedElement xmi:type="uml:Package" xmi:id="_WJPp8I0QEeWtmqu6lmHsTA" name="hotelManagement:System">
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_m_yJQI0QEeWtmqu6lmHsTA" name="Modify Rate"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_wdkSUI0QEeWtmqu6lmHsTA" name="Check-in Guest"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_4u-u4I0QEeWtmqu6lmHsTA" name="Check-out Guest"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_8laN4I0QEeWtmqu6lmHsTA" name="Cancel Reservation" visibility="package"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="__Ux-MI0QEeWtmqu6lmHsTA" name="Modify Reservation"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_Lgt8UI0hEeWtmqu6lmHsTA" name="Set Room Status Clean"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_RH6o0I02EeWtmqu6lmHsTA" name="Make Reservation"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_yzttsI05EeWtmqu6lmHsTA" name="Add Rooms"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_1wBt0I05EeWtmqu6lmHsTA" name="Remove Rooms"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_5Ykh0I05EeWtmqu6lmHsTA" name="Modify Room"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="__m7hgI05EeWtmqu6lmHsTA" name="Generate Report"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_XxrAUI0QEeWtmqu6lmHsTA" name=":Receptionist">
+    <generalization xmi:type="uml:Generalization" xmi:id="_nV3m0I04EeWtmqu6lmHsTA" general="_L4HRMI04EeWtmqu6lmHsTA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_aPREII0QEeWtmqu6lmHsTA" name=":Manager">
+    <generalization xmi:type="uml:Generalization" xmi:id="_ktRM4I04EeWtmqu6lmHsTA" general="_L4HRMI04EeWtmqu6lmHsTA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_iwfeUI0QEeWtmqu6lmHsTA" name=":Customer"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_wNpMsI0gEeWtmqu6lmHsTA" name=":Cleaner"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_2dYDYI02EeWtmqu6lmHsTA" memberEnd="_2dcU0I02EeWtmqu6lmHsTA _2dc74I02EeWtmqu6lmHsTA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2dafoI02EeWtmqu6lmHsTA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_2dafoY02EeWtmqu6lmHsTA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_2dcU0I02EeWtmqu6lmHsTA" name="modify_rate" type="_m_yJQI0QEeWtmqu6lmHsTA" association="_2dYDYI02EeWtmqu6lmHsTA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_2dc74I02EeWtmqu6lmHsTA" name="manager" type="_aPREII0QEeWtmqu6lmHsTA" association="_2dYDYI02EeWtmqu6lmHsTA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_8tNCsI02EeWtmqu6lmHsTA" memberEnd="_8tOQ0I02EeWtmqu6lmHsTA _8tO34I02EeWtmqu6lmHsTA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_8tNpwI02EeWtmqu6lmHsTA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_8tNpwY02EeWtmqu6lmHsTA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_8tOQ0I02EeWtmqu6lmHsTA" name="check-in_guest" type="_L4HRMI04EeWtmqu6lmHsTA" association="_8tNCsI02EeWtmqu6lmHsTA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_8tO34I02EeWtmqu6lmHsTA" name="receptionist" type="_XxrAUI0QEeWtmqu6lmHsTA" association="_8tNCsI02EeWtmqu6lmHsTA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_CFlcoI03EeWtmqu6lmHsTA" memberEnd="_CFmDso03EeWtmqu6lmHsTA _CFmqwI03EeWtmqu6lmHsTA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_CFmDsI03EeWtmqu6lmHsTA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_CFmDsY03EeWtmqu6lmHsTA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_CFmDso03EeWtmqu6lmHsTA" name="modify_reservation" type="_L4HRMI04EeWtmqu6lmHsTA" association="_CFlcoI03EeWtmqu6lmHsTA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_CFmqwI03EeWtmqu6lmHsTA" name="receptionist" type="_XxrAUI0QEeWtmqu6lmHsTA" association="_CFlcoI03EeWtmqu6lmHsTA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_FMqiUI03EeWtmqu6lmHsTA" memberEnd="_FMqiU403EeWtmqu6lmHsTA _FMrJYI03EeWtmqu6lmHsTA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_FMqiUY03EeWtmqu6lmHsTA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_FMqiUo03EeWtmqu6lmHsTA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_FMqiU403EeWtmqu6lmHsTA" name="cancel_reservation" type="_L4HRMI04EeWtmqu6lmHsTA" association="_FMqiUI03EeWtmqu6lmHsTA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_FMrJYI03EeWtmqu6lmHsTA" name="receptionist" type="_XxrAUI0QEeWtmqu6lmHsTA" association="_FMqiUI03EeWtmqu6lmHsTA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_KtvlQI03EeWtmqu6lmHsTA" memberEnd="_KtwMUo03EeWtmqu6lmHsTA _KtwzYI03EeWtmqu6lmHsTA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_KtwMUI03EeWtmqu6lmHsTA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_KtwMUY03EeWtmqu6lmHsTA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_KtwMUo03EeWtmqu6lmHsTA" name="make_reservation" type="_L4HRMI04EeWtmqu6lmHsTA" association="_KtvlQI03EeWtmqu6lmHsTA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_KtwzYI03EeWtmqu6lmHsTA" name="receptionist" type="_XxrAUI0QEeWtmqu6lmHsTA" association="_KtvlQI03EeWtmqu6lmHsTA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_LRImMI03EeWtmqu6lmHsTA" memberEnd="_LRJNQo03EeWtmqu6lmHsTA _LRJNQ403EeWtmqu6lmHsTA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_LRJNQI03EeWtmqu6lmHsTA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_LRJNQY03EeWtmqu6lmHsTA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_LRJNQo03EeWtmqu6lmHsTA" name="make_reservation" type="_RH6o0I02EeWtmqu6lmHsTA" association="_LRImMI03EeWtmqu6lmHsTA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_LRJNQ403EeWtmqu6lmHsTA" name="customer" type="_iwfeUI0QEeWtmqu6lmHsTA" association="_LRImMI03EeWtmqu6lmHsTA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_L4HRMI04EeWtmqu6lmHsTA" name=":Authorised Employee"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_t-m1YI04EeWtmqu6lmHsTA" memberEnd="_t-ncco04EeWtmqu6lmHsTA _t-ncc404EeWtmqu6lmHsTA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_t-nccI04EeWtmqu6lmHsTA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_t-nccY04EeWtmqu6lmHsTA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_t-ncco04EeWtmqu6lmHsTA" name="set_room_status_clean" type="_Lgt8UI0hEeWtmqu6lmHsTA" association="_t-m1YI04EeWtmqu6lmHsTA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_t-ncc404EeWtmqu6lmHsTA" name="cleaner" type="_wNpMsI0gEeWtmqu6lmHsTA" association="_t-m1YI04EeWtmqu6lmHsTA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_idRqwI05EeWtmqu6lmHsTA" memberEnd="_idSR0o05EeWtmqu6lmHsTA _idSR0405EeWtmqu6lmHsTA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_idSR0I05EeWtmqu6lmHsTA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_idSR0Y05EeWtmqu6lmHsTA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_idSR0o05EeWtmqu6lmHsTA" name="authorised_employee" type="_L4HRMI04EeWtmqu6lmHsTA" association="_idRqwI05EeWtmqu6lmHsTA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_idSR0405EeWtmqu6lmHsTA" name="check-out_guest" type="_4u-u4I0QEeWtmqu6lmHsTA" association="_idRqwI05EeWtmqu6lmHsTA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_ExapYI06EeWtmqu6lmHsTA" memberEnd="_ExbQcY06EeWtmqu6lmHsTA _ExbQco06EeWtmqu6lmHsTA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ExapYY06EeWtmqu6lmHsTA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ExbQcI06EeWtmqu6lmHsTA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_ExbQcY06EeWtmqu6lmHsTA" name="generate_report" type="__m7hgI05EeWtmqu6lmHsTA" association="_ExapYI06EeWtmqu6lmHsTA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_ExbQco06EeWtmqu6lmHsTA" name="manager" type="_aPREII0QEeWtmqu6lmHsTA" association="_ExapYI06EeWtmqu6lmHsTA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_Fg6zsI06EeWtmqu6lmHsTA" memberEnd="_Fg7awo06EeWtmqu6lmHsTA _Fg7aw406EeWtmqu6lmHsTA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Fg7awI06EeWtmqu6lmHsTA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Fg7awY06EeWtmqu6lmHsTA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_Fg7awo06EeWtmqu6lmHsTA" name="modify_room" type="_5Ykh0I05EeWtmqu6lmHsTA" association="_Fg6zsI06EeWtmqu6lmHsTA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_Fg7aw406EeWtmqu6lmHsTA" name="manager" type="_aPREII0QEeWtmqu6lmHsTA" association="_Fg6zsI06EeWtmqu6lmHsTA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_GFti0I06EeWtmqu6lmHsTA" memberEnd="_GFuJ4Y06EeWtmqu6lmHsTA _GFuJ4o06EeWtmqu6lmHsTA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_GFti0Y06EeWtmqu6lmHsTA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_GFuJ4I06EeWtmqu6lmHsTA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_GFuJ4Y06EeWtmqu6lmHsTA" name="add_rooms" type="_yzttsI05EeWtmqu6lmHsTA" association="_GFti0I06EeWtmqu6lmHsTA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_GFuJ4o06EeWtmqu6lmHsTA" name="manager" type="_aPREII0QEeWtmqu6lmHsTA" association="_GFti0I06EeWtmqu6lmHsTA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_G5SU0I06EeWtmqu6lmHsTA" memberEnd="_G5SU0406EeWtmqu6lmHsTA _G5S74I06EeWtmqu6lmHsTA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_G5SU0Y06EeWtmqu6lmHsTA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_G5SU0o06EeWtmqu6lmHsTA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_G5SU0406EeWtmqu6lmHsTA" name="remove_rooms" type="_1wBt0I05EeWtmqu6lmHsTA" association="_G5SU0I06EeWtmqu6lmHsTA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_G5S74I06EeWtmqu6lmHsTA" name="manager" type="_aPREII0QEeWtmqu6lmHsTA" association="_G5SU0I06EeWtmqu6lmHsTA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_ODsmcI3REeWtmqu6lmHsTA" memberEnd="_ODtNgo3REeWtmqu6lmHsTA _ODt0kI3REeWtmqu6lmHsTA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ODtNgI3REeWtmqu6lmHsTA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ODtNgY3REeWtmqu6lmHsTA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_ODtNgo3REeWtmqu6lmHsTA" name="cancel reservation" type="_8laN4I0QEeWtmqu6lmHsTA" association="_ODsmcI3REeWtmqu6lmHsTA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_ODt0kI3REeWtmqu6lmHsTA" name=":customer" type="_iwfeUI0QEeWtmqu6lmHsTA" association="_ODsmcI3REeWtmqu6lmHsTA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="_Ex-_YJ54EeWWf5QwD0rSsw" name="Make reservation " node="_Ex-_jJ54EeWWf5QwD0rSsw _Ex-_i554EeWWf5QwD0rSsw _Ex-_ip54EeWWf5QwD0rSsw _Ex-_iZ54EeWWf5QwD0rSsw _Ex-_iJ54EeWWf5QwD0rSsw _Ex-_h554EeWWf5QwD0rSsw _Ex-_hp54EeWWf5QwD0rSsw _Ex-_hZ54EeWWf5QwD0rSsw _Ex-_hJ54EeWWf5QwD0rSsw _Ex-_g554EeWWf5QwD0rSsw _Ex-_gp54EeWWf5QwD0rSsw _Ex-_gZ54EeWWf5QwD0rSsw _Ex-_gJ54EeWWf5QwD0rSsw _Ex-_f554EeWWf5QwD0rSsw _Ex-_fp54EeWWf5QwD0rSsw _Ex-_fZ54EeWWf5QwD0rSsw _Ex-_fJ54EeWWf5QwD0rSsw _Ex-_e554EeWWf5QwD0rSsw _Ex-_ep54EeWWf5QwD0rSsw _Ex-_eZ54EeWWf5QwD0rSsw">
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Ex-_YZ54EeWWf5QwD0rSsw" name="No rooms available" target="_Ex-_fJ54EeWWf5QwD0rSsw" source="_Ex-_e554EeWWf5QwD0rSsw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Ex-_Yp54EeWWf5QwD0rSsw" name="Rooms are available" target="_Ex-_fZ54EeWWf5QwD0rSsw" source="_Ex-_e554EeWWf5QwD0rSsw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Ex-_Y554EeWWf5QwD0rSsw" target="_Ex-_g554EeWWf5QwD0rSsw" source="_Ex-_eZ54EeWWf5QwD0rSsw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Ex-_ZJ54EeWWf5QwD0rSsw" target="_Ex-_hp54EeWWf5QwD0rSsw" source="_Ex-_g554EeWWf5QwD0rSsw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Ex-_ZZ54EeWWf5QwD0rSsw" target="_Ex-_h554EeWWf5QwD0rSsw" source="_Ex-_hZ54EeWWf5QwD0rSsw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Ex-_Zp54EeWWf5QwD0rSsw" name="More rooms needs specifying" target="_Ex-_hZ54EeWWf5QwD0rSsw" source="_Ex-_h554EeWWf5QwD0rSsw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Ex-_Z554EeWWf5QwD0rSsw" name="Finished specifying guests" target="_Ex-_ep54EeWWf5QwD0rSsw" source="_Ex-_h554EeWWf5QwD0rSsw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Ex-_aJ54EeWWf5QwD0rSsw" target="_Ex-_e554EeWWf5QwD0rSsw" source="_Ex-_ep54EeWWf5QwD0rSsw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Ex-_aZ54EeWWf5QwD0rSsw" target="_Ex-_fp54EeWWf5QwD0rSsw" source="_Ex-_fZ54EeWWf5QwD0rSsw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Ex-_ap54EeWWf5QwD0rSsw" target="_Ex-_gJ54EeWWf5QwD0rSsw" source="_Ex-_fp54EeWWf5QwD0rSsw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Ex-_a554EeWWf5QwD0rSsw" name="More rooms need to be assigned a room type" target="_Ex-_fp54EeWWf5QwD0rSsw" source="_Ex-_gJ54EeWWf5QwD0rSsw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Ex-_bJ54EeWWf5QwD0rSsw" name="All rooms have been assigned a room type" target="_Ex-_hJ54EeWWf5QwD0rSsw" source="_Ex-_gJ54EeWWf5QwD0rSsw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Ex-_bZ54EeWWf5QwD0rSsw" target="_Ex-_hZ54EeWWf5QwD0rSsw" source="_Ex-_hp54EeWWf5QwD0rSsw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Ex-_bp54EeWWf5QwD0rSsw" target="_Ex-_iZ54EeWWf5QwD0rSsw" source="_Ex-_hJ54EeWWf5QwD0rSsw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Ex-_b554EeWWf5QwD0rSsw" name="payment details are invalid" target="_Ex-_iZ54EeWWf5QwD0rSsw" source="_Ex-_iJ54EeWWf5QwD0rSsw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Ex-_cJ54EeWWf5QwD0rSsw" name="payment details valid" target="_Ex-_ip54EeWWf5QwD0rSsw" source="_Ex-_iJ54EeWWf5QwD0rSsw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Ex-_cZ54EeWWf5QwD0rSsw" name="no discount code entered  " target="_Ex-_f554EeWWf5QwD0rSsw" source="_Ex-_i554EeWWf5QwD0rSsw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Ex-_cp54EeWWf5QwD0rSsw" target="_Ex-_i554EeWWf5QwD0rSsw" source="_Ex-_ip54EeWWf5QwD0rSsw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Ex-_c554EeWWf5QwD0rSsw" name="discount code is invalid" target="_Ex-_ip54EeWWf5QwD0rSsw" source="_Ex-_i554EeWWf5QwD0rSsw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Ex-_dJ54EeWWf5QwD0rSsw" name="discount code is valid  " target="_Ex-_jJ54EeWWf5QwD0rSsw" source="_Ex-_i554EeWWf5QwD0rSsw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Ex-_dZ54EeWWf5QwD0rSsw" target="_Ex-_f554EeWWf5QwD0rSsw" source="_Ex-_jJ54EeWWf5QwD0rSsw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Ex-_dp54EeWWf5QwD0rSsw" target="_Ex-_iJ54EeWWf5QwD0rSsw" source="_Ex-_iZ54EeWWf5QwD0rSsw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Ex-_d554EeWWf5QwD0rSsw" target="_Ex-_gZ54EeWWf5QwD0rSsw" source="_Ex-_f554EeWWf5QwD0rSsw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Ex-_eJ54EeWWf5QwD0rSsw" target="_Ex-_gp54EeWWf5QwD0rSsw" source="_Ex-_gZ54EeWWf5QwD0rSsw"/>
+    <node xmi:type="uml:InitialNode" xmi:id="_Ex-_eZ54EeWWf5QwD0rSsw" name="start" outgoing="_Ex-_Y554EeWWf5QwD0rSsw"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_Ex-_ep54EeWWf5QwD0rSsw" name="search for room types " incoming="_Ex-_Z554EeWWf5QwD0rSsw" outgoing="_Ex-_aJ54EeWWf5QwD0rSsw"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_Ex-_e554EeWWf5QwD0rSsw" name="" incoming="_Ex-_aJ54EeWWf5QwD0rSsw" outgoing="_Ex-_YZ54EeWWf5QwD0rSsw _Ex-_Yp54EeWWf5QwD0rSsw"/>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="_Ex-_fJ54EeWWf5QwD0rSsw" name="End" incoming="_Ex-_YZ54EeWWf5QwD0rSsw"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_Ex-_fZ54EeWWf5QwD0rSsw" name="Show available room types " incoming="_Ex-_Yp54EeWWf5QwD0rSsw" outgoing="_Ex-_aZ54EeWWf5QwD0rSsw"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_Ex-_fp54EeWWf5QwD0rSsw" name="Select a room type" incoming="_Ex-_aZ54EeWWf5QwD0rSsw _Ex-_a554EeWWf5QwD0rSsw" outgoing="_Ex-_ap54EeWWf5QwD0rSsw"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_Ex-_f554EeWWf5QwD0rSsw" name="Create reservation " incoming="_Ex-_cZ54EeWWf5QwD0rSsw _Ex-_dZ54EeWWf5QwD0rSsw" outgoing="_Ex-_d554EeWWf5QwD0rSsw"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_Ex-_gJ54EeWWf5QwD0rSsw" incoming="_Ex-_ap54EeWWf5QwD0rSsw" outgoing="_Ex-_a554EeWWf5QwD0rSsw _Ex-_bJ54EeWWf5QwD0rSsw"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_Ex-_gZ54EeWWf5QwD0rSsw" name="Save reservation " incoming="_Ex-_d554EeWWf5QwD0rSsw" outgoing="_Ex-_eJ54EeWWf5QwD0rSsw"/>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="_Ex-_gp54EeWWf5QwD0rSsw" name="End" incoming="_Ex-_eJ54EeWWf5QwD0rSsw"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_Ex-_g554EeWWf5QwD0rSsw" name="Enter dates" incoming="_Ex-_Y554EeWWf5QwD0rSsw" outgoing="_Ex-_ZJ54EeWWf5QwD0rSsw"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_Ex-_hJ54EeWWf5QwD0rSsw" name="Enter Personal details" incoming="_Ex-_bJ54EeWWf5QwD0rSsw" outgoing="_Ex-_bp54EeWWf5QwD0rSsw"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_Ex-_hZ54EeWWf5QwD0rSsw" name="Enter number of guests for room" incoming="_Ex-_Zp54EeWWf5QwD0rSsw _Ex-_bZ54EeWWf5QwD0rSsw" outgoing="_Ex-_ZZ54EeWWf5QwD0rSsw"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_Ex-_hp54EeWWf5QwD0rSsw" name="Add number rooms" incoming="_Ex-_ZJ54EeWWf5QwD0rSsw" outgoing="_Ex-_bZ54EeWWf5QwD0rSsw"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_Ex-_h554EeWWf5QwD0rSsw" incoming="_Ex-_ZZ54EeWWf5QwD0rSsw" outgoing="_Ex-_Zp54EeWWf5QwD0rSsw _Ex-_Z554EeWWf5QwD0rSsw"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_Ex-_iJ54EeWWf5QwD0rSsw" incoming="_Ex-_dp54EeWWf5QwD0rSsw" outgoing="_Ex-_b554EeWWf5QwD0rSsw _Ex-_cJ54EeWWf5QwD0rSsw"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_Ex-_iZ54EeWWf5QwD0rSsw" name="Enter payment details" incoming="_Ex-_bp54EeWWf5QwD0rSsw _Ex-_b554EeWWf5QwD0rSsw" outgoing="_Ex-_dp54EeWWf5QwD0rSsw"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_Ex-_ip54EeWWf5QwD0rSsw" name="Enter discount code" incoming="_Ex-_cJ54EeWWf5QwD0rSsw _Ex-_c554EeWWf5QwD0rSsw" outgoing="_Ex-_cp54EeWWf5QwD0rSsw"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_Ex-_i554EeWWf5QwD0rSsw" incoming="_Ex-_cp54EeWWf5QwD0rSsw" outgoing="_Ex-_c554EeWWf5QwD0rSsw _Ex-_dJ54EeWWf5QwD0rSsw _Ex-_cZ54EeWWf5QwD0rSsw"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_Ex-_jJ54EeWWf5QwD0rSsw" name="Adjust final price according to discount   " incoming="_Ex-_dJ54EeWWf5QwD0rSsw" outgoing="_Ex-_dZ54EeWWf5QwD0rSsw"/>
+  </packagedElement>
+</uml:Model>

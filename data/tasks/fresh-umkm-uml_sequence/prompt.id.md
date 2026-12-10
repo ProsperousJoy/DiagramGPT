@@ -1,5 +1,0 @@
-Kenanga Batik adalah toko daring fiktif kecil di Surakarta. Buatlah diagram sekuens UML tentang apa yang terjadi di dalam sistem ketika pelanggan membuat pesanan dan menerima nomor resi.
-
-Diagram memiliki satu aktor dan empat lifeline. Aktor "Pelanggan" berdiri di sebelah kiri. Lifeline-nya, dari kiri ke kanan setelah pelanggan, adalah "Toko Web", "Aplikasi Inventaris", "Gerbang Pembayaran" dan "Kurir".
-
-Pesan terjadi dengan urutan berikut. 1. "Pelanggan" mengirim "Buat pesanan" ke "Toko Web" sebagai pesan sinkron. 2. "Toko Web" mengirim "Cadangkan stok" ke "Aplikasi Inventaris". 3. "Aplikasi Inventaris" mengembalikan balasan "Stok dicadangkan" ke "Toko Web", digambarkan sebagai panah putus-putus. 4. "Toko Web" mengirim "Buat pembayaran" ke "Gerbang Pembayaran". 5. "Gerbang Pembayaran" mengirim "Pembayaran dikonfirmasi" kembali ke "Toko Web" sebagai pesan asinkron, digambarkan dengan ujung panah terbuka. 6. "Toko Web" mengirim "Minta penjemputan" ke "Kurir". 7. "Kurir" mengembalikan balasan "Nomor resi" ke "Toko Web". 8. "Toko Web" mengirim "Kirim info pelacakan" ke "Pelanggan" sebagai pesan asinkron.

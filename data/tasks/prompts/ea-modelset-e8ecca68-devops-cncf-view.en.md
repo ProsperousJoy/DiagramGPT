@@ -1,0 +1,71 @@
+Draw the following ArchiMate diagram in ArchiMate Model Exchange File Format. It has 65 elements and 0 relationships.
+Title: DevOps CNCF View
+
+Elements:
+E1. Product "Cloud Native Computing Foundation Landscape"
+E2. ApplicationFunction "App Definition and Development"
+E3. ApplicationFunction "Platform"
+E4. ApplicationFunction "Observability and Analysis"
+E5. ApplicationFunction "Certified Kubernetes - Distribution" (inside E3)
+E6. ApplicationFunction "Monitoring" (inside E4)
+E7. ApplicationFunction "Database" (inside E2)
+E8. ApplicationFunction "Streaming & Messaging" (inside E2)
+E9. ApplicationFunction "Application Definition & Image Build" (inside E2)
+E10. ApplicationFunction "Continuous Integration & Delivery" (inside E2)
+E11. SystemSoftware "OpenShift" (inside E5)
+E12. SystemSoftware "Docker" (inside E5)
+E13. SystemSoftware "Grafana" (inside E6)
+E14. SystemSoftware "Prometheus" (inside E6)
+E15. SystemSoftware "ArangoDB" (inside E7)
+E16. SystemSoftware "PostgresSQL" (inside E7)
+E17. SystemSoftware "Kafka" (inside E8)
+E18. SystemSoftware "OPENAPI" (inside E9)
+E19. SystemSoftware "Helm" (inside E9)
+E20. SystemSoftware "GitLab.com" (inside E10)
+E21. SystemSoftware "Packer" (inside E9)
+E22. SystemSoftware "Skaffold" (inside E9)
+E23. SystemSoftware "Jenkins" (inside E10)
+E24. SystemSoftware "Jenkins X" (inside E10)
+E25. ApplicationFunction "Certified Kubernetes - Hosted" (inside E3)
+E26. ApplicationFunction "Logging" (inside E4)
+E27. SystemSoftware "Fluentd" (inside E26)
+E28. SystemSoftware "Elastic" (inside E26)
+E29. SystemSoftware "Logstash" (inside E26)
+E30. ApplicationFunction "Orchestration & Management"
+E31. ApplicationFunction "Scheduling & Orchestration" (inside E30)
+E32. ApplicationFunction "Coordinatioin & Service Discovery" (inside E30)
+E33. ApplicationFunction "Remote Procedure Call" (inside E30)
+E34. ApplicationFunction "Service Proxy" (inside E30)
+E35. ApplicationFunction "Certified Kubernetes - Installer" (inside E3)
+E36. ApplicationFunction "Tracing" (inside E4)
+E37. SystemSoftware "Nomad" (inside E31)
+E38. SystemSoftware "Kubernetes" (inside E31)
+E39. SystemSoftware "Apache ZooKeeper" (inside E32)
+E40. SystemSoftware "CoreDNS" (inside E32)
+E41. SystemSoftware "Traefik" (inside E34)
+E42. SystemSoftware "NGINX" (inside E34)
+E43. SystemSoftware "Envoy" (inside E34)
+E44. SystemSoftware "Jaeger" (inside E36)
+E45. ApplicationFunction "API Gateway" (inside E30)
+E46. ApplicationFunction "Service Mesh" (inside E30)
+E47. SystemSoftware "3Scale" (inside E45)
+E48. SystemSoftware "Consul" (inside E46)
+E49. SystemSoftware "Istio" (inside E46)
+E50. ApplicationFunction "PaaS/Container Service" (inside E3)
+E51. ApplicationFunction "Chaos Engineering" (inside E4)
+E52. ApplicationFunction "Runtime"
+E53. ApplicationFunction "Cloud Native Storage" (inside E52)
+E54. ApplicationFunction "Container Runtime" (inside E52)
+E55. ApplicationFunction "Cloud Native Network" (inside E52)
+E56. ApplicationFunction "Provisioning"
+E57. ApplicationFunction "Automation and Configuration" (inside E56)
+E58. ApplicationFunction "Container Registry" (inside E56)
+E59. ApplicationFunction "Security and Compliance" (inside E56)
+E60. ApplicationFunction "Key Management" (inside E56)
+E61. SystemSoftware "puppet" (inside E57)
+E62. SystemSoftware "Ansible" (inside E57)
+E63. SystemSoftware "JFrog Artifactory" (inside E58)
+E64. SystemSoftware "Aqua" (inside E59)
+E65. SystemSoftware "Sonatype Nexus Vulnerability Scanner Lifecycle" (inside E59)
+
+Relationships:

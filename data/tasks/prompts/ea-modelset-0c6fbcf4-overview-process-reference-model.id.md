@@ -1,0 +1,78 @@
+Gambarlah diagram ArchiMate berikut dalam ArchiMate Model Exchange File Format. Diagram ini memiliki 72 elemen dan 0 hubungan.
+Judul: Overview - Process Reference Model
+
+Elemen:
+E1. Container "Acquisition Process Group"
+E2. Container "Systems Engineering Process Group"
+E3. Container "Management Process Group"
+E4. BusinessFunction "ACQ.3 Contract Agreement" (di dalam E1)
+E5. Label "Overview - ACQ.3 Contract Agreement" (di dalam E4)
+E6. BusinessFunction "SYS.1 Requirements Elicitation" (di dalam E2)
+E7. Label "Overview - SYS.1 Requirements Elicitation" (di dalam E6)
+E8. BusinessFunction "MAN.3 Project Management" (di dalam E3)
+E9. Label "Overview - MAN.3 Project Management" (di dalam E8)
+E10. BusinessFunction "MAN.5 Risk Management" (di dalam E3)
+E11. Label "Overview - MAN.5 Risk Management" (di dalam E10)
+E12. BusinessFunction "ACQ.4 Supplier Monitoring" (di dalam E1)
+E13. Label "Overview - ACQ.4 Supplier Monitoring" (di dalam E12)
+E14. BusinessFunction "SYS.2 System Requirements Analysis" (di dalam E2)
+E15. Label "Overview - SYS.2 System Requirements Analysis" (di dalam E14)
+E16. BusinessFunction "SYS.5 System Qualification Test" (di dalam E2)
+E17. Label "Overview - SYS.5 System Qualification Test" (di dalam E16)
+E18. BusinessFunction "MAN.6 Measurement" (di dalam E3)
+E19. Label "Overview - MAN.6 Measurement" (di dalam E18)
+E20. BusinessFunction "ACQ.11 Technical Requirements" (di dalam E1)
+E21. Label "Overview - ACQ.11 Technical Requirements" (di dalam E20)
+E22. BusinessFunction "SYS.3 System Architectural Design" (di dalam E2)
+E23. Label "Overview - SYS.3 System Architectural Design" (di dalam E22)
+E24. BusinessFunction "SYS.4 System Integration and Integration Test" (di dalam E2)
+E25. Label "Overview - SYS.4 System Integration and Integration Test" (di dalam E24)
+E26. BusinessFunction "ACQ.12 Legal and Administrative Requirements" (di dalam E1)
+E27. Label "Overview - ACQ.12 Legal and Administrative Requirements" (di dalam E26)
+E28. Container "Software Engineering Process Group"
+E29. BusinessFunction "SWE.1 Software Requirements Analysis" (di dalam E28)
+E30. Label "Overview - SWE.1 Software Requirements Analysis" (di dalam E29)
+E31. BusinessFunction "SWE.6 Software Qualification Test" (di dalam E28)
+E32. Label "Overview - SWE.6 Software Qualification Test" (di dalam E31)
+E33. BusinessFunction "ACQ.13 Project Requirements" (di dalam E1)
+E34. Label "Overview - ACQ.13 Project Requirements" (di dalam E33)
+E35. BusinessFunction "SWE.2 Software Architectural Design" (di dalam E28)
+E36. Label "Overview - SWE.2 Software Architectural Design" (di dalam E35)
+E37. BusinessFunction "SWE.5 Software Integration and Integration Test" (di dalam E28)
+E38. Label "Overview - SWE.5 Software Integration and Integration Test" (di dalam E37)
+E39. BusinessFunction "ACQ.14 Request for Proposals" (di dalam E1)
+E40. Label "Overview - ACQ.14 Request for Proposals" (di dalam E39)
+E41. Container "Reuse Process Group"
+E42. BusinessFunction "SWE.3 Software Detailed Design and Unit Construction" (di dalam E28)
+E43. Label "Overview - SWE.3 Software Detailed Design and Unit Construction" (di dalam E42)
+E44. BusinessFunction "SWE.4 Software Unit Verification" (di dalam E28)
+E45. Label "Overview - SWE.4 Software Unit Verification" (di dalam E44)
+E46. BusinessFunction "ACQ.15 Supplier Qualification" (di dalam E1)
+E47. Label "Overview - ACQ.15 Supplier Qualification" (di dalam E46)
+E48. BusinessFunction "REU.2 Reuse Program Management" (di dalam E41)
+E49. Label "Overview - REU.2 Reuse Program Management" (di dalam E48)
+E50. Container "Supply Process Group"
+E51. Container "Supporting Process Group"
+E52. BusinessFunction "SPL.1 Supplier Tendering" (di dalam E50)
+E53. Label "Overview - SPL.1 Supplier Tendering" (di dalam E52)
+E54. BusinessFunction "SUP.1 Quality Assurance" (di dalam E51)
+E55. Label "Overview - SUP.1 Quality Assurance" (di dalam E54)
+E56. BusinessFunction "SUP.2 Verification" (di dalam E51)
+E57. Label "Overview - SUP.2 Verification" (di dalam E56)
+E58. BusinessFunction "SUP.4 Joint Review" (di dalam E51)
+E59. Label "Overview - SUP.4 Joint Review" (di dalam E58)
+E60. BusinessFunction "SUP.7 Documentation" (di dalam E51)
+E61. Label "Overview - SUP.7 Documentation" (di dalam E60)
+E62. Container "Process Improvement Process Group"
+E63. BusinessFunction "PIM.3 Process Improvement" (di dalam E62)
+E64. Label "Overview - PIM.3 Process Improvement" (di dalam E63)
+E65. BusinessFunction "SPL.2 Product Release" (di dalam E50)
+E66. Label "Overview - SPL.2 Product Release" (di dalam E65)
+E67. BusinessFunction "SUP.8 Configuration Management" (di dalam E51)
+E68. Label "Overview - SUP.8 Configuration Management" (di dalam E67)
+E69. BusinessFunction "SUP.9 Problem Resolution Management" (di dalam E51)
+E70. Label "Overview - SUP.9 Problem Resolution Management" (di dalam E69)
+E71. BusinessFunction "SUP.10 Change Request Management" (di dalam E51)
+E72. Label "Overview - SUP.10 Change Request Management" (di dalam E71)
+
+Hubungan:

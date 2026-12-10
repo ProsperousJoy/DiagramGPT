@@ -1,126 +1,119 @@
-# DiagramGPT Benchmark Spec (frozen at Day 1 sign-off)
+# DiagramGPT benchmark spec
 
-Plan doc: https://claude.ai/artifact/Lt3m4SYbft4Hjdrc1oKZju
+Local LLMs (16 GB or less) generate BPMN, ArchiMate and UML diagrams. Every output is compared with a **real reference
+diagram**, made by a person or an organisation, read straight from its original XML file. Nothing in the references was
+written or converted by us.
 
-## 1. Task layout
+## 1. Constraints
 
-```
-data/
-  cases/<case_id>/case.md          shared background of a fresh case (EN)
-  tasks/<task_id>/
-    task.json                      metadata (format below)
-    key.json                       answer key = graph JSON (format below)
-    prompt.en.md                   the exact text a pipeline receives (English)
-    prompt.id.md                   the same in Bahasa Indonesia
-  dev/<task_id>/...                dev set, same files; the ONLY data you may tune on
-```
+- Local models only. Profile `cpu`: 16 GB RAM. Profile `gpu`: RAM + VRAM ≤ 16 GB. Runs are compared within a profile.
+- At most 5 LLM calls per prompt (more = failure, 0 on everything).
+- Never put test references or test prompts into few-shot examples, RAG or training data. Tune on the `dev` split.
 
-`task_id`: lowercase, `[a-z0-9_-]`, e.g. `fresh-puskesmas-uml_class`, `pet-bpmn_basic-007`, `miwg-bpmn_advanced-a_2_0`, `archisurance-archimate-layered`.
+## 2. Data
 
-### task.json
+- `data/sources/<language>/<source>/` — the real diagrams, original files unchanged in `files/`, and a `README.md` with
+  where they come from, the exact version, and their licence. Overview: [`data/sources/README.md`](../data/sources/README.md).
+- `data/tasks/manifest.jsonl` — one task per reference diagram (built by `tools/make_tasks.py`):
+
 ```json
-{
-  "id": "fresh-puskesmas-uml_class",
-  "diagram_type": "uml_class",            // a key of schema/vocab.yaml
-  "source": "fresh",                       // fresh | pet | miwg | archisurance | uml_public | dev
-  "case_id": "puskesmas",                  // fresh/dev cases only, else null
-  "difficulty": "M",                       // S <= 10 nodes, M 11-25, L > 25 (computed from key.json)
-  "origin": "written for this benchmark",  // citation / URL / file the key came from
-  "license": "own work"                    // e.g. "CC BY-SA 3.0", "MIT"
-}
+{"id": "miwg-a-1-0", "language": "bpmn", "split": "test", "source": "bpmn/miwg", "licence": "CC BY 3.0",
+ "title": "A.1.0", "references": [{"file": "data/sources/bpmn/miwg/files/Reference/A.1.0.bpmn"}],
+ "prompts": {}, "size": {"elements": 5, "relationships": 4}}
 ```
 
-### key.json (answer key = graph JSON)
-```json
-{
-  "diagram_type": "uml_class",
-  "nodes": [
-    {"id": "n1", "type": "class", "label": "Patient", "label_id": "Pasien",
-     "parent": null, "attributes": ["nik: String"], "operations": []}
-  ],
-  "edges": [
-    {"id": "e1", "type": "association", "source": "n1", "target": "n2",
-     "label": "registers", "label_id": "mendaftar", "order": null}
-  ]
-}
+  An ArchiMate reference is a view: `{"file": ..., "view": "<view identifier>"}`. A UML reference is a Papyrus diagram:
+  `{"notation": "....notation", "diagram": "<diagram xmi:id>"}`. A task may have several references (e.g. all models an
+  expert graded best); the output is scored against each and keeps the best.
+- `data/tasks/prompts/<task_id>.<lang>.md` — prompts, two kinds that are never mixed:
+  - `en`, `id` (every task): generated from the task's first reference diagram by one fixed template
+    (`template_prompt` in `tools/make_tasks.py`): every element with a number, its standard type and its exact label
+    ("(no label)" when it has none), the element it is drawn inside, and every relationship with its type and ends.
+    Elements are listed in reading order of the drawing (top to bottom, left to right) when it has positions.
+    No wording by hand; scored against the reference they describe.
+  - `en-text`, `de-text` (32 tasks): the source's own description: the 24 Mangler et al. process descriptions (copied
+    unchanged) and the 4 Camunda exercise sheets in English and German (text extracted from the PDF with
+    `pdftotext -layout`, unchanged); scored against all the task's references.
+- Splits: `test` = curated sources (BPMN: MIWG, OMG "BPMN 2.0 by Example", Mangler et al., Camunda, Process Model
+  Matching Contest; ArchiMate: Open Group ArchiSurance 3.1 and ArchiMetal 3.1, EIRA v5, GEMMA; UML: PSSM test suite,
+  uml-diagrams.org examples in Papyrus, Papyrus ProjectManagement). `dev` = openly licensed models of the large
+  collections (EA ModelSet, Lindholmen GitHub models).
+
+## 3. Output format
+
+The output is the same kind of file as the reference, in the language's standard XML format:
+
+| Language | Format | Extension |
+|---|---|---|
+| BPMN | BPMN 2.0 XML (OMG BPMN 2.0.2), valid against `schema/xsd/bpmn/BPMN20.xsd`, with BPMN DI (a `BPMNShape` with `dc:Bounds` for every element, a `BPMNEdge` for every flow) | `.bpmn` |
+| ArchiMate | Open Group ArchiMate Model Exchange File Format 3.1, valid against `schema/xsd/archimate/archimate3_Diagram.xsd`, with one view holding the diagram (nodes with `x y w h`, connections) | `.xml` |
+| UML | UML 2.5 model in XMI (Eclipse UML2 `.uml` or OMG XMI): `uml:Model` with the elements and relationships of the diagram | `.uml` |
+
+A run folder:
+
 ```
-Rules:
-- `type` must be in `schema/vocab.yaml` for that diagram type.
-- `source`/`target`/`parent` must be ids of nodes in the same file.
-- `parent` = containment (lane in pool, element in partition/boundary/composite state/fragment).
-  A BPMN `boundaryEvent`'s parent is the activity it is attached to. A message-only (black-box) pool has no child nodes; messageFlows connect to the pool itself.
-- `order` is required (1, 2, 3...) on every message edge of `uml_sequence`, otherwise null.
-- `label_id` (Indonesian) is filled in when the Indonesian prompt is written.
-- `attributes`/`operations` only for class/interface/enumeration; optional and not scored in the MVP.
-- Labels: short, as a person would write them on the diagram ("Verify BPJS card", not a sentence).
-- No two nodes in one key may share the same type and label (empty-label gateways/forks are fine).
-
-### Edge direction (source -> target), used by keys AND outputs
-| Diagram | Edge type | source | target |
-| --- | --- | --- | --- |
-| BPMN | sequenceFlow | from node | to node |
-| BPMN | messageFlow | sender (pool or node) | receiver (pool or node) |
-| BPMN | association | artifact/data | activity |
-| UML class | generalization | subclass | superclass |
-| UML class | realization | implementing class | interface |
-| UML class | composition, aggregation | whole (diamond end) | part |
-| UML class | association, dependency | navigable-from / client | navigable-to / supplier |
-| UML sequence | any message | sender lifeline | receiver lifeline |
-| UML activity | controlFlow, objectFlow | from node | to node (guard in `label`) |
-| UML use case | association | actor | use case |
-| UML use case | include | base use case | included use case |
-| UML use case | extend | extending use case | base use case |
-| UML use case | generalization | child | parent |
-| UML state | transition | from state | to state (`trigger [guard] / effect` in `label`) |
-| UML component | provides / requires | component | providedInterface / requiredInterface |
-| UML component | assembly | requiring component | providing component |
-| UML component | dependency, realization | client | supplier |
-| ArchiMate | Serving | the element that serves | the element served |
-| ArchiMate | Realization | realizing element | realized element |
-| ArchiMate | Assignment | active structure / actor | behavior / role |
-| ArchiMate | Access | behavior | passive object |
-| ArchiMate | Composition, Aggregation | whole | part |
-| ArchiMate | Triggering, Flow, Influence | from | to |
-| ArchiMate | Specialization | specific | general |
-
-## 2. Prompts
-- `prompt.en.md` is self-contained: background + what to draw ("Create a UML class diagram of ...").
-- It names **every** node label of key.json verbatim (case-insensitive) and describes every edge.
-  `tools/check_coverage.py` enforces the labels. Exception: `pet` tasks, whose prompt is the original
-  expert-written process text (labels there are annotations of that text, not quotes).
-- It does NOT mention draw.io, XML, `dgType` or any output format: pipelines handle that.
-- `prompt.id.md` is a faithful Indonesian translation and uses each node's `label_id` verbatim.
-
-## 3. Pipeline output convention (what every approach must produce)
-One draw.io file per prompt: `runs/<run_id>/out/<task_id>.<lang>.drawio`.
-- Uncompressed `<mxfile><diagram><mxGraphModel><root>...` XML, valid against `schema/drawio.xsd`.
-- Every node is an `mxCell vertex="1"`, every edge an `mxCell edge="1"` with `source` and `target`.
-- Every node and edge carries its type in the style string: `style="...;dgType=class;"` using the
-  names in `schema/vocab.yaml`. Containment uses the mxCell `parent` attribute.
-- Sequence messages add `dgOrder=1;` etc. to the style.
-- Label = the `value` attribute (HTML is stripped before scoring).
-
-### runs/<run_id>/run.json
-```json
-{"run_id": "A-qwen14b-repair-greedy", "person": "A", "profile": "gpu",   // gpu | cpu
- "model": "qwen2.5-coder-14b-instruct-q4_k_m.gguf", "runtime": "llama.cpp b4500",
- "approach": "one line", "layout": "model-layout",                       // or tool-layout
- "temperature": 0, "seed": 0, "max_new_tokens": 8192, "context": 16384,
- "langs": ["en", "id"], "peak_mem_gb": 11.2}
+runs/<run_id>/run.json          {"run_id", "person", "profile": "cpu"|"gpu", "model", "approach", "langs": ["en"], ...}
+runs/<run_id>/log.jsonl         one line per prompt: {"task_id", "lang", "seconds", "llm_calls", "finish_reason"}
+runs/<run_id>/out/<task_id>.<lang>.<ext>
 ```
-Plus `runs/<run_id>/log.jsonl`: one line per prompt `{"task_id","lang","seconds","llm_calls","finish_reason"}`.
 
-## 4. Fixed rules
-- Local only. Hardware profile `cpu` (16GB RAM, no GPU) or `gpu` (RAM + VRAM <= 16GB). Compared only within a profile.
-- Any model, runtime, approach. Max 5 LLM calls per prompt; more = failure.
-- Main run: temperature 0. Final: + 2 runs with temperature 0.7, seeds 1 and 2.
-- Tune only on `data/dev`. Never put test prompts or keys into few-shot, RAG or training data.
-- Auto-layout allowed; set `layout` in run.json.
+## 4. Scoring (`tools/xmlscore/`, `tools/run_all.py`)
 
-## 5. Metrics (computed by the shared harness)
-1. Valid XML: parses + passes `schema/drawio.xsd`.
-2. Link integrity: every edge's source/target exists among the file's vertices.
-3. Cutoff: finish_reason = length, or unclosed root, or placeholder text ("...", "rest omitted"). Lower is better.
-4. Node/edge F1 vs key.json: same-type nodes matched one-to-one by label similarity (fuzzy + multilingual embedding); edges scored on matched endpoints and type.
-5. Render: draw.io CLI exports a non-blank PNG.
-6. Layout 0-100: penalties for overlapping boxes, edges through boxes, edge crossings, wasted space, labels wider than their box.
+Both files are read with the standard's own names: BPMN tag names, ArchiMate `xsi:type` values, UML metaclasses from
+`xmi:type`. Each reader's docstring states exactly what it reads (`tools/xmlscore/bpmn.py`, `archimate.py`, `uml.py`).
+What a reference diagram contains is **what is drawn**: BPMN elements and flows with BPMN DI, the nodes and connections
+of an ArchiMate view, the shapes and connectors of a Papyrus diagram.
+
+| Metric | Meaning |
+|---|---|
+| `valid` | parses and validates against the official XSD (UML: parses and contains UML elements; the OMG publishes no XSD for UML models) |
+| `cutoff` | the XML ends early or the model stopped on its length limit (lower is better) |
+| `element_f1` | elements of the output paired with elements of the reference |
+| `relation_f1` | relationships paired: same type, both ends paired |
+| `nesting_f1` | parent/child containment reproduced (lanes, pools, sub-processes, nested ArchiMate nodes, UML ownership); empty when neither nests |
+| `layout_match` | share of the reference's pairwise left/right and above/below relations reproduced (BPMN, ArchiMate); 0 without positions |
+| `syntax` | **syntactic accuracy**: mean of the schema part (share of XML elements without an XSD error) and the rules part (share of rule checks passed), see section 5 |
+| `match` | headline: mean of `element_f1` and `relation_f1` |
+
+**Pairing elements (the one rule that is ours, since a model cannot know the reference's ids):** only elements of the
+same type pair. Type is the standard's name, plus the attributes that change the symbol (BPMN event definitions,
+`cancelActivity="false"`, `isInterrupting="false"`; ArchiMate `accessType`, `isDirected`; UML `Pseudostate.kind`,
+`Message.messageSort`, association `aggregation`). Labels are compared with max(fuzzy ratio, multilingual embedding
+cosine), threshold 0.7. Assignment is one-to-one (Hungarian), with near-ties broken by agreeing neighbours; unlabelled
+elements (gateways, start events, pseudostates) pair by their neighbours. Pairing by exact type was kept over pairing
+BPMN flow nodes by their official supertype (activity/event/gateway in Semantic.xsd) because it agrees better with
+expert grades (Spearman 0.35 vs 0.25 on 219 graded models, `docs/scoring-validation.md`).
+
+## 5. Syntactic accuracy: where every rule comes from
+
+| Language | Schema | Rules |
+|---|---|---|
+| BPMN | OMG BPMN 2.0.2 XSDs (`schema/xsd/bpmn/`) | 11 rules quoted from the BPMN 2.0.2 specification (formal/2013-12-09) with page numbers, e.g. p.244 "A Start Event MUST NOT be a target for Sequence Flows"; p.119 "A Message Flow MUST connect two separate Pools"; p.289 "A Gateway MUST have either multiple incoming Sequence Flows or multiple outgoing Sequence Flows". Full list: `RULES` in `tools/xmlscore/bpmn.py` |
+| ArchiMate | Open Group exchange-format XSDs 3.1 + Dublin Core (`schema/xsd/archimate/`) | every relationship must be allowed between its source and target concepts by the ArchiMate 3.2 relationship table as implemented in Archi (`schema/rules/archimate/relationships.xml`, version="3.2", MIT, copyright includes The Open Group). The specification's Appendix B needs a login, so the table has not been checked against it |
+| UML | none exists | OCL constraints of the OMG's `UML.xmi` (UML 2.5.1), quoted with their text and OCL at run time, e.g. `Pseudostate-initial_vertex` "An initial Vertex can have at most one outgoing Transition.", `FinalState-no_outgoing_transitions`, `DecisionNode-incoming_outgoing_edges`, `Actor-associations`; and required references (lower bounds read from `UML.xmi`, e.g. `Transition::source`) that must resolve |
+
+Every failed check is reported with its rule, the quoted source and the element.
+
+## 6. Control baselines (`baselines/`)
+
+One LLM call per prompt, against any local OpenAI-compatible server. Type names come from the official schemas (BPMN
+XSD, Archi's exchange-format mapping) or the real diagrams (UML), never from a list written by us.
+
+| `--method` | What it does |
+|---|---|
+| `plain` | prompt + the format's rules and type names; the model writes the XML |
+| `constrained` | same, but a GBNF grammar (llama.cpp) forces well-formed XML whose element names are the format's own (from the XSDs / UML.xmi) |
+| `json` | the model lists elements and relationships as JSON (schema-constrained); `baselines/build.py` writes the XML with an automatic layered layout |
+
+## 7. Known limitations
+
+- The dev split is a choice (the openly licensed part of EA ModelSet and Lindholmen).
+- UML diagram elements are the metaclasses real diagrams draw in most models; Property is out (most Properties are
+  undrawn association ends), so the parts of composite-structure diagrams and their connectors are not compared.
+- The JSON baseline cannot write BPMN choreography tasks validly (they need participant references the JSON lacks).
+
+## 8. Checks of the scorer
+
+`docs/scoring-validation.md` (from `tools/validate_scoring.py`): every reference compared with itself, agreement with
+expert grades (Mangler et al.: 223 BPMN models graded 0-5), and Camunda training participants scored against
+Camunda's model solution. Tests on real files and controlled edits: `tools/tests/test_xmlscore.py`.

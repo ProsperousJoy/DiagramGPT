@@ -1,3 +1,0 @@
-Buatlah diagram proses BPMN dari deskripsi proses berikut.
-
-Saya adalah Kepala departemen fungsional. Ketika saya telah mengidentifikasi sejumlah kebutuhan personel, saya melaporkan lowongan kepada Departemen Personalia. Kemudian saya menunggu untuk menerima deskripsi pekerjaan untuk ditinjau sebelum diiklankan. Dalam keadaan tertentu, saya harus kembali meminta koreksi; jika tidak, saya menyetujui deskripsi pekerjaan. Kadang-kadang juga terjadi bahwa rekan dari departemen HR masih memiliki pertanyaan tentang tugas dan persyaratan sebelum dia dapat menggambarkan pekerjaan. Maka saya siap memberikan klarifikasi, tentu saja.

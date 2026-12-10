@@ -1,7 +1,0 @@
-ArchiSurance is a fictitious insurance company formed by merging three previously independent insurers: Home & Away, which sells homeowners' and travel insurance; PRO-FIT, which sells auto insurance; and Legally Yours, which sells legal expense insurance. Each former company is now a division with its own back office, and ArchiSurance sells directly to customers through print, web and direct marketing.
-
-Create an ArchiMate Infrastructure view of the technology infrastructure behind ArchiSurance's applications, including servers, the mainframe, file and database services, the network and firewalls.
-
-The view shows a technology service "File Service", a technology service "Network Service", a technology service "Database Service", a communication network "BIBIT", a device "Admin Server", a node "Firewall", a communication network "LAN", a communication network "LAN (2)", a node "Mainframe", a system software "Message Queing", a system software "CICS", a system software "DBMS", a device "NAS File Server", a node "Unix Server Farm", a device "Unix Server", a device "Unix Server (2)" and a node "Firewall (2)".
-
-"BIBIT" is associated with "Firewall". "Firewall" is associated with "LAN". "LAN" is associated with "Admin Server". "LAN (2)" is associated with "Firewall (2)". "Mainframe" realizes "Database Service". "Mainframe" is associated with "LAN (2)". "NAS File Server" realizes "File Service". "Firewall (2)" realizes "Network Service". "Firewall (2)" is associated with "BIBIT".

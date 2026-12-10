@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_Pl_ngKmDEeSSzajNglSdIg" name="model">
+  <packagedElement xmi:type="uml:Class" xmi:id="_YGH1gKmDEeSSzajNglSdIg" name="F1">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_sEzKcKmDEeSSzajNglSdIg" name="temporada" type="_bwU2YKmDEeSSzajNglSdIg" association="_sE0YkKmDEeSSzajNglSdIg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_sEzKcamDEeSSzajNglSdIg"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_sEzKcqmDEeSSzajNglSdIg" value="*"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_CZZ1MK3HEeSPmeHEUMMnxg" name="carga">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ReVM8K3HEeSPmeHEUMMnxg" name="max">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_X2BHwK3HEeSPmeHEUMMnxg" name="min">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_rS2JULKoEeSp6LXiaW5cBw" name="Operation1"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_MPiz4LKpEeSp6LXiaW5cBw" name="getHistoricalSeasonInfo"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_NkqMsbKpEeSp6LXiaW5cBw" name="getHistoricalSeasonInfo">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_NkqzwLKpEeSp6LXiaW5cBw" name="fechaInicio">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Nkra0LKpEeSp6LXiaW5cBw" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Nkra0bKpEeSp6LXiaW5cBw" value="1"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_QPOVgLKpEeSp6LXiaW5cBw" name="getHistoricalSeasonInfo">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_QPOVgbKpEeSp6LXiaW5cBw" name="fechaInicio">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_QPO8kLKpEeSp6LXiaW5cBw" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_QPO8kbKpEeSp6LXiaW5cBw" value="1"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_QPO8krKpEeSp6LXiaW5cBw" name="fechaFin">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_QPPjoLKpEeSp6LXiaW5cBw" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_QPPjobKpEeSp6LXiaW5cBw" value="1"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_bwU2YKmDEeSSzajNglSdIg" name="Temporada">
+    <ownedTemplateSignature xmi:type="uml:RedefinableTemplateSignature" xmi:id="_ahD8QK3IEeSPmeHEUMMnxg" name="RedefinableTemplateSignature1" parameter="_bRfToK3IEeSPmeHEUMMnxg">
+      <ownedParameter xmi:type="uml:ClassifierTemplateParameter" xmi:id="_bRfToK3IEeSPmeHEUMMnxg" parameteredElement="_hFBYgK3IEeSPmeHEUMMnxg">
+        <ownedParameteredElement xmi:type="uml:Class" xmi:id="_hFBYgK3IEeSPmeHEUMMnxg" name="Iterator" templateParameter="_bRfToK3IEeSPmeHEUMMnxg"/>
+      </ownedParameter>
+    </ownedTemplateSignature>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_pL7GkKmIEeSSzajNglSdIg" name="carrera" type="_c-1Q4KmDEeSSzajNglSdIg" association="_pMfuUKmIEeSSzajNglSdIg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_pL7GkamIEeSSzajNglSdIg"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_pL7GkqmIEeSSzajNglSdIg" value="*"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_qG-ZkKmIEeSSzajNglSdIg" name="escuderia" type="_frrRoKmDEeSSzajNglSdIg" association="_qG_AoKmIEeSSzajNglSdIg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_qG-ZkamIEeSSzajNglSdIg"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_qG-ZkqmIEeSSzajNglSdIg" value="*"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_rTTp0KmIEeSSzajNglSdIg" name="piloto" type="_hAvnIKmDEeSSzajNglSdIg" association="_rTTp06mIEeSSzajNglSdIg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_rTTp0amIEeSSzajNglSdIg"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_rTTp0qmIEeSSzajNglSdIg" value="*"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_TGbWsK3IEeSPmeHEUMMnxg" name="itCarrera" type="_hFBYgK3IEeSPmeHEUMMnxg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_qbib8K3IEeSPmeHEUMMnxg" name="itPiloto" type="_hFBYgK3IEeSPmeHEUMMnxg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_x1EOQK3IEeSPmeHEUMMnxg" name="itEscuderia" type="_hFBYgK3IEeSPmeHEUMMnxg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_3Ntt8K3IEeSPmeHEUMMnxg" name="year">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_UALGULKjEeSp6LXiaW5cBw" name="pilotosCargados">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ZFVpULKjEeSp6LXiaW5cBw" name="carrerasCargadas">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_cqa5oLKjEeSp6LXiaW5cBw" name="escuderiasCargadas">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_e9XzsLKjEeSp6LXiaW5cBw" name="carreraMayorDuracion" type="_c-1Q4KmDEeSSzajNglSdIg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_qfImsLKjEeSp6LXiaW5cBw" name="carreraActual" type="_c-1Q4KmDEeSSzajNglSdIg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_uE2wMLKjEeSp6LXiaW5cBw" name="pilotoActual" type="_hAvnIKmDEeSSzajNglSdIg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_c-1Q4KmDEeSSzajNglSdIg" name="Carrera">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_qwc0YKmIEeSSzajNglSdIg" name="piloto" type="_hAvnIKmDEeSSzajNglSdIg" association="_qwdbcKmIEeSSzajNglSdIg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_qwc0YamIEeSSzajNglSdIg"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_qwc0YqmIEeSSzajNglSdIg" value="*"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_cGIVQK3LEeSPmeHEUMMnxg" name="carreraId">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_rPDcMK3LEeSPmeHEUMMnxg" name="circuito">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_tkaxEK3LEeSPmeHEUMMnxg" name="duracion">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_0PKKwK3LEeSPmeHEUMMnxg" name="fecha">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_2mo_gK3LEeSPmeHEUMMnxg" name="hora">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_5cnuIK3LEeSPmeHEUMMnxg" name="lugar">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_64OwgK3LEeSPmeHEUMMnxg" name="nombre">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_-bOWIK3LEeSPmeHEUMMnxg" name="numeroCarrera">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_AdaQUK3MEeSPmeHEUMMnxg" name="pais">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_CWIFcK3MEeSPmeHEUMMnxg" name="urlImagen">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_frrRoKmDEeSSzajNglSdIg" name="Escuderia">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_7N9TcK3MEeSPmeHEUMMnxg" name="carreras" visibility="public">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_7i7d4K3MEeSPmeHEUMMnxg" name="id">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_8F_HoK3MEeSPmeHEUMMnxg" name="nombre">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_8YEWIK3MEeSPmeHEUMMnxg" name="pais">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_9Mv7YK3MEeSPmeHEUMMnxg" name="pilotos">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_9o5E0K3MEeSPmeHEUMMnxg" name="posFinal">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_9932UK3MEeSPmeHEUMMnxg" name="puntos">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_cpmj0K3NEeSPmeHEUMMnxg" name="urlLogo">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_hAvnIKmDEeSSzajNglSdIg" name="Piloto">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_WRUokK3MEeSPmeHEUMMnxg" name="apellido">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_X0S3MK3MEeSPmeHEUMMnxg" name="driverId">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ZVK0EK3MEeSPmeHEUMMnxg" name="escuderia">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_bLh4wK3MEeSPmeHEUMMnxg" name="fechaNac">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_diV_IK3MEeSPmeHEUMMnxg" name="nacionalidad">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_fE1FkK3MEeSPmeHEUMMnxg" name="nombre">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_hL2ccK3MEeSPmeHEUMMnxg" name="posFinal">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_m85OAK3MEeSPmeHEUMMnxg" name="puntos">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_poDMsK3MEeSPmeHEUMMnxg" name="urlImagen">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_MSt-ULKWEeSp6LXiaW5cBw" name="escuderiaId">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_RdQJgLKWEeSp6LXiaW5cBw" name="infoCarreras"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_s80dALKWEeSp6LXiaW5cBw" name="totalCarreras">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_XCFZILKYEeSp6LXiaW5cBw" name="infoCarrera" type="_ynvqYLKUEeSp6LXiaW5cBw" association="_XCJDgLKYEeSp6LXiaW5cBw">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_XCFZIbKYEeSp6LXiaW5cBw"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_XCFZIrKYEeSp6LXiaW5cBw" value="*"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_sE0YkKmDEeSSzajNglSdIg" name="temporadas" memberEnd="_sE0YkamDEeSSzajNglSdIg _sEzKcKmDEeSSzajNglSdIg">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_sE0YkamDEeSSzajNglSdIg" name="f1" type="_YGH1gKmDEeSSzajNglSdIg" association="_sE0YkKmDEeSSzajNglSdIg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_sE0YkqmDEeSSzajNglSdIg" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_sE0Yk6mDEeSSzajNglSdIg" value="1"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_pMfuUKmIEeSSzajNglSdIg" name="carreras" memberEnd="_pMfuUamIEeSSzajNglSdIg _pL7GkKmIEeSSzajNglSdIg">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_pMfuUamIEeSSzajNglSdIg" name="temporada" type="_bwU2YKmDEeSSzajNglSdIg" association="_pMfuUKmIEeSSzajNglSdIg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_pMfuUqmIEeSSzajNglSdIg" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_pMfuU6mIEeSSzajNglSdIg" value="1"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_qG_AoKmIEeSSzajNglSdIg" name="escuderías" memberEnd="_qG_AoamIEeSSzajNglSdIg _qG-ZkKmIEeSSzajNglSdIg">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_qG_AoamIEeSSzajNglSdIg" name="temporada" type="_bwU2YKmDEeSSzajNglSdIg" association="_qG_AoKmIEeSSzajNglSdIg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_qG_AoqmIEeSSzajNglSdIg" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_qG_Ao6mIEeSSzajNglSdIg" value="1"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_qwdbcKmIEeSSzajNglSdIg" name="pilotos" memberEnd="_qwdbcamIEeSSzajNglSdIg _qwc0YKmIEeSSzajNglSdIg">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_qwdbcamIEeSSzajNglSdIg" name="carrera" type="_c-1Q4KmDEeSSzajNglSdIg" association="_qwdbcKmIEeSSzajNglSdIg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_qwdbcqmIEeSSzajNglSdIg" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_qwdbc6mIEeSSzajNglSdIg" value="1"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_rTTp06mIEeSSzajNglSdIg" name="pilotos" memberEnd="_rTTp1KmIEeSSzajNglSdIg _rTTp0KmIEeSSzajNglSdIg">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_rTTp1KmIEeSSzajNglSdIg" name="temporada" type="_bwU2YKmDEeSSzajNglSdIg" association="_rTTp06mIEeSSzajNglSdIg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_rTTp1amIEeSSzajNglSdIg" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_rTTp1qmIEeSSzajNglSdIg" value="1"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Model" xmi:id="_eQg0EK3JEeSPmeHEUMMnxg" name="generated"/>
+  <packagedElement xmi:type="uml:Model" xmi:id="_gLO0UK3JEeSPmeHEUMMnxg" name="z"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="_ynvqYLKUEeSp6LXiaW5cBw" name="InfoCarrera">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_-SwGsLKZEeSp6LXiaW5cBw" name="idCarrera">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_HUKc0LKaEeSp6LXiaW5cBw" name="points">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_KKP5ILKaEeSp6LXiaW5cBw" name="vueltasCompletadas">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_Ny-TULKaEeSp6LXiaW5cBw" name="bestTime">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_QlpPQLKaEeSp6LXiaW5cBw" name="avgSpeed">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ZaVYALKaEeSp6LXiaW5cBw" name="estado">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_XCJDgLKYEeSp6LXiaW5cBw" name="infoCarreras" memberEnd="_XCJDgbKYEeSp6LXiaW5cBw _XCFZILKYEeSp6LXiaW5cBw">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_XCJDgbKYEeSp6LXiaW5cBw" name="piloto" type="_hAvnIKmDEeSSzajNglSdIg" association="_XCJDgLKYEeSp6LXiaW5cBw">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_XCJDgrKYEeSp6LXiaW5cBw"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_XCJDg7KYEeSp6LXiaW5cBw" value="*"/>
+    </ownedEnd>
+  </packagedElement>
+</uml:Model>

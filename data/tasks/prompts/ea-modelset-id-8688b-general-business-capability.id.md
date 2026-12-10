@@ -1,0 +1,51 @@
+Gambarlah diagram ArchiMate berikut dalam ArchiMate Model Exchange File Format. Diagram ini memiliki 45 elemen dan 0 hubungan.
+Judul: General Business Capability
+
+Elemen:
+E1. Label (tanpa label)
+E2. Label (tanpa label)
+E3. Capability "Strategic Capabilities"
+E4. Capability "Business Management" (di dalam E3)
+E5. Capability "Strategic Management" (di dalam E4)
+E6. Capability "Fiscal & Accounting Management" (di dalam E4)
+E7. Capability "Risk & Compliance Management" (di dalam E4)
+E8. Capability "Performance Management" (di dalam E4)
+E9. Capability "Operational Capabilities"
+E10. Capability "Product Management" (di dalam E9)
+E11. Capability "Marketing" (di dalam E9)
+E12. Capability "Sales and Distribution" (di dalam E9)
+E13. Capability "Customer Care" (di dalam E9)
+E14. Capability "Distribution Channel Management" (di dalam E12)
+E15. Capability "Product Definition" (di dalam E10)
+E16. Capability "Market Development" (di dalam E11)
+E17. Capability "Customer Service" (di dalam E13)
+E18. Capability "Customer Relation Management" (di dalam E13)
+E19. Capability "Product Engineering" (di dalam E10)
+E20. Capability "Campaign Management" (di dalam E11)
+E21. Capability "Sales Execution" (di dalam E12)
+E22. Capability "Sales Channel Management" (di dalam E13)
+E23. Capability "Customer Data Management" (di dalam E13)
+E24. Capability "Asset Management" (di dalam E9)
+E25. Capability "Money Management" (di dalam E9)
+E26. Capability "Claim Management" (di dalam E9)
+E27. Capability "Investment Strategy Management" (di dalam E24)
+E28. Capability "Investment Performance Management" (di dalam E24)
+E29. Capability "Banking Management" (di dalam E25)
+E30. Capability "Accounts Management" (di dalam E25)
+E31. Capability "Contract Lifecycle Management" (di dalam E26)
+E32. Capability "Claim Settlement" (di dalam E26)
+E33. Capability "Investment Portfolio Management" (di dalam E24)
+E34. Capability "Asset Inventory Maintenance" (di dalam E24)
+E35. Capability "Cash Flow Management" (di dalam E25)
+E36. Capability "Money Market Management" (di dalam E25)
+E37. Capability "Contract Administration" (di dalam E26)
+E38. Capability "Claim Administration" (di dalam E26)
+E39. Capability "Supporting Capabilities"
+E40. Capability "Business Support" (di dalam E39)
+E41. Capability "Organizational Development" (di dalam E40)
+E42. Capability "HR Management" (di dalam E40)
+E43. Capability "Office Management" (di dalam E40)
+E44. Capability "Facility Management" (di dalam E40)
+E45. Capability "IT Management" (di dalam E40)
+
+Hubungan:

@@ -1,0 +1,51 @@
+Draw the following ArchiMate diagram in ArchiMate Model Exchange File Format. It has 45 elements and 0 relationships.
+Title: General Business Capability
+
+Elements:
+E1. Label (no label)
+E2. Label (no label)
+E3. Capability "Strategic Capabilities"
+E4. Capability "Business Management" (inside E3)
+E5. Capability "Strategic Management" (inside E4)
+E6. Capability "Fiscal & Accounting Management" (inside E4)
+E7. Capability "Risk & Compliance Management" (inside E4)
+E8. Capability "Performance Management" (inside E4)
+E9. Capability "Operational Capabilities"
+E10. Capability "Product Management" (inside E9)
+E11. Capability "Marketing" (inside E9)
+E12. Capability "Sales and Distribution" (inside E9)
+E13. Capability "Customer Care" (inside E9)
+E14. Capability "Distribution Channel Management" (inside E12)
+E15. Capability "Product Definition" (inside E10)
+E16. Capability "Market Development" (inside E11)
+E17. Capability "Customer Service" (inside E13)
+E18. Capability "Customer Relation Management" (inside E13)
+E19. Capability "Product Engineering" (inside E10)
+E20. Capability "Campaign Management" (inside E11)
+E21. Capability "Sales Execution" (inside E12)
+E22. Capability "Sales Channel Management" (inside E13)
+E23. Capability "Customer Data Management" (inside E13)
+E24. Capability "Asset Management" (inside E9)
+E25. Capability "Money Management" (inside E9)
+E26. Capability "Claim Management" (inside E9)
+E27. Capability "Investment Strategy Management" (inside E24)
+E28. Capability "Investment Performance Management" (inside E24)
+E29. Capability "Banking Management" (inside E25)
+E30. Capability "Accounts Management" (inside E25)
+E31. Capability "Contract Lifecycle Management" (inside E26)
+E32. Capability "Claim Settlement" (inside E26)
+E33. Capability "Investment Portfolio Management" (inside E24)
+E34. Capability "Asset Inventory Maintenance" (inside E24)
+E35. Capability "Cash Flow Management" (inside E25)
+E36. Capability "Money Market Management" (inside E25)
+E37. Capability "Contract Administration" (inside E26)
+E38. Capability "Claim Administration" (inside E26)
+E39. Capability "Supporting Capabilities"
+E40. Capability "Business Support" (inside E39)
+E41. Capability "Organizational Development" (inside E40)
+E42. Capability "HR Management" (inside E40)
+E43. Capability "Office Management" (inside E40)
+E44. Capability "Facility Management" (inside E40)
+E45. Capability "IT Management" (inside E40)
+
+Relationships:

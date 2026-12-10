@@ -1,0 +1,456 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Allocations="http://www.eclipse.org/papyrus/0.7.0/SysML/Allocations" xmlns:Blocks="http://www.eclipse.org/papyrus/0.7.0/SysML/Blocks" xmlns:PortAndFlows="http://www.eclipse.org/papyrus/0.7.0/SysML/PortAndFlows" xmlns:Requirements="http://www.eclipse.org/papyrus/0.7.0/SysML/Requirements" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xsi:schemaLocation="http://www.eclipse.org/papyrus/0.7.0/SysML/Allocations http://www.eclipse.org/papyrus/0.7.0/SysML#//allocations http://www.eclipse.org/papyrus/0.7.0/SysML/Blocks http://www.eclipse.org/papyrus/0.7.0/SysML#//blocks http://www.eclipse.org/papyrus/0.7.0/SysML/PortAndFlows http://www.eclipse.org/papyrus/0.7.0/SysML#//portandflows http://www.eclipse.org/papyrus/0.7.0/SysML/Requirements http://www.eclipse.org/papyrus/0.7.0/SysML#//requirements">
+  <uml:Model xmi:id="_2x4akHGQEeSw4svShhZabQ" name="SysMLmodel">
+    <packagedElement xmi:type="uml:Class" xmi:id="_3IQTMHGQEeSw4svShhZabQ" name="Context"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_3I-r8HGQEeSw4svShhZabQ" name="Block2"/>
+    <packagedElement xmi:type="uml:Package" xmi:id="_EShVEHGREeSw4svShhZabQ" name="Requirements">
+      <packagedElement xmi:type="uml:Package" xmi:id="_UOmJUIdgEeSXRJte7M6hWg" name="Functional">
+        <packagedElement xmi:type="uml:Class" xmi:id="_jREdAHu6EeSWyoC_eqzbbQ" name="ROVER_FUNC_010"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_jREdAXu6EeSWyoC_eqzbbQ" name="ROVER_FUNC_020"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_jREdCXu6EeSWyoC_eqzbbQ" name="ROVER_FUNC_040"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_jREdAnu6EeSWyoC_eqzbbQ" name="ROVER_FUNC_030"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_jREdDnu6EeSWyoC_eqzbbQ" name="ROVER_FUNC_080"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_jREdDXu6EeSWyoC_eqzbbQ" name="ROVER_FUNC_070"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_jREdDHu6EeSWyoC_eqzbbQ" name="ROVER_FUNC_060"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_jREdCnu6EeSWyoC_eqzbbQ" name="ROVER_FUNC_050"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_kBWQYIdgEeSXRJte7M6hWg" name="Hardware">
+        <packagedElement xmi:type="uml:Class" xmi:id="_jREdBHu6EeSWyoC_eqzbbQ" name="ROVER_HARD_020"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_jREdA3u6EeSWyoC_eqzbbQ" name="ROVER_HARD_010"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_miiawIdgEeSXRJte7M6hWg" name="Safety">
+        <packagedElement xmi:type="uml:Class" xmi:id="_jREdD3u6EeSWyoC_eqzbbQ" name="ROVER_SAFE_020"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_jREdC3u6EeSWyoC_eqzbbQ" name="ROVER_SAFE_010"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_qctKQIdgEeSXRJte7M6hWg" name="Non functional">
+        <packagedElement xmi:type="uml:Class" xmi:id="_jREdCHu6EeSWyoC_eqzbbQ" name="ROVER_NFUNC_040"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_jREdB3u6EeSWyoC_eqzbbQ" name="ROVER_NFUNC_030"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_jREdBnu6EeSWyoC_eqzbbQ" name="ROVER_NFUNC_020"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_jREdBXu6EeSWyoC_eqzbbQ" name="ROVER_NFUNC_010"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_NEau4HGZEeSw4svShhZabQ" name="Initial Design">
+      <packagedElement xmi:type="uml:Class" xmi:id="_03Bp0IEaEeScS_OBmxk9ew" name="Context">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_4-WZUodhEeSXRJte7M6hWg" name="rover_1" type="_nuI1wIdhEeSXRJte7M6hWg" aggregation="composite" association="_4-VyQIdhEeSXRJte7M6hWg"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_9UrgYIdhEeSXRJte7M6hWg" name="user_1" type="_PCrooIdhEeSXRJte7M6hWg" association="_9Uq5UIdhEeSXRJte7M6hWg"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_JiAY4YdiEeSXRJte7M6hWg" name="constructeur_1" type="_GZH8YIdiEeSXRJte7M6hWg" association="_Jh_x0IdiEeSXRJte7M6hWg"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_KDIwAIdiEeSXRJte7M6hWg" name="dévelopeur_1" type="_HcuucIdiEeSXRJte7M6hWg" association="_KDHh4IdiEeSXRJte7M6hWg"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Actor" xmi:id="_PCrooIdhEeSXRJte7M6hWg" name="Scientifique"/>
+      <packagedElement xmi:type="uml:Class" xmi:id="_nuI1wIdhEeSXRJte7M6hWg" name="Rover">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_4-XAYIdhEeSXRJte7M6hWg" name="context_1" type="_03Bp0IEaEeScS_OBmxk9ew" association="_4-VyQIdhEeSXRJte7M6hWg"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_-xXrYYdiEeSXRJte7M6hWg" name="microcontroller_1" type="_uiY7UIdiEeSXRJte7M6hWg" aggregation="composite" association="_-xXEUIdiEeSXRJte7M6hWg"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_Ah1jcodjEeSXRJte7M6hWg" name="chassis_1" type="_rqmO0IdiEeSXRJte7M6hWg" aggregation="composite" association="_Ah08YIdjEeSXRJte7M6hWg"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_H8wc4YdjEeSXRJte7M6hWg" name="camera_1" type="_HHJqkIdjEeSXRJte7M6hWg" aggregation="composite" association="_H8v10IdjEeSXRJte7M6hWg"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_2MbugIdlEeSXRJte7M6hWg" name="moteur_1" type="_z-4R0IdlEeSXRJte7M6hWg" aggregation="composite" association="_2MagYIdlEeSXRJte7M6hWg"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_EN8koIdqEeSXRJte7M6hWg" name="part1" type="_lNWaYIdpEeSXRJte7M6hWg" aggregation="composite" association="_EN_A4IdqEeSXRJte7M6hWg"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_x9zs8IecEeSWzozEt_a7Vw" name="part2" type="_swVu4IdiEeSXRJte7M6hWg" aggregation="composite" association="_x92wQIecEeSWzozEt_a7Vw"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_ylew8IecEeSWzozEt_a7Vw" name="part3" type="_swVu4IdiEeSXRJte7M6hWg" aggregation="composite" association="_ylf_EIecEeSWzozEt_a7Vw"/>
+        <ownedConnector xmi:type="uml:Connector" xmi:id="_cLKvkIdmEeSXRJte7M6hWg" name="Connector1">
+          <end xmi:type="uml:ConnectorEnd" xmi:id="_cLPoEIdmEeSXRJte7M6hWg" partWithPort="_H8wc4YdjEeSXRJte7M6hWg" role="_WOv0cIdmEeSXRJte7M6hWg"/>
+          <end xmi:type="uml:ConnectorEnd" xmi:id="_cLQPIIdmEeSXRJte7M6hWg" partWithPort="_-xXrYYdiEeSXRJte7M6hWg" role="_FSmcYIdmEeSXRJte7M6hWg"/>
+        </ownedConnector>
+        <ownedConnector xmi:type="uml:Connector" xmi:id="_UCrEAIeeEeSWzozEt_a7Vw" name="Connector2">
+          <end xmi:type="uml:ConnectorEnd" xmi:id="_UCrEAYeeEeSWzozEt_a7Vw" partWithPort="_x9zs8IecEeSWzozEt_a7Vw" role="_-LWycIedEeSWzozEt_a7Vw"/>
+          <end xmi:type="uml:ConnectorEnd" xmi:id="_UCrEAoeeEeSWzozEt_a7Vw" partWithPort="_2MbugIdlEeSXRJte7M6hWg" role="_fnK_kIdqEeSXRJte7M6hWg"/>
+        </ownedConnector>
+        <ownedConnector xmi:type="uml:Connector" xmi:id="_YFbu0IeeEeSWzozEt_a7Vw" name="Connector3">
+          <end xmi:type="uml:ConnectorEnd" xmi:id="_YFbu0YeeEeSWzozEt_a7Vw" partWithPort="_EN8koIdqEeSXRJte7M6hWg" role="_bzOz4IdqEeSXRJte7M6hWg"/>
+          <end xmi:type="uml:ConnectorEnd" xmi:id="_YFcV4IeeEeSWzozEt_a7Vw" partWithPort="_ylew8IecEeSWzozEt_a7Vw" role="__cdN8IedEeSWzozEt_a7Vw"/>
+        </ownedConnector>
+        <ownedConnector xmi:type="uml:Connector" xmi:id="_Y0KdEIeeEeSWzozEt_a7Vw" name="Connector4">
+          <end xmi:type="uml:ConnectorEnd" xmi:id="_Y0LEIIeeEeSWzozEt_a7Vw" partWithPort="_EN8koIdqEeSXRJte7M6hWg" role="_cmxJoIdqEeSXRJte7M6hWg"/>
+          <end xmi:type="uml:ConnectorEnd" xmi:id="_Y0LEIYeeEeSWzozEt_a7Vw" partWithPort="_ylew8IecEeSWzozEt_a7Vw" role="_-7pm8IedEeSWzozEt_a7Vw"/>
+        </ownedConnector>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_4-VyQIdhEeSXRJte7M6hWg" memberEnd="_4-WZUodhEeSXRJte7M6hWg _4-XAYIdhEeSXRJte7M6hWg">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_4-WZUIdhEeSXRJte7M6hWg" source="org.eclipse.papyrus">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_4-WZUYdhEeSXRJte7M6hWg" key="nature" value="SysML_Nature"/>
+        </eAnnotations>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_9Uq5UIdhEeSXRJte7M6hWg" memberEnd="_9UrgYIdhEeSXRJte7M6hWg _9UrgYYdhEeSXRJte7M6hWg">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_9Uq5UYdhEeSXRJte7M6hWg" source="org.eclipse.papyrus">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_9Uq5UodhEeSXRJte7M6hWg" key="nature" value="SysML_Nature"/>
+        </eAnnotations>
+        <ownedEnd xmi:type="uml:Property" xmi:id="_9UrgYYdhEeSXRJte7M6hWg" name="context_1" type="_03Bp0IEaEeScS_OBmxk9ew" association="_9Uq5UIdhEeSXRJte7M6hWg"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Actor" xmi:id="_GZH8YIdiEeSXRJte7M6hWg" name="Constructeur"/>
+      <packagedElement xmi:type="uml:Actor" xmi:id="_HcuucIdiEeSXRJte7M6hWg" name="Ingénieur"/>
+      <packagedElement xmi:type="uml:Association" xmi:id="_Jh_x0IdiEeSXRJte7M6hWg" memberEnd="_JiAY4YdiEeSXRJte7M6hWg _JiAY4odiEeSXRJte7M6hWg">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Jh_x0YdiEeSXRJte7M6hWg" source="org.eclipse.papyrus">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_JiAY4IdiEeSXRJte7M6hWg" key="nature" value="SysML_Nature"/>
+        </eAnnotations>
+        <ownedEnd xmi:type="uml:Property" xmi:id="_JiAY4odiEeSXRJte7M6hWg" name="context_1" type="_03Bp0IEaEeScS_OBmxk9ew" association="_Jh_x0IdiEeSXRJte7M6hWg"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_KDHh4IdiEeSXRJte7M6hWg" memberEnd="_KDIwAIdiEeSXRJte7M6hWg _KDIwAYdiEeSXRJte7M6hWg">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_KDII8IdiEeSXRJte7M6hWg" source="org.eclipse.papyrus">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_KDII8YdiEeSXRJte7M6hWg" key="nature" value="SysML_Nature"/>
+        </eAnnotations>
+        <ownedEnd xmi:type="uml:Property" xmi:id="_KDIwAYdiEeSXRJte7M6hWg" name="context_1" type="_03Bp0IEaEeScS_OBmxk9ew" association="_KDHh4IdiEeSXRJte7M6hWg"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_rqmO0IdiEeSXRJte7M6hWg" name="Chassis">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_Ah2KgIdjEeSXRJte7M6hWg" name="rover_1" type="_nuI1wIdhEeSXRJte7M6hWg" association="_Ah08YIdjEeSXRJte7M6hWg"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_swVu4IdiEeSXRJte7M6hWg" name="Atiny85">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_C5Z3wIdjEeSXRJte7M6hWg" name="microcontroller_1" type="_uiY7UIdiEeSXRJte7M6hWg" association="_C5XbgIdjEeSXRJte7M6hWg">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_PTEBoIebEeSWzozEt_a7Vw" value="2"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_PTEosIebEeSWzozEt_a7Vw" value="2"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Port" xmi:id="_lD2NYIebEeSWzozEt_a7Vw" name="command" aggregation="composite"/>
+        <ownedAttribute xmi:type="uml:Port" xmi:id="_-LWycIedEeSWzozEt_a7Vw" name="controle_vitesse" aggregation="composite"/>
+        <ownedAttribute xmi:type="uml:Port" xmi:id="_-7pm8IedEeSWzozEt_a7Vw" name="obstacle_capteur" aggregation="composite"/>
+        <ownedAttribute xmi:type="uml:Port" xmi:id="__cdN8IedEeSWzozEt_a7Vw" name="vitesse_catpeur" aggregation="composite"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_o9Pg0IebEeSWzozEt_a7Vw" name="setVitesse"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_8UzycIebEeSWzozEt_a7Vw" name="setDirection()"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_Cs1EcIecEeSWzozEt_a7Vw" name="obstacleSignal"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_jMIWcIeeEeSWzozEt_a7Vw" name="vitesseSignal"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_uiY7UIdiEeSXRJte7M6hWg" name="Microcontroller">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_-xXrYodiEeSXRJte7M6hWg" name="rover_1" type="_nuI1wIdhEeSXRJte7M6hWg" association="_-xXEUIdiEeSXRJte7M6hWg"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_C5ZQsIdjEeSXRJte7M6hWg" name="microcode_1" type="_swVu4IdiEeSXRJte7M6hWg" aggregation="composite" association="_C5XbgIdjEeSXRJte7M6hWg"/>
+        <ownedAttribute xmi:type="uml:Port" xmi:id="_QEs0YIdjEeSXRJte7M6hWg" name="ElectricalFlow" visibility="package" type="_UsRccIdjEeSXRJte7M6hWg" aggregation="composite">
+          <defaultValue xmi:type="uml:LiteralReal" xmi:id="_pK4OoIdjEeSXRJte7M6hWg" name="vValue"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_1fP4YodlEeSXRJte7M6hWg" name="battery_1" type="_vTTTgIdlEeSXRJte7M6hWg" aggregation="composite" association="_1fPRUIdlEeSXRJte7M6hWg"/>
+        <ownedAttribute xmi:type="uml:Port" xmi:id="_FSmcYIdmEeSXRJte7M6hWg" name="Port1" visibility="public" type="_PdFv4IdlEeSXRJte7M6hWg" aggregation="composite"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_qegtAIegEeSWzozEt_a7Vw" name="allumer"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_sVOXAIegEeSWzozEt_a7Vw" name="eteindre"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_-xXEUIdiEeSXRJte7M6hWg" memberEnd="_-xXrYYdiEeSXRJte7M6hWg _-xXrYodiEeSXRJte7M6hWg">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_-xXEUYdiEeSXRJte7M6hWg" source="org.eclipse.papyrus">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_-xXrYIdiEeSXRJte7M6hWg" key="nature" value="SysML_Nature"/>
+        </eAnnotations>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_Ah08YIdjEeSXRJte7M6hWg" memberEnd="_Ah1jcodjEeSXRJte7M6hWg _Ah2KgIdjEeSXRJte7M6hWg">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Ah1jcIdjEeSXRJte7M6hWg" source="org.eclipse.papyrus">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Ah1jcYdjEeSXRJte7M6hWg" key="nature" value="SysML_Nature"/>
+        </eAnnotations>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_C5XbgIdjEeSXRJte7M6hWg" memberEnd="_C5ZQsIdjEeSXRJte7M6hWg _C5Z3wIdjEeSXRJte7M6hWg">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_C5YCkIdjEeSXRJte7M6hWg" source="org.eclipse.papyrus">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_C5YpoIdjEeSXRJte7M6hWg" key="nature" value="SysML_Nature"/>
+        </eAnnotations>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_HHJqkIdjEeSXRJte7M6hWg" name="Camera">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_H8wc4odjEeSXRJte7M6hWg" name="rover_1" type="_nuI1wIdhEeSXRJte7M6hWg" association="_H8v10IdjEeSXRJte7M6hWg"/>
+        <ownedAttribute xmi:type="uml:Port" xmi:id="_ELuJUIdlEeSXRJte7M6hWg" name="Video" visibility="public" type="_PdFv4IdlEeSXRJte7M6hWg" aggregation="composite"/>
+        <ownedAttribute xmi:type="uml:Port" xmi:id="_WOv0cIdmEeSXRJte7M6hWg" name="video" type="_PdFv4IdlEeSXRJte7M6hWg" aggregation="composite"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_H8v10IdjEeSXRJte7M6hWg" memberEnd="_H8wc4YdjEeSXRJte7M6hWg _H8wc4odjEeSXRJte7M6hWg">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_H8v10YdjEeSXRJte7M6hWg" source="org.eclipse.papyrus">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_H8wc4IdjEeSXRJte7M6hWg" key="nature" value="SysML_Nature"/>
+        </eAnnotations>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Interface" xmi:id="_UsRccIdjEeSXRJte7M6hWg" name="ElectricalFlow">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_X7aR8IdjEeSXRJte7M6hWg" name="Voltage">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Real"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_WKnX0IdlEeSXRJte7M6hWg" name="current"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_Q000UIdkEeSXRJte7M6hWg" name="Rover">
+        <packagedElement xmi:type="uml:UseCase" xmi:id="_OqBwsIdkEeSXRJte7M6hWg" name="Allumer Rover"/>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="_XjfrwIdkEeSXRJte7M6hWg" name="Eteindre Rover"/>
+        <packagedElement xmi:type="uml:Association" xmi:id="_ZoQ_4IdkEeSXRJte7M6hWg" name="A_eteindre rover_scientifique" memberEnd="_ZoQ_4YdkEeSXRJte7M6hWg _ZoQ_5IdkEeSXRJte7M6hWg">
+          <ownedEnd xmi:type="uml:Property" xmi:id="_ZoQ_4YdkEeSXRJte7M6hWg" name="eteindre rover" type="_XjfrwIdkEeSXRJte7M6hWg" association="_ZoQ_4IdkEeSXRJte7M6hWg">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ZoQ_4odkEeSXRJte7M6hWg" value="1"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ZoQ_44dkEeSXRJte7M6hWg" value="1"/>
+          </ownedEnd>
+          <ownedEnd xmi:type="uml:Property" xmi:id="_ZoQ_5IdkEeSXRJte7M6hWg" name="scientifique" type="_PCrooIdhEeSXRJte7M6hWg" association="_ZoQ_4IdkEeSXRJte7M6hWg">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ZoQ_5YdkEeSXRJte7M6hWg" value="1"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ZoQ_5odkEeSXRJte7M6hWg" value="1"/>
+          </ownedEnd>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="_aXju0IdkEeSXRJte7M6hWg" name="A_allumer rover_scientifique" memberEnd="_aXju0YdkEeSXRJte7M6hWg _aXju1IdkEeSXRJte7M6hWg">
+          <ownedEnd xmi:type="uml:Property" xmi:id="_aXju0YdkEeSXRJte7M6hWg" name="allumer rover" type="_OqBwsIdkEeSXRJte7M6hWg" association="_aXju0IdkEeSXRJte7M6hWg">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_aXju0odkEeSXRJte7M6hWg" value="1"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_aXju04dkEeSXRJte7M6hWg" value="1"/>
+          </ownedEnd>
+          <ownedEnd xmi:type="uml:Property" xmi:id="_aXju1IdkEeSXRJte7M6hWg" name="scientifique" type="_PCrooIdhEeSXRJte7M6hWg" association="_aXju0IdkEeSXRJte7M6hWg">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_aXju1YdkEeSXRJte7M6hWg" value="1"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_aXju1odkEeSXRJte7M6hWg" value="1"/>
+          </ownedEnd>
+        </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="_vhJ-wIdkEeSXRJte7M6hWg" name="Régler capteur"/>
+        <packagedElement xmi:type="uml:Association" xmi:id="_xPGuUIdkEeSXRJte7M6hWg" name="A_régler capteur_ingénieur" memberEnd="_xPGuUYdkEeSXRJte7M6hWg _xPGuVIdkEeSXRJte7M6hWg">
+          <ownedEnd xmi:type="uml:Property" xmi:id="_xPGuUYdkEeSXRJte7M6hWg" name="régler capteur" type="_vhJ-wIdkEeSXRJte7M6hWg" association="_xPGuUIdkEeSXRJte7M6hWg">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_xPGuUodkEeSXRJte7M6hWg" value="1"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_xPGuU4dkEeSXRJte7M6hWg" value="1"/>
+          </ownedEnd>
+          <ownedEnd xmi:type="uml:Property" xmi:id="_xPGuVIdkEeSXRJte7M6hWg" name="ingénieur" type="_HcuucIdiEeSXRJte7M6hWg" association="_xPGuUIdkEeSXRJte7M6hWg">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_xPGuVYdkEeSXRJte7M6hWg" value="1"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_xPGuVodkEeSXRJte7M6hWg" value="1"/>
+          </ownedEnd>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_cLrX0IdkEeSXRJte7M6hWg" name="Production">
+        <packagedElement xmi:type="uml:UseCase" xmi:id="_de56QIdkEeSXRJte7M6hWg" name="Concevoir Rover"/>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="_hQYAwIdkEeSXRJte7M6hWg" name="Produire et assembler Rover"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_mf7O0IdkEeSXRJte7M6hWg" name="A_constructeur_produire et assembler rover" memberEnd="_mf7O0YdkEeSXRJte7M6hWg _mf7O1IdkEeSXRJte7M6hWg">
+        <ownedEnd xmi:type="uml:Property" xmi:id="_mf7O0YdkEeSXRJte7M6hWg" name="constructeur" type="_GZH8YIdiEeSXRJte7M6hWg" association="_mf7O0IdkEeSXRJte7M6hWg">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mf7O0odkEeSXRJte7M6hWg" value="1"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mf7O04dkEeSXRJte7M6hWg" value="1"/>
+        </ownedEnd>
+        <ownedEnd xmi:type="uml:Property" xmi:id="_mf7O1IdkEeSXRJte7M6hWg" name="produire et assembler rover" type="_hQYAwIdkEeSXRJte7M6hWg" association="_mf7O0IdkEeSXRJte7M6hWg">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mf7O1YdkEeSXRJte7M6hWg" value="1"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mf7O1odkEeSXRJte7M6hWg" value="1"/>
+        </ownedEnd>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_n4Rh0IdkEeSXRJte7M6hWg" name="A_constructeur_concevoir rover" memberEnd="_n4Rh0YdkEeSXRJte7M6hWg _n4Rh1IdkEeSXRJte7M6hWg">
+        <ownedEnd xmi:type="uml:Property" xmi:id="_n4Rh0YdkEeSXRJte7M6hWg" name="constructeur" type="_GZH8YIdiEeSXRJte7M6hWg" association="_n4Rh0IdkEeSXRJte7M6hWg">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_n4Rh0odkEeSXRJte7M6hWg" value="1"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_n4Rh04dkEeSXRJte7M6hWg" value="1"/>
+        </ownedEnd>
+        <ownedEnd xmi:type="uml:Property" xmi:id="_n4Rh1IdkEeSXRJte7M6hWg" name="concevoir rover" type="_de56QIdkEeSXRJte7M6hWg" association="_n4Rh0IdkEeSXRJte7M6hWg">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_n4Rh1YdkEeSXRJte7M6hWg" value="1"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_n4Rh1odkEeSXRJte7M6hWg" value="1"/>
+        </ownedEnd>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Interface" xmi:id="_PdFv4IdlEeSXRJte7M6hWg" name="VideoFlow">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_avR10IdlEeSXRJte7M6hWg" name="Data" visibility="public">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EByteArray"/>
+        </ownedAttribute>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_vTTTgIdlEeSXRJte7M6hWg" name="Battery">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_1EjgcodlEeSXRJte7M6hWg" name="moteur_1" type="_z-4R0IdlEeSXRJte7M6hWg" association="_1Ei5YIdlEeSXRJte7M6hWg"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_1fP4Y4dlEeSXRJte7M6hWg" name="microcontroller_1" type="_uiY7UIdiEeSXRJte7M6hWg" association="_1fPRUIdlEeSXRJte7M6hWg"/>
+        <ownedAttribute xmi:type="uml:Port" xmi:id="_6-ACcIeZEeSWzozEt_a7Vw" name="current" type="_UsRccIdjEeSXRJte7M6hWg" aggregation="composite"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_z-4R0IdlEeSXRJte7M6hWg" name="Moteur">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_1EjgcYdlEeSXRJte7M6hWg" name="battery_1" type="_vTTTgIdlEeSXRJte7M6hWg" aggregation="composite" association="_1Ei5YIdlEeSXRJte7M6hWg"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_2MbugYdlEeSXRJte7M6hWg" name="rover_1" type="_nuI1wIdhEeSXRJte7M6hWg" association="_2MagYIdlEeSXRJte7M6hWg"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_vj-P8odpEeSXRJte7M6hWg" name="capteur_1" type="_lNWaYIdpEeSXRJte7M6hWg" aggregation="composite" association="_vj9o4IdpEeSXRJte7M6hWg"/>
+        <ownedAttribute xmi:type="uml:Port" xmi:id="_RORnYIdqEeSXRJte7M6hWg" name="vitesse" type="_UsRccIdjEeSXRJte7M6hWg" aggregation="composite"/>
+        <ownedAttribute xmi:type="uml:Port" xmi:id="_fnK_kIdqEeSXRJte7M6hWg" name="vitesse" aggregation="composite"/>
+        <ownedBehavior xmi:type="uml:FunctionBehavior" xmi:id="_S-by4IdpEeSXRJte7M6hWg" name="vitesseEffective"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_1Ei5YIdlEeSXRJte7M6hWg" memberEnd="_1EjgcYdlEeSXRJte7M6hWg _1EjgcodlEeSXRJte7M6hWg">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_1Ei5YYdlEeSXRJte7M6hWg" source="org.eclipse.papyrus">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_1EjgcIdlEeSXRJte7M6hWg" key="nature" value="SysML_Nature"/>
+        </eAnnotations>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_1fPRUIdlEeSXRJte7M6hWg" memberEnd="_1fP4YodlEeSXRJte7M6hWg _1fP4Y4dlEeSXRJte7M6hWg">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_1fP4YIdlEeSXRJte7M6hWg" source="org.eclipse.papyrus">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_1fP4YYdlEeSXRJte7M6hWg" key="nature" value="SysML_Nature"/>
+        </eAnnotations>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_2MagYIdlEeSXRJte7M6hWg" memberEnd="_2MbugIdlEeSXRJte7M6hWg _2MbugYdlEeSXRJte7M6hWg">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2MbHcIdlEeSXRJte7M6hWg" source="org.eclipse.papyrus">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_2MbHcYdlEeSXRJte7M6hWg" key="nature" value="SysML_Nature"/>
+        </eAnnotations>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_lNWaYIdpEeSXRJte7M6hWg" name="Capteur">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_vj-P84dpEeSXRJte7M6hWg" name="moteur_1" type="_z-4R0IdlEeSXRJte7M6hWg" association="_vj9o4IdpEeSXRJte7M6hWg"/>
+        <ownedAttribute xmi:type="uml:Port" xmi:id="_xEZg4IdpEeSXRJte7M6hWg" name="vitesse" type="_UsRccIdjEeSXRJte7M6hWg" aggregation="composite"/>
+        <ownedAttribute xmi:type="uml:Port" xmi:id="_3bYREIdpEeSXRJte7M6hWg" name="obstacle" type="_UsRccIdjEeSXRJte7M6hWg" aggregation="composite"/>
+        <ownedAttribute xmi:type="uml:Port" xmi:id="_bzOz4IdqEeSXRJte7M6hWg" name="obstacle" aggregation="composite"/>
+        <ownedAttribute xmi:type="uml:Port" xmi:id="_cmxJoIdqEeSXRJte7M6hWg" name="vitesse" aggregation="composite"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_vj9o4IdpEeSXRJte7M6hWg" memberEnd="_vj-P8odpEeSXRJte7M6hWg _vj-P84dpEeSXRJte7M6hWg">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_vj-P8IdpEeSXRJte7M6hWg" source="org.eclipse.papyrus">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_vj-P8YdpEeSXRJte7M6hWg" key="nature" value="SysML_Nature"/>
+        </eAnnotations>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_EN_A4IdqEeSXRJte7M6hWg" name="Association1" memberEnd="_EN8koIdqEeSXRJte7M6hWg _EN_A44dqEeSXRJte7M6hWg">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_EN_A4YdqEeSXRJte7M6hWg" source="org.eclipse.papyrus">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_EN_A4odqEeSXRJte7M6hWg" key="nature" value="SysML_Nature"/>
+        </eAnnotations>
+        <ownedEnd xmi:type="uml:Property" xmi:id="_EN_A44dqEeSXRJte7M6hWg" name="rover" type="_nuI1wIdhEeSXRJte7M6hWg" association="_EN_A4IdqEeSXRJte7M6hWg"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Interaction" xmi:id="_TtOKsIeZEeSWzozEt_a7Vw" name="Rencontre obstacle">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_I1t8AIehEeSWzozEt_a7Vw">
+          <body>[ref] Allumer les parties du rover</body>
+        </ownedComment>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_QDeOEYefEeSWzozEt_a7Vw" name="" type="_PCrooIdhEeSXRJte7M6hWg"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_FAyuUYegEeSWzozEt_a7Vw" name="" type="_uiY7UIdiEeSXRJte7M6hWg"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_GxVe4IegEeSWzozEt_a7Vw" name="" type="_swVu4IdiEeSXRJte7M6hWg"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_Hpw7sYegEeSWzozEt_a7Vw" name="" type="_lNWaYIdpEeSXRJte7M6hWg"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_I1E4QYegEeSWzozEt_a7Vw" name="" type="_z-4R0IdlEeSXRJte7M6hWg"/>
+        <lifeline xmi:type="uml:Lifeline" xmi:id="_QDeOEIefEeSWzozEt_a7Vw" name="" represents="_QDeOEYefEeSWzozEt_a7Vw" coveredBy="_w6pqAIegEeSWzozEt_a7Vw"/>
+        <lifeline xmi:type="uml:Lifeline" xmi:id="_FAyuUIegEeSWzozEt_a7Vw" name="" represents="_FAyuUYegEeSWzozEt_a7Vw" coveredBy="_w6qREIegEeSWzozEt_a7Vw"/>
+        <lifeline xmi:type="uml:Lifeline" xmi:id="_GxU30IegEeSWzozEt_a7Vw" name="" represents="_GxVe4IegEeSWzozEt_a7Vw"/>
+        <lifeline xmi:type="uml:Lifeline" xmi:id="_Hpw7sIegEeSWzozEt_a7Vw" name="" represents="_Hpw7sYegEeSWzozEt_a7Vw"/>
+        <lifeline xmi:type="uml:Lifeline" xmi:id="_I1E4QIegEeSWzozEt_a7Vw" name="" represents="_I1E4QYegEeSWzozEt_a7Vw"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_w6qREIegEeSWzozEt_a7Vw" name="allumer_MessageRecv" covered="_FAyuUIegEeSWzozEt_a7Vw" message="_w6lYkIegEeSWzozEt_a7Vw"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_w6pqAIegEeSWzozEt_a7Vw" name="allumer_MessageSend" covered="_QDeOEIefEeSWzozEt_a7Vw" message="_w6lYkIegEeSWzozEt_a7Vw"/>
+        <message xmi:type="uml:Message" xmi:id="_UBd4MIegEeSWzozEt_a7Vw" name="Message" messageSort="asynchCall"/>
+        <message xmi:type="uml:Message" xmi:id="_w6lYkIegEeSWzozEt_a7Vw" name="allumer_Message" messageSort="asynchCall" receiveEvent="_w6qREIegEeSWzozEt_a7Vw" sendEvent="_w6pqAIegEeSWzozEt_a7Vw" signature="_qegtAIegEeSWzozEt_a7Vw"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_x92wQIecEeSWzozEt_a7Vw" name="Association2" memberEnd="_x9zs8IecEeSWzozEt_a7Vw _x92wQ4ecEeSWzozEt_a7Vw">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_x92wQYecEeSWzozEt_a7Vw" source="org.eclipse.papyrus">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_x92wQoecEeSWzozEt_a7Vw" key="nature" value="SysML_Nature"/>
+        </eAnnotations>
+        <ownedEnd xmi:type="uml:Property" xmi:id="_x92wQ4ecEeSWzozEt_a7Vw" name="rover" type="_nuI1wIdhEeSXRJte7M6hWg" association="_x92wQIecEeSWzozEt_a7Vw"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_ylf_EIecEeSWzozEt_a7Vw" name="Association3" memberEnd="_ylew8IecEeSWzozEt_a7Vw _ylf_E4ecEeSWzozEt_a7Vw">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ylf_EYecEeSWzozEt_a7Vw" source="org.eclipse.papyrus">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ylf_EoecEeSWzozEt_a7Vw" key="nature" value="SysML_Nature"/>
+        </eAnnotations>
+        <ownedEnd xmi:type="uml:Property" xmi:id="_ylf_E4ecEeSWzozEt_a7Vw" name="rover" type="_nuI1wIdhEeSXRJte7M6hWg" association="_ylf_EIecEeSWzozEt_a7Vw"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_aAOAgIeeEeSWzozEt_a7Vw" client="_-xXrYYdiEeSXRJte7M6hWg" supplier="_ylew8IecEeSWzozEt_a7Vw"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_ahx1cIeeEeSWzozEt_a7Vw" client="_-xXrYYdiEeSXRJte7M6hWg" supplier="_x9zs8IecEeSWzozEt_a7Vw"/>
+      <packagedElement xmi:type="uml:Package" xmi:id="_XWBOoIefEeSWzozEt_a7Vw" name="Requirements"/>
+      <packagedElement xmi:type="uml:Package" xmi:id="_aec_MIefEeSWzozEt_a7Vw" name="Package2"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Abstraction" xmi:id="_xlU3sXu4EeSWyoC_eqzbbQ" name="ROVER_FUNC_010"/>
+    <packagedElement xmi:type="uml:Abstraction" xmi:id="_xlU3snu4EeSWyoC_eqzbbQ" name="ROVER_FUNC_020"/>
+    <packagedElement xmi:type="uml:Abstraction" xmi:id="_xlU3s3u4EeSWyoC_eqzbbQ" name="ROVER_FUNC_030"/>
+    <packagedElement xmi:type="uml:Abstraction" xmi:id="_xlU3tHu4EeSWyoC_eqzbbQ" name="ROVER_HARD_010"/>
+    <packagedElement xmi:type="uml:Abstraction" xmi:id="_xlU3tXu4EeSWyoC_eqzbbQ" name="ROVER_HARD_020"/>
+    <packagedElement xmi:type="uml:Abstraction" xmi:id="_xlU3tnu4EeSWyoC_eqzbbQ" name="ROVER_NFUNC_010"/>
+    <packagedElement xmi:type="uml:Abstraction" xmi:id="_xlU3t3u4EeSWyoC_eqzbbQ" name="ROVER_NFUNC_020"/>
+    <packagedElement xmi:type="uml:Abstraction" xmi:id="_xlU3uHu4EeSWyoC_eqzbbQ" name="ROVER_NFUNC_030"/>
+    <packagedElement xmi:type="uml:Abstraction" xmi:id="_xlU3uXu4EeSWyoC_eqzbbQ" name="ROVER_NFUNC_040"/>
+    <packagedElement xmi:type="uml:Abstraction" xmi:id="_xlU3unu4EeSWyoC_eqzbbQ" name="ROVER_FUNC_040"/>
+    <packagedElement xmi:type="uml:Abstraction" xmi:id="_xlU3u3u4EeSWyoC_eqzbbQ" name="ROVER_FUNC_050"/>
+    <packagedElement xmi:type="uml:Abstraction" xmi:id="_xlU3vHu4EeSWyoC_eqzbbQ" name="ROVER_SAFE_010"/>
+    <packagedElement xmi:type="uml:Abstraction" xmi:id="_xlVewHu4EeSWyoC_eqzbbQ" name="ROVER_FUNC_060"/>
+    <packagedElement xmi:type="uml:Abstraction" xmi:id="_xlVewXu4EeSWyoC_eqzbbQ" name="ROVER_FUNC_070"/>
+    <packagedElement xmi:type="uml:Abstraction" xmi:id="_xlVewnu4EeSWyoC_eqzbbQ" name="ROVER_FUNC_080"/>
+    <packagedElement xmi:type="uml:Abstraction" xmi:id="_xlVew3u4EeSWyoC_eqzbbQ" name="ROVER_SAFE_020"/>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_3C__wHGQEeSw4svShhZabQ">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_3DB08HGQEeSw4svShhZabQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#/"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_TZ_nULU5EduiKqCzJMWbGw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_3DE4QHGQEeSw4svShhZabQ">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_3DFfUHGQEeSw4svShhZabQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//modelelements"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_Gx8MgLX7EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_3DH7kHGQEeSw4svShhZabQ">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_3DH7kXGQEeSw4svShhZabQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//blocks"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_fSw28LX7EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_3DIioHGQEeSw4svShhZabQ">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_3DJJsHGQEeSw4svShhZabQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//portandflows"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_rpx28LX7EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_3DJwwHGQEeSw4svShhZabQ">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_3DJwwXGQEeSw4svShhZabQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//constraints"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_5WYJ0LX7EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_3DKX0HGQEeSw4svShhZabQ">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_3DKX0XGQEeSw4svShhZabQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//activities"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_C2zXMLX8EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_3DK-4HGQEeSw4svShhZabQ">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_3DLl8HGQEeSw4svShhZabQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//allocations"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_NxdG4LX8EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_3DLl8XGQEeSw4svShhZabQ">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_3DMNAHGQEeSw4svShhZabQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//requirements"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_OOJC4LX8EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_3DM0EHGQEeSw4svShhZabQ">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_3DM0EXGQEeSw4svShhZabQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//interactions"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_meOioLX8EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_3DNbIHGQEeSw4svShhZabQ">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_3DOCMHGQEeSw4svShhZabQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//statemachines"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_nAF5kLX8EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_3DOCMXGQEeSw4svShhZabQ">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_3DOpQHGQEeSw4svShhZabQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//usecases"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_neZmMLX8EduFmqQsrNB9lw"/>
+    </profileApplication>
+  </uml:Model>
+  <Blocks:Block xmi:id="_3IVLsHGQEeSw4svShhZabQ" base_Class="_3IQTMHGQEeSw4svShhZabQ"/>
+  <Blocks:Block xmi:id="_3I_6EHGQEeSw4svShhZabQ" base_Class="_3I-r8HGQEeSw4svShhZabQ"/>
+  <Allocations:Allocate xmi:id="_SPU6oXu3EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_SPU6onu3EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_SPU6o3u3EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_SPU6pHu3EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_SPU6pXu3EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_SPU6pnu3EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_SPU6p3u3EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_SPU6qHu3EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_SPU6qXu3EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_SPU6qnu3EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_SPU6q3u3EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_SPU6rHu3EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_SPU6rXu3EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_SPU6rnu3EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_SPU6r3u3EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_SPU6sHu3EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_xlWF0Xu4EeSWyoC_eqzbbQ" base_Abstraction="_xlU3sXu4EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_xlWF0nu4EeSWyoC_eqzbbQ" base_Abstraction="_xlU3snu4EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_xlWF03u4EeSWyoC_eqzbbQ" base_Abstraction="_xlU3s3u4EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_xlWF1Hu4EeSWyoC_eqzbbQ" base_Abstraction="_xlU3tHu4EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_xlWF1Xu4EeSWyoC_eqzbbQ" base_Abstraction="_xlU3tXu4EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_xlWF1nu4EeSWyoC_eqzbbQ" base_Abstraction="_xlU3tnu4EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_xlWF13u4EeSWyoC_eqzbbQ" base_Abstraction="_xlU3t3u4EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_xlWF2Hu4EeSWyoC_eqzbbQ" base_Abstraction="_xlU3uHu4EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_xlWF2Xu4EeSWyoC_eqzbbQ" base_Abstraction="_xlU3uXu4EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_xlWF2nu4EeSWyoC_eqzbbQ" base_Abstraction="_xlU3unu4EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_xlWF23u4EeSWyoC_eqzbbQ" base_Abstraction="_xlU3u3u4EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_xlWF3Hu4EeSWyoC_eqzbbQ" base_Abstraction="_xlU3vHu4EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_xlWF3Xu4EeSWyoC_eqzbbQ" base_Abstraction="_xlVewHu4EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_xlWF3nu4EeSWyoC_eqzbbQ" base_Abstraction="_xlVewXu4EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_xlWF33u4EeSWyoC_eqzbbQ" base_Abstraction="_xlVewnu4EeSWyoC_eqzbbQ"/>
+  <Allocations:Allocate xmi:id="_xlWF4Hu4EeSWyoC_eqzbbQ" base_Abstraction="_xlVew3u4EeSWyoC_eqzbbQ"/>
+  <Requirements:Requirement xmi:id="_jRFEEXu6EeSWyoC_eqzbbQ" text="The Rover must support various payloads (sensors/camera/robotic arm) thanks to a pluggable software architecture" id="ROVER_FUNC_010" base_Class="_jREdAHu6EeSWyoC_eqzbbQ"/>
+  <Requirements:Requirement xmi:id="_jRFEEnu6EeSWyoC_eqzbbQ" text="The Rover must explore a flat room (without holes) autonomously" id="ROVER_FUNC_020" base_Class="_jREdAXu6EeSWyoC_eqzbbQ"/>
+  <Requirements:Requirement xmi:id="_jRFEE3u6EeSWyoC_eqzbbQ" text="The Rover must report a map of the explored environment" id="ROVER_FUNC_030" base_Class="_jREdAnu6EeSWyoC_eqzbbQ"/>
+  <Requirements:Requirement xmi:id="_jRFrIHu6EeSWyoC_eqzbbQ" text="The Rover must be built with the Polulu Dagu Rover 5 platform" id="ROVER_HARD_010" base_Class="_jREdA3u6EeSWyoC_eqzbbQ"/>
+  <Requirements:Requirement xmi:id="_jRFrIXu6EeSWyoC_eqzbbQ" text="The Rover must be built with widely available hardware pieces (Arduino, Raspberry Pi)" id="ROVER_HARD_020" base_Class="_jREdBHu6EeSWyoC_eqzbbQ"/>
+  <Requirements:Requirement xmi:id="_jRFrInu6EeSWyoC_eqzbbQ" text="Battery must provide an autonomy of at least 10mn" id="ROVER_NFUNC_010" base_Class="_jREdBXu6EeSWyoC_eqzbbQ"/>
+  <Requirements:Requirement xmi:id="_jRFrI3u6EeSWyoC_eqzbbQ" text="The Rover must be assembled with limited soldering capabilities" id="ROVER_NFUNC_020" base_Class="_jREdBnu6EeSWyoC_eqzbbQ"/>
+  <Requirements:Requirement xmi:id="_jRFrJHu6EeSWyoC_eqzbbQ" text="The Rover must be packageable for flight travel (less than 10Kg including a flight case, handluggage max dimensions)" id="ROVER_NFUNC_030" base_Class="_jREdB3u6EeSWyoC_eqzbbQ"/>
+  <Requirements:Requirement xmi:id="_jRFrJXu6EeSWyoC_eqzbbQ" text="The total price of the Rover must be less than 200$" id="ROVER_NFUNC_040" base_Class="_jREdCHu6EeSWyoC_eqzbbQ"/>
+  <Requirements:Requirement xmi:id="_jRFrJnu6EeSWyoC_eqzbbQ" text="The Rover must explore dangerous areas (with many obstacles/holes, …)" id="ROVER_FUNC_040" base_Class="_jREdCXu6EeSWyoC_eqzbbQ"/>
+  <Requirements:Requirement xmi:id="_jRFrJ3u6EeSWyoC_eqzbbQ" text="The Rover must be controlled through an Android application" id="ROVER_FUNC_050" base_Class="_jREdCnu6EeSWyoC_eqzbbQ"/>
+  <Requirements:Requirement xmi:id="_jRFrKHu6EeSWyoC_eqzbbQ" text="The Rover must avoid crash in obstacles" id="ROVER_SAFE_010" base_Class="_jREdC3u6EeSWyoC_eqzbbQ"/>
+  <Requirements:Requirement xmi:id="_jRFrKXu6EeSWyoC_eqzbbQ" text="The Rover must be controlled through an IoS application" id="ROVER_FUNC_060" base_Class="_jREdDHu6EeSWyoC_eqzbbQ"/>
+  <Requirements:Requirement xmi:id="_jRFrKnu6EeSWyoC_eqzbbQ" text="The Rover must provide images of the explored environment" id="ROVER_FUNC_070" base_Class="_jREdDXu6EeSWyoC_eqzbbQ"/>
+  <Requirements:Requirement xmi:id="_jRFrK3u6EeSWyoC_eqzbbQ" text="The Rover must differentiate walls from inclined pathway" id="ROVER_FUNC_080" base_Class="_jREdDnu6EeSWyoC_eqzbbQ"/>
+  <Requirements:Requirement xmi:id="_jRFrLHu6EeSWyoC_eqzbbQ" text="The Rover must avoid falling on its backside" id="ROVER_SAFE_020" base_Class="_jREdD3u6EeSWyoC_eqzbbQ"/>
+  <Blocks:Block xmi:id="_03FUMIEaEeScS_OBmxk9ew" base_Class="_03Bp0IEaEeScS_OBmxk9ew"/>
+  <Blocks:Block xmi:id="_nuKD4IdhEeSXRJte7M6hWg" base_Class="_nuI1wIdhEeSXRJte7M6hWg"/>
+  <Blocks:Block xmi:id="_rqmO0YdiEeSXRJte7M6hWg" base_Class="_rqmO0IdiEeSXRJte7M6hWg"/>
+  <Blocks:Block xmi:id="_swW9AIdiEeSXRJte7M6hWg" base_Class="_swVu4IdiEeSXRJte7M6hWg"/>
+  <Blocks:Block xmi:id="_uiaJcIdiEeSXRJte7M6hWg" base_Class="_uiY7UIdiEeSXRJte7M6hWg"/>
+  <Blocks:Block xmi:id="_HHK4sIdjEeSXRJte7M6hWg" base_Class="_HHJqkIdjEeSXRJte7M6hWg"/>
+  <PortAndFlows:FlowPort xmi:id="_QEwewIdjEeSXRJte7M6hWg" base_Port="_QEs0YIdjEeSXRJte7M6hWg"/>
+  <PortAndFlows:FlowSpecification xmi:id="_UsSDgIdjEeSXRJte7M6hWg" base_Interface="_UsRccIdjEeSXRJte7M6hWg"/>
+  <PortAndFlows:FlowProperty xmi:id="_X7cuMIdjEeSXRJte7M6hWg" base_Property="_X7aR8IdjEeSXRJte7M6hWg"/>
+  <PortAndFlows:FlowPort xmi:id="_ELvXcIdlEeSXRJte7M6hWg" base_Port="_ELuJUIdlEeSXRJte7M6hWg" direction="out"/>
+  <PortAndFlows:FlowSpecification xmi:id="_PdGW8IdlEeSXRJte7M6hWg" base_Interface="_PdFv4IdlEeSXRJte7M6hWg"/>
+  <PortAndFlows:FlowProperty xmi:id="_WKn-4IdlEeSXRJte7M6hWg" base_Property="_WKnX0IdlEeSXRJte7M6hWg" direction="out"/>
+  <PortAndFlows:FlowProperty xmi:id="_avSc4IdlEeSXRJte7M6hWg" base_Property="_avR10IdlEeSXRJte7M6hWg" direction="out"/>
+  <Blocks:Block xmi:id="_vTVIsIdlEeSXRJte7M6hWg" base_Class="_vTTTgIdlEeSXRJte7M6hWg"/>
+  <Blocks:Block xmi:id="_z-444IdlEeSXRJte7M6hWg" base_Class="_z-4R0IdlEeSXRJte7M6hWg"/>
+  <PortAndFlows:FlowPort xmi:id="_WOxpoIdmEeSXRJte7M6hWg" base_Port="_WOv0cIdmEeSXRJte7M6hWg" direction="out"/>
+  <Blocks:Block xmi:id="_lNXBcIdpEeSXRJte7M6hWg" base_Class="_lNWaYIdpEeSXRJte7M6hWg"/>
+  <PortAndFlows:FlowPort xmi:id="_xEavAIdpEeSXRJte7M6hWg" base_Port="_xEZg4IdpEeSXRJte7M6hWg" direction="out"/>
+  <PortAndFlows:FlowPort xmi:id="_3baGQIdpEeSXRJte7M6hWg" base_Port="_3bYREIdpEeSXRJte7M6hWg" direction="out"/>
+  <PortAndFlows:FlowPort xmi:id="_ROTckIdqEeSXRJte7M6hWg" base_Port="_RORnYIdqEeSXRJte7M6hWg" direction="in"/>
+  <PortAndFlows:FlowPort xmi:id="_bzPa8IdqEeSXRJte7M6hWg" base_Port="_bzOz4IdqEeSXRJte7M6hWg" direction="out"/>
+  <PortAndFlows:FlowPort xmi:id="_cmy-0IdqEeSXRJte7M6hWg" base_Port="_cmxJoIdqEeSXRJte7M6hWg" direction="out"/>
+  <PortAndFlows:FlowPort xmi:id="_fnOC4IdqEeSXRJte7M6hWg" base_Port="_fnK_kIdqEeSXRJte7M6hWg" direction="in"/>
+  <PortAndFlows:FlowPort xmi:id="_6-DFwIeZEeSWzozEt_a7Vw" base_Port="_6-ACcIeZEeSWzozEt_a7Vw" direction="out"/>
+  <PortAndFlows:FlowPort xmi:id="_-LXZgIedEeSWzozEt_a7Vw" base_Port="_-LWycIedEeSWzozEt_a7Vw" direction="out"/>
+  <PortAndFlows:FlowPort xmi:id="_-7q1EIedEeSWzozEt_a7Vw" base_Port="_-7pm8IedEeSWzozEt_a7Vw" direction="in"/>
+  <PortAndFlows:FlowPort xmi:id="__cd1AIedEeSWzozEt_a7Vw" base_Port="__cdN8IedEeSWzozEt_a7Vw" direction="in"/>
+</xmi:XMI>

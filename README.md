@@ -1,18 +1,18 @@
 # DiagramGPT Benchmark
 
-Benchmark for local LLMs (16GB or less) that generate BPMN, UML and ArchiMate diagrams as draw.io XML.
-Full rules: [`spec/BENCHMARK_SPEC.md`](spec/BENCHMARK_SPEC.md).
+Benchmark for local LLMs (16 GB or less) that generate BPMN, ArchiMate and UML diagrams. Every output is compared with a
+**real reference diagram**, read straight from its original XML file. Full rules: [`spec/BENCHMARK_SPEC.md`](spec/BENCHMARK_SPEC.md).
 
 ## What's here
 | Folder | Contents |
 | --- | --- |
-| `data/tasks/` | 107 test tasks (prompt EN + ID, answer key). **Never tune on these.** |
-| `data/dev/` | 20 dev tasks. The only data you may tune, few-shot or RAG on. |
-| `data/cases/` | Background of the 6 fresh case studies |
-| `schema/` | Allowed types per diagram (`vocab.yaml`), draw.io XSD, example outputs |
-| `spec/` | Benchmark spec + worked example task |
-| `tools/` | Checkers and helpers |
-| `books/` | Reference books (PDFs not committed, see step 2) |
+| `data/sources/` | The real diagrams: original files unchanged, with source, version and licence per folder ([overview](data/sources/README.md)) |
+| `data/tasks/` | `manifest.jsonl` (one task per reference diagram, split test/dev) and `prompts/` (`en`/`id` generated from the reference by one fixed template; `en-text`/`de-text` the sources' own descriptions) |
+| `schema/` | Official XSDs (OMG BPMN 2.0.2, Open Group ArchiMate exchange format) and the ArchiMate relationship table ([provenance](schema/README.md)) |
+| `tools/xmlscore/` | The scorer: readers for BPMN / ArchiMate / UML XML, pairing, syntactic accuracy |
+| `tools/` | `run_all.py` (score a run), `make_tasks.py` (build the manifest), `validate_scoring.py`, leaderboard |
+| `docs/scoring-validation.md` | How the scorer behaves on real diagrams, including agreement with expert grades |
+| `books/` | Specification PDFs (not committed, see step 2) |
 
 ## Getting started
 
@@ -21,7 +21,7 @@ Full rules: [`spec/BENCHMARK_SPEC.md`](spec/BENCHMARK_SPEC.md).
 git clone https://github.com/ProsperousJoy/DiagramGPT.git
 cd DiagramGPT
 git checkout -b <yourname>
-pip install lxml pyyaml
+pip install -r requirements.txt
 ```
 
 ### 2. Get the books (all go in `books/`)
@@ -32,29 +32,59 @@ pip install lxml pyyaml
 | TOGAF 10 | Same account, https://www.opengroup.org/togaf → `books/` |
 | Larman, *Applying UML and Patterns* 3rd ed. | Optional, if you own it → `books/private/` |
 
-The books are optional supplements for your approach. Answer keys do not depend on them
-(keys are checked against the spec rules by `tools/check_notation.py`).
-Never commit the PDFs (already in `.gitignore`; the licenses forbid it).
+Never commit the PDFs (already in `.gitignore`; the licences forbid it).
 
 ### 3. Build your pipeline
 - Any model, runtime and approach. Put your code in `approaches/<yourname>/`.
-- Local only: profile `cpu` (16GB RAM) or `gpu` (RAM + VRAM ≤ 16GB). Max 5 LLM calls per prompt.
-- Run on `data/dev/` while developing.
-- Save outputs as `runs/<run_id>/out/<task_id>.<lang>.drawio`, plus `run.json` and `log.jsonl` (spec section 3).
-  Every node/edge needs `dgType=<type>;` in its style; sequence messages also `dgOrder=N;`.
+- Local only: profile `cpu` (16 GB RAM) or `gpu` (RAM + VRAM ≤ 16 GB). Max 5 LLM calls per prompt.
+- Develop on the `dev` split (`"split": "dev"` in the manifest). Never put test references or prompts into few-shot, RAG or training data.
+- Output the reference's own format: BPMN 2.0 XML with BPMN DI (`.bpmn`), ArchiMate exchange XML with one view (`.xml`),
+  UML in XMI (`.uml`). Save as `runs/<run_id>/out/<task_id>.<lang>.<ext>`, plus `run.json` and `log.jsonl` (spec section 3).
 
-### 4. Check your outputs (works now)
+### 4. Score a run
 ```bash
-python3 tools/validate_drawio.py runs/<run_id>/out/<file>.drawio --type uml_class
-python3 tools/drawio_to_graph.py runs/<run_id>/out/<file>.drawio
+python3 tools/run_all.py runs/<run_id> --split test               # every task, in the run's prompt languages
+python3 tools/run_all.py runs/<run_id> --split dev --tasks 'miwg-*' # a subset
+python3 tools/leaderboard.py --split test
 ```
-The first checks valid XML, link integrity, `dgType` and cutoff. The second converts your output to the
-`key.json` format so you can compare it with `data/dev/<task_id>/key.json`.
+Writes `runs/<run_id>/scores.<split>.csv` (one row per prompt), `summary`, `report` and `details` (what paired, what
+was missed or added, which notation rules failed, with the quoted rule). The first run downloads a small multilingual
+embedding model (~240 MB) to `~/.cache/diagramgpt/`.
 
-Full scoring (node/edge F1, render to PNG, layout score, CSV report) comes with the Day 2 harness.
-Outputs saved in the format above can be scored as soon as it lands; no need to re-run.
+| Metric | How |
+| --- | --- |
+| valid | parses and passes the official XSD |
+| cutoff (lower is better) | truncated XML, or `finish_reason: length` |
+| element_f1, relation_f1 | elements paired with the reference's by type and label; relationships by type and paired ends |
+| nesting_f1 | containment reproduced (lanes, pools, sub-processes, nested nodes, UML ownership) |
+| layout_match | the reference's left/right and above/below relations reproduced |
+| syntax | syntactic accuracy: official XSD + rules quoted from the BPMN spec, the ArchiMate 3.2 relationship table and the OCL constraints of OMG's `UML.xmi` |
+| match | mean of element F1 and relation F1 (the leaderboard's order) |
+
+A missing output scores 0. More than 5 LLM calls on one prompt is a failure (0 on everything).
+
+### 5. Control baselines
+Three fixed approaches every idea should beat, one LLM call per prompt, against any local OpenAI-compatible server
+(llama.cpp `llama-server`, Ollama, LM Studio):
+
+| `--method` | What it does |
+| --- | --- |
+| `plain` | prompt + the format's rules and type names; the model writes the XML |
+| `constrained` | same, but a GBNF grammar forces well-formed XML with the format's own element names (llama.cpp only) |
+| `json` | the model lists elements and relationships as JSON (schema-constrained); code writes the XML and lays it out |
+
+```bash
+llama-server -m <model>.gguf -c 16384 --port 8080
+python3 baselines/run_baseline.py --method plain --model <name> --person A --profile gpu --split dev --langs en,id
+python3 tools/run_all.py runs/A-<name>-plain-greedy --split dev
+```
+Ollama: add `--endpoint http://localhost:11434/v1` (plain and json only). Re-running resumes.
+
+### 6. Live leaderboard
+Push your run folder (`runs/<run_id>/` with `out/`, `run.json`, `log.jsonl`) to your branch. A GitHub Action scores it
+with `main`'s harness and reference diagrams, then updates [`LEADERBOARD.md`](LEADERBOARD.md) and the leaderboard web
+page (GitHub Pages). Your branch needs `.github/workflows/leaderboard.yml`, so merge `main` into it first.
 
 ## Rules
-- Do not edit `data/`, `schema/`, `spec/` or `tools/`. Found a problem in a task or key? Report it in the group.
-- Never put test prompts or keys into few-shot, RAG or training data.
+- Do not edit `data/`, `schema/`, `spec/` or `tools/`. Found a problem in a source or task? Report it in the group.
 - Main run: temperature 0. Final: + 2 runs at temperature 0.7, seeds 1 and 2.

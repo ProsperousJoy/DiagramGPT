@@ -1,0 +1,1183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ModelElements="http://www.eclipse.org/papyrus/0.7.0/SysML/ModelElements" xmlns:Requirements="http://www.eclipse.org/papyrus/0.7.0/SysML/Requirements" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xsi:schemaLocation="http://www.eclipse.org/papyrus/0.7.0/SysML/ModelElements http://www.eclipse.org/papyrus/0.7.0/SysML#//modelelements http://www.eclipse.org/papyrus/0.7.0/SysML/Requirements http://www.eclipse.org/papyrus/0.7.0/SysML#//requirements">
+  <uml:Model xmi:id="_G9B74KA_EeW7BLzk3SvFLg" name="RootElement">
+    <ownedComment xmi:type="uml:Comment" xmi:id="_XMTK8KCvEeW83YomzJF75w">
+      <body>Division and organization of the System Requirements has been done according to the International Standard ISO/IEC/IEEE 29148</body>
+    </ownedComment>
+    <packagedElement xmi:type="uml:Package" xmi:id="_pGqUMKCuEeW83YomzJF75w" name="System Requirements">
+      <packagedElement xmi:type="uml:Package" xmi:id="_BKij8KCvEeW83YomzJF75w" name="7. Physical Characteristics">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_Tmu1oKCzEeW83YomzJF75w">
+          <body>PHYSICAL CHARACTERISTICS&#xD;
+Verision Dic15-17, developed and written down by Ramón&#xD;
+Identification: PC1.1&#xD;
+</body>
+        </ownedComment>
+        <ownedComment xmi:type="uml:Comment" xmi:id="_XyqDgKCzEeW83YomzJF75w" annotatedElement="_Tmu1oaCzEeW83YomzJF75w">
+          <body>PHYSICAL CHARACTERISTICS: as it names implies, this part of the document must include a qualitative and quantitative description of the physical characteristics of the system. It must include:&#xD;
+10.1.	Physical requirements: Include constraints on weight, volume and dimension. Include the construction characteristics of where the system will be installed, requirements for materials to be used in the item or service covered by this specification. &#xD;
+10.2.	Adaptability requirements: Define requirements for growth, expansion, capability, and contraction. Include a description of futures lines of development of the system and how the current system could adapt to thes changes.&#xD;
+</body>
+        </ownedComment>
+        <packagedElement xmi:type="uml:Package" xmi:id="_Tmu1oaCzEeW83YomzJF75w" name="7. Physical Characteristics">
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_Tmu1oqCzEeW83YomzJF75w" name="" client="_Tmu1oaCzEeW83YomzJF75w" supplier="_b_ZREKCwEeW83YomzJF75w"/>
+          <packagedElement xmi:type="uml:Package" xmi:id="_fKn3cKRUEeWf04sq-Xd2gQ" name="Physical requirements">
+            <packagedElement xmi:type="uml:Package" xmi:id="_jpLGYKRUEeWf04sq-Xd2gQ" name="Drone requiremets">
+              <packagedElement xmi:type="uml:Abstraction" xmi:id="_zfPxwKRVEeWf04sq-Xd2gQ" name="" client="_jpLGYKRUEeWf04sq-Xd2gQ" supplier="_10KQIKRUEeWf04sq-Xd2gQ"/>
+              <packagedElement xmi:type="uml:Abstraction" xmi:id="_0KKXAKRVEeWf04sq-Xd2gQ" name="" client="_jpLGYKRUEeWf04sq-Xd2gQ" supplier="_mFEhEKRUEeWf04sq-Xd2gQ"/>
+              <packagedElement xmi:type="uml:Abstraction" xmi:id="_2O0WYKRVEeWf04sq-Xd2gQ" name="" client="_jpLGYKRUEeWf04sq-Xd2gQ" supplier="_APxTYKRVEeWf04sq-Xd2gQ"/>
+              <packagedElement xmi:type="uml:Abstraction" xmi:id="_25wJwKRVEeWf04sq-Xd2gQ" name="" client="_jpLGYKRUEeWf04sq-Xd2gQ" supplier="_ORW-0KRVEeWf04sq-Xd2gQ"/>
+              <packagedElement xmi:type="uml:Abstraction" xmi:id="_3gTzcKRVEeWf04sq-Xd2gQ" name="" client="_jpLGYKRUEeWf04sq-Xd2gQ" supplier="_fL1i8KRVEeWf04sq-Xd2gQ"/>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Package" xmi:id="_7jmpwKRVEeWf04sq-Xd2gQ" name="Base requirements">
+              <packagedElement xmi:type="uml:Abstraction" xmi:id="_fgiLIKRWEeWf04sq-Xd2gQ" name="" client="_7jmpwKRVEeWf04sq-Xd2gQ" supplier="_9gUOEKRVEeWf04sq-Xd2gQ"/>
+              <packagedElement xmi:type="uml:Abstraction" xmi:id="_hH6_sKRWEeWf04sq-Xd2gQ" name="" client="_7jmpwKRVEeWf04sq-Xd2gQ" supplier="_GW50QKRWEeWf04sq-Xd2gQ"/>
+              <packagedElement xmi:type="uml:Abstraction" xmi:id="_cZIf4KRXEeWf04sq-Xd2gQ" name="" client="_7jmpwKRVEeWf04sq-Xd2gQ" supplier="_H0QtoKRXEeWf04sq-Xd2gQ"/>
+            </packagedElement>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Package" xmi:id="_kNozcKRWEeWf04sq-Xd2gQ" name="Adaptability requirements">
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_3u_TMKRWEeWf04sq-Xd2gQ" name="" client="_kNozcKRWEeWf04sq-Xd2gQ" supplier="_m72GIKRWEeWf04sq-Xd2gQ"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="_mFEhEKRUEeWf04sq-Xd2gQ" name="Positioning system"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_10KQIKRUEeWf04sq-Xd2gQ" name="Weight"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_APxTYKRVEeWf04sq-Xd2gQ" name="Battery"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_ORW-0KRVEeWf04sq-Xd2gQ" name="Drone Camera"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_fL1i8KRVEeWf04sq-Xd2gQ" name="Drone measurement"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_9gUOEKRVEeWf04sq-Xd2gQ" name="Drone recharge"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_GW50QKRWEeWf04sq-Xd2gQ" name="Drone communication"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_m72GIKRWEeWf04sq-Xd2gQ" name="Increase the number of drones and destinations"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_H0QtoKRXEeWf04sq-Xd2gQ" name="Reliability"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_zc2E4KCuEeW83YomzJF75w" name="5. System Operations">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_DQ7r4KCzEeW83YomzJF75w">
+          <body>SYSTEM OPERATIONS&#xD;
+Verision Dic15-xx, developed and written down by yyyy&#xD;
+Identification: SO1.1&#xD;
+</body>
+        </ownedComment>
+        <ownedComment xmi:type="uml:Comment" xmi:id="_GaO_IKCzEeW83YomzJF75w" annotatedElement="_DQ7E0KCzEeW83YomzJF75w">
+          <body>SYSTEM OPERATIONS: describe or the requirements related to the operation of the system in terms of maintainability and reliability: &#xD;
+8.1.	Maintainability: Specify the quantitative maintainability requirements that apply to maintenance in the planned maintenance and support environment. The document must consider the next aspects of maintenance:&#xD;
+a) Time: set the time needed per type of reparation.&#xD;
+b) Rate: define the frequency of maintenance operations and a justification.&#xD;
+c) Maintenance complexity: people involved and skill levels, equipment and components that may need to be repaired or replaced. &#xD;
+d) Maintenance action indices: quantitative analysis of maintenance costs.&#xD;
+e) Accessibility to components within systems and to parts within components. Indicate every component that can be repaired or replace describing its accessibility.&#xD;
+8.2.	Reliability: Specify the system reliability requirements in quantitative terms, including the conditions under which the reliability requirements are to be met. These reliability requirements also depend on the mode the system is working and the safety requirements established. In order to define the reliability of the system, every possible scenario must be analyzed. To clarify this requirements it would be helpful to list this different scenarios linked with their reliability requirements. &#xD;
+</body>
+        </ownedComment>
+        <packagedElement xmi:type="uml:Package" xmi:id="_DQ7E0KCzEeW83YomzJF75w" name="5. System Operations">
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_DQ7E0aCzEeW83YomzJF75w" name="" client="_DQ7E0KCzEeW83YomzJF75w" supplier="_b_ZREKCwEeW83YomzJF75w"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_Bt2KoKGGEeWY1PxHypAdag" name="" client="_DQ7E0KCzEeW83YomzJF75w" supplier="_3uvdMKGFEeWY1PxHypAdag"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_CyJgQKGGEeWY1PxHypAdag" name="" client="_DQ7E0KCzEeW83YomzJF75w" supplier="_4M28kKGFEeWY1PxHypAdag"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="_3uvdMKGFEeWY1PxHypAdag" name="Maintainability">
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_xLARIKGKEeWY1PxHypAdag" name="Structure and propelers Replacement">
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_b51SMKGNEeWY1PxHypAdag" name="It should be done when functionality is conditionated or when involves is a risk for people">
+              <nestedClassifier xmi:type="uml:Class" xmi:id="_3imlAKGNEeWY1PxHypAdag" name="One or more propelers broken">
+                <nestedClassifier xmi:type="uml:Class" xmi:id="_Qd6ogKGNEeWY1PxHypAdag" name="It should be done in less than 5 minutes">
+                  <nestedClassifier xmi:type="uml:Class" xmi:id="_o45UMKGOEeWY1PxHypAdag" name="It should be done in less than 5 minutes"/>
+                </nestedClassifier>
+              </nestedClassifier>
+              <nestedClassifier xmi:type="uml:Class" xmi:id="_9UqqQKGNEeWY1PxHypAdag" name="Propellers shielding structure broken">
+                <nestedClassifier xmi:type="uml:Class" xmi:id="_u6jUoKGOEeWY1PxHypAdag" name="It should be done in less than 2 minutes"/>
+              </nestedClassifier>
+              <nestedClassifier xmi:type="uml:Class" xmi:id="_SlGiAKGOEeWY1PxHypAdag" name="Supporting structure broken">
+                <nestedClassifier xmi:type="uml:Class" xmi:id="_pNzNMKGOEeWY1PxHypAdag" name="It should be done in less than 20  minutes"/>
+              </nestedClassifier>
+              <nestedClassifier xmi:type="uml:Class" xmi:id="_9lMHoKGPEeWY1PxHypAdag" name="Janitor should be able to acomplish this tasks"/>
+            </nestedClassifier>
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_3mseAKGREeWY1PxHypAdag" name="Problems of high complexity">
+              <nestedClassifier xmi:type="uml:Class" xmi:id="_JQOggKGSEeWY1PxHypAdag" name="External support (provider)"/>
+            </nestedClassifier>
+          </nestedClassifier>
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_CQWogKGLEeWY1PxHypAdag" name="Hardware"/>
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_G6W5gKGLEeWY1PxHypAdag" name="Software"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="_4M28kKGFEeWY1PxHypAdag" name="Reliability"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_i_vvgKGOEeWY1PxHypAdag" name="Requirement1"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="_UzmdEKGSEeWY1PxHypAdag" client="_3mseAKGREeWY1PxHypAdag" supplier="_JQOggKGSEeWY1PxHypAdag"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="_VOmXAKGSEeWY1PxHypAdag" client="_b51SMKGNEeWY1PxHypAdag" supplier="_9lMHoKGPEeWY1PxHypAdag"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_yIlnsKCuEeW83YomzJF75w" name="4. System Interfaces" visibility="public">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_jmONoKCyEeW83YomzJF75w">
+          <body>SYSTEM INTERFACES&#xD;
+Version Dic15-14, developed and written down by Andrea Santoro&#xD;
+Identification: SI&#xD;
+</body>
+        </ownedComment>
+        <ownedComment xmi:type="uml:Comment" xmi:id="_jmO0sKCyEeW83YomzJF75w" annotatedElement="_jmNmkKCyEeW83YomzJF75w">
+          <body>SYSTEM INTERFACES: Specify requirements for interfaces among system elements and with external entities. Interfaces among system elements should include interfaces with the human element. Interfaces with external entities should include other systems. Define any interdependencies or constraints associated with the interfaces (e.g., communication protocols, special devices, standards, fixed formats). These interfaces should be listed and explained in detail, including the way of implementing them.  Each interface may represent a bidirectional flow of information. A graphic representation of the interfaces should be used for shake of clarity. Is really important to use technical vocabulary and be very precise. This is going to be used as a guide document for the following stages of the project.</body>
+        </ownedComment>
+        <packagedElement xmi:type="uml:Package" xmi:id="_jmNmkKCyEeW83YomzJF75w" name="4. System interfaces">
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_jmNmkaCyEeW83YomzJF75w" name="" client="_jmNmkKCyEeW83YomzJF75w" supplier="_b_ZREKCwEeW83YomzJF75w"/>
+          <packagedElement xmi:type="uml:Class" xmi:id="_ymVO8KHzEeW__Ok36B6nnw" name="Server-Drone Interface"/>
+          <packagedElement xmi:type="uml:Class" xmi:id="_pojGgKHxEeW__Ok36B6nnw" name="User- Server Interface"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_jxugQKH1EeW__Ok36B6nnw" name="" client="_pojGgKHxEeW__Ok36B6nnw" supplier="_PNFM8KH0EeW__Ok36B6nnw"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_mgM4sKH1EeW__Ok36B6nnw" name="" client="_pojGgKHxEeW__Ok36B6nnw" supplier="_iJ7RcKH0EeW__Ok36B6nnw"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_nm1JkKH1EeW__Ok36B6nnw" name="" client="_pojGgKHxEeW__Ok36B6nnw" supplier="_HYZ6QKH1EeW__Ok36B6nnw"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_TJLkMKH2EeW__Ok36B6nnw" name="" client="_ymVO8KHzEeW__Ok36B6nnw" supplier="_xEIxgKH1EeW__Ok36B6nnw"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_UVVOQKH2EeW__Ok36B6nnw" name="" client="_ymVO8KHzEeW__Ok36B6nnw" supplier="_FY-jsKH2EeW__Ok36B6nnw"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_PhOwoKH3EeW__Ok36B6nnw" name="" client="_ymVO8KHzEeW__Ok36B6nnw" supplier="_eBhmwKH2EeW__Ok36B6nnw"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="_PNFM8KH0EeW__Ok36B6nnw" name="Smartphone Interface"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_iJ7RcKH0EeW__Ok36B6nnw" name="Friendly Interface"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_6u_isKH0EeW__Ok36B6nnw" name="Smartphone Connectivity"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_HYZ6QKH1EeW__Ok36B6nnw" name="Wi-Fi Connection"/>
+        <packagedElement xmi:type="uml:Abstraction" xmi:id="_lC7pcKH1EeW__Ok36B6nnw" name="" client="_PNFM8KH0EeW__Ok36B6nnw" supplier="_6u_isKH0EeW__Ok36B6nnw"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_xEIxgKH1EeW__Ok36B6nnw" name="Permament Connection"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_FY-jsKH2EeW__Ok36B6nnw" name="Wifi Connection"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_eBhmwKH2EeW__Ok36B6nnw" name="Bidirectional Interface"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_CzmMcKCvEeW83YomzJF75w" name="8. Environmental Conditions">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_hgA5oKCzEeW83YomzJF75w">
+          <body>ENVIRONMENTAL CONDITIONS&#xD;
+Verision Dic15-xx, developed and written down by yyyy&#xD;
+Identification: EC1.1&#xD;
+</body>
+        </ownedComment>
+        <ownedComment xmi:type="uml:Comment" xmi:id="_l-4RoKCzEeW83YomzJF75w" annotatedElement="_hgBgsKCzEeW83YomzJF75w">
+          <body>ENVIRONMENTAL CONDITIONS: Include environmental conditions to be encountered by the system. The following areas should be addressed: natural, induced environment (e.g., motion, shock, noise, electromagnetic, thermal), electromagnetic signal environment, etc. Consideration should also be given to legal/regulatory, political, economic, social, and business environment. </body>
+        </ownedComment>
+        <packagedElement xmi:type="uml:Package" xmi:id="_hgBgsKCzEeW83YomzJF75w" name="8. Environmental Conditions">
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_hgBgsaCzEeW83YomzJF75w" name="" client="_hgBgsKCzEeW83YomzJF75w" supplier="_b_ZREKCwEeW83YomzJF75w"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_YoWSEKv7EeWUscpRR1nnaQ" client="_hgBgsKCzEeW83YomzJF75w" supplier="_95d8AKv3EeWUscpRR1nnaQ"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_a7muIKv7EeWUscpRR1nnaQ" client="_hgBgsKCzEeW83YomzJF75w" supplier="_Fy26IKv4EeWUscpRR1nnaQ"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_ekC0cKv7EeWUscpRR1nnaQ" client="_hgBgsKCzEeW83YomzJF75w" supplier="_QXEfwKv4EeWUscpRR1nnaQ"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="_95d8AKv3EeWUscpRR1nnaQ" name="Environmental Conditions&#xD;"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_CmE1EKv4EeWUscpRR1nnaQ" name="Low noise"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_EmGzIKv4EeWUscpRR1nnaQ" name="WIFI communications&#xD;"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_Fy26IKv4EeWUscpRR1nnaQ" name="Environmental Friendly&#xD;"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_OGzGQKv4EeWUscpRR1nnaQ" name="Low-carbon footprint&#xD;"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_PDew8Kv4EeWUscpRR1nnaQ" name="Recyclable"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_QXEfwKv4EeWUscpRR1nnaQ" name="Comply with Regulation"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_RVw8oKv4EeWUscpRR1nnaQ" name="The drone must be identified&#xD;"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_SOKkQKv4EeWUscpRR1nnaQ" name="Fly in UPM ETSII facilities&#xD;"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_UVFNcKv4EeWUscpRR1nnaQ" name="Low-risk drone"/>
+        <packagedElement xmi:type="uml:Abstraction" xmi:id="_kHyJ0Kv7EeWUscpRR1nnaQ" client="_95d8AKv3EeWUscpRR1nnaQ" supplier="_CmE1EKv4EeWUscpRR1nnaQ"/>
+        <packagedElement xmi:type="uml:Abstraction" xmi:id="_mmbWgKv7EeWUscpRR1nnaQ" client="_95d8AKv3EeWUscpRR1nnaQ" supplier="_EmGzIKv4EeWUscpRR1nnaQ"/>
+        <packagedElement xmi:type="uml:Abstraction" xmi:id="_tZLcsKv7EeWUscpRR1nnaQ" client="_Fy26IKv4EeWUscpRR1nnaQ" supplier="_OGzGQKv4EeWUscpRR1nnaQ"/>
+        <packagedElement xmi:type="uml:Abstraction" xmi:id="_ugr3UKv7EeWUscpRR1nnaQ" client="_Fy26IKv4EeWUscpRR1nnaQ" supplier="_PDew8Kv4EeWUscpRR1nnaQ"/>
+        <packagedElement xmi:type="uml:Abstraction" xmi:id="_wjhRwKv7EeWUscpRR1nnaQ" client="_QXEfwKv4EeWUscpRR1nnaQ" supplier="_SOKkQKv4EeWUscpRR1nnaQ"/>
+        <packagedElement xmi:type="uml:Abstraction" xmi:id="_zPqH4Kv7EeWUscpRR1nnaQ" client="_QXEfwKv4EeWUscpRR1nnaQ" supplier="_RVw8oKv4EeWUscpRR1nnaQ"/>
+        <packagedElement xmi:type="uml:Abstraction" xmi:id="_4zXoEKv7EeWUscpRR1nnaQ" name="" client="_QXEfwKv4EeWUscpRR1nnaQ" supplier="_UVFNcKv4EeWUscpRR1nnaQ"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_Mp48IKCvEeW83YomzJF75w" name="9. Information Management Specification">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_Pd9EgKGGEeWHfcy6hmg9jA">
+          <body>INFORMATION MANAGEMENT&#xD;
+Verision Dic15-13, developed and written down by Alberto Díaz&#xD;
+Identification: IM1.1&#xD;
+Traced to: Requirement U2.5.1 &quot;Documentation&quot;, under &quot;User Requirements&quot;</body>
+        </ownedComment>
+        <ownedComment xmi:type="uml:Comment" xmi:id="_dBTUwKGGEeWHfcy6hmg9jA" annotatedElement="_PeBV8KGGEeWHfcy6hmg9jA">
+          <body>INFORMATION MANAGEMENT: Define the requirements for the system's management of information that it receives, generates, or exports. It should specify the types and amounts of information that the system may receive or handle. Also this part of the document must include privacy policies and also backup and archiving requirements. </body>
+        </ownedComment>
+        <packagedElement xmi:type="uml:Package" xmi:id="_PeBV8KGGEeWHfcy6hmg9jA" name="9. Information Management Specification">
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_PeBV8aGGEeWHfcy6hmg9jA" name="" client="_PeBV8KGGEeWHfcy6hmg9jA" supplier="_b_ZREKCwEeW83YomzJF75w"/>
+          <packagedElement xmi:type="uml:Package" xmi:id="_XDU9oKGKEeWHfcy6hmg9jA" name="Types of information">
+            <packagedElement xmi:type="uml:Package" xmi:id="_ajwXcKGKEeWHfcy6hmg9jA" name="Received information">
+              <packagedElement xmi:type="uml:Abstraction" xmi:id="_I29owKGOEeWHfcy6hmg9jA" name="" client="_ajwXcKGKEeWHfcy6hmg9jA" supplier="__vxawKGNEeWHfcy6hmg9jA"/>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Package" xmi:id="_YdxiYKGKEeWHfcy6hmg9jA" name="Newly produced information">
+              <packagedElement xmi:type="uml:Package" xmi:id="_h9j2kKGKEeWHfcy6hmg9jA" name="Code">
+                <packagedElement xmi:type="uml:Abstraction" xmi:id="_CmT_gKGNEeWHfcy6hmg9jA" name="" client="_h9j2kKGKEeWHfcy6hmg9jA" supplier="_292uoKGMEeWHfcy6hmg9jA"/>
+              </packagedElement>
+              <packagedElement xmi:type="uml:Package" xmi:id="_gH4HUKGKEeWHfcy6hmg9jA" name="Models">
+                <packagedElement xmi:type="uml:Abstraction" xmi:id="_BeCI0KGNEeWHfcy6hmg9jA" name="" client="_gH4HUKGKEeWHfcy6hmg9jA" supplier="_m30fMKGMEeWHfcy6hmg9jA"/>
+              </packagedElement>
+              <packagedElement xmi:type="uml:Package" xmi:id="_dcCMIKGKEeWHfcy6hmg9jA" name="Documents and presentations">
+                <packagedElement xmi:type="uml:Abstraction" xmi:id="_-tqdgKGNEeWHfcy6hmg9jA" name="" client="_dcCMIKGKEeWHfcy6hmg9jA" supplier="_FTrksKGNEeWHfcy6hmg9jA"/>
+              </packagedElement>
+            </packagedElement>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_EfI0QKGLEeWHfcy6hmg9jA" name="" client="_PeBV8KGGEeWHfcy6hmg9jA" supplier="_uBHIAKGKEeWHfcy6hmg9jA"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_e6T2EKGMEeWHfcy6hmg9jA" name="" client="_PeBV8KGGEeWHfcy6hmg9jA" supplier="_O0VtgKGLEeWHfcy6hmg9jA"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_hpvQwKGMEeWHfcy6hmg9jA" name="" client="_PeBV8KGGEeWHfcy6hmg9jA" supplier="_JGhZoKGMEeWHfcy6hmg9jA"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="_uBHIAKGKEeWHfcy6hmg9jA" name="Organization Responsability"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_O0VtgKGLEeWHfcy6hmg9jA" name="Information accesibility"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_X9cnEKGLEeWHfcy6hmg9jA" name="Collaborative information"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_hI0KcKGLEeWHfcy6hmg9jA" name="Individual information"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_JGhZoKGMEeWHfcy6hmg9jA" name="Information record">
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_OpLw8KGMEeWHfcy6hmg9jA" name="Collaborative information"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="_OyjvYKGMEeWHfcy6hmg9jA" name="Version history"/>
+        <packagedElement xmi:type="uml:Abstraction" xmi:id="_fpNjcKGMEeWHfcy6hmg9jA" name="" client="_O0VtgKGLEeWHfcy6hmg9jA" supplier="_X9cnEKGLEeWHfcy6hmg9jA"/>
+        <packagedElement xmi:type="uml:Abstraction" xmi:id="_gYj8wKGMEeWHfcy6hmg9jA" name="" client="_O0VtgKGLEeWHfcy6hmg9jA" supplier="_hI0KcKGLEeWHfcy6hmg9jA"/>
+        <packagedElement xmi:type="uml:Abstraction" xmi:id="_jEewcKGMEeWHfcy6hmg9jA" name="" client="_JGhZoKGMEeWHfcy6hmg9jA" supplier="_OyjvYKGMEeWHfcy6hmg9jA"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_m30fMKGMEeWHfcy6hmg9jA" name="Models Management"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_292uoKGMEeWHfcy6hmg9jA" name="Code Management"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_FTrksKGNEeWHfcy6hmg9jA" name="Collaborative documentation management"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="__vxawKGNEeWHfcy6hmg9jA" name="Received documentation managemen"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_Hgh1oKCvEeW83YomzJF75w" name="10. System Security">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_wxuzYKC3EeW83YomzJF75w">
+          <body>SYSTEM SECURITY&#xD;
+Verision Dic15-23, developed and written down by Francisco José Butragueño&#xD;
+Identification: 11052</body>
+        </ownedComment>
+        <ownedComment xmi:type="uml:Comment" xmi:id="_2U0BcKC3EeW83YomzJF75w">
+          <body>SYSTEM SECURITY: Define the system security requirements related to both the facility that houses the system and operational security requirements of the system itself. First of all it must contemplate access limitations to the system, such as existence of log-on procedures and passwords, and of data protection and recovery methods. This could include the factors that would protect the system from accidental or malicious access, use, modification, destruction, or disclosure. The implementation of this security system must be described in detail. In case the system means a possible hazard to people or other systems or structures if any malfunctioning happens, these system security requirements should include measures to avoid these possible hazards. </body>
+        </ownedComment>
+        <packagedElement xmi:type="uml:Package" xmi:id="_wxuMUKC3EeW83YomzJF75w" name="10. System Security">
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_wxuMUaC3EeW83YomzJF75w" name="" client="_wxuMUKC3EeW83YomzJF75w" supplier="_b_ZREKCwEeW83YomzJF75w"/>
+          <packagedElement xmi:type="uml:Class" xmi:id="_Ec1koKF_EeW2oLsE_WICRw" name="Improper access">
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_140FEKF_EeW2oLsE_WICRw" name="Improper access"/>
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_UK0rAKGAEeW2oLsE_WICRw" name="Hackers">
+              <nestedClassifier xmi:type="uml:Class" xmi:id="_UK1SEKGAEeW2oLsE_WICRw" name="Improper access"/>
+            </nestedClassifier>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_3XSOMKF_EeW2oLsE_WICRw" name="Collisions">
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_3XSOMaF_EeW2oLsE_WICRw" name="Improper access"/>
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_XlZ7gKGAEeW2oLsE_WICRw" name="Ceiling and walls">
+              <nestedClassifier xmi:type="uml:Class" xmi:id="_XlZ7gaGAEeW2oLsE_WICRw" name="Improper access"/>
+            </nestedClassifier>
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_O7FnsB9sEea7qNXQhk8fRg" name="Doors and stairs">
+              <nestedClassifier xmi:type="uml:Class" xmi:id="_O7FnsR9sEea7qNXQhk8fRg" name="Improper access"/>
+            </nestedClassifier>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_clP3YKmIEeWT0rELCh659g" name="Low batery">
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_clP3YamIEeWT0rELCh659g" name="Improper access"/>
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_clP3YqmIEeWT0rELCh659g" name="People collision">
+              <nestedClassifier xmi:type="uml:Class" xmi:id="_clP3Y6mIEeWT0rELCh659g" name="Improper access"/>
+            </nestedClassifier>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_h6b4gB9qEea7qNXQhk8fRg" name="People security">
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_h6cfkB9qEea7qNXQhk8fRg" name="Improper access"/>
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_h6cfkR9qEea7qNXQhk8fRg" name="People collision">
+              <nestedClassifier xmi:type="uml:Class" xmi:id="_h6cfkh9qEea7qNXQhk8fRg" name="Improper access"/>
+            </nestedClassifier>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="_G5O0oB9tEea7qNXQhk8fRg" name="Testing">
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_G5O0oR9tEea7qNXQhk8fRg" name="Improper access"/>
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_G5O0oh9tEea7qNXQhk8fRg" name="Ceiling and walls">
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_G5O0ox9tEea7qNXQhk8fRg" name="Improper access"/>
+          </nestedClassifier>
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_G5O0pB9tEea7qNXQhk8fRg" name="Doors">
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_G5O0pR9tEea7qNXQhk8fRg" name="Improper access"/>
+          </nestedClassifier>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_qyJloKCuEeW83YomzJF75w" name="1. Functional Requirements">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_-JoG4KGOEeWHfcy6hmg9jA">
+          <body>FUNCTIONAL REQUIREMENTS&#xD;
+Verision Dic15-17, developed and written down by Alberto Díaz&#xD;
+Identification: FR1.1</body>
+        </ownedComment>
+        <ownedComment xmi:type="uml:Comment" xmi:id="_TX1xEKGPEeWHfcy6hmg9jA" annotatedElement="_-Jm4wKGOEeWHfcy6hmg9jA">
+          <body>FUNCTIONAL REQUIREMENTS: should include a detailed explanation of all the requirements applicable to system operation. Definition of the different functions that the system must have. This functions must be listed in order of decreasing importance and explain in detail</body>
+        </ownedComment>
+        <packagedElement xmi:type="uml:Package" xmi:id="_-Jm4wKGOEeWHfcy6hmg9jA" name="1. Functional Requirements">
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_-Jm4waGOEeWHfcy6hmg9jA" name="" client="_-Jm4wKGOEeWHfcy6hmg9jA" supplier="_b_ZREKCwEeW83YomzJF75w"/>
+          <packagedElement xmi:type="uml:Package" xmi:id="_-Jm4wqGOEeWHfcy6hmg9jA" name="Types of information">
+            <packagedElement xmi:type="uml:Package" xmi:id="_-Jm4w6GOEeWHfcy6hmg9jA" name="Received information">
+              <packagedElement xmi:type="uml:Abstraction" xmi:id="_-Jm4xKGOEeWHfcy6hmg9jA" name="" client="_-Jm4w6GOEeWHfcy6hmg9jA" supplier="__vxawKGNEeWHfcy6hmg9jA"/>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Package" xmi:id="_-Jm4xaGOEeWHfcy6hmg9jA" name="Newly produced information">
+              <packagedElement xmi:type="uml:Package" xmi:id="_-Jm4xqGOEeWHfcy6hmg9jA" name="Code">
+                <packagedElement xmi:type="uml:Abstraction" xmi:id="_-Jm4x6GOEeWHfcy6hmg9jA" name="" client="_-Jm4xqGOEeWHfcy6hmg9jA" supplier="_292uoKGMEeWHfcy6hmg9jA"/>
+              </packagedElement>
+              <packagedElement xmi:type="uml:Package" xmi:id="_-Jm4yKGOEeWHfcy6hmg9jA" name="Models">
+                <packagedElement xmi:type="uml:Abstraction" xmi:id="_-Jm4yaGOEeWHfcy6hmg9jA" name="" client="_-Jm4yKGOEeWHfcy6hmg9jA" supplier="_m30fMKGMEeWHfcy6hmg9jA"/>
+              </packagedElement>
+              <packagedElement xmi:type="uml:Package" xmi:id="_-Jm4yqGOEeWHfcy6hmg9jA" name="Documents and presentations">
+                <packagedElement xmi:type="uml:Abstraction" xmi:id="_-Jm4y6GOEeWHfcy6hmg9jA" name="" client="_-Jm4yqGOEeWHfcy6hmg9jA" supplier="_FTrksKGNEeWHfcy6hmg9jA"/>
+              </packagedElement>
+            </packagedElement>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_-Jm4zKGOEeWHfcy6hmg9jA" name="" client="_-Jm4wKGOEeWHfcy6hmg9jA" supplier="_uBHIAKGKEeWHfcy6hmg9jA"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_-Jm4zaGOEeWHfcy6hmg9jA" name="" client="_-Jm4wKGOEeWHfcy6hmg9jA" supplier="_O0VtgKGLEeWHfcy6hmg9jA"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_-Jm4zqGOEeWHfcy6hmg9jA" name="" client="_-Jm4wKGOEeWHfcy6hmg9jA" supplier="_JGhZoKGMEeWHfcy6hmg9jA"/>
+          <packagedElement xmi:type="uml:Class" xmi:id="_hvEyMKRJEeWgi7KlsSiF6g" name="Secutiry">
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_hvEyMaRJEeWgi7KlsSiF6g" name="Improper access"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_J1z3AKRJEeWgi7KlsSiF6g" name="Guidance">
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_J1z3AaRJEeWgi7KlsSiF6g" name="Improper access"/>
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_v-2qoKRJEeWgi7KlsSiF6g" name="Flying drones">
+              <nestedClassifier xmi:type="uml:Class" xmi:id="_v-2qoaRJEeWgi7KlsSiF6g" name="Improper access"/>
+            </nestedClassifier>
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_6dCgwKRJEeWgi7KlsSiF6g" name="Orientation">
+              <nestedClassifier xmi:type="uml:Class" xmi:id="_6dCgwaRJEeWgi7KlsSiF6g" name="Improper access"/>
+              <nestedClassifier xmi:type="uml:Class" xmi:id="_CejgIKRKEeWgi7KlsSiF6g" name="Orientation">
+                <nestedClassifier xmi:type="uml:Class" xmi:id="_CejgIaRKEeWgi7KlsSiF6g" name="Improper access"/>
+              </nestedClassifier>
+              <nestedClassifier xmi:type="uml:Class" xmi:id="_ZTrdwKRKEeWgi7KlsSiF6g" name="CopyOf_Orientation_1">
+                <nestedClassifier xmi:type="uml:Class" xmi:id="_ZTrdwaRKEeWgi7KlsSiF6g" name="Improper access"/>
+                <nestedClassifier xmi:type="uml:Class" xmi:id="_ZTrdwqRKEeWgi7KlsSiF6g" name="Orientation">
+                  <nestedClassifier xmi:type="uml:Class" xmi:id="_ZTrdw6RKEeWgi7KlsSiF6g" name="Improper access"/>
+                </nestedClassifier>
+              </nestedClassifier>
+            </nestedClassifier>
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_Z3qUkKRKEeWgi7KlsSiF6g" name="Flight back">
+              <nestedClassifier xmi:type="uml:Class" xmi:id="_Z3qUkaRKEeWgi7KlsSiF6g" name="Improper access"/>
+              <nestedClassifier xmi:type="uml:Class" xmi:id="_Z3qUkqRKEeWgi7KlsSiF6g" name="Orientation">
+                <nestedClassifier xmi:type="uml:Class" xmi:id="_Z3qUk6RKEeWgi7KlsSiF6g" name="Improper access"/>
+              </nestedClassifier>
+              <nestedClassifier xmi:type="uml:Class" xmi:id="_Z3qUlKRKEeWgi7KlsSiF6g" name="CopyOf_Orientation_1">
+                <nestedClassifier xmi:type="uml:Class" xmi:id="_Z3qUlaRKEeWgi7KlsSiF6g" name="Improper access"/>
+                <nestedClassifier xmi:type="uml:Class" xmi:id="_Z3qUlqRKEeWgi7KlsSiF6g" name="Orientation">
+                  <nestedClassifier xmi:type="uml:Class" xmi:id="_Z3qUl6RKEeWgi7KlsSiF6g" name="Improper access"/>
+                </nestedClassifier>
+              </nestedClassifier>
+            </nestedClassifier>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_DGmXkKRKEeWgi7KlsSiF6g" name="User interaction">
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_DGmXkaRKEeWgi7KlsSiF6g" name="Improper access"/>
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_DGmXkqRKEeWgi7KlsSiF6g" name="Orientation">
+              <nestedClassifier xmi:type="uml:Class" xmi:id="_DGmXk6RKEeWgi7KlsSiF6g" name="Improper access"/>
+            </nestedClassifier>
+          </packagedElement>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_txWhsKCuEeW83YomzJF75w" name="2. Usability Requirements">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_dm1wAKCwEeW83YomzJF75w" annotatedElement="_EmOLMKCwEeW83YomzJF75w">
+          <body>USABILITY REQUIREMENTS: Define quality in use requirements. Usability requirements and objectives for the system must include measurable effectiveness, efficiency, and satisfaction criteria in specific contexts of use. A quality in use measurable plan should be conceived and explained in this section, including how this plan is going to be implemented.</body>
+        </ownedComment>
+        <ownedComment xmi:type="uml:Comment" xmi:id="_MslY4KCxEeW83YomzJF75w">
+          <body>USABILITY REQUIREMENTS&#xD;
+Verision Dic28-12, developed and written down by Jorge Salvador&#xD;
+</body>
+        </ownedComment>
+        <packagedElement xmi:type="uml:Package" xmi:id="_EmOLMKCwEeW83YomzJF75w" name="2. Usability Requirements Specification">
+          <packagedElement xmi:type="uml:Class" xmi:id="_b_ZREKCwEeW83YomzJF75w" name="User satisfaction">
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_fB3HEKCxEeW83YomzJF75w" name="Satisfaction tests development"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_1bTdYKD1EeWAlK9P2ItRIg" name="Accessible availability information">
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_Qa_FAKD4EeWAlK9P2ItRIg" name="Availability information"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_ed9F8KD3EeWAlK9P2ItRIg" name="User perception">
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_yac0IKD4EeWAlK9P2ItRIg" name="User state"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_ij9nIKD5EeWAlK9P2ItRIg" name="Design adapted to speed of connection">
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_5_sn4Kq0EeWjM-flWsQ7sg" name="Connection drone-server"/>
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_kM5p8Kq0EeWjM-flWsQ7sg" name="Connection mobile application-server"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_2BHqwKD2EeWAlK9P2ItRIg" name="Accessible Interface"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="_uIERMKCxEeW83YomzJF75w" name="Satisfaction tests puntuaction"/>
+        <packagedElement xmi:type="uml:Abstraction" xmi:id="_DpCfUKCyEeW83YomzJF75w" name="" client="_uIERMKCxEeW83YomzJF75w" supplier="_b_ZREKCwEeW83YomzJF75w"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_wWU_4KCuEeW83YomzJF75w" name="3. Performance Requirements">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_QxPEoKCyEeW83YomzJF75w">
+          <body>USABILITY REQUIREMENTS&#xD;
+Verision Dic15-xx, developed and written down by yyyy&#xD;
+Identification: PR1.1&#xD;
+</body>
+        </ownedComment>
+        <ownedComment xmi:type="uml:Comment" xmi:id="_QxPrsKCyEeW83YomzJF75w" annotatedElement="_QxN2gKCyEeW83YomzJF75w">
+          <body>USABILITY REQUIREMENTS: Define the critical performance conditions and their associated capabilities by including such considerations as:&#xD;
+a) Dynamic actions or changes that may occur (e.g., rates, velocities, movements, and noise levels). Al the possible external actions should be borne in mind to establish the different possible performance requirements. &#xD;
+b) Quantitative criteria covering endurance capabilities of the equipment required to meet the user needs under stipulated environmental and other conditions, including minimum total life expectancy. Indicate required operational session duration and planned utilization rate.  This description must be both qualitative and quantitative.&#xD;
+c) Performance requirements for the operational phases and modes. This means that performance requirements can be different for each mode, and these requirements-mode relations should be identified, classified and explained. &#xD;
+</body>
+        </ownedComment>
+        <packagedElement xmi:type="uml:Package" xmi:id="_QxN2gKCyEeW83YomzJF75w" name="3. Performance Requirements Specification">
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_QxN2gaCyEeW83YomzJF75w" name="" client="_QxN2gKCyEeW83YomzJF75w" supplier="_b_ZREKCwEeW83YomzJF75w"/>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_cbviIKNeEeWbqpv8ZvYxCw" name="6. System Modes and State">
+        <packagedElement xmi:type="uml:Activity" xmi:id="_1BnEoKNeEeWbqpv8ZvYxCw" name="Activity1">
+          <ownedBehavior xmi:type="uml:Activity" xmi:id="_2br18KNeEeWbqpv8ZvYxCw" name="Local System StateMachine" node="_2bsdOKNeEeWbqpv8ZvYxCw _2bsdOaNeEeWbqpv8ZvYxCw _2bsdO6NeEeWbqpv8ZvYxCw _2bsdPaNeEeWbqpv8ZvYxCw _2bsdP6NeEeWbqpv8ZvYxCw _2bsdQaNeEeWbqpv8ZvYxCw _2bsdQ6NeEeWbqpv8ZvYxCw _2bsdRaNeEeWbqpv8ZvYxCw _2bsdR6NeEeWbqpv8ZvYxCw">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_2br18aNeEeWbqpv8ZvYxCw">
+              <body>State Machine of the Local System: Describes the main modes and trasitions of the intelligence that commands the entire System.</body>
+            </ownedComment>
+            <ownedComment xmi:type="uml:Comment" xmi:id="_2br18qNeEeWbqpv8ZvYxCw">
+              <body>Each state is briefly described in the comments associated to it. lol</body>
+            </ownedComment>
+            <ownedBehavior xmi:type="uml:Activity" xmi:id="_2br186NeEeWbqpv8ZvYxCw" name="Malfuncitoning check State Machine" node="_2br2F6NeEeWbqpv8ZvYxCw _2br2GKNeEeWbqpv8ZvYxCw _2br2GqNeEeWbqpv8ZvYxCw _2br2HKNeEeWbqpv8ZvYxCw _2br2HqNeEeWbqpv8ZvYxCw _2br2H6NeEeWbqpv8ZvYxCw _2br2IaNeEeWbqpv8ZvYxCw _2br2I6NeEeWbqpv8ZvYxCw _2br2JaNeEeWbqpv8ZvYxCw _2br2J6NeEeWbqpv8ZvYxCw _2br2KKNeEeWbqpv8ZvYxCw _2br2KqNeEeWbqpv8ZvYxCw _2br2LKNeEeWbqpv8ZvYxCw _2br2LqNeEeWbqpv8ZvYxCw _2bsdAKNeEeWbqpv8ZvYxCw _2bsdAqNeEeWbqpv8ZvYxCw _2bsdA6NeEeWbqpv8ZvYxCw _2bsdBaNeEeWbqpv8ZvYxCw _2bsdB6NeEeWbqpv8ZvYxCw _2bsdCaNeEeWbqpv8ZvYxCw _2bsdC6NeEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_2br19KNeEeWbqpv8ZvYxCw">
+                <body>Each state is briefly described in the comments associated to it. lol</body>
+              </ownedComment>
+              <ownedComment xmi:type="uml:Comment" xmi:id="_2br19aNeEeWbqpv8ZvYxCw">
+                <body>This is a Timed Interruption that checks if the system is working as it was desgined for. </body>
+              </ownedComment>
+              <ownedComment xmi:type="uml:Comment" xmi:id="_2br19qNeEeWbqpv8ZvYxCw">
+                <body>1. System variables are in a normal range?</body>
+              </ownedComment>
+              <ownedComment xmi:type="uml:Comment" xmi:id="_2br196NeEeWbqpv8ZvYxCw">
+                <body>2.Is the drone connected/properlly conected to the local network?</body>
+              </ownedComment>
+              <ownedComment xmi:type="uml:Comment" xmi:id="_2br1-KNeEeWbqpv8ZvYxCw">
+                <body>3.Was the guide service cancelled by the user?</body>
+              </ownedComment>
+              <ownedComment xmi:type="uml:Comment" xmi:id="_2br1-aNeEeWbqpv8ZvYxCw">
+                <body>4. Still not connected?</body>
+              </ownedComment>
+              <ownedComment xmi:type="uml:Comment" xmi:id="_2br1-qNeEeWbqpv8ZvYxCw">
+                <body>State machine of the EMERGENCY_MODE. It describes how the system will act when a malfunctioning is detected.</body>
+              </ownedComment>
+              <ownedComment xmi:type="uml:Comment" xmi:id="_2br1-6NeEeWbqpv8ZvYxCw">
+                <body>1. Leveling ok?&#xD;
+Height ok?&#xD;
+Battery critical?</body>
+              </ownedComment>
+              <ownedComment xmi:type="uml:Comment" xmi:id="_2br1_KNeEeWbqpv8ZvYxCw">
+                <body>2. Camera ok?</body>
+              </ownedComment>
+              <ownedComment xmi:type="uml:Comment" xmi:id="_2br1_aNeEeWbqpv8ZvYxCw">
+                <body>3. Battery &lt; minimum to come back to the base?</body>
+              </ownedComment>
+              <ownedComment xmi:type="uml:Comment" xmi:id="_2br1_qNeEeWbqpv8ZvYxCw">
+                <body>4. Drone has crashed or collisioned?</body>
+              </ownedComment>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2br1_6NeEeWbqpv8ZvYxCw" target="_2br2GKNeEeWbqpv8ZvYxCw" source="_2br2F6NeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2br2AKNeEeWbqpv8ZvYxCw" name="Yes" target="_2br2GqNeEeWbqpv8ZvYxCw" source="_2br2GKNeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2br2AaNeEeWbqpv8ZvYxCw" name="Yes" target="_2br2HKNeEeWbqpv8ZvYxCw" source="_2br2GqNeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2br2AqNeEeWbqpv8ZvYxCw" name="No" target="_2br2HqNeEeWbqpv8ZvYxCw" source="_2br2HKNeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2br2A6NeEeWbqpv8ZvYxCw" name="Yes" target="_2br2H6NeEeWbqpv8ZvYxCw" source="_2br2HKNeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2br2BKNeEeWbqpv8ZvYxCw" name="No" target="_2br2IaNeEeWbqpv8ZvYxCw" source="_2br2GqNeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2br2BaNeEeWbqpv8ZvYxCw" name="No" target="_2br2HKNeEeWbqpv8ZvYxCw" source="_2br2I6NeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2br2BqNeEeWbqpv8ZvYxCw" target="_2br2I6NeEeWbqpv8ZvYxCw" source="_2br2IaNeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2br2B6NeEeWbqpv8ZvYxCw" name="Yes" target="_2br2HqNeEeWbqpv8ZvYxCw" source="_2br2I6NeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2br2CKNeEeWbqpv8ZvYxCw" name="No" target="_2br2JaNeEeWbqpv8ZvYxCw" source="_2br2GKNeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2br2CaNeEeWbqpv8ZvYxCw" name="No" target="_2br2LKNeEeWbqpv8ZvYxCw" source="_2br2KKNeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2br2CqNeEeWbqpv8ZvYxCw" name="No" target="_2br2LqNeEeWbqpv8ZvYxCw" source="_2br2KqNeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2br2C6NeEeWbqpv8ZvYxCw" name="Yes" target="_2bsdAKNeEeWbqpv8ZvYxCw" source="_2br2KqNeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2br2DKNeEeWbqpv8ZvYxCw" target="_2bsdAqNeEeWbqpv8ZvYxCw" source="_2bsdAKNeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2br2DaNeEeWbqpv8ZvYxCw" target="_2bsdAqNeEeWbqpv8ZvYxCw" source="_2br2LqNeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2br2DqNeEeWbqpv8ZvYxCw" name="Yes" target="_2bsdA6NeEeWbqpv8ZvYxCw" source="_2br2KKNeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2br2D6NeEeWbqpv8ZvYxCw" name="No" target="_2br2KqNeEeWbqpv8ZvYxCw" source="_2bsdA6NeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2br2EKNeEeWbqpv8ZvYxCw" name="Yes" target="_2bsdBaNeEeWbqpv8ZvYxCw" source="_2bsdA6NeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2br2EaNeEeWbqpv8ZvYxCw" target="_2bsdB6NeEeWbqpv8ZvYxCw" source="_2bsdBaNeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2br2EqNeEeWbqpv8ZvYxCw" name="No" target="_2br2KqNeEeWbqpv8ZvYxCw" source="_2bsdB6NeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2br2E6NeEeWbqpv8ZvYxCw" name="Yes" target="_2br2LKNeEeWbqpv8ZvYxCw" source="_2bsdB6NeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2br2FKNeEeWbqpv8ZvYxCw" target="_2bsdCaNeEeWbqpv8ZvYxCw" source="_2br2J6NeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2br2FaNeEeWbqpv8ZvYxCw" name="No" target="_2br2KKNeEeWbqpv8ZvYxCw" source="_2bsdCaNeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2br2FqNeEeWbqpv8ZvYxCw" name="Yes" target="_2bsdC6NeEeWbqpv8ZvYxCw" source="_2bsdCaNeEeWbqpv8ZvYxCw"/>
+              <node xmi:type="uml:InitialNode" xmi:id="_2br2F6NeEeWbqpv8ZvYxCw" name="Timed Interrupt" outgoing="_2br1_6NeEeWbqpv8ZvYxCw"/>
+              <node xmi:type="uml:DecisionNode" xmi:id="_2br2GKNeEeWbqpv8ZvYxCw" name="1." incoming="_2br1_6NeEeWbqpv8ZvYxCw" outgoing="_2br2AKNeEeWbqpv8ZvYxCw _2br2CKNeEeWbqpv8ZvYxCw">
+                <ownedComment xmi:type="uml:Comment" xmi:id="_2br2GaNeEeWbqpv8ZvYxCw" annotatedElement="_2br2GKNeEeWbqpv8ZvYxCw">
+                  <body>The system checks if the system variables are into a normal range.&#xD;
+Some of this variables could be the altitude, the inclination, the camera (if there is no light, the&#xD;
+drone can't see) , etc.</body>
+                </ownedComment>
+              </node>
+              <node xmi:type="uml:DecisionNode" xmi:id="_2br2GqNeEeWbqpv8ZvYxCw" name="2." incoming="_2br2AKNeEeWbqpv8ZvYxCw" outgoing="_2br2AaNeEeWbqpv8ZvYxCw _2br2BKNeEeWbqpv8ZvYxCw">
+                <ownedComment xmi:type="uml:Comment" xmi:id="_2br2G6NeEeWbqpv8ZvYxCw" annotatedElement="_2br2GqNeEeWbqpv8ZvYxCw">
+                  <body>Checks if the drone is connected to the local network.</body>
+                </ownedComment>
+              </node>
+              <node xmi:type="uml:DecisionNode" xmi:id="_2br2HKNeEeWbqpv8ZvYxCw" name="3." incoming="_2br2AaNeEeWbqpv8ZvYxCw _2br2BaNeEeWbqpv8ZvYxCw" outgoing="_2br2AqNeEeWbqpv8ZvYxCw _2br2A6NeEeWbqpv8ZvYxCw">
+                <ownedComment xmi:type="uml:Comment" xmi:id="_2br2HaNeEeWbqpv8ZvYxCw" annotatedElement="_2br2HKNeEeWbqpv8ZvYxCw">
+                  <body>Checks if the user has cancelled the guidance.</body>
+                </ownedComment>
+              </node>
+              <node xmi:type="uml:ActivityFinalNode" xmi:id="_2br2HqNeEeWbqpv8ZvYxCw" name="ActivityFinalNode1" incoming="_2br2AqNeEeWbqpv8ZvYxCw _2br2B6NeEeWbqpv8ZvYxCw"/>
+              <node xmi:type="uml:OpaqueAction" xmi:id="_2br2H6NeEeWbqpv8ZvYxCw" name="RETUN_HOME" incoming="_2br2A6NeEeWbqpv8ZvYxCw">
+                <ownedComment xmi:type="uml:Comment" xmi:id="_2br2IKNeEeWbqpv8ZvYxCw" annotatedElement="_2br2H6NeEeWbqpv8ZvYxCw">
+                  <body>The drone returns to the base. &#xD;
+The procedure of control should be similar to the guidance.</body>
+                </ownedComment>
+              </node>
+              <node xmi:type="uml:OpaqueAction" xmi:id="_2br2IaNeEeWbqpv8ZvYxCw" name="WAIT" incoming="_2br2BKNeEeWbqpv8ZvYxCw" outgoing="_2br2BqNeEeWbqpv8ZvYxCw">
+                <ownedComment xmi:type="uml:Comment" xmi:id="_2br2IqNeEeWbqpv8ZvYxCw" annotatedElement="_2br2IaNeEeWbqpv8ZvYxCw">
+                  <body>In this state, the drone stops moving and waits some time (10 seconds for example) trying&#xD;
+to recover the conection.</body>
+                </ownedComment>
+              </node>
+              <node xmi:type="uml:DecisionNode" xmi:id="_2br2I6NeEeWbqpv8ZvYxCw" name="4." incoming="_2br2BqNeEeWbqpv8ZvYxCw" outgoing="_2br2BaNeEeWbqpv8ZvYxCw _2br2B6NeEeWbqpv8ZvYxCw">
+                <ownedComment xmi:type="uml:Comment" xmi:id="_2br2JKNeEeWbqpv8ZvYxCw" annotatedElement="_2br2I6NeEeWbqpv8ZvYxCw">
+                  <body>Checks again if the drone is connected to the local network.</body>
+                </ownedComment>
+              </node>
+              <node xmi:type="uml:OpaqueAction" xmi:id="_2br2JaNeEeWbqpv8ZvYxCw" name="EMERGENCY_MODE" incoming="_2br2CKNeEeWbqpv8ZvYxCw">
+                <ownedComment xmi:type="uml:Comment" xmi:id="_2br2JqNeEeWbqpv8ZvYxCw" annotatedElement="_2br2JaNeEeWbqpv8ZvYxCw">
+                  <body>This state tries to handle the emergency in the best way.</body>
+                </ownedComment>
+              </node>
+              <node xmi:type="uml:InitialNode" xmi:id="_2br2J6NeEeWbqpv8ZvYxCw" name="EMERGENCY_MODE" outgoing="_2br2FKNeEeWbqpv8ZvYxCw"/>
+              <node xmi:type="uml:DecisionNode" xmi:id="_2br2KKNeEeWbqpv8ZvYxCw" name="1." incoming="_2br2FaNeEeWbqpv8ZvYxCw" outgoing="_2br2CaNeEeWbqpv8ZvYxCw _2br2DqNeEeWbqpv8ZvYxCw">
+                <ownedComment xmi:type="uml:Comment" xmi:id="_2br2KaNeEeWbqpv8ZvYxCw" annotatedElement="_2br2KKNeEeWbqpv8ZvYxCw">
+                  <body>Checks if the critical flying paramiters are into a normal range.</body>
+                </ownedComment>
+              </node>
+              <node xmi:type="uml:DecisionNode" xmi:id="_2br2KqNeEeWbqpv8ZvYxCw" name="3." incoming="_2br2D6NeEeWbqpv8ZvYxCw _2br2EqNeEeWbqpv8ZvYxCw" outgoing="_2br2CqNeEeWbqpv8ZvYxCw _2br2C6NeEeWbqpv8ZvYxCw">
+                <ownedComment xmi:type="uml:Comment" xmi:id="_2br2K6NeEeWbqpv8ZvYxCw" annotatedElement="_2br2KqNeEeWbqpv8ZvYxCw">
+                  <body>Checks if the batery is too low to continue the guidance, but enough to return home.</body>
+                </ownedComment>
+              </node>
+              <node xmi:type="uml:OpaqueAction" xmi:id="_2br2LKNeEeWbqpv8ZvYxCw" name="Land_Inmediatly" incoming="_2br2CaNeEeWbqpv8ZvYxCw _2br2E6NeEeWbqpv8ZvYxCw">
+                <ownedComment xmi:type="uml:Comment" xmi:id="_2br2LaNeEeWbqpv8ZvYxCw" annotatedElement="_2br2LKNeEeWbqpv8ZvYxCw">
+                  <body>The drone lands inmediatly and notifies it to the responsible (janitors).</body>
+                </ownedComment>
+              </node>
+              <node xmi:type="uml:OpaqueAction" xmi:id="_2br2LqNeEeWbqpv8ZvYxCw" name="BACK_TO_NORMAL_MODE" incoming="_2br2CqNeEeWbqpv8ZvYxCw" outgoing="_2br2DaNeEeWbqpv8ZvYxCw">
+                <ownedComment xmi:type="uml:Comment" xmi:id="_2br2L6NeEeWbqpv8ZvYxCw" annotatedElement="_2br2LqNeEeWbqpv8ZvYxCw">
+                  <body>If all parameters are correct, the drone returns to its normal mode.</body>
+                </ownedComment>
+              </node>
+              <node xmi:type="uml:OpaqueAction" xmi:id="_2bsdAKNeEeWbqpv8ZvYxCw" name="BACK_HOME" incoming="_2br2C6NeEeWbqpv8ZvYxCw" outgoing="_2br2DKNeEeWbqpv8ZvYxCw">
+                <ownedComment xmi:type="uml:Comment" xmi:id="_2bsdAaNeEeWbqpv8ZvYxCw" annotatedElement="_2bsdAKNeEeWbqpv8ZvYxCw">
+                  <body>The drone returns inmediatly to the base and the system sends a message to the user.</body>
+                </ownedComment>
+              </node>
+              <node xmi:type="uml:ActivityFinalNode" xmi:id="_2bsdAqNeEeWbqpv8ZvYxCw" name="End of EMERGENCY_MODE" incoming="_2br2DKNeEeWbqpv8ZvYxCw _2br2DaNeEeWbqpv8ZvYxCw"/>
+              <node xmi:type="uml:DecisionNode" xmi:id="_2bsdA6NeEeWbqpv8ZvYxCw" name="2." incoming="_2br2DqNeEeWbqpv8ZvYxCw" outgoing="_2br2D6NeEeWbqpv8ZvYxCw _2br2EKNeEeWbqpv8ZvYxCw">
+                <ownedComment xmi:type="uml:Comment" xmi:id="_2bsdBKNeEeWbqpv8ZvYxCw" annotatedElement="_2bsdA6NeEeWbqpv8ZvYxCw">
+                  <body>Checks if the image is not too dark to see anything</body>
+                </ownedComment>
+              </node>
+              <node xmi:type="uml:OpaqueAction" xmi:id="_2bsdBaNeEeWbqpv8ZvYxCw" name="Wait" incoming="_2br2EKNeEeWbqpv8ZvYxCw" outgoing="_2br2EaNeEeWbqpv8ZvYxCw">
+                <ownedComment xmi:type="uml:Comment" xmi:id="_2bsdBqNeEeWbqpv8ZvYxCw" annotatedElement="_2bsdBaNeEeWbqpv8ZvYxCw">
+                  <body>The drone stops moving and waits some time (5 seconds for example) to check again &#xD;
+the camera.</body>
+                </ownedComment>
+              </node>
+              <node xmi:type="uml:DecisionNode" xmi:id="_2bsdB6NeEeWbqpv8ZvYxCw" name="2." incoming="_2br2EaNeEeWbqpv8ZvYxCw" outgoing="_2br2EqNeEeWbqpv8ZvYxCw _2br2E6NeEeWbqpv8ZvYxCw">
+                <ownedComment xmi:type="uml:Comment" xmi:id="_2bsdCKNeEeWbqpv8ZvYxCw" annotatedElement="_2bsdB6NeEeWbqpv8ZvYxCw">
+                  <body>Checks again if the image is not too dark to see anything</body>
+                </ownedComment>
+              </node>
+              <node xmi:type="uml:DecisionNode" xmi:id="_2bsdCaNeEeWbqpv8ZvYxCw" name="4." incoming="_2br2FKNeEeWbqpv8ZvYxCw" outgoing="_2br2FaNeEeWbqpv8ZvYxCw _2br2FqNeEeWbqpv8ZvYxCw">
+                <ownedComment xmi:type="uml:Comment" xmi:id="_2bsdCqNeEeWbqpv8ZvYxCw" annotatedElement="_2bsdCaNeEeWbqpv8ZvYxCw">
+                  <body>Checks if the drone has crashed or collisioned with something.</body>
+                </ownedComment>
+              </node>
+              <node xmi:type="uml:OpaqueAction" xmi:id="_2bsdC6NeEeWbqpv8ZvYxCw" name="Stop_Inmediatly" incoming="_2br2FqNeEeWbqpv8ZvYxCw">
+                <ownedComment xmi:type="uml:Comment" xmi:id="_2bsdDKNeEeWbqpv8ZvYxCw" annotatedElement="_2bsdC6NeEeWbqpv8ZvYxCw">
+                  <body>The drone stops inmediatly the motors and notifies it to the responsible (janitors).</body>
+                </ownedComment>
+              </node>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:Activity" xmi:id="_2bsdDaNeEeWbqpv8ZvYxCw" name="App State Machine" node="_2bsdGqNeEeWbqpv8ZvYxCw _2bsdG6NeEeWbqpv8ZvYxCw _2bsdHaNeEeWbqpv8ZvYxCw _2bsdH6NeEeWbqpv8ZvYxCw _2bsdIaNeEeWbqpv8ZvYxCw _2bsdI6NeEeWbqpv8ZvYxCw _2bsdJaNeEeWbqpv8ZvYxCw _2bsdJ6NeEeWbqpv8ZvYxCw _2bsdKaNeEeWbqpv8ZvYxCw _2bsdK6NeEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_2bsdDqNeEeWbqpv8ZvYxCw">
+                <body>State machine of the Mobile App that the system will use. Each state will be described on the commments section of it.</body>
+              </ownedComment>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2bsdD6NeEeWbqpv8ZvYxCw" target="_2bsdG6NeEeWbqpv8ZvYxCw" source="_2bsdGqNeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2bsdEKNeEeWbqpv8ZvYxCw" name="[Drone_Request]" target="_2bsdI6NeEeWbqpv8ZvYxCw" source="_2bsdG6NeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2bsdEaNeEeWbqpv8ZvYxCw" name="Yes" target="_2bsdHaNeEeWbqpv8ZvYxCw" source="_2bsdI6NeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2bsdEqNeEeWbqpv8ZvYxCw" name="No" target="_2bsdJ6NeEeWbqpv8ZvYxCw" source="_2bsdI6NeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2bsdE6NeEeWbqpv8ZvYxCw" target="_2bsdG6NeEeWbqpv8ZvYxCw" source="_2bsdJ6NeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2bsdFKNeEeWbqpv8ZvYxCw" name="[Drone_Arrives_To_Destination]" target="_2bsdJaNeEeWbqpv8ZvYxCw" source="_2bsdHaNeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2bsdFaNeEeWbqpv8ZvYxCw" name="No" target="_2bsdKaNeEeWbqpv8ZvYxCw" source="_2bsdJaNeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2bsdFqNeEeWbqpv8ZvYxCw" target="_2bsdG6NeEeWbqpv8ZvYxCw" source="_2bsdKaNeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2bsdF6NeEeWbqpv8ZvYxCw" name="Si" target="_2bsdH6NeEeWbqpv8ZvYxCw" source="_2bsdJaNeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2bsdGKNeEeWbqpv8ZvYxCw" name="[Drone_Arrives_To_Destination]" target="_2bsdIaNeEeWbqpv8ZvYxCw" source="_2bsdH6NeEeWbqpv8ZvYxCw"/>
+              <edge xmi:type="uml:ControlFlow" xmi:id="_2bsdGaNeEeWbqpv8ZvYxCw" target="_2bsdK6NeEeWbqpv8ZvYxCw" source="_2bsdIaNeEeWbqpv8ZvYxCw"/>
+              <node xmi:type="uml:InitialNode" xmi:id="_2bsdGqNeEeWbqpv8ZvYxCw" name="APP_INIT" outgoing="_2bsdD6NeEeWbqpv8ZvYxCw"/>
+              <node xmi:type="uml:OpaqueAction" xmi:id="_2bsdG6NeEeWbqpv8ZvYxCw" name="WAIT" incoming="_2bsdD6NeEeWbqpv8ZvYxCw _2bsdE6NeEeWbqpv8ZvYxCw _2bsdFqNeEeWbqpv8ZvYxCw" outgoing="_2bsdEKNeEeWbqpv8ZvYxCw">
+                <ownedComment xmi:type="uml:Comment" xmi:id="_2bsdHKNeEeWbqpv8ZvYxCw" annotatedElement="_2bsdG6NeEeWbqpv8ZvYxCw">
+                  <body>The app waits until the user says where he wants to go.</body>
+                </ownedComment>
+              </node>
+              <node xmi:type="uml:OpaqueAction" xmi:id="_2bsdHaNeEeWbqpv8ZvYxCw" name="WAIT" incoming="_2bsdEaNeEeWbqpv8ZvYxCw" outgoing="_2bsdFKNeEeWbqpv8ZvYxCw">
+                <ownedComment xmi:type="uml:Comment" xmi:id="_2bsdHqNeEeWbqpv8ZvYxCw" annotatedElement="_2bsdHaNeEeWbqpv8ZvYxCw">
+                  <body>The app shos a message to the user to wait for the drone, and the app waits until the drone&#xD;
+reaches the meeting point.</body>
+                </ownedComment>
+              </node>
+              <node xmi:type="uml:OpaqueAction" xmi:id="_2bsdH6NeEeWbqpv8ZvYxCw" name="GUIDING_STATE" incoming="_2bsdF6NeEeWbqpv8ZvYxCw" outgoing="_2bsdGKNeEeWbqpv8ZvYxCw">
+                <ownedComment xmi:type="uml:Comment" xmi:id="_2bsdIKNeEeWbqpv8ZvYxCw" annotatedElement="_2bsdH6NeEeWbqpv8ZvYxCw">
+                  <body>The app shows to the user an option to cancel the guidance. &#xD;
+The app waits until the drone reachs the destination.</body>
+                </ownedComment>
+              </node>
+              <node xmi:type="uml:OpaqueAction" xmi:id="_2bsdIaNeEeWbqpv8ZvYxCw" name="ARRIVAL_OK_MESSAGE" incoming="_2bsdGKNeEeWbqpv8ZvYxCw" outgoing="_2bsdGaNeEeWbqpv8ZvYxCw">
+                <ownedComment xmi:type="uml:Comment" xmi:id="_2bsdIqNeEeWbqpv8ZvYxCw" annotatedElement="_2bsdIaNeEeWbqpv8ZvYxCw">
+                  <body>The drone has arrived to the destination. &#xD;
+The app shows to the user a message saying that he has reached his destination.</body>
+                </ownedComment>
+              </node>
+              <node xmi:type="uml:DecisionNode" xmi:id="_2bsdI6NeEeWbqpv8ZvYxCw" name="Any drone left?" incoming="_2bsdEKNeEeWbqpv8ZvYxCw" outgoing="_2bsdEaNeEeWbqpv8ZvYxCw _2bsdEqNeEeWbqpv8ZvYxCw">
+                <ownedComment xmi:type="uml:Comment" xmi:id="_2bsdJKNeEeWbqpv8ZvYxCw" annotatedElement="_2bsdI6NeEeWbqpv8ZvYxCw">
+                  <body>The app sends a request to the system, and waits for its response.&#xD;
+</body>
+                </ownedComment>
+              </node>
+              <node xmi:type="uml:DecisionNode" xmi:id="_2bsdJaNeEeWbqpv8ZvYxCw" name="Does the user sees the drone?" incoming="_2bsdFKNeEeWbqpv8ZvYxCw" outgoing="_2bsdFaNeEeWbqpv8ZvYxCw _2bsdF6NeEeWbqpv8ZvYxCw">
+                <ownedComment xmi:type="uml:Comment" xmi:id="_2bsdJqNeEeWbqpv8ZvYxCw" annotatedElement="_2bsdJaNeEeWbqpv8ZvYxCw">
+                  <body>Asks to the user if he can see the drone in the meeting point. </body>
+                </ownedComment>
+              </node>
+              <node xmi:type="uml:OpaqueAction" xmi:id="_2bsdJ6NeEeWbqpv8ZvYxCw" name="NO_DRONES_LEFT_MESSAGE" incoming="_2bsdEqNeEeWbqpv8ZvYxCw" outgoing="_2bsdE6NeEeWbqpv8ZvYxCw">
+                <ownedComment xmi:type="uml:Comment" xmi:id="_2bsdKKNeEeWbqpv8ZvYxCw" annotatedElement="_2bsdJ6NeEeWbqpv8ZvYxCw">
+                  <body>There are no drones, so the app shows a message to the user telling him to wait or ask &#xD;
+a janitor.</body>
+                </ownedComment>
+              </node>
+              <node xmi:type="uml:OpaqueAction" xmi:id="_2bsdKaNeEeWbqpv8ZvYxCw" name="USER_NOT_IN_SPOT_MESSAGE" incoming="_2bsdFaNeEeWbqpv8ZvYxCw" outgoing="_2bsdFqNeEeWbqpv8ZvYxCw">
+                <ownedComment xmi:type="uml:Comment" xmi:id="_2bsdKqNeEeWbqpv8ZvYxCw" annotatedElement="_2bsdKaNeEeWbqpv8ZvYxCw">
+                  <body>The user can't see the drone so he is not in the meeting point. The app shows a message&#xD;
+saying to the user that he is not in the correct point, and cancels the guidance.</body>
+                </ownedComment>
+              </node>
+              <node xmi:type="uml:ActivityFinalNode" xmi:id="_2bsdK6NeEeWbqpv8ZvYxCw" name="End_of_Routine" incoming="_2bsdGaNeEeWbqpv8ZvYxCw"/>
+            </ownedBehavior>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_2bsdLKNeEeWbqpv8ZvYxCw" target="_2bsdOaNeEeWbqpv8ZvYxCw" source="_2bsdOKNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_2bsdLaNeEeWbqpv8ZvYxCw" name="[Request_in]" target="_2bsdO6NeEeWbqpv8ZvYxCw" source="_2bsdOaNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_2bsdLqNeEeWbqpv8ZvYxCw" name="No" target="_2bsdRaNeEeWbqpv8ZvYxCw" source="_2bsdQ6NeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_2bsdL6NeEeWbqpv8ZvYxCw" name="Yes" target="_2bsdPaNeEeWbqpv8ZvYxCw" source="_2bsdO6NeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_2bsdMKNeEeWbqpv8ZvYxCw" name="[Drone_Reaches_Destination]" target="_2bsdQ6NeEeWbqpv8ZvYxCw" source="_2bsdPaNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_2bsdMaNeEeWbqpv8ZvYxCw" name="Yes" target="_2bsdP6NeEeWbqpv8ZvYxCw" source="_2bsdQ6NeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_2bsdMqNeEeWbqpv8ZvYxCw" name="[Drone_Reaches_Destination]" target="_2bsdQaNeEeWbqpv8ZvYxCw" source="_2bsdP6NeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_2bsdM6NeEeWbqpv8ZvYxCw" name="CopyOf_[Drone_Reaches_Destination]_1"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_2bsdNKNeEeWbqpv8ZvYxCw" name="[Error_Notified_Correctly]" target="_2bsdQaNeEeWbqpv8ZvYxCw" source="_2bsdRaNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_2bsdNaNeEeWbqpv8ZvYxCw" name="[Drone_Reaches_Destination]" target="_2bsdOaNeEeWbqpv8ZvYxCw" source="_2bsdQaNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_2bsdNqNeEeWbqpv8ZvYxCw" name="No" target="_2bsdR6NeEeWbqpv8ZvYxCw" source="_2bsdO6NeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_2bsdN6NeEeWbqpv8ZvYxCw" name="[Error_Notified_Correctly]" target="_2bsdOaNeEeWbqpv8ZvYxCw" source="_2bsdR6NeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_HxQaoKNfEeWbqpv8ZvYxCw" target="_2bsdOaNeEeWbqpv8ZvYxCw" source="_2bsdOKNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_JZ-r8KNfEeWbqpv8ZvYxCw" name="[Request_in]" target="_2bsdO6NeEeWbqpv8ZvYxCw" source="_2bsdOaNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_LOaeAKNfEeWbqpv8ZvYxCw" name="Yes" target="_2bsdPaNeEeWbqpv8ZvYxCw" source="_2bsdO6NeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_MJSx4KNfEeWbqpv8ZvYxCw" name="[Drone_Reaches_Destination]" target="_2bsdQ6NeEeWbqpv8ZvYxCw" source="_2bsdPaNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_NFRR8KNfEeWbqpv8ZvYxCw" name="Yes" target="_2bsdP6NeEeWbqpv8ZvYxCw" source="_2bsdQ6NeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_Nwmt8KNfEeWbqpv8ZvYxCw" name="[Drone_Reaches_Destination]" target="_2bsdQaNeEeWbqpv8ZvYxCw" source="_2bsdP6NeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_QVlMIKNfEeWbqpv8ZvYxCw" name="[Error_Notified_Correctly]" target="_2bsdOaNeEeWbqpv8ZvYxCw" source="_2bsdR6NeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_R_XNYKNfEeWbqpv8ZvYxCw" name="No" target="_2bsdR6NeEeWbqpv8ZvYxCw" source="_2bsdO6NeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_UmmVYKNfEeWbqpv8ZvYxCw" name="No" target="_2bsdRaNeEeWbqpv8ZvYxCw" source="_2bsdQ6NeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_Wde-gKNfEeWbqpv8ZvYxCw" name="[Error_Notified_Correctly]" target="_2bsdQaNeEeWbqpv8ZvYxCw" source="_2bsdRaNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_0rIMYKNgEeWbqpv8ZvYxCw" name="[Drone_Reaches_Destination]" target="_2bsdOaNeEeWbqpv8ZvYxCw" source="_2bsdQaNeEeWbqpv8ZvYxCw"/>
+            <node xmi:type="uml:InitialNode" xmi:id="_2bsdOKNeEeWbqpv8ZvYxCw" name="On" outgoing="_2bsdLKNeEeWbqpv8ZvYxCw _HxQaoKNfEeWbqpv8ZvYxCw"/>
+            <node xmi:type="uml:OpaqueAction" xmi:id="_2bsdOaNeEeWbqpv8ZvYxCw" name="WAIT" incoming="_2bsdLKNeEeWbqpv8ZvYxCw _2bsdNaNeEeWbqpv8ZvYxCw _2bsdN6NeEeWbqpv8ZvYxCw _HxQaoKNfEeWbqpv8ZvYxCw _QVlMIKNfEeWbqpv8ZvYxCw _0rIMYKNgEeWbqpv8ZvYxCw" outgoing="_2bsdLaNeEeWbqpv8ZvYxCw _JZ-r8KNfEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_2bsdOqNeEeWbqpv8ZvYxCw" annotatedElement="_2bsdOaNeEeWbqpv8ZvYxCw">
+                <body>In this state, the system is waiting for a drone request from the app. The drone is landed in the base.</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:DecisionNode" xmi:id="_2bsdO6NeEeWbqpv8ZvYxCw" name="Drones left?" incoming="_2bsdLaNeEeWbqpv8ZvYxCw _JZ-r8KNfEeWbqpv8ZvYxCw" outgoing="_2bsdL6NeEeWbqpv8ZvYxCw _2bsdNqNeEeWbqpv8ZvYxCw _LOaeAKNfEeWbqpv8ZvYxCw _R_XNYKNfEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_2bsdPKNeEeWbqpv8ZvYxCw" annotatedElement="_2bsdO6NeEeWbqpv8ZvYxCw">
+                <body>When a drone is requested, the system has to say if there are drones left.</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:OpaqueAction" xmi:id="_2bsdPaNeEeWbqpv8ZvYxCw" name="DRONE_TO_USER" incoming="_2bsdL6NeEeWbqpv8ZvYxCw _LOaeAKNfEeWbqpv8ZvYxCw" outgoing="_2bsdMKNeEeWbqpv8ZvYxCw _MJSx4KNfEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_2bsdPqNeEeWbqpv8ZvYxCw" annotatedElement="_2bsdPaNeEeWbqpv8ZvYxCw">
+                <body>The system assigns a drone to the user, and guides it (the drone) to the meeting point.</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:OpaqueAction" xmi:id="_2bsdP6NeEeWbqpv8ZvYxCw" name="GUIDING" incoming="_2bsdMaNeEeWbqpv8ZvYxCw _NFRR8KNfEeWbqpv8ZvYxCw" outgoing="_2bsdMqNeEeWbqpv8ZvYxCw _Nwmt8KNfEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_2bsdQKNeEeWbqpv8ZvYxCw" annotatedElement="_2bsdP6NeEeWbqpv8ZvYxCw">
+                <body>The drone guides the user throught the university.&#xD;
+This state should be discussed by the team to specify how the guidance will be performed.</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:OpaqueAction" xmi:id="_2bsdQaNeEeWbqpv8ZvYxCw" name="BACK_HOME" incoming="_2bsdMqNeEeWbqpv8ZvYxCw _2bsdNKNeEeWbqpv8ZvYxCw _Nwmt8KNfEeWbqpv8ZvYxCw _Wde-gKNfEeWbqpv8ZvYxCw" outgoing="_2bsdNaNeEeWbqpv8ZvYxCw _0rIMYKNgEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_2bsdQqNeEeWbqpv8ZvYxCw" annotatedElement="_2bsdQaNeEeWbqpv8ZvYxCw">
+                <body>The drone returns to the base. &#xD;
+The procedure of control should be similar to the guidance.</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:DecisionNode" xmi:id="_2bsdQ6NeEeWbqpv8ZvYxCw" name="User sees the drone?" incoming="_2bsdMKNeEeWbqpv8ZvYxCw _MJSx4KNfEeWbqpv8ZvYxCw" outgoing="_2bsdLqNeEeWbqpv8ZvYxCw _2bsdMaNeEeWbqpv8ZvYxCw _NFRR8KNfEeWbqpv8ZvYxCw _UmmVYKNfEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_2bsdRKNeEeWbqpv8ZvYxCw" annotatedElement="_2bsdQ6NeEeWbqpv8ZvYxCw">
+                <body>When the drone reaches the meeting point, the app asks to the user if he can see the drone. &#xD;
+As the drone is in the meeting point, if the user can't see it is because he is in a wrong place.&#xD;
+The app would say to the system if the user sees the drone.</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:OpaqueAction" xmi:id="_2bsdRaNeEeWbqpv8ZvYxCw" name="ERROR_NOTIFICATION" incoming="_2bsdLqNeEeWbqpv8ZvYxCw _UmmVYKNfEeWbqpv8ZvYxCw" outgoing="_2bsdNKNeEeWbqpv8ZvYxCw _Wde-gKNfEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_2bsdRqNeEeWbqpv8ZvYxCw" annotatedElement="_2bsdRaNeEeWbqpv8ZvYxCw">
+                <body>The app shows a message to the user saying that he is not in the correct place.&#xD;
+The drone should return home.</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:OpaqueAction" xmi:id="_2bsdR6NeEeWbqpv8ZvYxCw" name="ERROR_NO_DRONE" incoming="_2bsdNqNeEeWbqpv8ZvYxCw _R_XNYKNfEeWbqpv8ZvYxCw" outgoing="_2bsdN6NeEeWbqpv8ZvYxCw _QVlMIKNfEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_2bsdSKNeEeWbqpv8ZvYxCw" annotatedElement="_2bsdR6NeEeWbqpv8ZvYxCw">
+                <body>The system sends a message to the app saying that there are not drones aviable, and he can ask to the janitor for &#xD;
+guidance or wait for a drone.</body>
+              </ownedComment>
+            </node>
+          </ownedBehavior>
+          <ownedBehavior xmi:type="uml:Activity" xmi:id="_8DcvsKNeEeWbqpv8ZvYxCw" name="Malfuncitoning check State Machine" node="_8Dcv1KNeEeWbqpv8ZvYxCw _8Dcv1aNeEeWbqpv8ZvYxCw _8Dcv16NeEeWbqpv8ZvYxCw _8Dcv2aNeEeWbqpv8ZvYxCw _8Dcv26NeEeWbqpv8ZvYxCw _8Dcv3KNeEeWbqpv8ZvYxCw _8Dcv3qNeEeWbqpv8ZvYxCw _8Dcv4KNeEeWbqpv8ZvYxCw _8Dcv4qNeEeWbqpv8ZvYxCw _8Dcv5KNeEeWbqpv8ZvYxCw _8Dcv5aNeEeWbqpv8ZvYxCw _8Dcv56NeEeWbqpv8ZvYxCw _8Dcv6aNeEeWbqpv8ZvYxCw _8Dcv66NeEeWbqpv8ZvYxCw _8Dcv7aNeEeWbqpv8ZvYxCw _8Dcv76NeEeWbqpv8ZvYxCw _8Dcv8KNeEeWbqpv8ZvYxCw _8Dcv8qNeEeWbqpv8ZvYxCw _8Dcv9KNeEeWbqpv8ZvYxCw _8Dcv9qNeEeWbqpv8ZvYxCw _8Dcv-KNeEeWbqpv8ZvYxCw">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_8DcvsaNeEeWbqpv8ZvYxCw">
+              <body>Each state is briefly described in the comments associated to it. lol</body>
+            </ownedComment>
+            <ownedComment xmi:type="uml:Comment" xmi:id="_8DcvsqNeEeWbqpv8ZvYxCw">
+              <body>This is a Timed Interruption that checks if the system is working as it was desgined for. </body>
+            </ownedComment>
+            <ownedComment xmi:type="uml:Comment" xmi:id="_8Dcvs6NeEeWbqpv8ZvYxCw">
+              <body>1. System variables are in a normal range?</body>
+            </ownedComment>
+            <ownedComment xmi:type="uml:Comment" xmi:id="_8DcvtKNeEeWbqpv8ZvYxCw">
+              <body>2.Is the drone connected/properlly conected to the local network?</body>
+            </ownedComment>
+            <ownedComment xmi:type="uml:Comment" xmi:id="_8DcvtaNeEeWbqpv8ZvYxCw">
+              <body>3.Was the guide service cancelled by the user?</body>
+            </ownedComment>
+            <ownedComment xmi:type="uml:Comment" xmi:id="_8DcvtqNeEeWbqpv8ZvYxCw">
+              <body>4. Still not connected?</body>
+            </ownedComment>
+            <ownedComment xmi:type="uml:Comment" xmi:id="_8Dcvt6NeEeWbqpv8ZvYxCw">
+              <body>State machine of the EMERGENCY_MODE. It describes how the system will act when a malfunctioning is detected.</body>
+            </ownedComment>
+            <ownedComment xmi:type="uml:Comment" xmi:id="_8DcvuKNeEeWbqpv8ZvYxCw">
+              <body>1. Leveling ok?&#xD;
+Height ok?&#xD;
+Battery critical?</body>
+            </ownedComment>
+            <ownedComment xmi:type="uml:Comment" xmi:id="_8DcvuaNeEeWbqpv8ZvYxCw">
+              <body>2. Camera ok?</body>
+            </ownedComment>
+            <ownedComment xmi:type="uml:Comment" xmi:id="_8DcvuqNeEeWbqpv8ZvYxCw">
+              <body>3. Battery &lt; minimum to come back to the base?</body>
+            </ownedComment>
+            <ownedComment xmi:type="uml:Comment" xmi:id="_8Dcvu6NeEeWbqpv8ZvYxCw">
+              <body>4. Drone has crashed or collisioned?</body>
+            </ownedComment>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_8DcvvKNeEeWbqpv8ZvYxCw" target="_8Dcv1aNeEeWbqpv8ZvYxCw" source="_8Dcv1KNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_8DcvvaNeEeWbqpv8ZvYxCw" name="Yes" target="_8Dcv16NeEeWbqpv8ZvYxCw" source="_8Dcv1aNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_8DcvvqNeEeWbqpv8ZvYxCw" name="Yes" target="_8Dcv2aNeEeWbqpv8ZvYxCw" source="_8Dcv16NeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_8Dcvv6NeEeWbqpv8ZvYxCw" name="No" target="_8Dcv26NeEeWbqpv8ZvYxCw" source="_8Dcv2aNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_8DcvwKNeEeWbqpv8ZvYxCw" name="Yes" target="_8Dcv3KNeEeWbqpv8ZvYxCw" source="_8Dcv2aNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_8DcvwaNeEeWbqpv8ZvYxCw" name="No" target="_8Dcv3qNeEeWbqpv8ZvYxCw" source="_8Dcv16NeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_8DcvwqNeEeWbqpv8ZvYxCw" name="No" target="_8Dcv2aNeEeWbqpv8ZvYxCw" source="_8Dcv4KNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_8Dcvw6NeEeWbqpv8ZvYxCw" target="_8Dcv4KNeEeWbqpv8ZvYxCw" source="_8Dcv3qNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_8DcvxKNeEeWbqpv8ZvYxCw" name="Yes" target="_8Dcv26NeEeWbqpv8ZvYxCw" source="_8Dcv4KNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_8DcvxaNeEeWbqpv8ZvYxCw" name="No" target="_8Dcv4qNeEeWbqpv8ZvYxCw" source="_8Dcv1aNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_8DcvxqNeEeWbqpv8ZvYxCw" name="No" target="_8Dcv6aNeEeWbqpv8ZvYxCw" source="_8Dcv5aNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_8Dcvx6NeEeWbqpv8ZvYxCw" name="No" target="_8Dcv66NeEeWbqpv8ZvYxCw" source="_8Dcv56NeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_8DcvyKNeEeWbqpv8ZvYxCw" name="Yes" target="_8Dcv7aNeEeWbqpv8ZvYxCw" source="_8Dcv56NeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_8DcvyaNeEeWbqpv8ZvYxCw" target="_8Dcv76NeEeWbqpv8ZvYxCw" source="_8Dcv7aNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_8DcvyqNeEeWbqpv8ZvYxCw" target="_8Dcv76NeEeWbqpv8ZvYxCw" source="_8Dcv66NeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_8Dcvy6NeEeWbqpv8ZvYxCw" name="Yes" target="_8Dcv8KNeEeWbqpv8ZvYxCw" source="_8Dcv5aNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_8DcvzKNeEeWbqpv8ZvYxCw" name="No" target="_8Dcv56NeEeWbqpv8ZvYxCw" source="_8Dcv8KNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_8DcvzaNeEeWbqpv8ZvYxCw" name="Yes" target="_8Dcv8qNeEeWbqpv8ZvYxCw" source="_8Dcv8KNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_8DcvzqNeEeWbqpv8ZvYxCw" target="_8Dcv9KNeEeWbqpv8ZvYxCw" source="_8Dcv8qNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_8Dcvz6NeEeWbqpv8ZvYxCw" name="No" target="_8Dcv56NeEeWbqpv8ZvYxCw" source="_8Dcv9KNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_8Dcv0KNeEeWbqpv8ZvYxCw" name="Yes" target="_8Dcv6aNeEeWbqpv8ZvYxCw" source="_8Dcv9KNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_8Dcv0aNeEeWbqpv8ZvYxCw" target="_8Dcv9qNeEeWbqpv8ZvYxCw" source="_8Dcv5KNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_8Dcv0qNeEeWbqpv8ZvYxCw" name="No" target="_8Dcv5aNeEeWbqpv8ZvYxCw" source="_8Dcv9qNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_8Dcv06NeEeWbqpv8ZvYxCw" name="Yes" target="_8Dcv-KNeEeWbqpv8ZvYxCw" source="_8Dcv9qNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_noPvcKNhEeWbqpv8ZvYxCw" target="_8Dcv1aNeEeWbqpv8ZvYxCw" source="_8Dcv1KNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_pOoecKNhEeWbqpv8ZvYxCw" name="Yes" target="_8Dcv16NeEeWbqpv8ZvYxCw" source="_8Dcv1aNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_rjigUKNhEeWbqpv8ZvYxCw" name="No" target="_8Dcv4qNeEeWbqpv8ZvYxCw" source="_8Dcv1aNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_t0zYUKNhEeWbqpv8ZvYxCw" name="No" target="_8Dcv3qNeEeWbqpv8ZvYxCw" source="_8Dcv16NeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_v_l04KNhEeWbqpv8ZvYxCw" name="[wait_finished]" target="_8Dcv4KNeEeWbqpv8ZvYxCw" source="_8Dcv3qNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_08SYYKNhEeWbqpv8ZvYxCw" name="No" target="_8Dcv2aNeEeWbqpv8ZvYxCw" source="_8Dcv4KNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_3xGpYKNhEeWbqpv8ZvYxCw" name="Yes" target="_8Dcv26NeEeWbqpv8ZvYxCw" source="_8Dcv4KNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_71fr4KNhEeWbqpv8ZvYxCw" name="Yes" target="_8Dcv2aNeEeWbqpv8ZvYxCw" source="_8Dcv16NeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_9Utb4KNhEeWbqpv8ZvYxCw" name="Yes" target="_8Dcv3KNeEeWbqpv8ZvYxCw" source="_8Dcv2aNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_CQZ50KNiEeWbqpv8ZvYxCw" target="_8Dcv9qNeEeWbqpv8ZvYxCw" source="_8Dcv5KNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_ET4NcKNiEeWbqpv8ZvYxCw" name="Yes" target="_8Dcv-KNeEeWbqpv8ZvYxCw" source="_8Dcv9qNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_Fvyx0KNiEeWbqpv8ZvYxCw" name="No" target="_8Dcv5aNeEeWbqpv8ZvYxCw" source="_8Dcv9qNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_HgtV0KNiEeWbqpv8ZvYxCw" name="Yes" target="_8Dcv8KNeEeWbqpv8ZvYxCw" source="_8Dcv5aNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_K5Fm4KNiEeWbqpv8ZvYxCw" name="No" target="_8Dcv6aNeEeWbqpv8ZvYxCw" source="_8Dcv5aNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_Mhw04KNiEeWbqpv8ZvYxCw" name="Yes" target="_8Dcv8qNeEeWbqpv8ZvYxCw" source="_8Dcv8KNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_Oo9K4KNiEeWbqpv8ZvYxCw" name="No" target="_8Dcv56NeEeWbqpv8ZvYxCw" source="_8Dcv8KNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_QUOZ4KNiEeWbqpv8ZvYxCw" name="Yes" target="_8Dcv7aNeEeWbqpv8ZvYxCw" source="_8Dcv56NeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_SAK-UKNiEeWbqpv8ZvYxCw" name="No" target="_8Dcv66NeEeWbqpv8ZvYxCw" source="_8Dcv56NeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_VdMe0KNiEeWbqpv8ZvYxCw" name="[drone_reaches_destination]" target="_8Dcv76NeEeWbqpv8ZvYxCw" source="_8Dcv7aNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_XW5ycKNiEeWbqpv8ZvYxCw" name="No" target="_8Dcv26NeEeWbqpv8ZvYxCw" source="_8Dcv2aNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_dd-eYKNiEeWbqpv8ZvYxCw" name="[wait_finished]" target="_8Dcv9KNeEeWbqpv8ZvYxCw" source="_8Dcv8qNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_gZChUKNiEeWbqpv8ZvYxCw" name="Yes" target="_8Dcv6aNeEeWbqpv8ZvYxCw" source="_8Dcv9KNeEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_jmHhUKNiEeWbqpv8ZvYxCw" name="No" target="_8Dcv56NeEeWbqpv8ZvYxCw" source="_8Dcv9KNeEeWbqpv8ZvYxCw"/>
+            <node xmi:type="uml:InitialNode" xmi:id="_8Dcv1KNeEeWbqpv8ZvYxCw" name="Timed Interrupt" outgoing="_8DcvvKNeEeWbqpv8ZvYxCw _noPvcKNhEeWbqpv8ZvYxCw"/>
+            <node xmi:type="uml:DecisionNode" xmi:id="_8Dcv1aNeEeWbqpv8ZvYxCw" name="1." incoming="_8DcvvKNeEeWbqpv8ZvYxCw _noPvcKNhEeWbqpv8ZvYxCw" outgoing="_8DcvvaNeEeWbqpv8ZvYxCw _8DcvxaNeEeWbqpv8ZvYxCw _pOoecKNhEeWbqpv8ZvYxCw _rjigUKNhEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_8Dcv1qNeEeWbqpv8ZvYxCw" annotatedElement="_8Dcv1aNeEeWbqpv8ZvYxCw">
+                <body>The system checks if the system variables are into a normal range.&#xD;
+Some of this variables could be the altitude, the inclination, the camera (if there is no light, the&#xD;
+drone can't see) , etc.</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:DecisionNode" xmi:id="_8Dcv16NeEeWbqpv8ZvYxCw" name="2." incoming="_8DcvvaNeEeWbqpv8ZvYxCw _pOoecKNhEeWbqpv8ZvYxCw" outgoing="_8DcvvqNeEeWbqpv8ZvYxCw _8DcvwaNeEeWbqpv8ZvYxCw _t0zYUKNhEeWbqpv8ZvYxCw _71fr4KNhEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_8Dcv2KNeEeWbqpv8ZvYxCw" annotatedElement="_8Dcv16NeEeWbqpv8ZvYxCw">
+                <body>Checks if the drone is connected to the local network.</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:DecisionNode" xmi:id="_8Dcv2aNeEeWbqpv8ZvYxCw" name="3." incoming="_8DcvvqNeEeWbqpv8ZvYxCw _8DcvwqNeEeWbqpv8ZvYxCw _08SYYKNhEeWbqpv8ZvYxCw _71fr4KNhEeWbqpv8ZvYxCw" outgoing="_8Dcvv6NeEeWbqpv8ZvYxCw _8DcvwKNeEeWbqpv8ZvYxCw _9Utb4KNhEeWbqpv8ZvYxCw _XW5ycKNiEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_8Dcv2qNeEeWbqpv8ZvYxCw" annotatedElement="_8Dcv2aNeEeWbqpv8ZvYxCw">
+                <body>Checks if the user has cancelled the guidance.</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:ActivityFinalNode" xmi:id="_8Dcv26NeEeWbqpv8ZvYxCw" name="ActivityFinalNode1" incoming="_8Dcvv6NeEeWbqpv8ZvYxCw _8DcvxKNeEeWbqpv8ZvYxCw _3xGpYKNhEeWbqpv8ZvYxCw _XW5ycKNiEeWbqpv8ZvYxCw"/>
+            <node xmi:type="uml:OpaqueAction" xmi:id="_8Dcv3KNeEeWbqpv8ZvYxCw" name="RETUN_HOME" incoming="_8DcvwKNeEeWbqpv8ZvYxCw _9Utb4KNhEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_8Dcv3aNeEeWbqpv8ZvYxCw" annotatedElement="_8Dcv3KNeEeWbqpv8ZvYxCw">
+                <body>The drone returns to the base. &#xD;
+The procedure of control should be similar to the guidance.</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:OpaqueAction" xmi:id="_8Dcv3qNeEeWbqpv8ZvYxCw" name="WAIT" incoming="_8DcvwaNeEeWbqpv8ZvYxCw _t0zYUKNhEeWbqpv8ZvYxCw" outgoing="_8Dcvw6NeEeWbqpv8ZvYxCw _v_l04KNhEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_8Dcv36NeEeWbqpv8ZvYxCw" annotatedElement="_8Dcv3qNeEeWbqpv8ZvYxCw">
+                <body>In this state, the drone stops moving and waits some time (10 seconds for example) trying&#xD;
+to recover the conection.</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:DecisionNode" xmi:id="_8Dcv4KNeEeWbqpv8ZvYxCw" name="4." incoming="_8Dcvw6NeEeWbqpv8ZvYxCw _v_l04KNhEeWbqpv8ZvYxCw" outgoing="_8DcvwqNeEeWbqpv8ZvYxCw _8DcvxKNeEeWbqpv8ZvYxCw _08SYYKNhEeWbqpv8ZvYxCw _3xGpYKNhEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_8Dcv4aNeEeWbqpv8ZvYxCw" annotatedElement="_8Dcv4KNeEeWbqpv8ZvYxCw">
+                <body>Checks again if the drone is connected to the local network.</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:OpaqueAction" xmi:id="_8Dcv4qNeEeWbqpv8ZvYxCw" name="EMERGENCY_MODE" incoming="_8DcvxaNeEeWbqpv8ZvYxCw _rjigUKNhEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_8Dcv46NeEeWbqpv8ZvYxCw" annotatedElement="_8Dcv4qNeEeWbqpv8ZvYxCw">
+                <body>This state tries to handle the emergency in the best way.</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:InitialNode" xmi:id="_8Dcv5KNeEeWbqpv8ZvYxCw" name="EMERGENCY_MODE" outgoing="_8Dcv0aNeEeWbqpv8ZvYxCw _CQZ50KNiEeWbqpv8ZvYxCw"/>
+            <node xmi:type="uml:DecisionNode" xmi:id="_8Dcv5aNeEeWbqpv8ZvYxCw" name="1." incoming="_8Dcv0qNeEeWbqpv8ZvYxCw _Fvyx0KNiEeWbqpv8ZvYxCw" outgoing="_8DcvxqNeEeWbqpv8ZvYxCw _8Dcvy6NeEeWbqpv8ZvYxCw _HgtV0KNiEeWbqpv8ZvYxCw _K5Fm4KNiEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_8Dcv5qNeEeWbqpv8ZvYxCw" annotatedElement="_8Dcv5aNeEeWbqpv8ZvYxCw">
+                <body>Checks if the critical flying paramiters are into a normal range.</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:DecisionNode" xmi:id="_8Dcv56NeEeWbqpv8ZvYxCw" name="3." incoming="_8DcvzKNeEeWbqpv8ZvYxCw _8Dcvz6NeEeWbqpv8ZvYxCw _Oo9K4KNiEeWbqpv8ZvYxCw _jmHhUKNiEeWbqpv8ZvYxCw" outgoing="_8Dcvx6NeEeWbqpv8ZvYxCw _8DcvyKNeEeWbqpv8ZvYxCw _QUOZ4KNiEeWbqpv8ZvYxCw _SAK-UKNiEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_8Dcv6KNeEeWbqpv8ZvYxCw" annotatedElement="_8Dcv56NeEeWbqpv8ZvYxCw">
+                <body>Checks if the batery is too low to continue the guidance, but enough to return home.</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:OpaqueAction" xmi:id="_8Dcv6aNeEeWbqpv8ZvYxCw" name="Land_Inmediatly" incoming="_8DcvxqNeEeWbqpv8ZvYxCw _8Dcv0KNeEeWbqpv8ZvYxCw _K5Fm4KNiEeWbqpv8ZvYxCw _gZChUKNiEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_8Dcv6qNeEeWbqpv8ZvYxCw" annotatedElement="_8Dcv6aNeEeWbqpv8ZvYxCw">
+                <body>The drone lands inmediatly and notifies it to the responsible (janitors).</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:OpaqueAction" xmi:id="_8Dcv66NeEeWbqpv8ZvYxCw" name="BACK_TO_NORMAL_MODE" incoming="_8Dcvx6NeEeWbqpv8ZvYxCw _SAK-UKNiEeWbqpv8ZvYxCw" outgoing="_8DcvyqNeEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_8Dcv7KNeEeWbqpv8ZvYxCw" annotatedElement="_8Dcv66NeEeWbqpv8ZvYxCw">
+                <body>If all parameters are correct, the drone returns to its normal mode.</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:OpaqueAction" xmi:id="_8Dcv7aNeEeWbqpv8ZvYxCw" name="BACK_HOME" incoming="_8DcvyKNeEeWbqpv8ZvYxCw _QUOZ4KNiEeWbqpv8ZvYxCw" outgoing="_8DcvyaNeEeWbqpv8ZvYxCw _VdMe0KNiEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_8Dcv7qNeEeWbqpv8ZvYxCw" annotatedElement="_8Dcv7aNeEeWbqpv8ZvYxCw">
+                <body>The drone returns inmediatly to the base and the system sends a message to the user.</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:ActivityFinalNode" xmi:id="_8Dcv76NeEeWbqpv8ZvYxCw" name="End of EMERGENCY_MODE" incoming="_8DcvyaNeEeWbqpv8ZvYxCw _8DcvyqNeEeWbqpv8ZvYxCw _VdMe0KNiEeWbqpv8ZvYxCw"/>
+            <node xmi:type="uml:DecisionNode" xmi:id="_8Dcv8KNeEeWbqpv8ZvYxCw" name="2." incoming="_8Dcvy6NeEeWbqpv8ZvYxCw _HgtV0KNiEeWbqpv8ZvYxCw" outgoing="_8DcvzKNeEeWbqpv8ZvYxCw _8DcvzaNeEeWbqpv8ZvYxCw _Mhw04KNiEeWbqpv8ZvYxCw _Oo9K4KNiEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_8Dcv8aNeEeWbqpv8ZvYxCw" annotatedElement="_8Dcv8KNeEeWbqpv8ZvYxCw">
+                <body>Checks if the image is not too dark to see anything</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:OpaqueAction" xmi:id="_8Dcv8qNeEeWbqpv8ZvYxCw" name="Wait" incoming="_8DcvzaNeEeWbqpv8ZvYxCw _Mhw04KNiEeWbqpv8ZvYxCw" outgoing="_8DcvzqNeEeWbqpv8ZvYxCw _dd-eYKNiEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_8Dcv86NeEeWbqpv8ZvYxCw" annotatedElement="_8Dcv8qNeEeWbqpv8ZvYxCw">
+                <body>The drone stops moving and waits some time (5 seconds for example) to check again &#xD;
+the camera.</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:DecisionNode" xmi:id="_8Dcv9KNeEeWbqpv8ZvYxCw" name="2." incoming="_8DcvzqNeEeWbqpv8ZvYxCw _dd-eYKNiEeWbqpv8ZvYxCw" outgoing="_8Dcvz6NeEeWbqpv8ZvYxCw _8Dcv0KNeEeWbqpv8ZvYxCw _gZChUKNiEeWbqpv8ZvYxCw _jmHhUKNiEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_8Dcv9aNeEeWbqpv8ZvYxCw" annotatedElement="_8Dcv9KNeEeWbqpv8ZvYxCw">
+                <body>Checks again if the image is not too dark to see anything</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:DecisionNode" xmi:id="_8Dcv9qNeEeWbqpv8ZvYxCw" name="4." incoming="_8Dcv0aNeEeWbqpv8ZvYxCw _CQZ50KNiEeWbqpv8ZvYxCw" outgoing="_8Dcv0qNeEeWbqpv8ZvYxCw _8Dcv06NeEeWbqpv8ZvYxCw _ET4NcKNiEeWbqpv8ZvYxCw _Fvyx0KNiEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_8Dcv96NeEeWbqpv8ZvYxCw" annotatedElement="_8Dcv9qNeEeWbqpv8ZvYxCw">
+                <body>Checks if the drone has crashed or collisioned with something.</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:OpaqueAction" xmi:id="_8Dcv-KNeEeWbqpv8ZvYxCw" name="Stop_Inmediatly" incoming="_8Dcv06NeEeWbqpv8ZvYxCw _ET4NcKNiEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_8Dcv-aNeEeWbqpv8ZvYxCw" annotatedElement="_8Dcv-KNeEeWbqpv8ZvYxCw">
+                <body>The drone stops inmediatly the motors and notifies it to the responsible (janitors).</body>
+              </ownedComment>
+            </node>
+          </ownedBehavior>
+          <ownedBehavior xmi:type="uml:Activity" xmi:id="_D_0JUKNfEeWbqpv8ZvYxCw" name="App State Machine" node="_D_0JXaNfEeWbqpv8ZvYxCw _D_0JXqNfEeWbqpv8ZvYxCw _D_0JYKNfEeWbqpv8ZvYxCw _D_0JYqNfEeWbqpv8ZvYxCw _D_0JZKNfEeWbqpv8ZvYxCw _D_0JZqNfEeWbqpv8ZvYxCw _D_0JaKNfEeWbqpv8ZvYxCw _D_0JaqNfEeWbqpv8ZvYxCw _D_0JbKNfEeWbqpv8ZvYxCw _D_0JbqNfEeWbqpv8ZvYxCw">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_D_0JUaNfEeWbqpv8ZvYxCw">
+              <body>State machine of the Mobile App that the system will use. Each state will be described on the commments section of it.</body>
+            </ownedComment>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_D_0JUqNfEeWbqpv8ZvYxCw" target="_D_0JXqNfEeWbqpv8ZvYxCw" source="_D_0JXaNfEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_D_0JU6NfEeWbqpv8ZvYxCw" name="[Drone_Request]" target="_D_0JZqNfEeWbqpv8ZvYxCw" source="_D_0JXqNfEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_D_0JVKNfEeWbqpv8ZvYxCw" name="Yes" target="_D_0JYKNfEeWbqpv8ZvYxCw" source="_D_0JZqNfEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_D_0JVaNfEeWbqpv8ZvYxCw" name="No" target="_D_0JaqNfEeWbqpv8ZvYxCw" source="_D_0JZqNfEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_D_0JVqNfEeWbqpv8ZvYxCw" target="_D_0JXqNfEeWbqpv8ZvYxCw" source="_D_0JaqNfEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_D_0JV6NfEeWbqpv8ZvYxCw" name="[Drone_Arrives_To_Destination]" target="_D_0JaKNfEeWbqpv8ZvYxCw" source="_D_0JYKNfEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_D_0JWKNfEeWbqpv8ZvYxCw" name="No" target="_D_0JbKNfEeWbqpv8ZvYxCw" source="_D_0JaKNfEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_D_0JWaNfEeWbqpv8ZvYxCw" target="_D_0JXqNfEeWbqpv8ZvYxCw" source="_D_0JbKNfEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_D_0JWqNfEeWbqpv8ZvYxCw" name="Si" target="_D_0JYqNfEeWbqpv8ZvYxCw" source="_D_0JaKNfEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_D_0JW6NfEeWbqpv8ZvYxCw" name="[Drone_Arrives_To_Destination]" target="_D_0JZKNfEeWbqpv8ZvYxCw" source="_D_0JYqNfEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_D_0JXKNfEeWbqpv8ZvYxCw" target="_D_0JbqNfEeWbqpv8ZvYxCw" source="_D_0JZKNfEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_ywbvYKNiEeWbqpv8ZvYxCw" target="_D_0JXqNfEeWbqpv8ZvYxCw" source="_D_0JXaNfEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_zn90UKNiEeWbqpv8ZvYxCw" name="[Drone_request]" target="_D_0JZqNfEeWbqpv8ZvYxCw" source="_D_0JXqNfEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_5eQ5UKNiEeWbqpv8ZvYxCw" name="Yes" target="_D_0JYKNfEeWbqpv8ZvYxCw" source="_D_0JZqNfEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_7yC50KNiEeWbqpv8ZvYxCw" name="[drone_arrives_to_destiantion]" target="_D_0JaKNfEeWbqpv8ZvYxCw" source="_D_0JYKNfEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_-8TPUKNiEeWbqpv8ZvYxCw" name="Yes" target="_D_0JYqNfEeWbqpv8ZvYxCw" source="_D_0JaKNfEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_A9KT0KNjEeWbqpv8ZvYxCw" name="[drone_arrives_to_destiantion]" target="_D_0JZKNfEeWbqpv8ZvYxCw" source="_D_0JYqNfEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_G8O6UKNjEeWbqpv8ZvYxCw" name="[sent_message]" target="_D_0JbqNfEeWbqpv8ZvYxCw" source="_D_0JZKNfEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_K0lE4KNjEeWbqpv8ZvYxCw" name="No" target="_D_0JbKNfEeWbqpv8ZvYxCw" source="_D_0JaKNfEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_O9FyYKNjEeWbqpv8ZvYxCw" name="No" target="_D_0JaqNfEeWbqpv8ZvYxCw" source="_D_0JZqNfEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_TsgH0KNjEeWbqpv8ZvYxCw" name="[sent_message]" target="_D_0JXqNfEeWbqpv8ZvYxCw" source="_D_0JaqNfEeWbqpv8ZvYxCw"/>
+            <edge xmi:type="uml:ControlFlow" xmi:id="_XEWNYKNjEeWbqpv8ZvYxCw" name="[sent_message]" target="_D_0JXqNfEeWbqpv8ZvYxCw" source="_D_0JbKNfEeWbqpv8ZvYxCw"/>
+            <node xmi:type="uml:InitialNode" xmi:id="_D_0JXaNfEeWbqpv8ZvYxCw" name="APP_INIT" outgoing="_D_0JUqNfEeWbqpv8ZvYxCw _ywbvYKNiEeWbqpv8ZvYxCw"/>
+            <node xmi:type="uml:OpaqueAction" xmi:id="_D_0JXqNfEeWbqpv8ZvYxCw" name="WAIT" incoming="_D_0JUqNfEeWbqpv8ZvYxCw _D_0JVqNfEeWbqpv8ZvYxCw _D_0JWaNfEeWbqpv8ZvYxCw _ywbvYKNiEeWbqpv8ZvYxCw _TsgH0KNjEeWbqpv8ZvYxCw _XEWNYKNjEeWbqpv8ZvYxCw" outgoing="_D_0JU6NfEeWbqpv8ZvYxCw _zn90UKNiEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_D_0JX6NfEeWbqpv8ZvYxCw" annotatedElement="_D_0JXqNfEeWbqpv8ZvYxCw">
+                <body>The app waits until the user says where he wants to go.</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:OpaqueAction" xmi:id="_D_0JYKNfEeWbqpv8ZvYxCw" name="WAIT" incoming="_D_0JVKNfEeWbqpv8ZvYxCw _5eQ5UKNiEeWbqpv8ZvYxCw" outgoing="_D_0JV6NfEeWbqpv8ZvYxCw _7yC50KNiEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_D_0JYaNfEeWbqpv8ZvYxCw" annotatedElement="_D_0JYKNfEeWbqpv8ZvYxCw">
+                <body>The app shos a message to the user to wait for the drone, and the app waits until the drone&#xD;
+reaches the meeting point.</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:OpaqueAction" xmi:id="_D_0JYqNfEeWbqpv8ZvYxCw" name="GUIDING_STATE" incoming="_D_0JWqNfEeWbqpv8ZvYxCw _-8TPUKNiEeWbqpv8ZvYxCw" outgoing="_D_0JW6NfEeWbqpv8ZvYxCw _A9KT0KNjEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_D_0JY6NfEeWbqpv8ZvYxCw" annotatedElement="_D_0JYqNfEeWbqpv8ZvYxCw">
+                <body>The app shows to the user an option to cancel the guidance. &#xD;
+The app waits until the drone reachs the destination.</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:OpaqueAction" xmi:id="_D_0JZKNfEeWbqpv8ZvYxCw" name="ARRIVAL_OK_MESSAGE" incoming="_D_0JW6NfEeWbqpv8ZvYxCw _A9KT0KNjEeWbqpv8ZvYxCw" outgoing="_D_0JXKNfEeWbqpv8ZvYxCw _G8O6UKNjEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_D_0JZaNfEeWbqpv8ZvYxCw" annotatedElement="_D_0JZKNfEeWbqpv8ZvYxCw">
+                <body>The drone has arrived to the destination. &#xD;
+The app shows to the user a message saying that he has reached his destination.</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:DecisionNode" xmi:id="_D_0JZqNfEeWbqpv8ZvYxCw" name="Any drone left?" incoming="_D_0JU6NfEeWbqpv8ZvYxCw _zn90UKNiEeWbqpv8ZvYxCw" outgoing="_D_0JVKNfEeWbqpv8ZvYxCw _D_0JVaNfEeWbqpv8ZvYxCw _5eQ5UKNiEeWbqpv8ZvYxCw _O9FyYKNjEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_D_0JZ6NfEeWbqpv8ZvYxCw" annotatedElement="_D_0JZqNfEeWbqpv8ZvYxCw">
+                <body>The app sends a request to the system, and waits for its response.&#xD;
+</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:DecisionNode" xmi:id="_D_0JaKNfEeWbqpv8ZvYxCw" name="Does the user sees the drone?" incoming="_D_0JV6NfEeWbqpv8ZvYxCw _7yC50KNiEeWbqpv8ZvYxCw" outgoing="_D_0JWKNfEeWbqpv8ZvYxCw _D_0JWqNfEeWbqpv8ZvYxCw _-8TPUKNiEeWbqpv8ZvYxCw _K0lE4KNjEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_D_0JaaNfEeWbqpv8ZvYxCw" annotatedElement="_D_0JaKNfEeWbqpv8ZvYxCw">
+                <body>Asks to the user if he can see the drone in the meeting point. </body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:OpaqueAction" xmi:id="_D_0JaqNfEeWbqpv8ZvYxCw" name="NO_DRONES_LEFT_MESSAGE" incoming="_D_0JVaNfEeWbqpv8ZvYxCw _O9FyYKNjEeWbqpv8ZvYxCw" outgoing="_D_0JVqNfEeWbqpv8ZvYxCw _TsgH0KNjEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_D_0Ja6NfEeWbqpv8ZvYxCw" annotatedElement="_D_0JaqNfEeWbqpv8ZvYxCw">
+                <body>There are no drones, so the app shows a message to the user telling him to wait or ask &#xD;
+a janitor.</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:OpaqueAction" xmi:id="_D_0JbKNfEeWbqpv8ZvYxCw" name="USER_NOT_IN_SPOT_MESSAGE" incoming="_D_0JWKNfEeWbqpv8ZvYxCw _K0lE4KNjEeWbqpv8ZvYxCw" outgoing="_D_0JWaNfEeWbqpv8ZvYxCw _XEWNYKNjEeWbqpv8ZvYxCw">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_D_0JbaNfEeWbqpv8ZvYxCw" annotatedElement="_D_0JbKNfEeWbqpv8ZvYxCw">
+                <body>The user can't see the drone so he is not in the meeting point. The app shows a message&#xD;
+saying to the user that he is not in the correct point, and cancels the guidance.</body>
+              </ownedComment>
+            </node>
+            <node xmi:type="uml:ActivityFinalNode" xmi:id="_D_0JbqNfEeWbqpv8ZvYxCw" name="End_of_Routine" incoming="_D_0JXKNfEeWbqpv8ZvYxCw _G8O6UKNjEeWbqpv8ZvYxCw"/>
+          </ownedBehavior>
+        </packagedElement>
+      </packagedElement>
+    </packagedElement>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_HAT5YKA_EeW7BLzk3SvFLg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_HAT5YaA_EeW7BLzk3SvFLg" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#/"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_TZ_nULU5EduiKqCzJMWbGw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_HAT5YqA_EeW7BLzk3SvFLg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_HAT5Y6A_EeW7BLzk3SvFLg" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//modelelements"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_Gx8MgLX7EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_HAdqYKA_EeW7BLzk3SvFLg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_HAdqYaA_EeW7BLzk3SvFLg" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//blocks"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_fSw28LX7EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_HAdqYqA_EeW7BLzk3SvFLg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_HAdqY6A_EeW7BLzk3SvFLg" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//portandflows"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_rpx28LX7EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_HAdqZKA_EeW7BLzk3SvFLg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_HAdqZaA_EeW7BLzk3SvFLg" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//constraints"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_5WYJ0LX7EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_HAdqZqA_EeW7BLzk3SvFLg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_HAdqZ6A_EeW7BLzk3SvFLg" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//activities"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_C2zXMLX8EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_HAdqaKA_EeW7BLzk3SvFLg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_HAdqaaA_EeW7BLzk3SvFLg" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//allocations"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_NxdG4LX8EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_HAdqaqA_EeW7BLzk3SvFLg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_HAdqa6A_EeW7BLzk3SvFLg" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//requirements"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_OOJC4LX8EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_HAdqbKA_EeW7BLzk3SvFLg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_HAdqbaA_EeW7BLzk3SvFLg" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//interactions"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_meOioLX8EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_HAdqbqA_EeW7BLzk3SvFLg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_HAdqb6A_EeW7BLzk3SvFLg" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//statemachines"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_nAF5kLX8EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_HAdqcKA_EeW7BLzk3SvFLg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_HAdqcaA_EeW7BLzk3SvFLg" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//usecases"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_neZmMLX8EduFmqQsrNB9lw"/>
+    </profileApplication>
+  </uml:Model>
+  <ModelElements:Rationale xmi:id="_XMzhQKCvEeW83YomzJF75w" base_Comment="_XMTK8KCvEeW83YomzJF75w"/>
+  <Requirements:Requirement xmi:id="_b_7ckKCwEeW83YomzJF75w" text="The user shall be happy with the service provided, which will be evaluated with a global puntuation from 0 to 10, being 10 the best mark.&#xD;&#xA;Traced to: Requirements U1.2 &quot;Ease of Use&quot; and U1.3 &quot;Usefulness&quot; under User Requirements->Students Requirements" id="UR1" base_Class="_b_ZREKCwEeW83YomzJF75w"/>
+  <ModelElements:Rationale xmi:id="_dnB9QKCwEeW83YomzJF75w" base_Comment="_dm1wAKCwEeW83YomzJF75w"/>
+  <Requirements:Requirement xmi:id="_fB4VMKCxEeW83YomzJF75w" text="Test to evaluate the satisfaction of the users shall be developed and handed out to users after providing the guidance service" id="UR1.1" base_Class="_fB3HEKCxEeW83YomzJF75w"/>
+  <Requirements:Requirement xmi:id="_uIFfUKCxEeW83YomzJF75w" text="An average punctuation above 5/10 points in the satisfaction tests shall be obtained to state that the system appropriately meets the needs of the users." id="UR1.2" base_Class="_uIERMKCxEeW83YomzJF75w"/>
+  <Requirements:Satisfy xmi:id="_Dp1JgKCyEeW83YomzJF75w" base_Abstraction="_DpCfUKCyEeW83YomzJF75w"/>
+  <ModelElements:Rationale xmi:id="_QxQ50KCyEeW83YomzJF75w" base_Comment="_QxPrsKCyEeW83YomzJF75w"/>
+  <Requirements:DeriveReqt xmi:id="_QxRg4KCyEeW83YomzJF75w" base_Abstraction="_QxN2gaCyEeW83YomzJF75w"/>
+  <Requirements:DeriveReqt xmi:id="_jmQp4KCyEeW83YomzJF75w" base_Abstraction="_jmNmkaCyEeW83YomzJF75w"/>
+  <ModelElements:Rationale xmi:id="_jmR4AKCyEeW83YomzJF75w" base_Comment="_jmO0sKCyEeW83YomzJF75w"/>
+  <Requirements:DeriveReqt xmi:id="_DQ-IIKCzEeW83YomzJF75w" base_Abstraction="_DQ7E0aCzEeW83YomzJF75w"/>
+  <ModelElements:Rationale xmi:id="_GaZ-QKCzEeW83YomzJF75w" base_Comment="_GaO_IKCzEeW83YomzJF75w"/>
+  <Requirements:DeriveReqt xmi:id="_Tmwq0KCzEeW83YomzJF75w" base_Abstraction="_Tmu1oqCzEeW83YomzJF75w"/>
+  <ModelElements:Rationale xmi:id="_Xyz0gKCzEeW83YomzJF75w" base_Comment="_XyqDgKCzEeW83YomzJF75w"/>
+  <Requirements:DeriveReqt xmi:id="_hgDV4KCzEeW83YomzJF75w" base_Abstraction="_hgBgsaCzEeW83YomzJF75w"/>
+  <ModelElements:Rationale xmi:id="_l_CCoKCzEeW83YomzJF75w" base_Comment="_l-4RoKCzEeW83YomzJF75w"/>
+  <Requirements:DeriveReqt xmi:id="_wxwBgKC3EeW83YomzJF75w" base_Abstraction="_wxuMUaC3EeW83YomzJF75w"/>
+  <ModelElements:Rationale xmi:id="_2U9ycKC3EeW83YomzJF75w" base_Comment="_2U0BcKC3EeW83YomzJF75w"/>
+  <Requirements:Requirement xmi:id="_1cmd4KD1EeWAlK9P2ItRIg" text="The user shall be able to know whether the system is available or not at every moment.&#xD;&#xA;Traced to: U1.2 &quot;Ease of use&quot; under User Requirements-> Students Requirements" id="UR2" base_Class="_1bTdYKD1EeWAlK9P2ItRIg"/>
+  <Requirements:Requirement xmi:id="_2CBCoKD2EeWAlK9P2ItRIg" text="The interface of the mobile application shall be clear, simple, understandable and balanced.&#xD;&#xA;Traced to: U1.2.2 &quot;Easy-to-use user interface&quot; under User Requirements-> Students Requirements" id="UR4" base_Class="_2BHqwKD2EeWAlK9P2ItRIg"/>
+  <Requirements:Requirement xmi:id="_eevJEKD3EeWAlK9P2ItRIg" text="The mobile application shall be able to know the state of the user from time to time.&#xD;&#xA;Traced to: U1.3 &quot;Usefulness&quot; under User Requirements-> Students Requirements" id="UR3" base_Class="_ed9F8KD3EeWAlK9P2ItRIg"/>
+  <Requirements:Requirement xmi:id="_QbvS8KD4EeWAlK9P2ItRIg" text="The mobile application shall contain the information of availability at every moment." id="UR2.1" base_Class="_Qa_FAKD4EeWAlK9P2ItRIg"/>
+  <Requirements:Requirement xmi:id="_ybO3QKD4EeWAlK9P2ItRIg" text="The mobile application shall communicate with the user from time to time to know his state." id="UR3.1" base_Class="_yac0IKD4EeWAlK9P2ItRIg"/>
+  <Requirements:Requirement xmi:id="_ik8ekKD5EeWAlK9P2ItRIg" text="The design of the mobile application shall agree with the connection speed of the system.&#xD;&#xA;Traced to: U1.3 &quot;Usefulness&quot; under User Requirements-> Students Requirements" id="UR5" base_Class="_ij9nIKD5EeWAlK9P2ItRIg"/>
+  <Requirements:Requirement xmi:id="_EfugkKF_EeW2oLsE_WICRw" text="The system shall to be strong and avoid not identified accesses.         Trace to U1.1" id="SS1" base_Class="_Ec1koKF_EeW2oLsE_WICRw"/>
+  <Requirements:Requirement xmi:id="_15CukKF_EeW2oLsE_WICRw" text="The system shall to be strong and avoid not identified accesses" id="UR1" base_Class="_140FEKF_EeW2oLsE_WICRw"/>
+  <Requirements:Requirement xmi:id="_3XcmQKF_EeW2oLsE_WICRw" text="The control system has to avoid drones collisions. Traced to U1.1.1" id="SS2" base_Class="_3XSOMKF_EeW2oLsE_WICRw"/>
+  <Requirements:Requirement xmi:id="_3XhewKF_EeW2oLsE_WICRw" text="The system shall to be strong and avoid not identified accesses" id="UR1" base_Class="_3XSOMaF_EeW2oLsE_WICRw"/>
+  <Requirements:Requirement xmi:id="_UK-cAKGAEeW2oLsE_WICRw" text="The computer should require a password in order to modify the flight program" id="SS1.1" base_Class="_UK0rAKGAEeW2oLsE_WICRw"/>
+  <Requirements:Requirement xmi:id="_ULCGYKGAEeW2oLsE_WICRw" text="The system shall to be strong and avoid not identified accesses" id="UR1" base_Class="_UK1SEKGAEeW2oLsE_WICRw"/>
+  <Requirements:Requirement xmi:id="_Xlh3UKGAEeW2oLsE_WICRw" text="The control has to provide a really good vision about corners, ceilling and walls to be enough spaced from there." id="SS2.1" base_Class="_XlZ7gKGAEeW2oLsE_WICRw"/>
+  <Requirements:Requirement xmi:id="_Xlk6oKGAEeW2oLsE_WICRw" text="The system shall to be strong and avoid not identified accesses" id="UR1" base_Class="_XlZ7gaGAEeW2oLsE_WICRw"/>
+  <Requirements:DeriveReqt xmi:id="_PeEZQKGGEeWHfcy6hmg9jA" base_Abstraction="_PeBV8aGGEeWHfcy6hmg9jA"/>
+  <ModelElements:Rationale xmi:id="_dBmPsKGGEeWHfcy6hmg9jA" base_Comment="_dBTUwKGGEeWHfcy6hmg9jA"/>
+  <Requirements:Requirement xmi:id="_uBpTgKGKEeWHfcy6hmg9jA" text="There shall be a person responsible for the organization of the information related to each area of the project (e.g. &quot;Requirements&quot;). This person should be the same as the person responsible for each area of the project." id="IM1" base_Class="_uBHIAKGKEeWHfcy6hmg9jA"/>
+  <Requirements:DeriveReqt xmi:id="_EfmuUKGLEeWHfcy6hmg9jA" base_Abstraction="_EfI0QKGLEeWHfcy6hmg9jA"/>
+  <Requirements:Requirement xmi:id="_O0ZX4KGLEeWHfcy6hmg9jA" text="All the information related to the project shall be accesible to everyone and adequately organised" id="IM2" base_Class="_O0VtgKGLEeWHfcy6hmg9jA"/>
+  <Requirements:Requirement xmi:id="_X9fqYKGLEeWHfcy6hmg9jA" text="Colaborative information production shall be done in a shared repository aimed to that prupose (e.g. GitHub)." id="IM2.1" base_Class="_X9cnEKGLEeWHfcy6hmg9jA"/>
+  <Requirements:Requirement xmi:id="_hI1YkKGLEeWHfcy6hmg9jA" text="Individual information production (e.g. &quot;Requirements Specifications Document&quot;) may be done privately but every delivered version shall be shared with the group." id="IM2.2" base_Class="_hI0KcKGLEeWHfcy6hmg9jA"/>
+  <Requirements:Requirement xmi:id="_JGj14KGMEeWHfcy6hmg9jA" text="A record of every delivered version shall be kept." id="IM3" base_Class="_JGhZoKGMEeWHfcy6hmg9jA"/>
+  <Requirements:Requirement xmi:id="_OpONMKGMEeWHfcy6hmg9jA" text="Colaborative information production shall be done in a shared repository aimed to that prupose (e.g. GitHub)." id="SO2.1" base_Class="_OpLw8KGMEeWHfcy6hmg9jA"/>
+  <Requirements:Requirement xmi:id="_OymLoKGMEeWHfcy6hmg9jA" text="The person responsible for each area of the project shall be the person responsible for the version history of every document/model/code produced in the area headed by him/her." id="IM3.1" base_Class="_OyjvYKGMEeWHfcy6hmg9jA"/>
+  <Requirements:DeriveReqt xmi:id="_e7UisKGMEeWHfcy6hmg9jA" base_Abstraction="_e6T2EKGMEeWHfcy6hmg9jA"/>
+  <Requirements:DeriveReqt xmi:id="_fqKlsKGMEeWHfcy6hmg9jA" base_Abstraction="_fpNjcKGMEeWHfcy6hmg9jA"/>
+  <Requirements:DeriveReqt xmi:id="_gZl3gKGMEeWHfcy6hmg9jA" base_Abstraction="_gYj8wKGMEeWHfcy6hmg9jA"/>
+  <Requirements:DeriveReqt xmi:id="_hq9YwKGMEeWHfcy6hmg9jA" base_Abstraction="_hpvQwKGMEeWHfcy6hmg9jA"/>
+  <Requirements:DeriveReqt xmi:id="_jFjugKGMEeWHfcy6hmg9jA" base_Abstraction="_jEewcKGMEeWHfcy6hmg9jA"/>
+  <Requirements:Requirement xmi:id="_m34JkKGMEeWHfcy6hmg9jA" text="Colaborative produced models (e.g. &quot;System Requirements Diagram&quot;) shall be created and modified in GitHub (online repository).&#xD;&#xA;" id="IM4" base_Class="_m30fMKGMEeWHfcy6hmg9jA"/>
+  <Requirements:Requirement xmi:id="_296ZAKGMEeWHfcy6hmg9jA" text="Colaborative produced code (e.g. &quot;Hello World Project&quot;) shall be created and modified in GitHub (online repository).&#xD;&#xA;" id="IM5" base_Class="_292uoKGMEeWHfcy6hmg9jA"/>
+  <Requirements:DeriveReqt xmi:id="_BfdFIKGNEeWHfcy6hmg9jA" base_Abstraction="_BeCI0KGNEeWHfcy6hmg9jA"/>
+  <Requirements:DeriveReqt xmi:id="_Cno1MKGNEeWHfcy6hmg9jA" base_Abstraction="_CmT_gKGNEeWHfcy6hmg9jA"/>
+  <Requirements:Requirement xmi:id="_FTvPEKGNEeWHfcy6hmg9jA" text="Colaborative produced documents (e.g. &quot;ConOps&quot;) shall be shared and modified in GoogleDrive (online repository).&#xD;&#xA;" id="IM6" base_Class="_FTrksKGNEeWHfcy6hmg9jA"/>
+  <Requirements:DeriveReqt xmi:id="_-vDkoKGNEeWHfcy6hmg9jA" base_Abstraction="_-tqdgKGNEeWHfcy6hmg9jA"/>
+  <Requirements:Requirement xmi:id="__vyo4KGNEeWHfcy6hmg9jA" text="Received or external documentation (e.g. any international standard) shall be shared in GoogleDrive (online repository).&#xD;&#xA;" id="IM7" base_Class="__vxawKGNEeWHfcy6hmg9jA"/>
+  <Requirements:DeriveReqt xmi:id="_I4X-AKGOEeWHfcy6hmg9jA" base_Abstraction="_I29owKGOEeWHfcy6hmg9jA"/>
+  <Requirements:DeriveReqt xmi:id="_-JqjIKGOEeWHfcy6hmg9jA" base_Abstraction="_-Jm4x6GOEeWHfcy6hmg9jA"/>
+  <Requirements:DeriveReqt xmi:id="_-JrxQKGOEeWHfcy6hmg9jA" base_Abstraction="_-Jm4zaGOEeWHfcy6hmg9jA"/>
+  <Requirements:DeriveReqt xmi:id="_-Js_YKGOEeWHfcy6hmg9jA" base_Abstraction="_-Jm4waGOEeWHfcy6hmg9jA"/>
+  <Requirements:DeriveReqt xmi:id="_-JuNgKGOEeWHfcy6hmg9jA" base_Abstraction="_-Jm4yaGOEeWHfcy6hmg9jA"/>
+  <Requirements:DeriveReqt xmi:id="_-JvboKGOEeWHfcy6hmg9jA" base_Abstraction="_-Jm4xKGOEeWHfcy6hmg9jA"/>
+  <Requirements:DeriveReqt xmi:id="_-JwCsKGOEeWHfcy6hmg9jA" base_Abstraction="_-Jm4y6GOEeWHfcy6hmg9jA"/>
+  <Requirements:DeriveReqt xmi:id="_-JxQ0KGOEeWHfcy6hmg9jA" base_Abstraction="_-Jm4zqGOEeWHfcy6hmg9jA"/>
+  <Requirements:DeriveReqt xmi:id="_-Jye8KGOEeWHfcy6hmg9jA" base_Abstraction="_-Jm4zKGOEeWHfcy6hmg9jA"/>
+  <Requirements:DeriveReqt xmi:id="_-Jye8KGOEeWHfcy6hmg9jA" base_Abstraction="_-Jm4zKGOEeWHfcy6hmg9jA"/>
+  <Requirements:Requirement xmi:id="_3v7I8KGFEeWY1PxHypAdag" text="The system shal be conserved in order to ensure its disign especifications, and it should be as simple as posible.&#xD;&#xA;" id="SO1" base_Class="_3uvdMKGFEeWY1PxHypAdag"/>
+  <Requirements:Requirement xmi:id="_4NmjcKGFEeWY1PxHypAdag" text="The system must adapt to all possible  differents enviroments and meet the imposed safety requiarements." id="SO2" base_Class="_4M28kKGFEeWY1PxHypAdag"/>
+  <Requirements:DeriveReqt xmi:id="_Bu7vwKGGEeWY1PxHypAdag" base_Abstraction="_Bt2KoKGGEeWY1PxHypAdag"/>
+  <Requirements:DeriveReqt xmi:id="_CzHJkKGGEeWY1PxHypAdag" base_Abstraction="_CyJgQKGGEeWY1PxHypAdag"/>
+  <Requirements:Requirement xmi:id="_xLvQ8KGKEeWY1PxHypAdag" base_Class="_xLARIKGKEeWY1PxHypAdag"/>
+  <Requirements:Requirement xmi:id="_CRKg0KGLEeWY1PxHypAdag" base_Class="_CQWogKGLEeWY1PxHypAdag"/>
+  <Requirements:Requirement xmi:id="_G7N1IKGLEeWY1PxHypAdag" base_Class="_G6W5gKGLEeWY1PxHypAdag"/>
+  <Requirements:Requirement xmi:id="_QfNB8KGNEeWY1PxHypAdag" base_Class="_Qd6ogKGNEeWY1PxHypAdag"/>
+  <Requirements:Requirement xmi:id="_b7KH4KGNEeWY1PxHypAdag" base_Class="_b51SMKGNEeWY1PxHypAdag"/>
+  <Requirements:Requirement xmi:id="_3jfV0KGNEeWY1PxHypAdag" base_Class="_3imlAKGNEeWY1PxHypAdag"/>
+  <Requirements:Requirement xmi:id="_9VrW4KGNEeWY1PxHypAdag" base_Class="_9UqqQKGNEeWY1PxHypAdag"/>
+  <Requirements:Requirement xmi:id="_SmIcwKGOEeWY1PxHypAdag" base_Class="_SlGiAKGOEeWY1PxHypAdag"/>
+  <Requirements:Requirement xmi:id="_jA3J0KGOEeWY1PxHypAdag" base_Class="_i_vvgKGOEeWY1PxHypAdag"/>
+  <Requirements:Requirement xmi:id="_o5CeIKGOEeWY1PxHypAdag" base_Class="_o45UMKGOEeWY1PxHypAdag"/>
+  <Requirements:Requirement xmi:id="_pN5T0KGOEeWY1PxHypAdag" base_Class="_pNzNMKGOEeWY1PxHypAdag"/>
+  <Requirements:Requirement xmi:id="_u6oNIKGOEeWY1PxHypAdag" base_Class="_u6jUoKGOEeWY1PxHypAdag"/>
+  <Requirements:Requirement xmi:id="_9miygKGPEeWY1PxHypAdag" base_Class="_9lMHoKGPEeWY1PxHypAdag"/>
+  <Requirements:Requirement xmi:id="_3oEXAKGREeWY1PxHypAdag" base_Class="_3mseAKGREeWY1PxHypAdag"/>
+  <Requirements:Requirement xmi:id="_JRmZgKGSEeWY1PxHypAdag" base_Class="_JQOggKGSEeWY1PxHypAdag"/>
+  <Requirements:Requirement xmi:id="_ppTUcKHxEeW__Ok36B6nnw" text="The system shall have an interface that connects user and server.&#xD;&#xA;" id="SI 1" base_Class="_pojGgKHxEeW__Ok36B6nnw"/>
+  <Requirements:Requirement xmi:id="_ymXrMKHzEeW__Ok36B6nnw" text="The system shall have an interface that connects server and drone.&#xD;&#xA;" id="SI 2" base_Class="_ymVO8KHzEeW__Ok36B6nnw"/>
+  <Requirements:Requirement xmi:id="_PNHCIKH0EeW__Ok36B6nnw" text="The User- Server interface shall be a smartphone application.&#xD;&#xA;" id="SI 1.1" base_Class="_PNFM8KH0EeW__Ok36B6nnw"/>
+  <Requirements:Requirement xmi:id="_iJ9GoKH0EeW__Ok36B6nnw" text="The interface shall be user-friendly and easy to use.&#xD;&#xA;&#xD;&#xA;" id="SI 1.2" base_Class="_iJ7RcKH0EeW__Ok36B6nnw"/>
+  <Requirements:Requirement xmi:id="_6vAw0KH0EeW__Ok36B6nnw" text="The smartphone shall have a valid Wi-Fi connectivity.&#xD;&#xA;" id="SI 1.1.1" base_Class="_6u_isKH0EeW__Ok36B6nnw"/>
+  <Requirements:Requirement xmi:id="_HYbvcKH1EeW__Ok36B6nnw" text="The interface shalL be established via Wi-Fi connection.&#xD;&#xA;" id="SI 1.3" base_Class="_HYZ6QKH1EeW__Ok36B6nnw"/>
+  <Requirements:DeriveReqt xmi:id="_jyiYkKH1EeW__Ok36B6nnw" base_Abstraction="_jxugQKH1EeW__Ok36B6nnw"/>
+  <Requirements:DeriveReqt xmi:id="_lD1oYKH1EeW__Ok36B6nnw" base_Abstraction="_lC7pcKH1EeW__Ok36B6nnw"/>
+  <Requirements:DeriveReqt xmi:id="_mhNlUKH1EeW__Ok36B6nnw" base_Abstraction="_mgM4sKH1EeW__Ok36B6nnw"/>
+  <Requirements:DeriveReqt xmi:id="_nn6HoKH1EeW__Ok36B6nnw" base_Abstraction="_nm1JkKH1EeW__Ok36B6nnw"/>
+  <Requirements:Requirement xmi:id="_xEKmsKH1EeW__Ok36B6nnw" text="The interface SHALL be present at all times.&#xD;&#xA;" id="SI 2.1" base_Class="_xEIxgKH1EeW__Ok36B6nnw"/>
+  <Requirements:Requirement xmi:id="_FY_x0KH2EeW__Ok36B6nnw" text="The interface shall be established via Wi-Fi connection&#xD;&#xA;" id="SI 2.2" base_Class="_FY-jsKH2EeW__Ok36B6nnw"/>
+  <Requirements:DeriveReqt xmi:id="_TKbhYKH2EeW__Ok36B6nnw" base_Abstraction="_TJLkMKH2EeW__Ok36B6nnw"/>
+  <Requirements:DeriveReqt xmi:id="_UWg6AKH2EeW__Ok36B6nnw" base_Abstraction="_UVVOQKH2EeW__Ok36B6nnw"/>
+  <Requirements:Requirement xmi:id="_eBi04KH2EeW__Ok36B6nnw" text="The interface shall allow sending data from server to drone and vice versa.&#xD;&#xA;" id="SI 2.3" base_Class="_eBhmwKH2EeW__Ok36B6nnw"/>
+  <Requirements:DeriveReqt xmi:id="_PiacYKH3EeW__Ok36B6nnw" base_Abstraction="_PhOwoKH3EeW__Ok36B6nnw"/>
+  <Requirements:Requirement xmi:id="_J12TQKRJEeWgi7KlsSiF6g" text="The system shall guide the user to any requested location within the available locations of the ETSII" id="FR1" base_Class="_J1z3AKRJEeWgi7KlsSiF6g"/>
+  <Requirements:Requirement xmi:id="_J14IcKRJEeWgi7KlsSiF6g" text="The system shall to be strong and avoid not identified accesses" id="UR1" base_Class="_J1z3AaRJEeWgi7KlsSiF6g"/>
+  <Requirements:Requirement xmi:id="_hvHOcKRJEeWgi7KlsSiF6g" text="The system shall guarantee the minimum security conditions listed under &quot;Security Requirements&quot;" id="FR2" base_Class="_hvEyMKRJEeWgi7KlsSiF6g"/>
+  <Requirements:Requirement xmi:id="_hvIckKRJEeWgi7KlsSiF6g" text="The system shall to be strong and avoid not identified accesses" id="UR1" base_Class="_hvEyMaRJEeWgi7KlsSiF6g"/>
+  <Requirements:Requirement xmi:id="_v-4f0KRJEeWgi7KlsSiF6g" text="The drones belonging to the guidance system shall be adequately able to fly within their working area in the ETSII" id="FR1.1" base_Class="_v-2qoKRJEeWgi7KlsSiF6g"/>
+  <Requirements:Requirement xmi:id="_v-5G4KRJEeWgi7KlsSiF6g" text="The system shall to be strong and avoid not identified accesses" id="UR1" base_Class="_v-2qoaRJEeWgi7KlsSiF6g"/>
+  <Requirements:Requirement xmi:id="_6dDu4KRJEeWgi7KlsSiF6g" text="The system shall be able to orientate its flying drones through the halls and corridors of the ETSII" id="FR1.2" base_Class="_6dCgwKRJEeWgi7KlsSiF6g"/>
+  <Requirements:Requirement xmi:id="_6dDu4aRJEeWgi7KlsSiF6g" text="The system shall to be strong and avoid not identified accesses" id="UR1" base_Class="_6dCgwaRJEeWgi7KlsSiF6g"/>
+  <Requirements:Requirement xmi:id="_Cel8YKRKEeWgi7KlsSiF6g" text="The system shall be able to orientate its flying drones through the halls and corridors of the ETSII" id="FR1.2" base_Class="_CejgIKRKEeWgi7KlsSiF6g"/>
+  <Requirements:Requirement xmi:id="_CemjcKRKEeWgi7KlsSiF6g" text="The system shall to be strong and avoid not identified accesses" id="UR1" base_Class="_CejgIaRKEeWgi7KlsSiF6g"/>
+  <Requirements:Requirement xmi:id="_DGoMwKRKEeWgi7KlsSiF6g" text="The system shall to be strong and avoid not identified accesses" id="UR1" base_Class="_DGmXk6RKEeWgi7KlsSiF6g"/>
+  <Requirements:Requirement xmi:id="_DGoz0KRKEeWgi7KlsSiF6g" text="The user shall be able to interact with the system to request guidance service" id="FR3" base_Class="_DGmXkKRKEeWgi7KlsSiF6g"/>
+  <Requirements:Requirement xmi:id="_DGoz0aRKEeWgi7KlsSiF6g" text="The system shall be able to orientate its flying drones through the halls and corridors of the ETSII" id="FR1.2" base_Class="_DGmXkqRKEeWgi7KlsSiF6g"/>
+  <Requirements:Requirement xmi:id="_DGpa4KRKEeWgi7KlsSiF6g" text="The system shall to be strong and avoid not identified accesses" id="UR1" base_Class="_DGmXkaRKEeWgi7KlsSiF6g"/>
+  <Requirements:Requirement xmi:id="_ZTtS8KRKEeWgi7KlsSiF6g" text="The system shall to be strong and avoid not identified accesses" id="UR1" base_Class="_ZTrdw6RKEeWgi7KlsSiF6g"/>
+  <Requirements:Requirement xmi:id="_ZTt6AKRKEeWgi7KlsSiF6g" text="The system shall be able to orientate its flying drones through the halls and corridors of the ETSII" id="FR1.2" base_Class="_ZTrdwKRKEeWgi7KlsSiF6g"/>
+  <Requirements:Requirement xmi:id="_ZTt6AaRKEeWgi7KlsSiF6g" text="The system shall be able to orientate its flying drones through the halls and corridors of the ETSII" id="FR1.2" base_Class="_ZTrdwqRKEeWgi7KlsSiF6g"/>
+  <Requirements:Requirement xmi:id="_ZTuhEKRKEeWgi7KlsSiF6g" text="The system shall to be strong and avoid not identified accesses" id="UR1" base_Class="_ZTrdwaRKEeWgi7KlsSiF6g"/>
+  <Requirements:Requirement xmi:id="_Z3tX4KRKEeWgi7KlsSiF6g" text="The system shall to be strong and avoid not identified accesses" id="UR1" base_Class="_Z3qUk6RKEeWgi7KlsSiF6g"/>
+  <Requirements:Requirement xmi:id="_Z3t-8KRKEeWgi7KlsSiF6g" text="The system shall to be strong and avoid not identified accesses" id="UR1" base_Class="_Z3qUl6RKEeWgi7KlsSiF6g"/>
+  <Requirements:Requirement xmi:id="_Z3t-8aRKEeWgi7KlsSiF6g" text="The system shall be able to orientate its flying drones through the halls and corridors of the ETSII" id="FR1.2" base_Class="_Z3qUlqRKEeWgi7KlsSiF6g"/>
+  <Requirements:Requirement xmi:id="_Z3umAKRKEeWgi7KlsSiF6g" text="The system shall be able to orientate its flying drones through the halls and corridors of the ETSII" id="FR1.2" base_Class="_Z3qUlKRKEeWgi7KlsSiF6g"/>
+  <Requirements:Requirement xmi:id="_Z3vNEKRKEeWgi7KlsSiF6g" text="The system shall not only guide the user to the requested location, but also ensure that the drone involved flies back to its basis" id="FR1.3" base_Class="_Z3qUkKRKEeWgi7KlsSiF6g"/>
+  <Requirements:Requirement xmi:id="_Z3vNEaRKEeWgi7KlsSiF6g" text="The system shall be able to orientate its flying drones through the halls and corridors of the ETSII" id="FR1.2" base_Class="_Z3qUkqRKEeWgi7KlsSiF6g"/>
+  <Requirements:Requirement xmi:id="_Z3v0IKRKEeWgi7KlsSiF6g" text="The system shall to be strong and avoid not identified accesses" id="UR1" base_Class="_Z3qUkaRKEeWgi7KlsSiF6g"/>
+  <Requirements:Requirement xmi:id="_Z3v0IaRKEeWgi7KlsSiF6g" text="The system shall to be strong and avoid not identified accesses" id="UR1" base_Class="_Z3qUlaRKEeWgi7KlsSiF6g"/>
+  <Requirements:Requirement xmi:id="_mFcUgKRUEeWf04sq-Xd2gQ" text="The drone shall have GPS&#xD;&#xA;" id="Pc.1" base_Class="_mFEhEKRUEeWf04sq-Xd2gQ"/>
+  <Requirements:Requirement xmi:id="_10j4wKRUEeWf04sq-Xd2gQ" text="The drone shall not weight mora than 500 grams&#xD;&#xA;" id="PC.2" base_Class="_10KQIKRUEeWf04sq-Xd2gQ"/>
+  <Requirements:Requirement xmi:id="_AQKU8KRVEeWf04sq-Xd2gQ" text="The drone shall fly at least for 20 minutes without returning to the base or be equiped with a battery of at leas 1200mAh&#xD;&#xA;" id="PC.3" base_Class="_APxTYKRVEeWf04sq-Xd2gQ"/>
+  <Requirements:Requirement xmi:id="_ORzDsKRVEeWf04sq-Xd2gQ" text="The drone shall have a camera that is capable of recording video in HD resolution." id="PC.4" base_Class="_ORW-0KRVEeWf04sq-Xd2gQ"/>
+  <Requirements:Requirement xmi:id="_fMOkgKRVEeWf04sq-Xd2gQ" text="The drone shall not be bigger than a square of 28 cm and 5 cm high-" id="PC.5" base_Class="_fL1i8KRVEeWf04sq-Xd2gQ"/>
+  <Requirements:DeriveReqt xmi:id="_zgCb8KRVEeWf04sq-Xd2gQ" base_Abstraction="_zfPxwKRVEeWf04sq-Xd2gQ"/>
+  <Requirements:DeriveReqt xmi:id="_0K7MAKRVEeWf04sq-Xd2gQ" base_Abstraction="_0KKXAKRVEeWf04sq-Xd2gQ"/>
+  <Requirements:DeriveReqt xmi:id="_2PtuQKRVEeWf04sq-Xd2gQ" base_Abstraction="_2O0WYKRVEeWf04sq-Xd2gQ"/>
+  <Requirements:DeriveReqt xmi:id="_26nFYKRVEeWf04sq-Xd2gQ" base_Abstraction="_25wJwKRVEeWf04sq-Xd2gQ"/>
+  <Requirements:DeriveReqt xmi:id="_3hNLUKRVEeWf04sq-Xd2gQ" base_Abstraction="_3gTzcKRVEeWf04sq-Xd2gQ"/>
+  <Requirements:Requirement xmi:id="_9g5c4KRVEeWf04sq-Xd2gQ" text="The base shall be able to recharge the drone battery in 5 hours&#xD;&#xA;" id="PC.6" base_Class="_9gUOEKRVEeWf04sq-Xd2gQ"/>
+  <Requirements:Requirement xmi:id="_GXm-4KRWEeWf04sq-Xd2gQ" text="The base shall be able to comunicate with all the drones and register their location and destination&#xD;&#xA;" id="PC.7" base_Class="_GW50QKRWEeWf04sq-Xd2gQ"/>
+  <Requirements:DeriveReqt xmi:id="_fhje0KRWEeWf04sq-Xd2gQ" base_Abstraction="_fgiLIKRWEeWf04sq-Xd2gQ"/>
+  <Requirements:DeriveReqt xmi:id="_hJEPMKRWEeWf04sq-Xd2gQ" base_Abstraction="_hH6_sKRWEeWf04sq-Xd2gQ"/>
+  <Requirements:Requirement xmi:id="_m8ltAKRWEeWf04sq-Xd2gQ" text="The system shall be prepared for expansions for unlimetted destinations and 2 more drones with no modifications whatsoever" id="PC.8" base_Class="_m72GIKRWEeWf04sq-Xd2gQ"/>
+  <Requirements:DeriveReqt xmi:id="_3wOpUKRWEeWf04sq-Xd2gQ" base_Abstraction="_3u_TMKRWEeWf04sq-Xd2gQ"/>
+  <Requirements:Requirement xmi:id="_H1CJsKRXEeWf04sq-Xd2gQ" text="The base shall be water resistant in order to recharge the drone even when it returns wet from rain.&#xD;&#xA;The base shall stands impacts when the drones land." id="PC.9" base_Class="_H0QtoKRXEeWf04sq-Xd2gQ"/>
+  <Requirements:DeriveReqt xmi:id="_caZEIKRXEeWf04sq-Xd2gQ" base_Abstraction="_cZIf4KRXEeWf04sq-Xd2gQ"/>
+  <Requirements:Requirement xmi:id="_clo48KmIEeWT0rELCh659g" text="The system shall to be strong and avoid not identified accesses" id="UR1" base_Class="_clP3YamIEeWT0rELCh659g"/>
+  <Requirements:Requirement xmi:id="_cltKYKmIEeWT0rELCh659g" text="If there is a person in the drone's trayectory, the control has to dodge him or if it is impossible, to wait until him has gone out from that trayectory" id="UR2.1" base_Class="_clP3YqmIEeWT0rELCh659g"/>
+  <Requirements:Requirement xmi:id="_clwNsKmIEeWT0rELCh659g" text="The system shall to be strong and avoid not identified accesses" id="UR1" base_Class="_clP3Y6mIEeWT0rELCh659g"/>
+  <Requirements:Requirement xmi:id="_cl0fIKmIEeWT0rELCh659g" text="If the drone detects that battery is low, it lands softly in the floor." id="SS5" base_Class="_clP3YKmIEeWT0rELCh659g"/>
+  <Requirements:Requirement xmi:id="_kN0P8Kq0EeWjM-flWsQ7sg" text="The mobile application shall be designed so that communication with the server is done properly" id="UR5.2" base_Class="_kM5p8Kq0EeWjM-flWsQ7sg"/>
+  <Requirements:Requirement xmi:id="_6AkxoKq0EeWjM-flWsQ7sg" text="The system shall be designed so that the connection drone-server is done properly" id="UR5.1" base_Class="_5_sn4Kq0EeWjM-flWsQ7sg"/>
+  <Requirements:Requirement xmi:id="_95kCoKv3EeWUscpRR1nnaQ" text="The system shall respect natural and induced environmental conditions (noise, electromagnetic, ...). &#xA;Traced to: Requirements. U1.4. &quot;Environmental Concerns&quot;, Students requirement" id="ER1" base_Class="_95d8AKv3EeWUscpRR1nnaQ"/>
+  <Requirements:Requirement xmi:id="_CmIfcKv4EeWUscpRR1nnaQ" text="The system shall produce noise below 60dB." id="ER1.1" base_Class="_CmE1EKv4EeWUscpRR1nnaQ"/>
+  <Requirements:Requirement xmi:id="_EmIoUKv4EeWUscpRR1nnaQ" text="The system shall use WIFI in 2.4GHz or 5 GHz. " id="ER1.2" base_Class="_EmGzIKv4EeWUscpRR1nnaQ"/>
+  <Requirements:Requirement xmi:id="_Fy4vUKv4EeWUscpRR1nnaQ" text="The resulting  system must be environmental friendly. &#xA;Traced to: Requirements. U1.4. &quot;Environmental Concerns&quot;, Students requirement" id="ER2" base_Class="_Fy26IKv4EeWUscpRR1nnaQ"/>
+  <Requirements:Requirement xmi:id="_OG07cKv4EeWUscpRR1nnaQ" text="The drone used should by manufactured following a low carbon footprint process. It should be below 60 Kg. of CO2." id="UR2.1" base_Class="_OGzGQKv4EeWUscpRR1nnaQ"/>
+  <Requirements:Requirement xmi:id="_PDgmIKv4EeWUscpRR1nnaQ" text="The drone used should be made of recyclable materials (ion-litium batteries,  integrated circuits, and thermoplastics, …)" id="UR2.2" base_Class="_PDew8Kv4EeWUscpRR1nnaQ"/>
+  <Requirements:Requirement xmi:id="_QXG8AKv4EeWUscpRR1nnaQ" text="The system shall respect Spanish legal and regulatory conditions for low-risk drones.&#xA;Traced to: Requirements. U1.4. &quot;Environmental Concerns&quot;, Students requirement" id="ER3" base_Class="_QXEfwKv4EeWUscpRR1nnaQ"/>
+  <Requirements:Requirement xmi:id="_RVyKwKv4EeWUscpRR1nnaQ" text="The system shall have an identification that must be included in communications." id="ER3.1" base_Class="_RVw8oKv4EeWUscpRR1nnaQ"/>
+  <Requirements:Requirement xmi:id="_SOLyYKv4EeWUscpRR1nnaQ" text="The system shall fly only inside ETSII installations avoiding fly in open space. Geo-fencing should be used to avoid crossing limits." id="ER3.3" base_Class="_SOKkQKv4EeWUscpRR1nnaQ"/>
+  <Requirements:Requirement xmi:id="_UVGbkKv4EeWUscpRR1nnaQ" text="The system shall weight less than 2 Kg, fly lower than 120 meters, and fly with daylight." id="ER3.2" base_Class="_UVFNcKv4EeWUscpRR1nnaQ"/>
+  <Requirements:DeriveReqt xmi:id="_YqPIcKv7EeWUscpRR1nnaQ" base_Abstraction="_YoWSEKv7EeWUscpRR1nnaQ"/>
+  <Requirements:DeriveReqt xmi:id="_a9YPwKv7EeWUscpRR1nnaQ" base_Abstraction="_a7muIKv7EeWUscpRR1nnaQ"/>
+  <Requirements:DeriveReqt xmi:id="_elyg4Kv7EeWUscpRR1nnaQ" base_Abstraction="_ekC0cKv7EeWUscpRR1nnaQ"/>
+  <Requirements:DeriveReqt xmi:id="_kJVpAKv7EeWUscpRR1nnaQ" base_Abstraction="_kHyJ0Kv7EeWUscpRR1nnaQ"/>
+  <Requirements:DeriveReqt xmi:id="_mn8ZcKv7EeWUscpRR1nnaQ" base_Abstraction="_mmbWgKv7EeWUscpRR1nnaQ"/>
+  <Requirements:DeriveReqt xmi:id="_tbDsAKv7EeWUscpRR1nnaQ" base_Abstraction="_tZLcsKv7EeWUscpRR1nnaQ"/>
+  <Requirements:DeriveReqt xmi:id="_uiWrQKv7EeWUscpRR1nnaQ" base_Abstraction="_ugr3UKv7EeWUscpRR1nnaQ"/>
+  <Requirements:DeriveReqt xmi:id="_wlbWQKv7EeWUscpRR1nnaQ" base_Abstraction="_wjhRwKv7EeWUscpRR1nnaQ"/>
+  <Requirements:DeriveReqt xmi:id="_zRXYEKv7EeWUscpRR1nnaQ" base_Abstraction="_zPqH4Kv7EeWUscpRR1nnaQ"/>
+  <Requirements:DeriveReqt xmi:id="_41OpQKv7EeWUscpRR1nnaQ" base_Abstraction="_4zXoEKv7EeWUscpRR1nnaQ"/>
+  <Requirements:Requirement xmi:id="_h6nesB9qEea7qNXQhk8fRg" text="The system shall to be strong and avoid not identified accesses" id="UR1" base_Class="_h6cfkh9qEea7qNXQhk8fRg"/>
+  <Requirements:Requirement xmi:id="_h6qiAB9qEea7qNXQhk8fRg" text="The system shall to be strong and avoid not identified accesses" id="UR1" base_Class="_h6cfkB9qEea7qNXQhk8fRg"/>
+  <Requirements:Requirement xmi:id="_h6s-QB9qEea7qNXQhk8fRg" text="The team has to ensure that there are no people in the drone's path. " id="SS3" base_Class="_h6b4gB9qEea7qNXQhk8fRg"/>
+  <Requirements:Requirement xmi:id="_h6vagB9qEea7qNXQhk8fRg" text="If there is a person in the drone's trayectory, the control has to dodge him or if it is impossible, to wait until him has gone out from that trayectory" id="UR2.1" base_Class="_h6cfkR9qEea7qNXQhk8fRg"/>
+  <Requirements:Requirement xmi:id="_O7OxoB9sEea7qNXQhk8fRg" text="The system shall to be strong and avoid not identified accesses" id="UR1" base_Class="_O7FnsR9sEea7qNXQhk8fRg"/>
+  <Requirements:Requirement xmi:id="_O7URMB9sEea7qNXQhk8fRg" text="The drone's system isn't able to open doors or climbing stairs so, the path can't include door or stair crossing." id="SS2.2" base_Class="_O7FnsB9sEea7qNXQhk8fRg"/>
+  <Requirements:Requirement xmi:id="_G5U7QB9tEea7qNXQhk8fRg" text="The system shall to be strong and avoid not identified accesses" id="UR1" base_Class="_G5O0pR9tEea7qNXQhk8fRg"/>
+  <Requirements:Requirement xmi:id="_G5X-kB9tEea7qNXQhk8fRg" text="The system shall to be strong and avoid not identified accesses" id="UR1" base_Class="_G5O0oR9tEea7qNXQhk8fRg"/>
+  <Requirements:Requirement xmi:id="_G5ZzwB9tEea7qNXQhk8fRg" text="The system shall to be strong and avoid not identified accesses" id="UR1" base_Class="_G5O0ox9tEea7qNXQhk8fRg"/>
+  <Requirements:Requirement xmi:id="_G5bo8B9tEea7qNXQhk8fRg" text="The control has to provide a really good vision about corners and unexpected objects to avoid it easily." id="SS2.2" base_Class="_G5O0oh9tEea7qNXQhk8fRg"/>
+  <Requirements:Requirement xmi:id="_G5eFMB9tEea7qNXQhk8fRg" text="The testing part has to be compulsory made in empty rooms or corridors." id="SS4" base_Class="_G5O0oB9tEea7qNXQhk8fRg"/>
+  <Requirements:Requirement xmi:id="_G5ghcB9tEea7qNXQhk8fRg" text="The drone's system isn't able to open doors so, the path can't include door crossing." id="SS2.2" base_Class="_G5O0pB9tEea7qNXQhk8fRg"/>
+</xmi:XMI>

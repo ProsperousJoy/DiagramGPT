@@ -1,0 +1,514 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Package xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_7oIuALMHEeWpmdwYTYylNw" name="Classes">
+  <packagedElement xmi:type="uml:Package" xmi:id="_Y88loJkOEeWgf_EMGD-UnQ" name="Data layer">
+    <packagedElement xmi:type="uml:Class" xmi:id="_b2BrkJkOEeWgf_EMGD-UnQ" name="Database">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_4oUlULO0EeWbxK3v0VQAjQ" name="userDB" type="_qu-nYJkPEeWgf_EMGD-UnQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_FYqrULO1EeWbxK3v0VQAjQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_FYsggLO1EeWbxK3v0VQAjQ" value="*"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_ZljbYLO1EeWbxK3v0VQAjQ" name="employeeDB" type="_qIqOQJkPEeWgf_EMGD-UnQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_c_qx0LO1EeWbxK3v0VQAjQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_c_r_8LO1EeWbxK3v0VQAjQ" value="*"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_e1V6ALO1EeWbxK3v0VQAjQ" name="bookingDB" type="_vvIsQJgXEeWgf_EMGD-UnQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_jP_gYLO1EeWbxK3v0VQAjQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_jQAHcLO1EeWbxK3v0VQAjQ" value="*"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_kTrK8LO1EeWbxK3v0VQAjQ" name="roomDB" type="_ddD3oJkKEeWgf_EMGD-UnQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_pVQOcLO1EeWbxK3v0VQAjQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_pVRckLO1EeWbxK3v0VQAjQ" value="*"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_qSQpQLO1EeWbxK3v0VQAjQ" name="extrasDB">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_xTvvALO1EeWbxK3v0VQAjQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_xTw9ILO1EeWbxK3v0VQAjQ" value="*"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_0gibIKUPEeW-MevX_-oa-Q" name="userhandler" type="_bd3fsJkNEeWgf_EMGD-UnQ" association="_0ghNAKUPEeW-MevX_-oa-Q"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:TimeObservation" xmi:id="_-KT0IJkOEeWgf_EMGD-UnQ" name="TimeObservation1"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="_YlKwEJkUEeWgf_EMGD-UnQ" name="Buissness layer">
+    <packagedElement xmi:type="uml:Class" xmi:id="_ddD3oJkKEeWgf_EMGD-UnQ" name="Room">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_f419kJkKEeWgf_EMGD-UnQ" name="roomType">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_vvIsQJgXEeWgf_EMGD-UnQ" name="Booking">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_LR2aYJgYEeWgf_EMGD-UnQ" name="bookingID" visibility="public">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_QSMu0JgYEeWgf_EMGD-UnQ" name="guest">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_pAdGYJgaEeWgf_EMGD-UnQ" name="nrOfGuests">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_z5aM8JgaEeWgf_EMGD-UnQ" name="startDate">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_G5HYMJgbEeWgf_EMGD-UnQ" name="endDate">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_dqRb0JgbEeWgf_EMGD-UnQ" name="extras">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_55qYELTKEeWjBpqx86XPZQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_55s0ULTKEeWjBpqx86XPZQ" value="*"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_0ECoQJgdEeWgf_EMGD-UnQ" name="parkings">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_SkXXAJgeEeWgf_EMGD-UnQ" name="checkedIn">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_da9tIJgeEeWgf_EMGD-UnQ" name="checkedOut">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_homyQJgeEeWgf_EMGD-UnQ" name="payment">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_qtLxIJgeEeWgf_EMGD-UnQ" name="paymentComplete">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_bGfNMqUQEeW-MevX_-oa-Q" name="room" type="_ddD3oJkKEeWgf_EMGD-UnQ" association="_bGemIKUQEeW-MevX_-oa-Q">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_d2DKwKUQEeW-MevX_-oa-Q" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_d2G1IKUQEeW-MevX_-oa-Q" value="*"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_JFA6ALShEeWjBpqx86XPZQ" name="Rooms" type="_ddD3oJkKEeWgf_EMGD-UnQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_LnLUwLShEeWjBpqx86XPZQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_LnMi4LShEeWjBpqx86XPZQ" value="*"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_S0sSIJkHEeWgf_EMGD-UnQ" name="BookingHandler">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_1qCgYJkHEeWgf_EMGD-UnQ" name="booking" type="_vvIsQJgXEeWgf_EMGD-UnQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_ad8tEJkIEeWgf_EMGD-UnQ" name="Bookings" visibility="private" isStatic="true" type="_vvIsQJgXEeWgf_EMGD-UnQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_5wWkYaUOEeW-MevX_-oa-Q" name="User" type="_3NlPYJkKEeWgf_EMGD-UnQ" association="_5wVWQKUOEeW-MevX_-oa-Q">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_GudZkKUPEeW-MevX_-oa-Q" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Guw7kKUPEeW-MevX_-oa-Q" value="*"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_ixC6kaUPEeW-MevX_-oa-Q" name="database" type="_b2BrkJkOEeWgf_EMGD-UnQ" association="_ixCTgKUPEeW-MevX_-oa-Q"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_RazLAaUQEeW-MevX_-oa-Q" name="booking" type="_vvIsQJgXEeWgf_EMGD-UnQ" association="_Rax84KUQEeW-MevX_-oa-Q">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_UkITcKUQEeW-MevX_-oa-Q" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_UkMk4KUQEeW-MevX_-oa-Q" value="*"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_SX2DcLP1EeWbxK3v0VQAjQ" name="userhandler" type="_bd3fsJkNEeWgf_EMGD-UnQ">
+        <association xmi:type="uml:Association" href="model2.uml#_SXooELP1EeWbxK3v0VQAjQ"/>
+      </ownedAttribute>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_lfOpMJkIEeWgf_EMGD-UnQ" name="fetchAvailability">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_Er8TALMXEeWpmdwYTYylNw" name="startDate" effect="read">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_aly7MLMXEeWpmdwYTYylNw" name="endDate" effect="read">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_dgfxwLMXEeWpmdwYTYylNw" name="roomType" effect="read">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_f8q5QLMXEeWpmdwYTYylNw" name="nrOfGuests" effect="read">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_V0SWULQPEeWbxK3v0VQAjQ" name="ReturnVal" type="_ddD3oJkKEeWgf_EMGD-UnQ" direction="return">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ZhOSYLQgEeWbxK3v0VQAjQ"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ZhPggLQgEeWbxK3v0VQAjQ" value="*"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_DiJqQJkJEeWgf_EMGD-UnQ" name="fetchBooking">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_J0vt8LMZEeWpmdwYTYylNw" name="bookingID" effect="read">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_xvonoLSjEeWjBpqx86XPZQ" name="returnVal" type="_vvIsQJgXEeWgf_EMGD-UnQ" direction="return"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_xNxegJkJEeWgf_EMGD-UnQ" name="attemptBookRoom">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_TAxYoLMZEeWpmdwYTYylNw" name="booking" type="_vvIsQJgXEeWgf_EMGD-UnQ" effect="read"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_rbSp0LSlEeWjBpqx86XPZQ" name="returnVal" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_2DJSAJkJEeWgf_EMGD-UnQ" name="cancelBooking">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_bKOMALMZEeWpmdwYTYylNw" name="booking" type="_vvIsQJgXEeWgf_EMGD-UnQ" effect="read"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_64WGYJkJEeWgf_EMGD-UnQ" name="changeBooking">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_gdKsULMZEeWpmdwYTYylNw" name="booking" type="_vvIsQJgXEeWgf_EMGD-UnQ" effect="read"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_D0PDUJkKEeWgf_EMGD-UnQ" name="checkIn">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_j16JwLMZEeWpmdwYTYylNw" name="booking" type="_vvIsQJgXEeWgf_EMGD-UnQ" effect="read"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_IU388JkKEeWgf_EMGD-UnQ" name="checkOut">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_otyesLMZEeWpmdwYTYylNw" name="booking" type="_vvIsQJgXEeWgf_EMGD-UnQ" effect="read"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_PvdfMJkKEeWgf_EMGD-UnQ" name="sendErrorMsg"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_qMKpUKUEEeW-MevX_-oa-Q" name="fetchAvailableExtras">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_Pqh6ELQgEeWbxK3v0VQAjQ" name="returnVal" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_WnzOMLQgEeWbxK3v0VQAjQ"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Wn1DYLQgEeWbxK3v0VQAjQ" value="*"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_A6ScELQkEeWbxK3v0VQAjQ" name="displayPaymentOptions">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_EteZ0LQkEeWbxK3v0VQAjQ" name="returnValue" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_GyBEcLQkEeWbxK3v0VQAjQ"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_GyCSkLQkEeWbxK3v0VQAjQ" value="*"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_ucdJYLTUEeWjBpqx86XPZQ" name="CalculatePayment">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_zdwgELTUEeWjBpqx86XPZQ" name="returnVal" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_1gdXoLTUEeWjBpqx86XPZQ" name="booking" type="_vvIsQJgXEeWgf_EMGD-UnQ"/>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_qu-nYJkPEeWgf_EMGD-UnQ" name="Guest">
+      <generalization xmi:type="uml:Generalization" xmi:id="_-jOx0LPmEeWbxK3v0VQAjQ" general="_3NlPYJkKEeWgf_EMGD-UnQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_gR9rYLPpEeWbxK3v0VQAjQ" name="wrokAround" aggregation="composite">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_kaUA0LPpEeWbxK3v0VQAjQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_kaY5ULPpEeWbxK3v0VQAjQ" value="*"/>
+      </ownedAttribute>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_gTIWwJkTEeWgf_EMGD-UnQ" name="bookRoom" concurrency="concurrent">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_0mlikLMiEeWpmdwYTYylNw" name="booking" type="_vvIsQJgXEeWgf_EMGD-UnQ"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_SOHhoLSjEeWjBpqx86XPZQ" name="returnVal" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_lvUSoJkTEeWgf_EMGD-UnQ" name="changeBooking">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_5BoKgLMiEeWpmdwYTYylNw" name="oldBooking" type="_vvIsQJgXEeWgf_EMGD-UnQ" effect="update"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_50d8sLMiEeWpmdwYTYylNw" name="newBooking" type="_vvIsQJgXEeWgf_EMGD-UnQ" effect="update"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_xaGewJkTEeWgf_EMGD-UnQ" name="cancelBooking">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="__NSbgLMiEeWpmdwYTYylNw" name="booking" type="_vvIsQJgXEeWgf_EMGD-UnQ" effect="delete"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_56Fi0JkTEeWgf_EMGD-UnQ" name="attemptCheckIn">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_Dps8cLMjEeWpmdwYTYylNw" name="booking" type="_vvIsQJgXEeWgf_EMGD-UnQ" effect="update"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_97MAwJkTEeWgf_EMGD-UnQ" name="attemptCheckOut">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_GhFZQLMjEeWpmdwYTYylNw" name="booking" type="_vvIsQJgXEeWgf_EMGD-UnQ" effect="update"/>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_qIqOQJkPEeWgf_EMGD-UnQ" name="Employee" visibility="public">
+      <generalization xmi:type="uml:Generalization" xmi:id="__eEpcLPmEeWbxK3v0VQAjQ" general="_3NlPYJkKEeWgf_EMGD-UnQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_Gd8BwJkQEeWgf_EMGD-UnQ" name="ID">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_LzxeAJkQEeWgf_EMGD-UnQ" name="Password">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+      </ownedAttribute>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_eMycsJkQEeWgf_EMGD-UnQ" name="bookRoom">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_JruwULMjEeWpmdwYTYylNw" name="booking" type="_vvIsQJgXEeWgf_EMGD-UnQ"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_J_mBALSjEeWjBpqx86XPZQ" name="returnVal" visibility="public" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_qGFl8JkQEeWgf_EMGD-UnQ" name="changeBooking">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_M-8NgLMjEeWpmdwYTYylNw" name="oldBooking" type="_vvIsQJgXEeWgf_EMGD-UnQ" effect="update"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_PiJxILMjEeWpmdwYTYylNw" name="newBooking" type="_vvIsQJgXEeWgf_EMGD-UnQ" effect="update"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_CEwwIJkSEeWgf_EMGD-UnQ" name="cancelBooking" isLeaf="true">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_Uxgx8LMjEeWpmdwYTYylNw" name="booking" type="_vvIsQJgXEeWgf_EMGD-UnQ" effect="delete"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_LrTMkJkSEeWgf_EMGD-UnQ" name="attemptCheckIn">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_YyetALMjEeWpmdwYTYylNw" name="booking" type="_vvIsQJgXEeWgf_EMGD-UnQ" effect="update"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_6Im8cJkSEeWgf_EMGD-UnQ" name="attemptCheckOut">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_b8hAELMjEeWpmdwYTYylNw" name="booking" type="_vvIsQJgXEeWgf_EMGD-UnQ" effect="update"/>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_3NlPYJkKEeWgf_EMGD-UnQ" name="User" visibility="public" isAbstract="true">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_AjGNQJkLEeWgf_EMGD-UnQ" name="Name">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_GllUIJkLEeWgf_EMGD-UnQ" name="Email">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_wWDNIaUOEeW-MevX_-oa-Q" name="logincontroller" type="_766t8JkaEeWgf_EMGD-UnQ" association="_wWCmEKUOEeW-MevX_-oa-Q"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_OL8e0aUPEeW-MevX_-oa-Q" name="userhandler" type="_bd3fsJkNEeWgf_EMGD-UnQ" association="_OL73wKUPEeW-MevX_-oa-Q"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mmlMQaUQEeW-MevX_-oa-Q" name="address" type="_yYCx4JkMEeWgf_EMGD-UnQ" association="_mmj-IKUQEeW-MevX_-oa-Q"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_5wXLcKUOEeW-MevX_-oa-Q" name="bookinghandler" type="_S0sSIJkHEeWgf_EMGD-UnQ" association="_5wVWQKUOEeW-MevX_-oa-Q"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_vO328JkLEeWgf_EMGD-UnQ" name="changeBooking" isAbstract="true">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_a8uzgLMiEeWpmdwYTYylNw" name="oldBooking" type="_vvIsQJgXEeWgf_EMGD-UnQ" effect="update"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_brSioLMiEeWpmdwYTYylNw" name="newBooking" type="_vvIsQJgXEeWgf_EMGD-UnQ" effect="update"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_1XOVQJkLEeWgf_EMGD-UnQ" name="cancelBooking" isAbstract="true">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_jIO1ULMiEeWpmdwYTYylNw" name="booking" type="_vvIsQJgXEeWgf_EMGD-UnQ" effect="delete"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_L_2H8JkMEeWgf_EMGD-UnQ" name="attemptCheckIn" isAbstract="true">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_m8AB4LMiEeWpmdwYTYylNw" name="booking" type="_vvIsQJgXEeWgf_EMGD-UnQ" effect="update"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_RNFB0JkMEeWgf_EMGD-UnQ" name="attemptCheckOut" isAbstract="true">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_sEuPMLMiEeWpmdwYTYylNw" name="booking" type="_vvIsQJgXEeWgf_EMGD-UnQ" effect="update"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_V91xILSiEeWjBpqx86XPZQ" name="bookRoom" isAbstract="true">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_ZvkWULSiEeWjBpqx86XPZQ" name="booking" type="_vvIsQJgXEeWgf_EMGD-UnQ"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_D43TULSjEeWjBpqx86XPZQ" name="returnVal" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_yYCx4JkMEeWgf_EMGD-UnQ" name="Address">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="__0GHUJkMEeWgf_EMGD-UnQ" name="street">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_DscR4JkNEeWgf_EMGD-UnQ" name="postalNumber">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_HkaB8JkNEeWgf_EMGD-UnQ" name="city">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_K5VWYJkNEeWgf_EMGD-UnQ" name="country">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_bd3fsJkNEeWgf_EMGD-UnQ" name="UserHandler" visibility="public">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_ir07MJkNEeWgf_EMGD-UnQ" name="Users" visibility="private">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_NqDvMaUOEeW-MevX_-oa-Q" name="logincontroller" type="_766t8JkaEeWgf_EMGD-UnQ" association="_NqChEKUOEeW-MevX_-oa-Q"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_0gh0EqUPEeW-MevX_-oa-Q" name="database" type="_b2BrkJkOEeWgf_EMGD-UnQ" association="_0ghNAKUPEeW-MevX_-oa-Q"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_6_sHsJkNEeWgf_EMGD-UnQ" name="sendEmailVerification" visibility="private">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_39Y7wLMhEeWpmdwYTYylNw" name="email" effect="read">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_E2rhILPMEeWbxK3v0VQAjQ" name="isEmailValid" isStatic="true">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_PdnDkLPMEeWbxK3v0VQAjQ" name="email" effect="read">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_lflwMLPQEeWbxK3v0VQAjQ" name="returnValue" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_xjKucLPeEeWbxK3v0VQAjQ" name="identifyUser">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_4uUtkLPeEeWbxK3v0VQAjQ" name="employeeID">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_G--vwLPfEeWbxK3v0VQAjQ" name="returnValue" type="_qIqOQJkPEeWgf_EMGD-UnQ" direction="return"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_5CSXILP5EeWbxK3v0VQAjQ" name="AddNewGuest">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_7wEzELP5EeWbxK3v0VQAjQ" name="email">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_E5nxgLP6EeWbxK3v0VQAjQ" name="return value" type="_3NlPYJkKEeWgf_EMGD-UnQ" direction="return"/>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_W0Hy4LTkEeWjBpqx86XPZQ" name="CreateEmployee">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_Y5rKILTkEeWjBpqx86XPZQ" name="returnVal" type="_qIqOQJkPEeWgf_EMGD-UnQ" direction="return"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_Z1tUkLTkEeWjBpqx86XPZQ" name="ID">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_2ea6ELTnEeWjBpqx86XPZQ" name="identifyUser">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_52qoQLTnEeWjBpqx86XPZQ" name="email">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_6q0CALTnEeWjBpqx86XPZQ" name="returnValue" type="_qu-nYJkPEeWgf_EMGD-UnQ" direction="return"/>
+      </ownedOperation>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="_K8QN4JkVEeWgf_EMGD-UnQ" name="Interaction layer">
+    <packagedElement xmi:type="uml:Class" xmi:id="_O47e0JkVEeWgf_EMGD-UnQ" name="GUI">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_CG9U4aUNEeW-MevX_-oa-Q" name="guicontroller" type="_RxfnYJkVEeWgf_EMGD-UnQ" association="_CG8t0KUNEeW-MevX_-oa-Q"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_RxfnYJkVEeWgf_EMGD-UnQ" name="GUIController">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_XQJBYJkVEeWgf_EMGD-UnQ" name="display" visibility="private" type="_O47e0JkVEeWgf_EMGD-UnQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_P1W-kaUNEeW-MevX_-oa-Q" name="logincontroller" type="_766t8JkaEeWgf_EMGD-UnQ" association="_P1VwcKUNEeW-MevX_-oa-Q"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_0QxrYKUQEeW-MevX_-oa-Q" name="bookinghandler" type="_S0sSIJkHEeWgf_EMGD-UnQ" association="_0QwdQKUQEeW-MevX_-oa-Q"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_yFPbkJkVEeWgf_EMGD-UnQ" name="showAvailableRooms">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_xWm5MLMaEeWpmdwYTYylNw" name="startDate" effect="read">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_ymxgkLMaEeWpmdwYTYylNw" name="endDate" effect="read">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_z1Ft0LMaEeWpmdwYTYylNw" name="roomType" type="_ddD3oJkKEeWgf_EMGD-UnQ" effect="read"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_1pUrkLMaEeWpmdwYTYylNw" name="nrOfGuests" effect="read">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_vnemILSUEeWjBpqx86XPZQ" name="returnValue" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_39mrMJkXEeWgf_EMGD-UnQ" name="displayError"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_F-WCEJkYEeWgf_EMGD-UnQ" name="displayExtras">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_CKnB4LMbEeWpmdwYTYylNw" name="extras" effect="read">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_D6MJILMbEeWpmdwYTYylNw"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_D6N-ULMbEeWpmdwYTYylNw" value="*"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_hwTtIJkYEeWgf_EMGD-UnQ" name="displayParkings">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_HQ4l4LMgEeWpmdwYTYylNw" name="parkings" effect="read">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Mj5XoLMgEeWpmdwYTYylNw"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Mj7M0LMgEeWpmdwYTYylNw" value="*"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_uOo2EJkYEeWgf_EMGD-UnQ" name="displayRoomTypes">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_WMZtoLQKEeWbxK3v0VQAjQ" name="returnValue" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_6WAQgJkYEeWgf_EMGD-UnQ" name="displayRoomsGrid">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_TO6osLMhEeWpmdwYTYylNw" name="roomType" effect="read">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_UFcoELMhEeWpmdwYTYylNw"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_UFd2MLMhEeWpmdwYTYylNw" value="*"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_RPHWQJkZEeWgf_EMGD-UnQ" name="displayPaymentOption"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_U6HBUJkZEeWgf_EMGD-UnQ" name="displayRoomsByID">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_bMm4ALMhEeWpmdwYTYylNw" name="bookingID" effect="read">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_bHtzEJkZEeWgf_EMGD-UnQ" name="displayBookingsByID(int bookingID)">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_f0qoQLMhEeWpmdwYTYylNw" name="bookingID" effect="read">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_hZAyAJkZEeWgf_EMGD-UnQ" name="displayBookingCancelled"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_sBIBYLQOEeWbxK3v0VQAjQ" name="displayDateOptions"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_766t8JkaEeWgf_EMGD-UnQ" name="LoginController">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="__nyBQJkaEeWgf_EMGD-UnQ" name="currentUser" type="_3NlPYJkKEeWgf_EMGD-UnQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_XU__8KUNEeW-MevX_-oa-Q" name="paymenthandler" type="_DXwyoJkeEeWgf_EMGD-UnQ" association="_XU-x0KUNEeW-MevX_-oa-Q"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_NqEWQKUOEeW-MevX_-oa-Q" name="userhandler" type="_bd3fsJkNEeWgf_EMGD-UnQ" association="_NqChEKUOEeW-MevX_-oa-Q"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_P1XloKUNEeW-MevX_-oa-Q" name="guicontroller" type="_RxfnYJkVEeWgf_EMGD-UnQ" association="_P1VwcKUNEeW-MevX_-oa-Q"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_0WDY4JkbEeWgf_EMGD-UnQ" name="loginEmployee">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_PLsvELMaEeWpmdwYTYylNw" name="ID" effect="read">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_t9aFgLPaEeWbxK3v0VQAjQ" name="returnValue" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_udBTgJkcEeWgf_EMGD-UnQ" name="loginGuest">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_kN3hULMaEeWpmdwYTYylNw" name="bookingID" effect="read">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_08n6YLPaEeWbxK3v0VQAjQ" name="returnValue" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_DccfULPuEeWbxK3v0VQAjQ" name="loginCreateGuest" visibility="public">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_JhEUMLPuEeWbxK3v0VQAjQ" name="email">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_VYOIYLPuEeWbxK3v0VQAjQ" name="user" type="_3NlPYJkKEeWgf_EMGD-UnQ" direction="return"/>
+      </ownedOperation>
+      <nestedClassifier xmi:type="uml:DataType" xmi:id="_9VWZsJkcEeWgf_EMGD-UnQ" name="DataType1"/>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="_5DtI4JkdEeWgf_EMGD-UnQ" name="Buisness Logic Layer">
+    <packagedElement xmi:type="uml:Class" xmi:id="_DXwyoJkeEeWgf_EMGD-UnQ" name="PaymentHandler">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_MzLkMJkeEeWgf_EMGD-UnQ" name="makePayment">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_SDVJsLL9EeWpmdwYTYylNw" name="paymentInfo" type="_YBZwIJkeEeWgf_EMGD-UnQ"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_d7K6YLL9EeWpmdwYTYylNw" name="booking" type="_vvIsQJgXEeWgf_EMGD-UnQ"/>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_YBZwIJkeEeWgf_EMGD-UnQ" name="PaymentInfo">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_efvFgJkeEeWgf_EMGD-UnQ" name="PaymentComplete">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_M_u2QKUCEeW-MevX_-oa-Q" name="CreditCard">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_WOLi0KUCEeW-MevX_-oa-Q" name="CVV">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_ZtiloKUCEeW-MevX_-oa-Q" name="ExpiryDate">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_rOxmwaUNEeW-MevX_-oa-Q" name="paymenthandler" type="_DXwyoJkeEeWgf_EMGD-UnQ" association="_rOwYoKUNEeW-MevX_-oa-Q"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_zwtLkKUNEeW-MevX_-oa-Q" client="_DXwyoJkeEeWgf_EMGD-UnQ" supplier="_lQ7sgJkeEeWgf_EMGD-UnQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="_lQ7sgJkeEeWgf_EMGD-UnQ" name="Bank"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_CG8t0KUNEeW-MevX_-oa-Q" memberEnd="_CG9U4aUNEeW-MevX_-oa-Q _CG978KUNEeW-MevX_-oa-Q">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_CG8t0aUNEeW-MevX_-oa-Q" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_CG9U4KUNEeW-MevX_-oa-Q" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_CG978KUNEeW-MevX_-oa-Q" name="gui" type="_O47e0JkVEeWgf_EMGD-UnQ" association="_CG8t0KUNEeW-MevX_-oa-Q"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_P1VwcKUNEeW-MevX_-oa-Q" memberEnd="_P1W-kaUNEeW-MevX_-oa-Q _P1XloKUNEeW-MevX_-oa-Q">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_P1WXgKUNEeW-MevX_-oa-Q" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_P1W-kKUNEeW-MevX_-oa-Q" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_XU-x0KUNEeW-MevX_-oa-Q" memberEnd="_XU__8KUNEeW-MevX_-oa-Q _XVAnAKUNEeW-MevX_-oa-Q">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_XU_Y4KUNEeW-MevX_-oa-Q" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_XU_Y4aUNEeW-MevX_-oa-Q" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_XVAnAKUNEeW-MevX_-oa-Q" name="logincontroller" type="_766t8JkaEeWgf_EMGD-UnQ" association="_XU-x0KUNEeW-MevX_-oa-Q"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_rOwYoKUNEeW-MevX_-oa-Q" memberEnd="_rOxmwaUNEeW-MevX_-oa-Q _rOyN0KUNEeW-MevX_-oa-Q">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_rOw_sKUNEeW-MevX_-oa-Q" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_rOxmwKUNEeW-MevX_-oa-Q" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_rOyN0KUNEeW-MevX_-oa-Q" name="paymentinfo" type="_YBZwIJkeEeWgf_EMGD-UnQ" association="_rOwYoKUNEeW-MevX_-oa-Q"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_NqChEKUOEeW-MevX_-oa-Q" name="Gets currentUser from UserHandler" memberEnd="_NqDvMaUOEeW-MevX_-oa-Q _NqEWQKUOEeW-MevX_-oa-Q">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_NqDIIKUOEeW-MevX_-oa-Q" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_NqDvMKUOEeW-MevX_-oa-Q" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_wWCmEKUOEeW-MevX_-oa-Q" memberEnd="_wWDNIaUOEeW-MevX_-oa-Q _wWD0MKUOEeW-MevX_-oa-Q">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_wWCmEaUOEeW-MevX_-oa-Q" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_wWDNIKUOEeW-MevX_-oa-Q" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_wWD0MKUOEeW-MevX_-oa-Q" name="User" type="_3NlPYJkKEeWgf_EMGD-UnQ" association="_wWCmEKUOEeW-MevX_-oa-Q"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_5wVWQKUOEeW-MevX_-oa-Q" memberEnd="_5wWkYaUOEeW-MevX_-oa-Q _5wXLcKUOEeW-MevX_-oa-Q">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_5wV9UKUOEeW-MevX_-oa-Q" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_5wWkYKUOEeW-MevX_-oa-Q" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_OL73wKUPEeW-MevX_-oa-Q" name="Grants access to priviligies assiciated with satus" memberEnd="_OL8e0aUPEeW-MevX_-oa-Q _OL9F4KUPEeW-MevX_-oa-Q">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OL73waUPEeW-MevX_-oa-Q" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_OL8e0KUPEeW-MevX_-oa-Q" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_OL9F4KUPEeW-MevX_-oa-Q" name="User" type="_3NlPYJkKEeWgf_EMGD-UnQ" association="_OL73wKUPEeW-MevX_-oa-Q">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_UNCekKUPEeW-MevX_-oa-Q" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_UNFh4KUPEeW-MevX_-oa-Q" value="*"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_ixCTgKUPEeW-MevX_-oa-Q" name="Successful bookings are added to DB" memberEnd="_ixC6kaUPEeW-MevX_-oa-Q _ixDhoKUPEeW-MevX_-oa-Q">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ixCTgaUPEeW-MevX_-oa-Q" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ixC6kKUPEeW-MevX_-oa-Q" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_ixDhoKUPEeW-MevX_-oa-Q" name="bookinghandler" type="_S0sSIJkHEeWgf_EMGD-UnQ" association="_ixCTgKUPEeW-MevX_-oa-Q"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_0ghNAKUPEeW-MevX_-oa-Q" memberEnd="_0gh0EqUPEeW-MevX_-oa-Q _0gibIKUPEeW-MevX_-oa-Q">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_0gh0EKUPEeW-MevX_-oa-Q" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_0gh0EaUPEeW-MevX_-oa-Q" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_Rax84KUQEeW-MevX_-oa-Q" memberEnd="_RazLAaUQEeW-MevX_-oa-Q _RazyEKUQEeW-MevX_-oa-Q">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Rayj8KUQEeW-MevX_-oa-Q" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_RazLAKUQEeW-MevX_-oa-Q" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_RazyEKUQEeW-MevX_-oa-Q" name="bookinghandler" type="_S0sSIJkHEeWgf_EMGD-UnQ" association="_Rax84KUQEeW-MevX_-oa-Q"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_bGemIKUQEeW-MevX_-oa-Q" memberEnd="_bGfNMqUQEeW-MevX_-oa-Q _bGf0QKUQEeW-MevX_-oa-Q">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_bGfNMKUQEeW-MevX_-oa-Q" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_bGfNMaUQEeW-MevX_-oa-Q" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_bGf0QKUQEeW-MevX_-oa-Q" name="booking" type="_vvIsQJgXEeWgf_EMGD-UnQ" association="_bGemIKUQEeW-MevX_-oa-Q"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_mmj-IKUQEeW-MevX_-oa-Q" memberEnd="_mmlMQaUQEeW-MevX_-oa-Q _mmlzUKUQEeW-MevX_-oa-Q">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_mmklMKUQEeW-MevX_-oa-Q" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_mmlMQKUQEeW-MevX_-oa-Q" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_mmlzUKUQEeW-MevX_-oa-Q" name="User" type="_3NlPYJkKEeWgf_EMGD-UnQ" association="_mmj-IKUQEeW-MevX_-oa-Q"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_0QwdQKUQEeW-MevX_-oa-Q" name="Displays bookings" memberEnd="_0QxrYKUQEeW-MevX_-oa-Q _0QxrYaUQEeW-MevX_-oa-Q">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_0QxEUKUQEeW-MevX_-oa-Q" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_0QxEUaUQEeW-MevX_-oa-Q" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_0QxrYaUQEeW-MevX_-oa-Q" name="guicontroller" type="_RxfnYJkVEeWgf_EMGD-UnQ" association="_0QwdQKUQEeW-MevX_-oa-Q"/>
+  </packagedElement>
+  <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_1igA8LMREeWpmdwYTYylNw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_1igA8bMREeWpmdwYTYylNw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+      <references xmi:type="ecore:EPackage" href="pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#_Kv8EIKFXEeS_KNX0nfvIVQ"/>
+    </eAnnotations>
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_1igA8rMREeWpmdwYTYylNw" source="duplicatedProfile"/>
+    <appliedProfile xmi:type="uml:Profile" href="pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#ActionLanguage"/>
+  </profileApplication>
+</uml:Package>

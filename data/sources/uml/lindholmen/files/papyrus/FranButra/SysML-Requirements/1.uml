@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Blocks="http://www.eclipse.org/papyrus/0.7.0/SysML/Blocks" xmlns:Requirements="http://www.eclipse.org/papyrus/0.7.0/SysML/Requirements" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xsi:schemaLocation="http://www.eclipse.org/papyrus/0.7.0/SysML/Blocks http://www.eclipse.org/papyrus/0.7.0/SysML#//blocks http://www.eclipse.org/papyrus/0.7.0/SysML/Requirements http://www.eclipse.org/papyrus/0.7.0/SysML#//requirements">
+  <uml:Model xmi:id="_AIim4JdYEeW3f_uEEo3Xyw" name="RootElement">
+    <packagedElement xmi:type="uml:Class" xmi:id="_rkN08JdcEeW7dPVCFcvqqw" name="DRONE"/>
+    <packagedElement xmi:type="uml:Package" xmi:id="_ocxtcJddEeW7dPVCFcvqqw" name="Objeto Drone"/>
+    <packagedElement xmi:type="uml:Abstraction" xmi:id="_u2sc4JddEeW7dPVCFcvqqw" name="Drone" client="_Tv9SYJdYEeW3f_uEEo3Xyw" supplier="_ocxtcJddEeW7dPVCFcvqqw"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_IOvzEJlHEeWm9qGLgZwHiw" name="Debe reconocer imágenes (Andrea)">
+      <generalization xmi:type="uml:Generalization" xmi:id="_IOvzEZlHEeWm9qGLgZwHiw" general="_IOvzEplHEeWm9qGLgZwHiw"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_gMfloJlHEeWm9qGLgZwHiw" general="_X_WjoJdbEeWFtJT5GYb6Lw"/>
+      <nestedClassifier xmi:type="uml:Class" xmi:id="_IOvzEplHEeWm9qGLgZwHiw" name="Debe volar (Dani)">
+        <nestedClassifier xmi:type="uml:Class" xmi:id="_IOvzE5lHEeWm9qGLgZwHiw" name="Debe tener aspas (jorge)"/>
+      </nestedClassifier>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_6-iZQJwPEeWsSY6OKRpZOw" name="Condiciones de vuelo">
+      <generalization xmi:type="uml:Generalization" xmi:id="_6-iZQZwPEeWsSY6OKRpZOw" general="_6-iZQpwPEeWsSY6OKRpZOw"/>
+      <nestedClassifier xmi:type="uml:Class" xmi:id="_6-iZQpwPEeWsSY6OKRpZOw" name="Debe volar (Dani)">
+        <nestedClassifier xmi:type="uml:Class" xmi:id="_6-iZQ5wPEeWsSY6OKRpZOw" name="Debe tener aspas (jorge)"/>
+      </nestedClassifier>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Abstraction" xmi:id="_PZNGoJwQEeWsSY6OKRpZOw" name="Medio de vuelo" client="_X_WjoJdbEeWFtJT5GYb6Lw" supplier="_6-iZQJwPEeWsSY6OKRpZOw"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_MPQJ8JxOEeWsbv7vhjyerw" name="Security (Miguel)">
+      <nestedClassifier xmi:type="uml:Class" xmi:id="_5F6KQJdaEeWxGoQP0Hi7Fg" name="Debe evadir obstaculos(Fran)">
+        <generalization xmi:type="uml:Generalization" xmi:id="_iv5qMJddEeW7dPVCFcvqqw" general="_X_WjoJdbEeWFtJT5GYb6Lw"/>
+        <nestedClassifier xmi:type="uml:Class" xmi:id="_X_WjoJdbEeWFtJT5GYb6Lw" name="Debe volar (Dani)">
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_Tv9SYJdYEeW3f_uEEo3Xyw" name="Debe tener aspas (jorge)"/>
+        </nestedClassifier>
+      </nestedClassifier>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_VdOGoJxUEeWsbv7vhjyerw" name="Percibir obstáculos" client="_5F6KQJdaEeWxGoQP0Hi7Fg" supplier="_IOvzEJlHEeWm9qGLgZwHiw"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_-kEiUJ3MEeWdIujTPqJgdA" name="Debe de medir su velocidad con precision (Diego)">
+      <generalization xmi:type="uml:Generalization" xmi:id="_-kEiUZ3MEeWdIujTPqJgdA" general="_-kEiUp3MEeWdIujTPqJgdA"/>
+      <nestedClassifier xmi:type="uml:Class" xmi:id="_-kEiUp3MEeWdIujTPqJgdA" name="Debe volar (Dani)">
+        <nestedClassifier xmi:type="uml:Class" xmi:id="_-kEiU53MEeWdIujTPqJgdA" name="Debe tener aspas (jorge)"/>
+      </nestedClassifier>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_Z0NSsJ3NEeWdIujTPqJgdA" client="_5F6KQJdaEeWxGoQP0Hi7Fg" supplier="_-kEiUJ3MEeWdIujTPqJgdA"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_xF9j4KDsEeWH5Lgq3joESQ" name="Debe conocer su posición (absoluta y relativa al obstáculo) (Miguel Carretero)">
+      <generalization xmi:type="uml:Generalization" xmi:id="_xF9j4aDsEeWH5Lgq3joESQ" general="_xF9j4qDsEeWH5Lgq3joESQ"/>
+      <nestedClassifier xmi:type="uml:Class" xmi:id="_xF9j4qDsEeWH5Lgq3joESQ" name="Debe volar (Dani)">
+        <nestedClassifier xmi:type="uml:Class" xmi:id="_xF9j46DsEeWH5Lgq3joESQ" name="Debe tener aspas (jorge)"/>
+      </nestedClassifier>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_zB99kKDsEeWH5Lgq3joESQ" client="_5F6KQJdaEeWxGoQP0Hi7Fg" supplier="_xF9j4KDsEeWH5Lgq3joESQ"/>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_AM0C4JdYEeW3f_uEEo3Xyw">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_AM0p8JdYEeW3f_uEEo3Xyw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#/"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_TZ_nULU5EduiKqCzJMWbGw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_AM1RAJdYEeW3f_uEEo3Xyw">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_AM1RAZdYEeW3f_uEEo3Xyw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//modelelements"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_Gx8MgLX7EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_AM14EJdYEeW3f_uEEo3Xyw">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_AM14EZdYEeW3f_uEEo3Xyw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//blocks"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_fSw28LX7EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_AM14EpdYEeW3f_uEEo3Xyw">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_AM14E5dYEeW3f_uEEo3Xyw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//portandflows"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_rpx28LX7EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_AM14FJdYEeW3f_uEEo3Xyw">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_AM14FZdYEeW3f_uEEo3Xyw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//constraints"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_5WYJ0LX7EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_AM2fIJdYEeW3f_uEEo3Xyw">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_AM2fIZdYEeW3f_uEEo3Xyw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//activities"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_C2zXMLX8EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_AM2fIpdYEeW3f_uEEo3Xyw">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_AM2fI5dYEeW3f_uEEo3Xyw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//allocations"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_NxdG4LX8EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_AM2fJJdYEeW3f_uEEo3Xyw">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_AM2fJZdYEeW3f_uEEo3Xyw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//requirements"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_OOJC4LX8EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_AM3GMJdYEeW3f_uEEo3Xyw">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_AM3GMZdYEeW3f_uEEo3Xyw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//interactions"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_meOioLX8EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_AM3GMpdYEeW3f_uEEo3Xyw">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_AM3GM5dYEeW3f_uEEo3Xyw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//statemachines"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_nAF5kLX8EduFmqQsrNB9lw"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_AM3GNJdYEeW3f_uEEo3Xyw">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_AM3GNZdYEeW3f_uEEo3Xyw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/papyrus/0.7.0/SysML#//usecases"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://SysML_PROFILES/SysML.profile.uml#_neZmMLX8EduFmqQsrNB9lw"/>
+    </profileApplication>
+  </uml:Model>
+  <Requirements:Requirement xmi:id="_TymWsJdYEeW3f_uEEo3Xyw" text="" id="" base_Class="_Tv9SYJdYEeW3f_uEEo3Xyw"/>
+  <Requirements:Requirement xmi:id="_5HW7wJdaEeWxGoQP0Hi7Fg" base_Class="_5F6KQJdaEeWxGoQP0Hi7Fg"/>
+  <Requirements:Requirement xmi:id="_YAyuEJdbEeWFtJT5GYb6Lw" base_Class="_X_WjoJdbEeWFtJT5GYb6Lw"/>
+  <Blocks:Block xmi:id="_rlEJgJdcEeW7dPVCFcvqqw" base_Class="_rkN08JdcEeW7dPVCFcvqqw"/>
+  <Requirements:Requirement xmi:id="_IO0EgJlHEeWm9qGLgZwHiw" base_Class="_IOvzEplHEeWm9qGLgZwHiw"/>
+  <Requirements:Requirement xmi:id="_IO7ZQJlHEeWm9qGLgZwHiw" text="" id="" base_Class="_IOvzE5lHEeWm9qGLgZwHiw"/>
+  <Requirements:Requirement xmi:id="_IO8AUJlHEeWm9qGLgZwHiw" base_Class="_IOvzEJlHEeWm9qGLgZwHiw"/>
+  <Requirements:Requirement xmi:id="_6-k1gJwPEeWsSY6OKRpZOw" text="" id="" base_Class="_6-iZQ5wPEeWsSY6OKRpZOw"/>
+  <Requirements:Requirement xmi:id="_6-mDoJwPEeWsSY6OKRpZOw" text="Mezcla gaseosa de N2 (77-79% en volumen) y O2 (21-22%). Trazas de otros gases no reactivos hasta un 1%." id="1.0" base_Class="_6-iZQJwPEeWsSY6OKRpZOw"/>
+  <Requirements:Requirement xmi:id="_6-mqsJwPEeWsSY6OKRpZOw" base_Class="_6-iZQpwPEeWsSY6OKRpZOw"/>
+  <Requirements:DeriveReqt xmi:id="_PaKI4JwQEeWsSY6OKRpZOw" base_Abstraction="_PZNGoJwQEeWsSY6OKRpZOw"/>
+  <Requirements:Requirement xmi:id="_MR0VwJxOEeWsbv7vhjyerw" text="It must be secure at mounting, switching-on, operation, switching-off, maintenance and dismantling. It must maintain the integrity of the environment and the drone itself by avoiding any action that could led into a dangerous situation, at any case. " id="1" base_Class="_MPQJ8JxOEeWsbv7vhjyerw"/>
+  <Requirements:Requirement xmi:id="_-kOTUJ3MEeWdIujTPqJgdA" id="null" base_Class="_-kEiUJ3MEeWdIujTPqJgdA"/>
+  <Requirements:Requirement xmi:id="_-kcVwJ3MEeWdIujTPqJgdA" base_Class="_-kEiUp3MEeWdIujTPqJgdA"/>
+  <Requirements:Requirement xmi:id="_-keK8J3MEeWdIujTPqJgdA" text="" id="" base_Class="_-kEiU53MEeWdIujTPqJgdA"/>
+  <Requirements:Requirement xmi:id="_xGCcYKDsEeWH5Lgq3joESQ" text="" id="" base_Class="_xF9j46DsEeWH5Lgq3joESQ"/>
+  <Requirements:Requirement xmi:id="_xGNbgKDsEeWH5Lgq3joESQ" base_Class="_xF9j4qDsEeWH5Lgq3joESQ"/>
+  <Requirements:Requirement xmi:id="_xGOpoKDsEeWH5Lgq3joESQ" id="null" base_Class="_xF9j4KDsEeWH5Lgq3joESQ"/>
+</xmi:XMI>

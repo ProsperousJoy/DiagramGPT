@@ -1,0 +1,1505 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20110701" xmlns:xmi="http://www.omg.org/spec/XMI/20110701" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:uml="http://www.eclipse.org/uml2/4.0.0/UML" xmi:id="_LdDOIPY3EeOEH4-6XGzlMA" name="model">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_vrHcQAwDEeSQ89BYBGDm-g">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_wD03MAwDEeSQ89BYBGDm-g">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Package" xmi:id="_C-voQPY7EeOEH4-6XGzlMA" name="DataType">
+    <packagedElement xmi:type="uml:DataType" xmi:id="_aAeegPY7EeOEH4-6XGzlMA" name="Complex">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_j37r0PY7EeOEH4-6XGzlMA" name="value_r"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_kwtG4PY7EeOEH4-6XGzlMA" name="value_i"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_iydKIPY-EeOEH4-6XGzlMA" name="SvVoltage">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m0v64PY-EeOEH4-6XGzlMA" name="angle">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_UITLAAwEEeSQ89BYBGDm-g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_UITyEAwEEeSQ89BYBGDm-g" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_pUzc0PY-EeOEH4-6XGzlMA" name="v">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_WHQyEAwEEeSQ89BYBGDm-g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_WHRZIAwEEeSQ89BYBGDm-g" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_7-NA4PY-EeOEH4-6XGzlMA" name="SvPowerFlow">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_BMyloPY_EeOEH4-6XGzlMA" name="p" type="_aAeegPY7EeOEH4-6XGzlMA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mc15YAwEEeSQ89BYBGDm-g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mc3HgAwEEeSQ89BYBGDm-g" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_CjDN8PY_EeOEH4-6XGzlMA" name="q" type="_aAeegPY7EeOEH4-6XGzlMA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_lyAMoAwEEeSQ89BYBGDm-g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_lyAzsAwEEeSQ89BYBGDm-g" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Stereotype" xmi:id="_V6jzMAdsEeS_dYOffMZFVg" name="Factory"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="_OjPhECF7EeSIqc4hRTPcXA" name="svV_tn" memberEnd="_OjPhESF7EeSIqc4hRTPcXA _OjOS8CF7EeSIqc4hRTPcXA">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_OjPhESF7EeSIqc4hRTPcXA" name="svVoltage" type="_iydKIPY-EeOEH4-6XGzlMA" association="_OjPhECF7EeSIqc4hRTPcXA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_OjPhEiF7EeSIqc4hRTPcXA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_OjPhEyF7EeSIqc4hRTPcXA" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_OjOS8CF7EeSIqc4hRTPcXA" name="topologicalNode" type="_sryD4PY3EeOEH4-6XGzlMA" association="_OjPhECF7EeSIqc4hRTPcXA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_OjOS8SF7EeSIqc4hRTPcXA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_OjOS8iF7EeSIqc4hRTPcXA" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_UQIycCF7EeSIqc4hRTPcXA" name="svPf_tl" memberEnd="_UQIycSF7EeSIqc4hRTPcXA _UQILYCF7EeSIqc4hRTPcXA">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_UQIycSF7EeSIqc4hRTPcXA" name="svPowerFlow" type="_7-NA4PY-EeOEH4-6XGzlMA" association="_UQIycCF7EeSIqc4hRTPcXA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_UQIyciF7EeSIqc4hRTPcXA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_UQIycyF7EeSIqc4hRTPcXA" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_UQILYCF7EeSIqc4hRTPcXA" name="terminal" type="_CjSisPY4EeOEH4-6XGzlMA" association="_UQIycCF7EeSIqc4hRTPcXA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_UQILYSF7EeSIqc4hRTPcXA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_UQILYiF7EeSIqc4hRTPcXA" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_aXY6wDzpEeSHQvuGSBvywA" name="Engineering">
+      <packagedElement xmi:type="uml:DataType" xmi:id="_Z4_VcCI4EeSzo75hJLGG8g" name="CurrentFlow">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_pfg-YCI4EeSzo75hJLGG8g" name="unit">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_sohWsCI4EeSzo75hJLGG8g"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_soh9wCI4EeSzo75hJLGG8g" value="1"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_raxKICI4EeSzo75hJLGG8g" name="value">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_tNN_MCI4EeSzo75hJLGG8g"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_tNOmQCI4EeSzo75hJLGG8g" value="1"/>
+        </ownedAttribute>
+      </packagedElement>
+      <packagedElement xmi:type="uml:DataType" xmi:id="_N1JXoDzoEeSHQvuGSBvywA" name="ActivePower">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_WEbtQDzoEeSHQvuGSBvywA" name="real">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_ujK3kDzpEeSHQvuGSBvywA" name="imag">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        </ownedAttribute>
+      </packagedElement>
+      <packagedElement xmi:type="uml:DataType" xmi:id="_Rg6ewDzoEeSHQvuGSBvywA" name="ReactivePower">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_c8OrgDzoEeSHQvuGSBvywA" name="real">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_wXmCkDzpEeSHQvuGSBvywA" name="imag">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        </ownedAttribute>
+      </packagedElement>
+      <packagedElement xmi:type="uml:DataType" xmi:id="_fPsGcDzpEeSHQvuGSBvywA" name="ApparentPower">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_npZjYDzpEeSHQvuGSBvywA" name="active" type="_N1JXoDzoEeSHQvuGSBvywA"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_qOPesDzpEeSHQvuGSBvywA" name="reactive" type="_Rg6ewDzoEeSHQvuGSBvywA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:DataType" xmi:id="_guj4MDzpEeSHQvuGSBvywA" name="Voltage">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_yqvJ4DzpEeSHQvuGSBvywA" name="real">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_z81D4DzpEeSHQvuGSBvywA" name="imag">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        </ownedAttribute>
+      </packagedElement>
+      <packagedElement xmi:type="uml:DataType" xmi:id="__ZdfQDzpEeSHQvuGSBvywA" name="Resistance">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_DU8dYDzqEeSHQvuGSBvywA" name="value">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        </ownedAttribute>
+      </packagedElement>
+      <packagedElement xmi:type="uml:DataType" xmi:id="_AGBDQDzqEeSHQvuGSBvywA" name="Reactance">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_Gs3bcDzqEeSHQvuGSBvywA" name="value">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        </ownedAttribute>
+      </packagedElement>
+      <packagedElement xmi:type="uml:DataType" xmi:id="_g4hIoDztEeSHQvuGSBvywA" name="AngleDegrees">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_kZKk4DztEeSHQvuGSBvywA" name="value">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        </ownedAttribute>
+      </packagedElement>
+      <packagedElement xmi:type="uml:DataType" xmi:id="_tVdxgDztEeSHQvuGSBvywA" name="Susceptance">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_xV12sDztEeSHQvuGSBvywA" name="value">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        </ownedAttribute>
+      </packagedElement>
+      <packagedElement xmi:type="uml:DataType" xmi:id="_usufYDztEeSHQvuGSBvywA" name="Conductance">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_1ku5ADztEeSHQvuGSBvywA" name="value">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        </ownedAttribute>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Enumeration" xmi:id="_AqJA4AtOEeSzb8IuUnmicA" name="WindingConnection">
+        <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_-hsmUAtQEeSzb8IuUnmicA" name="Delta"/>
+        <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_BuJ7QAtREeSzb8IuUnmicA" name="Star"/>
+        <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_D7ptkAtREeSzb8IuUnmicA" name="StarN"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Enumeration" xmi:id="_IMXGEAtXEeSzb8IuUnmicA" name="PhaseCode">
+        <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_OMET0AtZEeSzb8IuUnmicA" name="ABCN"/>
+        <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_O3jg0AtZEeSzb8IuUnmicA" name="ABC"/>
+        <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_PcrAEAtZEeSzb8IuUnmicA" name="AB"/>
+        <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_P_6QAAtZEeSzb8IuUnmicA" name="BC"/>
+        <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_QkLasAtZEeSzb8IuUnmicA" name="AC"/>
+        <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_RNOXsAtZEeSzb8IuUnmicA" name="A"/>
+        <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_Ro9RcAtZEeSzb8IuUnmicA" name="B"/>
+        <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_SFKsUAtZEeSzb8IuUnmicA" name="C"/>
+        <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_SqaucAtZEeSzb8IuUnmicA" name="N"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Enumeration" xmi:id="_qvarkAdTEeSbX4kOnJ7r7w" name="RotorKind">
+        <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_zzFEcAdTEeSbX4kOnJ7r7w" name="roundRotor"/>
+        <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_1d5AcAdTEeSbX4kOnJ7r7w" name="silentPole"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Enumeration" xmi:id="_4pyUsAdTEeSbX4kOnJ7r7w" name="SynchronousMachineKind">
+        <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="__3DMoAdTEeSbX4kOnJ7r7w" name="generator"/>
+        <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_BK294AdUEeSbX4kOnJ7r7w" name="condenser"/>
+        <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_CAb7AAdUEeSbX4kOnJ7r7w" name="motor"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Enumeration" xmi:id="_UIVNICIyEeSzo75hJLGG8g" name="SynchronousMachineOperatingMode">
+        <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_eo4awCIyEeSzo75hJLGG8g" name="generator"/>
+        <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_f6Ot4CIyEeSzo75hJLGG8g" name="condenser"/>
+        <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_gs4S0CIyEeSzo75hJLGG8g" name="motor"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_aArOcDzqEeSHQvuGSBvywA" name="PerCent">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_eWR8wDzqEeSHQvuGSBvywA" name="value">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_bTFRgDzqEeSHQvuGSBvywA" name="PerUnit">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_f9i1gDzqEeSHQvuGSBvywA" name="value">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_oujT8DzxEeSHQvuGSBvywA" name="Seconds">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_tGT-YDzxEeSHQvuGSBvywA" name="value">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_IWVd4F4LEeSihKqB0E2mOQ" name="svPf_tl_2" memberEnd="_IWVd4V4LEeSihKqB0E2mOQ _IWUPwF4LEeSihKqB0E2mOQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_IWVd4V4LEeSihKqB0E2mOQ" name="svPowerFlow" type="_7-NA4PY-EeOEH4-6XGzlMA" association="_IWVd4F4LEeSihKqB0E2mOQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_IWVd4l4LEeSihKqB0E2mOQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_IWVd414LEeSihKqB0E2mOQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_IWUPwF4LEeSihKqB0E2mOQ" name="terminal" type="_CjSisPY4EeOEH4-6XGzlMA" association="_IWVd4F4LEeSihKqB0E2mOQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_IWUPwV4LEeSihKqB0E2mOQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_IWUPwl4LEeSihKqB0E2mOQ" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_YdNa0F4LEeSihKqB0E2mOQ" name="svV_tn_2" memberEnd="_YdNa0V4LEeSihKqB0E2mOQ _YdMzwF4LEeSihKqB0E2mOQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_YdNa0V4LEeSihKqB0E2mOQ" name="svVoltage" type="_iydKIPY-EeOEH4-6XGzlMA" association="_YdNa0F4LEeSihKqB0E2mOQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_YdNa0l4LEeSihKqB0E2mOQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_YdNa014LEeSihKqB0E2mOQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_YdMzwF4LEeSihKqB0E2mOQ" name="topologicalNode" type="_sryD4PY3EeOEH4-6XGzlMA" association="_YdNa0F4LEeSihKqB0E2mOQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_YdMzwV4LEeSihKqB0E2mOQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_YdMzwl4LEeSihKqB0E2mOQ" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_p5G4EGWtEeSezdX43-Picg" name="svPF_t_3" memberEnd="_p5G4EWWtEeSezdX43-Picg _p5FC4GWtEeSezdX43-Picg">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_p5G4EWWtEeSezdX43-Picg" name="svPowerFlow" type="_7-NA4PY-EeOEH4-6XGzlMA" association="_p5G4EGWtEeSezdX43-Picg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_p5G4EmWtEeSezdX43-Picg" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_p5G4E2WtEeSezdX43-Picg" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_p5FC4GWtEeSezdX43-Picg" name="terminal" type="_CjSisPY4EeOEH4-6XGzlMA" association="_p5G4EGWtEeSezdX43-Picg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_p5FC4WWtEeSezdX43-Picg" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_p5FC4mWtEeSezdX43-Picg" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="_TB6J4AdSEeSbX4kOnJ7r7w" name="Line">
+    <packagedElement xmi:type="uml:Class" xmi:id="_RSNqsPY3EeOEH4-6XGzlMA" name="ACLineSegment">
+      <generalization xmi:type="uml:Generalization" xmi:id="_ELaXEPY4EeOEH4-6XGzlMA" general="_STXlsPY3EeOEH4-6XGzlMA"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_YFkCQB1REeSpSK4L94uuOg" general="_STXlsPY3EeOEH4-6XGzlMA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_e6kWwPY3EeOEH4-6XGzlMA" name="r" visibility="public" type="__ZdfQDzpEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_fSBNcPY3EeOEH4-6XGzlMA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_fSCbkPY3EeOEH4-6XGzlMA" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_fSE30PY3EeOEH4-6XGzlMA">
+          <value xsi:nil="true"/>
+        </defaultValue>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_kN__QPY3EeOEH4-6XGzlMA" name="x" visibility="public" type="_AGBDQDzqEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_kst7kPY3EeOEH4-6XGzlMA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ksvJsPY3EeOEH4-6XGzlMA" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_kswX0PY3EeOEH4-6XGzlMA">
+          <value xsi:nil="true"/>
+        </defaultValue>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_ktVmoPY3EeOEH4-6XGzlMA" name="bch" visibility="public" type="_tVdxgDztEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_k5GKsPY3EeOEH4-6XGzlMA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_k5HY0PY3EeOEH4-6XGzlMA" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_k5JOAPY3EeOEH4-6XGzlMA">
+          <value xsi:nil="true"/>
+        </defaultValue>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_Bk5V4PY6EeOEH4-6XGzlMA" name="gch" visibility="public" type="_usufYDztEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_TFjwQPY6EeOEH4-6XGzlMA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_TFkXUPY6EeOEH4-6XGzlMA" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_TFmMgPY6EeOEH4-6XGzlMA">
+          <value xsi:nil="true"/>
+        </defaultValue>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Port" xmi:id="_puxYcA5aEeSpoKADt1tVBA" name="t1" type="_CjSisPY4EeOEH4-6XGzlMA" aggregation="composite"/>
+      <ownedAttribute xmi:type="uml:Port" xmi:id="_r2hvIA5aEeSpoKADt1tVBA" name="t2" type="_CjSisPY4EeOEH4-6XGzlMA" aggregation="composite"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_STXlsPY3EeOEH4-6XGzlMA" name="Conductor">
+      <generalization xmi:type="uml:Generalization" xmi:id="_HEKs4PY4EeOEH4-6XGzlMA" general="__3d1oPY3EeOEH4-6XGzlMA"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_Xhj9UB1REeSpSK4L94uuOg" general="__3d1oPY3EeOEH4-6XGzlMA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_8ggtQBNJEeSndPGoVx7-lg" name="length">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ASMPIBNKEeSndPGoVx7-lg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ASNdQBNKEeSndPGoVx7-lg" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_KEFaoPY4EeOEH4-6XGzlMA" name="ce_bv_1" memberEnd="_KEFaofY4EeOEH4-6XGzlMA _KEEMgPY4EeOEH4-6XGzlMA">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_KEFaofY4EeOEH4-6XGzlMA" name="conductingEquipment" type="__3d1oPY3EeOEH4-6XGzlMA" association="_KEFaoPY4EeOEH4-6XGzlMA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_KEFaovY4EeOEH4-6XGzlMA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_KEFao_Y4EeOEH4-6XGzlMA" value="*"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_m3uIoPY5EeOEH4-6XGzlMA" name="ce_tl_1" memberEnd="_m3uIofY5EeOEH4-6XGzlMA _m3s6gPY5EeOEH4-6XGzlMA" navigableOwnedEnd="_m3uIofY5EeOEH4-6XGzlMA">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_m3uIofY5EeOEH4-6XGzlMA" name="terminal" type="_CjSisPY4EeOEH4-6XGzlMA" association="_m3uIoPY5EeOEH4-6XGzlMA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m3uIovY5EeOEH4-6XGzlMA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m3uIo_Y5EeOEH4-6XGzlMA" value="*"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_m3s6gPY5EeOEH4-6XGzlMA" name="conductingEquipment" type="__3d1oPY3EeOEH4-6XGzlMA" association="_m3uIoPY5EeOEH4-6XGzlMA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m3s6gfY5EeOEH4-6XGzlMA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m3s6gvY5EeOEH4-6XGzlMA" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_r338oDjQEeSjX9OdUzDqSQ" name="acLS_T" memberEnd="_r338oTjQEeSjX9OdUzDqSQ _r33VkDjQEeSjX9OdUzDqSQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_r338oTjQEeSjX9OdUzDqSQ" name="aCLineSegment" type="_RSNqsPY3EeOEH4-6XGzlMA" association="_r338oDjQEeSjX9OdUzDqSQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_r338ojjQEeSjX9OdUzDqSQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_r338ozjQEeSjX9OdUzDqSQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_r33VkDjQEeSjX9OdUzDqSQ" name="terminal" type="_CjSisPY4EeOEH4-6XGzlMA" aggregation="shared" association="_r338oDjQEeSjX9OdUzDqSQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_r33VkTjQEeSjX9OdUzDqSQ" value="2"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_r33VkjjQEeSjX9OdUzDqSQ" value="2"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_58sfIDp5EeS7Sdxg4o-VNw" name="PerLenghtSequenceImpedance">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_-r4yIDp5EeS7Sdxg4o-VNw" name="r" type="__ZdfQDzpEeSHQvuGSBvywA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="__4u_wDp5EeS7Sdxg4o-VNw" name="x" type="_AGBDQDzqEeSHQvuGSBvywA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_CVn48Dp6EeS7Sdxg4o-VNw" name="bch" type="_tVdxgDztEeSHQvuGSBvywA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_IK31EDp6EeS7Sdxg4o-VNw" name="gch" type="_usufYDztEeSHQvuGSBvywA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_h8yT8Dp6EeS7Sdxg4o-VNw" name="plsi_acls_1" memberEnd="_h8yT8Tp6EeS7Sdxg4o-VNw _h8wewDp6EeS7Sdxg4o-VNw">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_h8yT8Tp6EeS7Sdxg4o-VNw" name="perLenghtSequenceImpedance" type="_58sfIDp5EeS7Sdxg4o-VNw" association="_h8yT8Dp6EeS7Sdxg4o-VNw">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_h8yT8jp6EeS7Sdxg4o-VNw"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_h8yT8zp6EeS7Sdxg4o-VNw" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_h8wewDp6EeS7Sdxg4o-VNw" name="aCLineSegment" type="_RSNqsPY3EeOEH4-6XGzlMA" association="_h8yT8Dp6EeS7Sdxg4o-VNw">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_h8wewTp6EeS7Sdxg4o-VNw"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_h8wewjp6EeS7Sdxg4o-VNw" value="*"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_HeSMwFnzEeSRWeM5o6fz_g" name="acls_t_2" memberEnd="_HeSMwVnzEeSRWeM5o6fz_g _HeRlsFnzEeSRWeM5o6fz_g">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_HeSMwVnzEeSRWeM5o6fz_g" name="aCLineSegment" type="_RSNqsPY3EeOEH4-6XGzlMA" association="_HeSMwFnzEeSRWeM5o6fz_g">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_HeSMwlnzEeSRWeM5o6fz_g" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_HeSMw1nzEeSRWeM5o6fz_g" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_HeRlsFnzEeSRWeM5o6fz_g" name="terminal" type="_CjSisPY4EeOEH4-6XGzlMA" aggregation="shared" association="_HeSMwFnzEeSRWeM5o6fz_g">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_HeRlsVnzEeSRWeM5o6fz_g" value="2"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_HeRlslnzEeSRWeM5o6fz_g" value="2"/>
+      </ownedEnd>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="_kKEksAdSEeSbX4kOnJ7r7w" name="Machine">
+    <packagedElement xmi:type="uml:Class" xmi:id="_z2rVkAdUEeSbX4kOnJ7r7w" name="RotatingMachine">
+      <generalization xmi:type="uml:Generalization" xmi:id="_FeRkwB1WEeSpSK4L94uuOg" general="_uGaqwBf1EeS2famAvgL40A"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_67Z8kAdUEeSbX4kOnJ7r7w" name="p" type="_N1JXoDzoEeSHQvuGSBvywA">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_67Z8kQdUEeSbX4kOnJ7r7w" annotatedElement="_67Z8kAdUEeSbX4kOnJ7r7w"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_BAaUgAdsEeS_dYOffMZFVg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_BAbioAdsEeS_dYOffMZFVg" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_Ar7wwAdVEeSbX4kOnJ7r7w" name="q" type="_Rg6ewDzoEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Bdn08AdsEeS_dYOffMZFVg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_BdocAAdsEeS_dYOffMZFVg" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_FWliAAdVEeSbX4kOnJ7r7w" name="ratedPowerFactor">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_B3z2kAdsEeS_dYOffMZFVg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_B31EsAdsEeS_dYOffMZFVg" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_PRJGoAdVEeSbX4kOnJ7r7w" name="ratedS" type="_fPsGcDzpEeSHQvuGSBvywA">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_PRJGoQdVEeSbX4kOnJ7r7w" annotatedElement="_PRJGoAdVEeSbX4kOnJ7r7w">
+          <body>ApparentPower</body>
+        </ownedComment>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_CUzUkAdsEeS_dYOffMZFVg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_CUz7oAdsEeS_dYOffMZFVg" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_Rb8xUAdVEeSbX4kOnJ7r7w" name="ratedU" type="_guj4MDzpEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Cydg8AdsEeS_dYOffMZFVg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_CyevEAdsEeS_dYOffMZFVg" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_qzKEoAdqEeS_dYOffMZFVg" name="SynchronousMachine">
+      <generalization xmi:type="uml:Generalization" xmi:id="_Sn0skAdrEeS_dYOffMZFVg" general="_z2rVkAdUEeSbX4kOnJ7r7w"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_izVM8Bf1EeS2famAvgL40A" general="_z2rVkAdUEeSbX4kOnJ7r7w"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_N6sNQCxFEeSrv700Aj0ETQ" general="_z2rVkAdUEeSbX4kOnJ7r7w"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_0UG2cAdqEeS_dYOffMZFVg" name="r" type="__ZdfQDzpEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_78VWoAdrEeS_dYOffMZFVg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_78V9sAdrEeS_dYOffMZFVg" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_2ieygAdqEeS_dYOffMZFVg" name="r0" visibility="public">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_8izgwAdrEeS_dYOffMZFVg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_8i0u4AdrEeS_dYOffMZFVg" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="__loWYB1VEeSpSK4L94uuOg">
+          <value xsi:nil="true"/>
+        </defaultValue>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_50qU8AdqEeS_dYOffMZFVg" name="r2">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_9B0YAAdrEeS_dYOffMZFVg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_9B0_EAdrEeS_dYOffMZFVg" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_974B8AdqEeS_dYOffMZFVg" name="x" type="_AGBDQDzqEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_9jm2cAdrEeS_dYOffMZFVg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_9jndgAdrEeS_dYOffMZFVg" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="__jbOkAdqEeS_dYOffMZFVg" name="x0">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_-HwsYAdrEeS_dYOffMZFVg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_-HxTcAdrEeS_dYOffMZFVg" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_Au-bsAdrEeS_dYOffMZFVg" name="x2">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_-lYcgAdrEeS_dYOffMZFVg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_-lZDkAdrEeS_dYOffMZFVg" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_E3_fgAdrEeS_dYOffMZFVg" name="type" type="_4pyUsAdTEeSbX4kOnJ7r7w">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="__7EdEAdrEeS_dYOffMZFVg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="__7FEIAdrEeS_dYOffMZFVg" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Port" xmi:id="_ZyrIIA5aEeSpoKADt1tVBA" name="t1" type="_CjSisPY4EeOEH4-6XGzlMA" aggregation="composite"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_cbdy4CIwEeSzo75hJLGG8g" name="maxQ" type="_Rg6ewDzoEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_qY9BcCIwEeSzo75hJLGG8g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_qY9ogCIwEeSzo75hJLGG8g" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_dffbsCIwEeSzo75hJLGG8g" name="minQ" type="_Rg6ewDzoEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_sOhb8CIwEeSzo75hJLGG8g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_sOiDACIwEeSzo75hJLGG8g" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_yCYQ8CIwEeSzo75hJLGG8g" name="qPercent" type="_aArOcDzqEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m5HyoCIyEeSzo75hJLGG8g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m5JAwCIyEeSzo75hJLGG8g" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_Lo9iADzqEeSHQvuGSBvywA" name="maxU" type="_guj4MDzpEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_pg73UDzqEeSHQvuGSBvywA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_pg9FcDzqEeSHQvuGSBvywA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_M2XwUDzqEeSHQvuGSBvywA" name="minU" type="_guj4MDzpEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_p8i1QDzqEeSHQvuGSBvywA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_p8kDYDzqEeSHQvuGSBvywA" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_f0uLsAdrEeS_dYOffMZFVg" name="RotatingMachineDynamics">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_t2rDgAdrEeS_dYOffMZFVg" name="damping">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_G71xIAdsEeS_dYOffMZFVg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_G72YMAdsEeS_dYOffMZFVg" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_vRdmgAdrEeS_dYOffMZFVg" name="inertia">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_HZYBsAdsEeS_dYOffMZFVg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_HZYowAdsEeS_dYOffMZFVg" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_xO7YwAdrEeS_dYOffMZFVg" name="saturationFactor">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_HzlRcAdsEeS_dYOffMZFVg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Hzl4gAdsEeS_dYOffMZFVg" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_2JRL0AdrEeS_dYOffMZFVg" name="statorLeakagaReactance">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_NKsgEAdsEeS_dYOffMZFVg" annotatedElement="_2JRL0AdrEeS_dYOffMZFVg">
+          <body>per unit</body>
+        </ownedComment>
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_JKQwgAdsEeS_dYOffMZFVg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_JKRXkAdsEeS_dYOffMZFVg" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_6QuJYAdrEeS_dYOffMZFVg" name="statorResistance">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_MFi14AdsEeS_dYOffMZFVg" annotatedElement="_6QuJYAdrEeS_dYOffMZFVg">
+          <body>per unit</body>
+        </ownedComment>
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_JytQkAdsEeS_dYOffMZFVg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_JyuesAdsEeS_dYOffMZFVg" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_gttpMAdrEeS_dYOffMZFVg" name="SynchronousMachineDynamics">
+      <generalization xmi:type="uml:Generalization" xmi:id="_fyFAAAduEeS_dYOffMZFVg" general="_f0uLsAdrEeS_dYOffMZFVg"/>
+      <ownedBehavior xmi:type="uml:FunctionBehavior" xmi:id="_7MzhsAdsEeS_dYOffMZFVg" name="CreateDynamics" body="">
+        <language>JAVA</language>
+      </ownedBehavior>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_hsgMsAdrEeS_dYOffMZFVg" name="SynchronousMachineDetailed">
+      <generalization xmi:type="uml:Generalization" xmi:id="_hg__8AduEeS_dYOffMZFVg" general="_gttpMAdrEeS_dYOffMZFVg"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_eqeUMAdtEeS_dYOffMZFVg" name="efdBaseRatio">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_26zZoAdvEeS_dYOffMZFVg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_260AsAdvEeS_dYOffMZFVg" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_hN-ywAdtEeS_dYOffMZFVg" name="ifdBaseValue">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_3ZTTgAdvEeS_dYOffMZFVg" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_3ZUhoAdvEeS_dYOffMZFVg" value="*"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_ie22sAdrEeS_dYOffMZFVg" name="SynchronousMachineTimeConstantReactance">
+      <generalization xmi:type="uml:Generalization" xmi:id="_iB_0MAduEeS_dYOffMZFVg" general="_hsgMsAdrEeS_dYOffMZFVg"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_tpWuUAdtEeS_dYOffMZFVg" name="rotorType" type="_qvarkAdTEeSbX4kOnJ7r7w">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_OnKzMAduEeS_dYOffMZFVg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_OnMBUAduEeS_dYOffMZFVg" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_1luH8AdtEeS_dYOffMZFVg" name="xDirectSync">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_PIsy8AduEeS_dYOffMZFVg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_PItaAAduEeS_dYOffMZFVg" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_4HW-QAdtEeS_dYOffMZFVg" name="xDirectTrans">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Pgp_8AduEeS_dYOffMZFVg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_PgqnAAduEeS_dYOffMZFVg" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_6t8mAAdtEeS_dYOffMZFVg" name="xDirectSubtrans">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_P4J58AduEeS_dYOffMZFVg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_P4KhAAduEeS_dYOffMZFVg" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_9UZD0AdtEeS_dYOffMZFVg" name="xQuadSync">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_QRBF4AduEeS_dYOffMZFVg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_QRBs8AduEeS_dYOffMZFVg" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_AAAVgAduEeS_dYOffMZFVg" name="xQuadTrans">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Q-GOUAduEeS_dYOffMZFVg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Q-HccAduEeS_dYOffMZFVg" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_DJnx0AduEeS_dYOffMZFVg" name="xQuadSubtrans">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_RY5T8AduEeS_dYOffMZFVg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_RY6iEAduEeS_dYOffMZFVg" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_kikTgAduEeS_dYOffMZFVg" name="syM_syMD_1" memberEnd="_kikTgQduEeS_dYOffMZFVg _kiieUAduEeS_dYOffMZFVg" navigableOwnedEnd="_kikTgQduEeS_dYOffMZFVg">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_kikTgQduEeS_dYOffMZFVg" name="synchronousMachineDynamics" type="_gttpMAdrEeS_dYOffMZFVg" association="_kikTgAduEeS_dYOffMZFVg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_kikTggduEeS_dYOffMZFVg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_kikTgwduEeS_dYOffMZFVg" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_kiieUAduEeS_dYOffMZFVg" name="synchronousMachine" type="_qzKEoAdqEeS_dYOffMZFVg" association="_kikTgAduEeS_dYOffMZFVg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_kiieUQduEeS_dYOffMZFVg" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_kiieUgduEeS_dYOffMZFVg" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_l4H_0Bx4EeSF8vNb3iizTQ" name="rm_gu_1" memberEnd="_l4H_0Rx4EeSF8vNb3iizTQ _l4GxsBx4EeSF8vNb3iizTQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_l4H_0Rx4EeSF8vNb3iizTQ" name="synchronousMachine" type="_z2rVkAdUEeSbX4kOnJ7r7w" association="_l4H_0Bx4EeSF8vNb3iizTQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_l4H_0hx4EeSF8vNb3iizTQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_l4H_0xx4EeSF8vNb3iizTQ" value="*"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_l4GxsBx4EeSF8vNb3iizTQ" name="generatingUnit" type="_8Hc-MBx3EeSF8vNb3iizTQ" association="_l4H_0Bx4EeSF8vNb3iizTQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_l4GxsRx4EeSF8vNb3iizTQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_l4Gxshx4EeSF8vNb3iizTQ" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_uGaqwBf1EeS2famAvgL40A" name="RegulatingCondEq">
+      <generalization xmi:type="uml:Generalization" xmi:id="_GP2ysB1WEeSpSK4L94uuOg" general="__3d1oPY3EeOEH4-6XGzlMA"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_ZYVhsB8SEeSAS9xlUEy3FQ" general="__3d1oPY3EeOEH4-6XGzlMA"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_pE21kCkxEeSksdn6tN8Arw" general="__3d1oPY3EeOEH4-6XGzlMA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_arc5UCksEeSksdn6tN8Arw" name="EnergySource">
+      <generalization xmi:type="uml:Generalization" xmi:id="_mh2GQCkxEeSksdn6tN8Arw" general="__3d1oPY3EeOEH4-6XGzlMA"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_cR1yIDc_EeSf_KwyUN8Txw" general="__3d1oPY3EeOEH4-6XGzlMA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_dmtJgCksEeSksdn6tN8Arw" name="nominalVoltage" type="_aAeegPY7EeOEH4-6XGzlMA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_t0JBcCksEeSksdn6tN8Arw"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_t0JogCksEeSksdn6tN8Arw" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_gew7wCksEeSksdn6tN8Arw" name="r">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_tSj-YCksEeSksdn6tN8Arw"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_tSklcCksEeSksdn6tN8Arw" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_g8-hwCksEeSksdn6tN8Arw" name="r0">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_spl54CksEeSksdn6tN8Arw"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_spmg8CksEeSksdn6tN8Arw" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_hVJxMCksEeSksdn6tN8Arw" name="rn">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_v7UwYCksEeSksdn6tN8Arw"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_v7VXcCksEeSksdn6tN8Arw" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_hvPFICksEeSksdn6tN8Arw" name="voltageAngle">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zfL4sCksEeSksdn6tN8Arw"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_zfNG0CksEeSksdn6tN8Arw" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_iJafsCksEeSksdn6tN8Arw" name="voltageMagnitude">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_1qDNwCksEeSksdn6tN8Arw"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_1qD00CksEeSksdn6tN8Arw" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_igwosCksEeSksdn6tN8Arw" name="x">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_3TR1YCksEeSksdn6tN8Arw"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_3TSccCksEeSksdn6tN8Arw" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_i8ErsCksEeSksdn6tN8Arw" name="x0">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_5S1SUCksEeSksdn6tN8Arw"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_5S15YCksEeSksdn6tN8Arw" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_jpUzQCksEeSksdn6tN8Arw" name="xn">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6xmWYCksEeSksdn6tN8Arw"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6xm9cCksEeSksdn6tN8Arw" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_3l9nMCk0EeSksdn6tN8Arw" name="activePower" type="_aAeegPY7EeOEH4-6XGzlMA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_54o0cCk0EeSksdn6tN8Arw"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_54pbgCk0EeSksdn6tN8Arw" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_7MV4ACk0EeSksdn6tN8Arw" name="reactivePower" type="_aAeegPY7EeOEH4-6XGzlMA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_C2AYECk1EeSksdn6tN8Arw"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_C2BmMCk1EeSksdn6tN8Arw" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_YRzngCxEEeSrv700Aj0ETQ" name="sm_t_1" memberEnd="_YRzngSxEEeSrv700Aj0ETQ _YRyZYCxEEeSrv700Aj0ETQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_YRzngSxEEeSrv700Aj0ETQ" name="synchronousMachine" type="_qzKEoAdqEeS_dYOffMZFVg" association="_YRzngCxEEeSrv700Aj0ETQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_YRzngixEEeSrv700Aj0ETQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_YRzngyxEEeSrv700Aj0ETQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_YRyZYCxEEeSrv700Aj0ETQ" name="terminal" type="_CjSisPY4EeOEH4-6XGzlMA" association="_YRzngCxEEeSrv700Aj0ETQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_YRyZYSxEEeSrv700Aj0ETQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_YRyZYixEEeSrv700Aj0ETQ" value="*"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_olzacCxEEeSrv700Aj0ETQ" name="sm_t_2" memberEnd="_olzacSxEEeSrv700Aj0ETQ _olyzYCxEEeSrv700Aj0ETQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_olzacSxEEeSrv700Aj0ETQ" name="synchronousMachine" type="_qzKEoAdqEeS_dYOffMZFVg" association="_olzacCxEEeSrv700Aj0ETQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_olzacixEEeSrv700Aj0ETQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_olzacyxEEeSrv700Aj0ETQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_olyzYCxEEeSrv700Aj0ETQ" name="terminal" type="_CjSisPY4EeOEH4-6XGzlMA" association="_olzacCxEEeSrv700Aj0ETQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_olyzYSxEEeSrv700Aj0ETQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_olyzYixEEeSrv700Aj0ETQ" value="*"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_rJdC8CxEEeSrv700Aj0ETQ" name="rm_t_1" memberEnd="_rJdC8SxEEeSrv700Aj0ETQ _rJcb4CxEEeSrv700Aj0ETQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_rJdC8SxEEeSrv700Aj0ETQ" name="rotatingMachine" type="_z2rVkAdUEeSbX4kOnJ7r7w" association="_rJdC8CxEEeSrv700Aj0ETQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_rJdC8ixEEeSrv700Aj0ETQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_rJdC8yxEEeSrv700Aj0ETQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_rJcb4CxEEeSrv700Aj0ETQ" name="terminal" type="_CjSisPY4EeOEH4-6XGzlMA" association="_rJdC8CxEEeSrv700Aj0ETQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_rJcb4SxEEeSrv700Aj0ETQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_rJcb4ixEEeSrv700Aj0ETQ" value="*"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_Q4CIICxFEeSrv700Aj0ETQ" name="sm_cn_1" memberEnd="_Q4CIISxFEeSrv700Aj0ETQ _Q4BhECxFEeSrv700Aj0ETQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_Q4CIISxFEeSrv700Aj0ETQ" name="synchronousMachine" type="_qzKEoAdqEeS_dYOffMZFVg" association="_Q4CIICxFEeSrv700Aj0ETQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Q4CIIixFEeSrv700Aj0ETQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Q4CIIyxFEeSrv700Aj0ETQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_Q4BhECxFEeSrv700Aj0ETQ" name="connectivityNode" type="_w0_BoBNGEeSndPGoVx7-lg" association="_Q4CIICxFEeSrv700Aj0ETQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Q4BhESxFEeSrv700Aj0ETQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Q4BhEixFEeSrv700Aj0ETQ" value="*"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_lGP30DjQEeSjX9OdUzDqSQ" name="sM_T" memberEnd="_lGP30TjQEeSjX9OdUzDqSQ _lGPQwDjQEeSjX9OdUzDqSQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_lGP30TjQEeSjX9OdUzDqSQ" name="synchronousMachine" type="_qzKEoAdqEeS_dYOffMZFVg" association="_lGP30DjQEeSjX9OdUzDqSQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_lGP30jjQEeSjX9OdUzDqSQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_lGP30zjQEeSjX9OdUzDqSQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_lGPQwDjQEeSjX9OdUzDqSQ" name="terminal" type="_CjSisPY4EeOEH4-6XGzlMA" aggregation="shared" association="_lGP30DjQEeSjX9OdUzDqSQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_lGPQwTjQEeSjX9OdUzDqSQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_lGPQwjjQEeSjX9OdUzDqSQ" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_Acc-MFnyEeSRWeM5o6fz_g" name="sM_t_2" memberEnd="_Acc-MVnyEeSRWeM5o6fz_g _AcbwEFnyEeSRWeM5o6fz_g">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_Acc-MVnyEeSRWeM5o6fz_g" name="synchronousMachine" type="_qzKEoAdqEeS_dYOffMZFVg" association="_Acc-MFnyEeSRWeM5o6fz_g">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Acc-MlnyEeSRWeM5o6fz_g" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Acc-M1nyEeSRWeM5o6fz_g" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_AcbwEFnyEeSRWeM5o6fz_g" name="terminal" type="_CjSisPY4EeOEH4-6XGzlMA" aggregation="shared" association="_Acc-MFnyEeSRWeM5o6fz_g">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_AcbwEVnyEeSRWeM5o6fz_g" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_AcbwElnyEeSRWeM5o6fz_g" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="_OSvFMAd3EeS_dYOffMZFVg" name="Transformer">
+    <packagedElement xmi:type="uml:Class" xmi:id="_9KC-QAtNEeSzb8IuUnmicA" name="PowerTransformer">
+      <generalization xmi:type="uml:Generalization" xmi:id="_-Xs70AtbEeSzb8IuUnmicA" general="__3d1oPY3EeOEH4-6XGzlMA"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_gMf88Bx8EeSF8vNb3iizTQ" general="__3d1oPY3EeOEH4-6XGzlMA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_CLnv0AtQEeSzb8IuUnmicA" name="beforeShCircuitHighestOperatingCurrent" visibility="public" type="_Z4_VcCI4EeSzo75hJLGG8g">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_XgvTQAtQEeSzb8IuUnmicA" annotatedElement="_CLnv0AtQEeSzb8IuUnmicA">
+          <body>Highest current value before a short circuit</body>
+        </ownedComment>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_MB6QwAtWEeSzb8IuUnmicA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_MB630AtWEeSzb8IuUnmicA" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_oPU-IDztEeSHQvuGSBvywA">
+          <value xsi:nil="true"/>
+        </defaultValue>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_IPTwkAtQEeSzb8IuUnmicA" name="beforeShCircuitHighestOperatingVoltage" type="_guj4MDzpEeSHQvuGSBvywA">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_WQGx0AtQEeSzb8IuUnmicA" annotatedElement="_IPTwkAtQEeSzb8IuUnmicA">
+          <body>Highest voltage value before a short circuit</body>
+        </ownedComment>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_NV6PQAtWEeSzb8IuUnmicA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_NV62UAtWEeSzb8IuUnmicA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_LwyTQAtQEeSzb8IuUnmicA" name="beforeShortCircuitAnglePf" type="_g4hIoDztEeSHQvuGSBvywA">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_Rb4N0AtQEeSzb8IuUnmicA" annotatedElement="_LwyTQAtQEeSzb8IuUnmicA">
+          <body>Highest angle or power factor before short circuit</body>
+        </ownedComment>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Os4pQAtWEeSzb8IuUnmicA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Os53YAtWEeSzb8IuUnmicA" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_GYoNsAtOEeSzb8IuUnmicA" name="PowerTransformerEnd">
+      <generalization xmi:type="uml:Generalization" xmi:id="_IDedkAtcEeSzb8IuUnmicA" general="_HNy7IAtOEeSzb8IuUnmicA"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_2hoIsCFaEeSIqc4hRTPcXA" general="_HNy7IAtOEeSzb8IuUnmicA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_tp2fcAtQEeSzb8IuUnmicA" name="b" type="_tVdxgDztEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_KyYU0AtREeSzb8IuUnmicA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_KyY74AtREeSzb8IuUnmicA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_wHlGIAtQEeSzb8IuUnmicA" name="g" type="_usufYDztEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_LRVhsAtREeSzb8IuUnmicA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_LRWIwAtREeSzb8IuUnmicA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_z05FYAtQEeSzb8IuUnmicA" name="connectionKind" type="_AqJA4AtOEeSzb8IuUnmicA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_HCfisAtREeSzb8IuUnmicA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_HCgw0AtREeSzb8IuUnmicA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_1nymYAtQEeSzb8IuUnmicA" name="r" visibility="public" type="__ZdfQDzpEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_L1uBIAtREeSzb8IuUnmicA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_L1vPQAtREeSzb8IuUnmicA" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_GDOrwDzuEeSHQvuGSBvywA">
+          <value xsi:nil="true"/>
+        </defaultValue>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_3RUwAAtQEeSzb8IuUnmicA" name="x" visibility="public" type="_AGBDQDzqEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_MWOGIAtREeSzb8IuUnmicA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_MWOtMAtREeSzb8IuUnmicA" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_GO_P4AtWEeSzb8IuUnmicA">
+          <value xsi:nil="true"/>
+        </defaultValue>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_492jQAtQEeSzb8IuUnmicA" name="ratedS" type="_fPsGcDzpEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_M1NIMAtREeSzb8IuUnmicA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_M1NvQAtREeSzb8IuUnmicA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_6ip94AtQEeSzb8IuUnmicA" name="ratedU" visibility="public" type="_guj4MDzpEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_NQDRIAtREeSzb8IuUnmicA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_NQD4MAtREeSzb8IuUnmicA" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_OK9n4DzuEeSHQvuGSBvywA">
+          <value xsi:nil="true"/>
+        </defaultValue>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_HNy7IAtOEeSzb8IuUnmicA" name="TransformerEnd">
+      <generalization xmi:type="uml:Generalization" xmi:id="_bu15EDztEeSHQvuGSBvywA" general="_69ECgBf0EeS2famAvgL40A"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_aKNacAtREeSzb8IuUnmicA" name="endNumber">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_nZ_1gAtREeSzb8IuUnmicA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_naAckAtREeSzb8IuUnmicA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_dzB7QAtREeSzb8IuUnmicA" name="grounded">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_oLCQ4AtREeSzb8IuUnmicA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_oLC38AtREeSzb8IuUnmicA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_guUnsAtREeSzb8IuUnmicA" name="rground" type="__ZdfQDzpEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_otlkUAtREeSzb8IuUnmicA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_otmLYAtREeSzb8IuUnmicA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_iNi-wAtREeSzb8IuUnmicA" name="xground" type="_AGBDQDzqEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_pRC2sAtREeSzb8IuUnmicA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_pRDdwAtREeSzb8IuUnmicA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_YjhloBQGEeSkYPnNjZZOQQ" name="terminal" type="_CjSisPY4EeOEH4-6XGzlMA" association="_YjmeIBQGEeSkYPnNjZZOQQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_YjhloRQGEeSkYPnNjZZOQQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_YjhlohQGEeSkYPnNjZZOQQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_ffc18BQGEeSkYPnNjZZOQQ" name="baseVoltage" type="_qdzJYPY3EeOEH4-6XGzlMA" association="_ffddABQGEeSkYPnNjZZOQQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ffc18RQGEeSkYPnNjZZOQQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ffc18hQGEeSkYPnNjZZOQQ" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_AZ2ZwAtcEeSzb8IuUnmicA" name="pt_ptend_1" memberEnd="_AZ2ZwQtcEeSzb8IuUnmicA _AZ1ysAtcEeSzb8IuUnmicA">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_AZ2ZwQtcEeSzb8IuUnmicA" name="powerTransformer" type="_9KC-QAtNEeSzb8IuUnmicA" association="_AZ2ZwAtcEeSzb8IuUnmicA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_AZ2ZwgtcEeSzb8IuUnmicA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_AZ2ZwwtcEeSzb8IuUnmicA" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_AZ1ysAtcEeSzb8IuUnmicA" name="powerTransformerEnd" type="_GYoNsAtOEeSzb8IuUnmicA" association="_AZ2ZwAtcEeSzb8IuUnmicA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_AZ1ysQtcEeSzb8IuUnmicA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_AZ1ysgtcEeSzb8IuUnmicA" value="*"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_YjmeIBQGEeSkYPnNjZZOQQ" name="te_t-1" memberEnd="_YjmeIRQGEeSkYPnNjZZOQQ _YjhloBQGEeSkYPnNjZZOQQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_YjmeIRQGEeSkYPnNjZZOQQ" name="transformerEnd" type="_HNy7IAtOEeSzb8IuUnmicA" association="_YjmeIBQGEeSkYPnNjZZOQQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_YjmeIhQGEeSkYPnNjZZOQQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_YjmeIxQGEeSkYPnNjZZOQQ" value="*"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_ffddABQGEeSkYPnNjZZOQQ" name="te_bv_1" memberEnd="_ffddARQGEeSkYPnNjZZOQQ _ffc18BQGEeSkYPnNjZZOQQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_ffddARQGEeSkYPnNjZZOQQ" name="transformerEnd" type="_HNy7IAtOEeSzb8IuUnmicA" association="_ffddABQGEeSkYPnNjZZOQQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ffddAhQGEeSkYPnNjZZOQQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ffddAxQGEeSkYPnNjZZOQQ" value="*"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_sdAzACw4EeSrv700Aj0ETQ" name="pt_te" memberEnd="_sdAzASw4EeSrv700Aj0ETQ _sc-90Cw4EeSrv700Aj0ETQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_sc-90Cw4EeSrv700Aj0ETQ" name="powerTransformer" type="_9KC-QAtNEeSzb8IuUnmicA" association="_sdAzACw4EeSrv700Aj0ETQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_sc-90Sw4EeSrv700Aj0ETQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_sc-90iw4EeSrv700Aj0ETQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_sdAzASw4EeSrv700Aj0ETQ" name="transformerEnd" type="_HNy7IAtOEeSzb8IuUnmicA" association="_sdAzACw4EeSrv700Aj0ETQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_sdAzAiw4EeSrv700Aj0ETQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_sdAzAyw4EeSrv700Aj0ETQ" value="*"/>
+      </ownedEnd>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="_2Z2sgAwAEeSQ89BYBGDm-g" name="Load">
+    <packagedElement xmi:type="uml:Class" xmi:id="_J3NLIAwDEeSQ89BYBGDm-g" name="EnergyConsumer">
+      <generalization xmi:type="uml:Generalization" xmi:id="_a7eMUAwiEeSQ89BYBGDm-g" general="__3d1oPY3EeOEH4-6XGzlMA"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_QTLGAAwkEeSQ89BYBGDm-g" general="__3d1oPY3EeOEH4-6XGzlMA"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_OAvDMB8FEeSAS9xlUEy3FQ" general="__3d1oPY3EeOEH4-6XGzlMA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_NPmrgAwdEeSQ89BYBGDm-g" name="costumerCount">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_XI75YAwjEeSQ89BYBGDm-g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_XI8gcAwjEeSQ89BYBGDm-g" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_T9Mk4AwdEeSQ89BYBGDm-g" name="grounded">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_XI9HgAwjEeSQ89BYBGDm-g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_XI9ukAwjEeSQ89BYBGDm-g" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_WViVQAwdEeSQ89BYBGDm-g" name="p" type="_N1JXoDzoEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_XI9ukQwjEeSQ89BYBGDm-g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_XI-VoAwjEeSQ89BYBGDm-g" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_YnAooAwdEeSQ89BYBGDm-g" name="pfixed" type="_N1JXoDzoEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_XI-8sAwjEeSQ89BYBGDm-g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_XI_jwAwjEeSQ89BYBGDm-g" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_aiGcUAwdEeSQ89BYBGDm-g" name="q" type="_Rg6ewDzoEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_XI_jwQwjEeSQ89BYBGDm-g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_XJAK0AwjEeSQ89BYBGDm-g" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_cdJMsAwdEeSQ89BYBGDm-g" name="qfixed" type="_Rg6ewDzoEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_XJAx4AwjEeSQ89BYBGDm-g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_XJBY8AwjEeSQ89BYBGDm-g" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_NXVnAAwkEeSQ89BYBGDm-g" name="loadDynamics" type="_M0pbkAwiEeSQ89BYBGDm-g" association="_NXWOEAwkEeSQ89BYBGDm-g">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_NXVnAQwkEeSQ89BYBGDm-g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_NXVnAgwkEeSQ89BYBGDm-g" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Port" xmi:id="_wa4rIA5aEeSpoKADt1tVBA" name="t1" type="_CjSisPY4EeOEH4-6XGzlMA" aggregation="composite"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_MlZikBQNEeSkYPnNjZZOQQ" name="loadResponseCharacteristic" type="_xALZoAwiEeSQ89BYBGDm-g" association="_MlawsBQNEeSkYPnNjZZOQQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_MlZikRQNEeSkYPnNjZZOQQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_MlZikhQNEeSkYPnNjZZOQQ" value="1"/>
+      </ownedAttribute>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_ER-GEHDOEeSTWc8ABh3VxA" name="Equation(Code)"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_KnZ5AAwDEeSQ89BYBGDm-g" name="EnergyConsumerPhase">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_nk6LUAwdEeSQ89BYBGDm-g" name="pfixed">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_pc1WQAwdEeSQ89BYBGDm-g" name="qfixed">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_L1byYAwDEeSQ89BYBGDm-g" name="LoadMotor">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_BeScwAwhEeSQ89BYBGDm-g" name="d">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_BeScwQwhEeSQ89BYBGDm-g" annotatedElement="_BeScwAwhEeSQ89BYBGDm-g">
+          <body>Damping</body>
+        </ownedComment>
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_yYHAcAwjEeSQ89BYBGDm-g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_yYIOkAwjEeSQ89BYBGDm-g" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_DwAnwAwhEeSQ89BYBGDm-g" name="h">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_yYMgAAwjEeSQ89BYBGDm-g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_yYNHEAwjEeSQ89BYBGDm-g" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_IEvzYAwhEeSQ89BYBGDm-g" name="lfac">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_yYKq0AwjEeSQ89BYBGDm-g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_yYLR4AwjEeSQ89BYBGDm-g" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_7HW6cAwhEeSQ89BYBGDm-g" name="pfrac">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_yYJcsAwjEeSQ89BYBGDm-g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_yYKDwAwjEeSQ89BYBGDm-g" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_J5-FEAwgEeSQ89BYBGDm-g" name="LoadAggregate">
+      <generalization xmi:type="uml:Generalization" xmi:id="_mzrwcAwiEeSQ89BYBGDm-g" general="_M0pbkAwiEeSQ89BYBGDm-g"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_TsZroAwkEeSQ89BYBGDm-g" general="_M0pbkAwiEeSQ89BYBGDm-g"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_LW5IEBQNEeSkYPnNjZZOQQ" general="_M0pbkAwiEeSQ89BYBGDm-g"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_M0pbkAwiEeSQ89BYBGDm-g" name="LoadDynamics"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_xALZoAwiEeSQ89BYBGDm-g" name="LoadResponseCharacteristic">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_LtOEAAwjEeSQ89BYBGDm-g" name="pConstantImpedance">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_XI3A4AwjEeSQ89BYBGDm-g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_XI3n8AwjEeSQ89BYBGDm-g" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_NzJ1wAwjEeSQ89BYBGDm-g" name="pConstantPower" visibility="public">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_XI7SUAwjEeSQ89BYBGDm-g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_XI7SUQwjEeSQ89BYBGDm-g" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_V1MMEB8HEeSAS9xlUEy3FQ">
+          <value xsi:nil="true"/>
+        </defaultValue>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_PJMboAwjEeSQ89BYBGDm-g" name="qConstantImpedance">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_XI4PAAwjEeSQ89BYBGDm-g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_XI42EAwjEeSQ89BYBGDm-g" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_QYSE8AwjEeSQ89BYBGDm-g" name="qConstantPower">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_XI5dIAwjEeSQ89BYBGDm-g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_XI6EMAwjEeSQ89BYBGDm-g" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_BJ3MgB8HEeSAS9xlUEy3FQ" name="pVoltageExponent">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ILSA0B8HEeSAS9xlUEy3FQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ILSn4B8HEeSAS9xlUEy3FQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_CV46wB8HEeSAS9xlUEy3FQ" name="qVoltageExponent">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_cWkOYB8HEeSAS9xlUEy3FQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_cWk1cB8HEeSAS9xlUEy3FQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_fEP8oB8HEeSAS9xlUEy3FQ" name="pConstantCurrent">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_hQvCUB8HEeSAS9xlUEy3FQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_hQvpYB8HEeSAS9xlUEy3FQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_iyKY0B8HEeSAS9xlUEy3FQ" name="qConstantCurrent">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_lgdLEB8HEeSAS9xlUEy3FQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_lgdyIB8HEeSAS9xlUEy3FQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mw7TgDHWEeSHlaXd4o4RiA" name="exponentModel">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6_-mwDHWEeSHlaXd4o4RiA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6__N0DHWEeSHlaXd4o4RiA" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_NXWOEAwkEeSQ89BYBGDm-g" name="ec_ld_1" memberEnd="_NXWOEQwkEeSQ89BYBGDm-g _NXVnAAwkEeSQ89BYBGDm-g">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_NXWOEQwkEeSQ89BYBGDm-g" name="energyConsumer" type="_J3NLIAwDEeSQ89BYBGDm-g" association="_NXWOEAwkEeSQ89BYBGDm-g">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_NXWOEgwkEeSQ89BYBGDm-g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_NXWOEwwkEeSQ89BYBGDm-g" value="*"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_UtNBUAwkEeSQ89BYBGDm-g" name="la_lm_1" memberEnd="_UtNBUQwkEeSQ89BYBGDm-g _UtMaQAwkEeSQ89BYBGDm-g" navigableOwnedEnd="_UtNBUQwkEeSQ89BYBGDm-g">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_UtNBUQwkEeSQ89BYBGDm-g" name="loadMotor" type="_L1byYAwDEeSQ89BYBGDm-g" association="_UtNBUAwkEeSQ89BYBGDm-g">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_UtNBUgwkEeSQ89BYBGDm-g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_UtNBUwwkEeSQ89BYBGDm-g" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_UtMaQAwkEeSQ89BYBGDm-g" name="loadAggregate" type="_J5-FEAwgEeSQ89BYBGDm-g" association="_UtNBUAwkEeSQ89BYBGDm-g">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_UtMaQQwkEeSQ89BYBGDm-g" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_UtMaQgwkEeSQ89BYBGDm-g" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_MlawsBQNEeSkYPnNjZZOQQ" name="eC_lrc" memberEnd="_MlawsRQNEeSkYPnNjZZOQQ _MlZikBQNEeSkYPnNjZZOQQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_MlawsRQNEeSkYPnNjZZOQQ" name="energyConsumer" type="_J3NLIAwDEeSQ89BYBGDm-g" association="_MlawsBQNEeSkYPnNjZZOQQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_MlawshQNEeSkYPnNjZZOQQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_MlawsxQNEeSkYPnNjZZOQQ" value="*"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_O4__oDHXEeSHlaXd4o4RiA" name="ec_lrc" memberEnd="_O4__oTHXEeSHlaXd4o4RiA _O4_YkDHXEeSHlaXd4o4RiA">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_O4__oTHXEeSHlaXd4o4RiA" name="energyConsumer" type="_J3NLIAwDEeSQ89BYBGDm-g" association="_O4__oDHXEeSHlaXd4o4RiA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_O4__ojHXEeSHlaXd4o4RiA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_O4__ozHXEeSHlaXd4o4RiA" value="*"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_O4_YkDHXEeSHlaXd4o4RiA" name="loadResponse" type="_xALZoAwiEeSQ89BYBGDm-g" association="_O4__oDHXEeSHlaXd4o4RiA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_O4_YkTHXEeSHlaXd4o4RiA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_O4_YkjHXEeSHlaXd4o4RiA" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_ahdqcDjQEeSjX9OdUzDqSQ" name="eC_T" memberEnd="_ahdqcTjQEeSjX9OdUzDqSQ _ahccUDjQEeSjX9OdUzDqSQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_ahdqcTjQEeSjX9OdUzDqSQ" name="energyConsumer" type="_J3NLIAwDEeSQ89BYBGDm-g" association="_ahdqcDjQEeSjX9OdUzDqSQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ahdqcjjQEeSjX9OdUzDqSQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ahdqczjQEeSjX9OdUzDqSQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_ahccUDjQEeSjX9OdUzDqSQ" name="terminal" type="_CjSisPY4EeOEH4-6XGzlMA" aggregation="shared" association="_ahdqcDjQEeSjX9OdUzDqSQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ahccUTjQEeSjX9OdUzDqSQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ahccUjjQEeSjX9OdUzDqSQ" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_MZyS4FnyEeSRWeM5o6fz_g" name="eC_t_2" memberEnd="_MZyS4VnyEeSRWeM5o6fz_g _MZxr0FnyEeSRWeM5o6fz_g">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_MZyS4VnyEeSRWeM5o6fz_g" name="energyConsumer" type="_J3NLIAwDEeSQ89BYBGDm-g" association="_MZyS4FnyEeSRWeM5o6fz_g">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_MZyS4lnyEeSRWeM5o6fz_g" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_MZyS41nyEeSRWeM5o6fz_g" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_MZxr0FnyEeSRWeM5o6fz_g" name="terminal" type="_CjSisPY4EeOEH4-6XGzlMA" aggregation="shared" association="_MZyS4FnyEeSRWeM5o6fz_g">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_MZxr0VnyEeSRWeM5o6fz_g" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_MZxr0lnyEeSRWeM5o6fz_g" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="_jHZvIAwmEeSQ89BYBGDm-g" name="Bus">
+    <packagedElement xmi:type="uml:Class" xmi:id="_sryD4PY3EeOEH4-6XGzlMA" name="TopologicalNode">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_ThLAIPY4EeOEH4-6XGzlMA" name="pInjection" type="_aAeegPY7EeOEH4-6XGzlMA" association="_ThPRkPY4EeOEH4-6XGzlMA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ThLAIfY4EeOEH4-6XGzlMA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ThLAIvY4EeOEH4-6XGzlMA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_s_m6oPY-EeOEH4-6XGzlMA" name="qInjection" visibility="public" type="_aAeegPY7EeOEH4-6XGzlMA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="__QR1oPY-EeOEH4-6XGzlMA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="__QTDwPY-EeOEH4-6XGzlMA" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="__QU48PY-EeOEH4-6XGzlMA">
+          <value xsi:nil="true"/>
+        </defaultValue>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Port" xmi:id="_jfHYQA5aEeSpoKADt1tVBA" name="t1" type="_CjSisPY4EeOEH4-6XGzlMA" aggregation="composite"/>
+      <ownedAttribute xmi:type="uml:Port" xmi:id="_n6FHsA5aEeSpoKADt1tVBA" name="t2" type="_CjSisPY4EeOEH4-6XGzlMA" aggregation="composite"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_CjSisPY4EeOEH4-6XGzlMA" name="Terminal">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_EAgDYPY_EeOEH4-6XGzlMA" name="connected">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_y8MFgCF6EeSIqc4hRTPcXA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_y8MskCF6EeSIqc4hRTPcXA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_IFvOwAtZEeSzb8IuUnmicA" name="phases" type="_IMXGEAtXEeSzb8IuUnmicA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zbTqcCF6EeSIqc4hRTPcXA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_zbU4kCF6EeSIqc4hRTPcXA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_6JwWoA56EeSpoKADt1tVBA" name="connectivityNode" type="_w0_BoBNGEeSndPGoVx7-lg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6JwWoQ56EeSpoKADt1tVBA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6JwWog56EeSpoKADt1tVBA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_GDWmwDNaEeS8BoaDxhPJHw" name="sequenceNumber">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_RVLEkDjREeSjX9OdUzDqSQ" name="connectivityNode" type="_w0_BoBNGEeSndPGoVx7-lg" association="_RVMSsDjREeSjX9OdUzDqSQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_RVLEkTjREeSjX9OdUzDqSQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_RVLEkjjREeSjX9OdUzDqSQ" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_ThPRkPY4EeOEH4-6XGzlMA" name="tn_bv_1" memberEnd="_ThPRkfY4EeOEH4-6XGzlMA _ThLAIPY4EeOEH4-6XGzlMA">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_ThPRkfY4EeOEH4-6XGzlMA" name="topologicalNode" type="_sryD4PY3EeOEH4-6XGzlMA" association="_ThPRkPY4EeOEH4-6XGzlMA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ThPRkvY4EeOEH4-6XGzlMA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ThPRk_Y4EeOEH4-6XGzlMA" value="*"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_W7TIMPY5EeOEH4-6XGzlMA" name="tn_tl_1" memberEnd="_W7TIMfY5EeOEH4-6XGzlMA _W7ShIPY5EeOEH4-6XGzlMA">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_W7ShIPY5EeOEH4-6XGzlMA" name="topologicalNode" type="_sryD4PY3EeOEH4-6XGzlMA" association="_W7TIMPY5EeOEH4-6XGzlMA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_W7ShIfY5EeOEH4-6XGzlMA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_W7ShIvY5EeOEH4-6XGzlMA" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_W7TIMfY5EeOEH4-6XGzlMA" name="terminal" type="_CjSisPY4EeOEH4-6XGzlMA" aggregation="shared" association="_W7TIMPY5EeOEH4-6XGzlMA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_W7TIMvY5EeOEH4-6XGzlMA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_W7TIM_Y5EeOEH4-6XGzlMA" value="*"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_hXd1oBNEEeSndPGoVx7-lg" name="BusbarSection">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_nogV4BNEEeSndPGoVx7-lg" name="ipMax">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_p33JYBNEEeSndPGoVx7-lg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_p34XgBNEEeSndPGoVx7-lg" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_sVJrMRNEEeSndPGoVx7-lg" name="terminal" type="_CjSisPY4EeOEH4-6XGzlMA" aggregation="composite" association="_sVJrMBNEEeSndPGoVx7-lg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_sVJrMhNEEeSndPGoVx7-lg" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_sVJrMxNEEeSndPGoVx7-lg" value="*"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_sVJrMBNEEeSndPGoVx7-lg" name="t_bs_1" memberEnd="_sVJrMRNEEeSndPGoVx7-lg _sVIdEBNEEeSndPGoVx7-lg">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_sVIdEBNEEeSndPGoVx7-lg" name="busbarSection" type="_hXd1oBNEEeSndPGoVx7-lg" association="_sVJrMBNEEeSndPGoVx7-lg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_sVIdERNEEeSndPGoVx7-lg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_sVIdEhNEEeSndPGoVx7-lg" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_w0_BoBNGEeSndPGoVx7-lg" name="ConnectivityNode"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="_DuEAcBNHEeSndPGoVx7-lg" name="cN_tN_1" memberEnd="_DuEAcRNHEeSndPGoVx7-lg _DuDZYBNHEeSndPGoVx7-lg">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_DuEAcRNHEeSndPGoVx7-lg" name="topologicalNode" type="_sryD4PY3EeOEH4-6XGzlMA" association="_DuEAcBNHEeSndPGoVx7-lg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_DuEAchNHEeSndPGoVx7-lg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_DuEngBNHEeSndPGoVx7-lg" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_DuDZYBNHEeSndPGoVx7-lg" name="connectivityNode" type="_w0_BoBNGEeSndPGoVx7-lg" aggregation="shared" association="_DuEAcBNHEeSndPGoVx7-lg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_DuDZYRNHEeSndPGoVx7-lg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_DuDZYhNHEeSndPGoVx7-lg" value="*"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_1pNGYB7-EeSAS9xlUEy3FQ" name="TopologicalIsland"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="_JiXCIB7_EeSAS9xlUEy3FQ" name="tI_tN_1" memberEnd="_JiXCIR7_EeSAS9xlUEy3FQ _JiSJoB7_EeSAS9xlUEy3FQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_JiXCIR7_EeSAS9xlUEy3FQ" name="topological Island" type="_1pNGYB7-EeSAS9xlUEy3FQ" association="_JiXCIB7_EeSAS9xlUEy3FQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_JiXCIh7_EeSAS9xlUEy3FQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_JiXCIx7_EeSAS9xlUEy3FQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_JiSJoB7_EeSAS9xlUEy3FQ" name="topologicalNode" type="_sryD4PY3EeOEH4-6XGzlMA" aggregation="composite" association="_JiXCIB7_EeSAS9xlUEy3FQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_JiSJoR7_EeSAS9xlUEy3FQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_JiSJoh7_EeSAS9xlUEy3FQ" value="*"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_6kHUoB8TEeSAS9xlUEy3FQ" name="cN_T_1" memberEnd="_6kHUoR8TEeSAS9xlUEy3FQ _6kGGgB8TEeSAS9xlUEy3FQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_6kHUoR8TEeSAS9xlUEy3FQ" name="connectivityNode" type="_w0_BoBNGEeSndPGoVx7-lg" association="_6kHUoB8TEeSAS9xlUEy3FQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6kHUoh8TEeSAS9xlUEy3FQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6kHUox8TEeSAS9xlUEy3FQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_6kGGgB8TEeSAS9xlUEy3FQ" name="terminal" type="_CjSisPY4EeOEH4-6XGzlMA" association="_6kHUoB8TEeSAS9xlUEy3FQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6kGGgR8TEeSAS9xlUEy3FQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6kGGgh8TEeSAS9xlUEy3FQ" value="*"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_IHAckCwzEeSrv700Aj0ETQ" name="Measurement"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="_PegjsCw1EeSrv700Aj0ETQ" name="m_psr" memberEnd="_PegjsSw1EeSrv700Aj0ETQ _Pec5UCw1EeSrv700Aj0ETQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_Pec5UCw1EeSrv700Aj0ETQ" name="powerSystemResoruce" type="_ebU1cBf2EeS2famAvgL40A" association="_PegjsCw1EeSrv700Aj0ETQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Pec5USw1EeSrv700Aj0ETQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Pec5Uiw1EeSrv700Aj0ETQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_PegjsSw1EeSrv700Aj0ETQ" name="measurement" type="_IHAckCwzEeSrv700Aj0ETQ" aggregation="shared" association="_PegjsCw1EeSrv700Aj0ETQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Pegjsiw1EeSrv700Aj0ETQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Pegjsyw1EeSrv700Aj0ETQ" value="*"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_aCSRMCxFEeSrv700Aj0ETQ" name="tn_acls_1" memberEnd="_aCSRMSxFEeSrv700Aj0ETQ _aCRqICxFEeSrv700Aj0ETQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_aCSRMSxFEeSrv700Aj0ETQ" name="topologicalNode" type="_sryD4PY3EeOEH4-6XGzlMA" association="_aCSRMCxFEeSrv700Aj0ETQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_aCSRMixFEeSrv700Aj0ETQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_aCSRMyxFEeSrv700Aj0ETQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_aCRqICxFEeSrv700Aj0ETQ" name="aCLineSegment" type="_RSNqsPY3EeOEH4-6XGzlMA" aggregation="composite" association="_aCSRMCxFEeSrv700Aj0ETQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_aCRqISxFEeSrv700Aj0ETQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_aCRqIixFEeSrv700Aj0ETQ" value="*"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_grNF8CxFEeSrv700Aj0ETQ" name="cn_acls_1" memberEnd="_grNF8SxFEeSrv700Aj0ETQ _grMe4CxFEeSrv700Aj0ETQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_grNF8SxFEeSrv700Aj0ETQ" name="connectivityNode" type="_w0_BoBNGEeSndPGoVx7-lg" association="_grNF8CxFEeSrv700Aj0ETQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_grNF8ixFEeSrv700Aj0ETQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_grNF8yxFEeSrv700Aj0ETQ" value="*"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_grMe4CxFEeSrv700Aj0ETQ" name="aCLineSegment" type="_RSNqsPY3EeOEH4-6XGzlMA" association="_grNF8CxFEeSrv700Aj0ETQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_grMe4SxFEeSrv700Aj0ETQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_grMe4ixFEeSrv700Aj0ETQ" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_RVMSsDjREeSjX9OdUzDqSQ" name="cN_T_2" memberEnd="_RVMSsTjREeSjX9OdUzDqSQ _RVLEkDjREeSjX9OdUzDqSQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_RVMSsTjREeSjX9OdUzDqSQ" name="terminal" type="_CjSisPY4EeOEH4-6XGzlMA" association="_RVMSsDjREeSjX9OdUzDqSQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_RVMSsjjREeSjX9OdUzDqSQ" value="2"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_RVMSszjREeSjX9OdUzDqSQ" value="2"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_iQt_sDjREeSjX9OdUzDqSQ" name="cN_tN_2" memberEnd="_iQt_sTjREeSjX9OdUzDqSQ _iQtYoDjREeSjX9OdUzDqSQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_iQt_sTjREeSjX9OdUzDqSQ" name="connectivityNode" type="_w0_BoBNGEeSndPGoVx7-lg" aggregation="shared" association="_iQt_sDjREeSjX9OdUzDqSQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_iQt_sjjREeSjX9OdUzDqSQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_iQt_szjREeSjX9OdUzDqSQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_iQtYoDjREeSjX9OdUzDqSQ" name="topologicalNode" type="_sryD4PY3EeOEH4-6XGzlMA" association="_iQt_sDjREeSjX9OdUzDqSQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_iQtYoTjREeSjX9OdUzDqSQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_iQtYojjREeSjX9OdUzDqSQ" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_DkOnwDjSEeSjX9OdUzDqSQ" name="tI_tN_2" memberEnd="_DkOnwTjSEeSjX9OdUzDqSQ _DkOAsDjSEeSjX9OdUzDqSQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_DkOnwTjSEeSjX9OdUzDqSQ" name="topologicalIsland" type="_1pNGYB7-EeSAS9xlUEy3FQ" association="_DkOnwDjSEeSjX9OdUzDqSQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_DkOnwjjSEeSjX9OdUzDqSQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_DkOnwzjSEeSjX9OdUzDqSQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_DkOAsDjSEeSjX9OdUzDqSQ" name="topologicalNode" type="_sryD4PY3EeOEH4-6XGzlMA" aggregation="composite" association="_DkOnwDjSEeSjX9OdUzDqSQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_DkOAsTjSEeSjX9OdUzDqSQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_DkOAsjjSEeSjX9OdUzDqSQ" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_tmqj8FnxEeSRWeM5o6fz_g" name="cN_t_2" memberEnd="_tmqj8VnxEeSRWeM5o6fz_g _tmmSgFnxEeSRWeM5o6fz_g">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_tmqj8VnxEeSRWeM5o6fz_g" name="connectivityNode" type="_w0_BoBNGEeSndPGoVx7-lg" association="_tmqj8FnxEeSRWeM5o6fz_g">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_tmqj8lnxEeSRWeM5o6fz_g" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_tmqj81nxEeSRWeM5o6fz_g" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_tmmSgFnxEeSRWeM5o6fz_g" name="terminal" type="_CjSisPY4EeOEH4-6XGzlMA" association="_tmqj8FnxEeSRWeM5o6fz_g">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_tmmSgVnxEeSRWeM5o6fz_g" value="2"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_tmmSglnxEeSRWeM5o6fz_g" value="2"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_dUvisFnzEeSRWeM5o6fz_g" name="tN_cN_2" memberEnd="_dUvisVnzEeSRWeM5o6fz_g _dUuUkFnzEeSRWeM5o6fz_g">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_dUvisVnzEeSRWeM5o6fz_g" name="topologicalNode" type="_sryD4PY3EeOEH4-6XGzlMA" association="_dUvisFnzEeSRWeM5o6fz_g">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_dUvislnzEeSRWeM5o6fz_g" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_dUvis1nzEeSRWeM5o6fz_g" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_dUuUkFnzEeSRWeM5o6fz_g" name="connectivityNode" type="_w0_BoBNGEeSndPGoVx7-lg" aggregation="shared" association="_dUvisFnzEeSRWeM5o6fz_g">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_dUuUkVnzEeSRWeM5o6fz_g" value="2"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_dUuUklnzEeSRWeM5o6fz_g" value="2"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_FCVM8F3_EeSihKqB0E2mOQ" name="tN_t_2" memberEnd="_FCVM8V3_EeSihKqB0E2mOQ _FCSwsF3_EeSihKqB0E2mOQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_FCVM8V3_EeSihKqB0E2mOQ" name="topologicalNode" type="_sryD4PY3EeOEH4-6XGzlMA" association="_FCVM8F3_EeSihKqB0E2mOQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_FCVM8l3_EeSihKqB0E2mOQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_FCVM813_EeSihKqB0E2mOQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_FCSwsF3_EeSihKqB0E2mOQ" name="terminal" type="_CjSisPY4EeOEH4-6XGzlMA" aggregation="shared" association="_FCVM8F3_EeSihKqB0E2mOQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_FCTXwF3_EeSihKqB0E2mOQ" value="2"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_FCTXwV3_EeSihKqB0E2mOQ" value="2"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_dMyIQF7PEeSnjb-EaUhH6g" name="bS_t_2" memberEnd="_dMyIQV7PEeSnjb-EaUhH6g _dMwTEF7PEeSnjb-EaUhH6g">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_dMyIQV7PEeSnjb-EaUhH6g" name="busbarSection" type="_hXd1oBNEEeSndPGoVx7-lg" association="_dMyIQF7PEeSnjb-EaUhH6g">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_dMyIQl7PEeSnjb-EaUhH6g" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_dMyIQ17PEeSnjb-EaUhH6g" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_dMwTEF7PEeSnjb-EaUhH6g" name="terminal" type="_CjSisPY4EeOEH4-6XGzlMA" aggregation="shared" association="_dMyIQF7PEeSnjb-EaUhH6g">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_dMwTEV7PEeSnjb-EaUhH6g" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_dMwTEl7PEeSnjb-EaUhH6g" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_YHUEcA5YEeSpoKADt1tVBA" name="SMIB1L">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_7dFCsA5ZEeSpoKADt1tVBA" name="generator" type="_qzKEoAdqEeS_dYOffMZFVg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_AeE3YA5aEeSpoKADt1tVBA" name="nodeGen" type="_sryD4PY3EeOEH4-6XGzlMA"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_CJw9IA5aEeSpoKADt1tVBA" name="nodeLoad" type="_sryD4PY3EeOEH4-6XGzlMA"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_EJL3MA5aEeSpoKADt1tVBA" name="load" type="_J3NLIAwDEeSQ89BYBGDm-g"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_GYQW0A5aEeSpoKADt1tVBA" name="line" type="_RSNqsPY3EeOEH4-6XGzlMA"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_AzfRQA5bEeSpoKADt1tVBA" name="topologicalNode" type="_sryD4PY3EeOEH4-6XGzlMA"/>
+    <ownedConnector xmi:type="uml:Connector" xmi:id="_WKcAsA5bEeSpoKADt1tVBA" name="Connector1">
+      <end xmi:type="uml:ConnectorEnd" xmi:id="_WKiHUA5bEeSpoKADt1tVBA" partWithPort="_7dFCsA5ZEeSpoKADt1tVBA" role="_ZyrIIA5aEeSpoKADt1tVBA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_WKiHUQ5bEeSpoKADt1tVBA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_WKiHUg5bEeSpoKADt1tVBA" value="1"/>
+      </end>
+      <end xmi:type="uml:ConnectorEnd" xmi:id="_WKjVcA5bEeSpoKADt1tVBA" partWithPort="_AeE3YA5aEeSpoKADt1tVBA" role="_jfHYQA5aEeSpoKADt1tVBA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_WKjVcQ5bEeSpoKADt1tVBA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_WKjVcg5bEeSpoKADt1tVBA" value="1"/>
+      </end>
+    </ownedConnector>
+    <ownedConnector xmi:type="uml:Connector" xmi:id="_WwvLsA5bEeSpoKADt1tVBA" name="Connector2">
+      <end xmi:type="uml:ConnectorEnd" xmi:id="_WwvywA5bEeSpoKADt1tVBA" partWithPort="_AeE3YA5aEeSpoKADt1tVBA" role="_n6FHsA5aEeSpoKADt1tVBA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_WwvywQ5bEeSpoKADt1tVBA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Wwvywg5bEeSpoKADt1tVBA" value="1"/>
+      </end>
+      <end xmi:type="uml:ConnectorEnd" xmi:id="_WwwZ0A5bEeSpoKADt1tVBA" partWithPort="_GYQW0A5aEeSpoKADt1tVBA" role="_puxYcA5aEeSpoKADt1tVBA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_WwwZ0Q5bEeSpoKADt1tVBA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_WwwZ0g5bEeSpoKADt1tVBA" value="1"/>
+      </end>
+    </ownedConnector>
+    <ownedConnector xmi:type="uml:Connector" xmi:id="_XUvQoA5bEeSpoKADt1tVBA" name="Connector3">
+      <end xmi:type="uml:ConnectorEnd" xmi:id="_XUv3sA5bEeSpoKADt1tVBA" partWithPort="_GYQW0A5aEeSpoKADt1tVBA" role="_r2hvIA5aEeSpoKADt1tVBA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_XUv3sQ5bEeSpoKADt1tVBA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_XUv3sg5bEeSpoKADt1tVBA" value="1"/>
+      </end>
+      <end xmi:type="uml:ConnectorEnd" xmi:id="_XUwewA5bEeSpoKADt1tVBA" partWithPort="_CJw9IA5aEeSpoKADt1tVBA" role="_jfHYQA5aEeSpoKADt1tVBA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_XUwewQ5bEeSpoKADt1tVBA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_XUwewg5bEeSpoKADt1tVBA" value="1"/>
+      </end>
+    </ownedConnector>
+    <ownedConnector xmi:type="uml:Connector" xmi:id="_Xx9_MA5bEeSpoKADt1tVBA" name="Connector4">
+      <end xmi:type="uml:ConnectorEnd" xmi:id="_Xx9_MQ5bEeSpoKADt1tVBA" partWithPort="_CJw9IA5aEeSpoKADt1tVBA" role="_n6FHsA5aEeSpoKADt1tVBA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Xx9_Mg5bEeSpoKADt1tVBA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Xx9_Mw5bEeSpoKADt1tVBA" value="1"/>
+      </end>
+      <end xmi:type="uml:ConnectorEnd" xmi:id="_Xx-mQA5bEeSpoKADt1tVBA" partWithPort="_EJL3MA5aEeSpoKADt1tVBA" role="_wa4rIA5aEeSpoKADt1tVBA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Xx-mQQ5bEeSpoKADt1tVBA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Xx-mQg5bEeSpoKADt1tVBA" value="1"/>
+      </end>
+    </ownedConnector>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="_pIN9UBfzEeS2famAvgL40A" name="Hierarchy">
+    <packagedElement xmi:type="uml:Class" xmi:id="_69ECgBf0EeS2famAvgL40A" name="IdentifiedObject">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_LymcQBf1EeS2famAvgL40A" name="mRID">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_M0mEwBf1EeS2famAvgL40A" name="name">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_c5XTcBf2EeS2famAvgL40A" name="Equipment">
+      <generalization xmi:type="uml:Generalization" xmi:id="_BO8lYBf3EeS2famAvgL40A" general="_ebU1cBf2EeS2famAvgL40A"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_eR-J8Bx8EeSF8vNb3iizTQ" general="_ebU1cBf2EeS2famAvgL40A"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_WfA7MB1REeSpSK4L94uuOg" general="_ebU1cBf2EeS2famAvgL40A"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_NLpOQB8FEeSAS9xlUEy3FQ" general="_ebU1cBf2EeS2famAvgL40A"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_ebU1cBf2EeS2famAvgL40A" name="PowerSystemResource">
+      <generalization xmi:type="uml:Generalization" xmi:id="_B0Gg4Bf3EeS2famAvgL40A" general="_69ECgBf0EeS2famAvgL40A"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_d4DOEBx8EeSF8vNb3iizTQ" general="_69ECgBf0EeS2famAvgL40A"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_V9neUB1REeSpSK4L94uuOg" general="_69ECgBf0EeS2famAvgL40A"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_MqBu8B8FEeSAS9xlUEy3FQ" general="_69ECgBf0EeS2famAvgL40A"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="__3d1oPY3EeOEH4-6XGzlMA" name="ConductingEquipment">
+      <generalization xmi:type="uml:Generalization" xmi:id="_AkzcMBf3EeS2famAvgL40A" general="_c5XTcBf2EeS2famAvgL40A"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_epFpcBx8EeSF8vNb3iizTQ" general="_c5XTcBf2EeS2famAvgL40A"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_XA0nwB1REeSpSK4L94uuOg" general="_c5XTcBf2EeS2famAvgL40A"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_NlIFQB8FEeSAS9xlUEy3FQ" general="_c5XTcBf2EeS2famAvgL40A"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_a1vt4DztEeSHQvuGSBvywA" general="_69ECgBf0EeS2famAvgL40A"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_KEEMgPY4EeOEH4-6XGzlMA" name="baseVoltage" type="_qdzJYPY3EeOEH4-6XGzlMA" association="_KEFaoPY4EeOEH4-6XGzlMA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_KEEMgfY4EeOEH4-6XGzlMA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_KEEMgvY4EeOEH4-6XGzlMA" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_h0oTMB7_EeSAS9xlUEy3FQ" name="ce_t_1" memberEnd="_h0oTMR7_EeSAS9xlUEy3FQ _h0l28B7_EeSAS9xlUEy3FQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_h0oTMR7_EeSAS9xlUEy3FQ" name="conductingEquipment" type="__3d1oPY3EeOEH4-6XGzlMA" association="_h0oTMB7_EeSAS9xlUEy3FQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_h0oTMh7_EeSAS9xlUEy3FQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_h0oTMx7_EeSAS9xlUEy3FQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_h0l28B7_EeSAS9xlUEy3FQ" name="terminal" type="_CjSisPY4EeOEH4-6XGzlMA" association="_h0oTMB7_EeSAS9xlUEy3FQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_h0l28R7_EeSAS9xlUEy3FQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_h0l28h7_EeSAS9xlUEy3FQ" value="*"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_8Hc-MBx3EeSF8vNb3iizTQ" name="GeneratingUnit">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="__H53cBx3EeSF8vNb3iizTQ" name="baseP" type="_N1JXoDzoEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Z4wDwBx4EeSF8vNb3iizTQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Z4xR4Bx4EeSF8vNb3iizTQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_BwtFsBx4EeSF8vNb3iizTQ" name="initialP" type="_N1JXoDzoEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_a5WlIBx4EeSF8vNb3iizTQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_a5XMMBx4EeSF8vNb3iizTQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_EKavEBx4EeSF8vNb3iizTQ" name="nominalP" type="_N1JXoDzoEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_jjgR0Bx4EeSF8vNb3iizTQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_jjhf8Bx4EeSF8vNb3iizTQ" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_qd2QgCkrEeSksdn6tN8Arw" name="governorSCD" visibility="public">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_2seJgCkrEeSksdn6tN8Arw"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_2sfXoCkrEeSksdn6tN8Arw" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_p485QDzrEeSHQvuGSBvywA">
+          <value xsi:nil="true"/>
+        </defaultValue>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_vPvSMCkrEeSksdn6tN8Arw" name="maxOperatingP" type="_aAeegPY7EeOEH4-6XGzlMA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_61vE8CkrEeSksdn6tN8Arw"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_61vsACkrEeSksdn6tN8Arw" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_qdzJYPY3EeOEH4-6XGzlMA" name="BaseVoltage">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_TptmMPY6EeOEH4-6XGzlMA" name="nominalVoltage" visibility="public" type="_guj4MDzpEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_pnaMkPY6EeOEH4-6XGzlMA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_pnbasPY6EeOEH4-6XGzlMA" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_pnco0PY6EeOEH4-6XGzlMA">
+          <value xsi:nil="true"/>
+        </defaultValue>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_boj34B8SEeSAS9xlUEy3FQ" name="gu_rce_1" memberEnd="_boj34R8SEeSAS9xlUEy3FQ _bojQ0B8SEeSAS9xlUEy3FQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_boj34R8SEeSAS9xlUEy3FQ" name="generatingUnit" type="_8Hc-MBx3EeSF8vNb3iizTQ" association="_boj34B8SEeSAS9xlUEy3FQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_boj34h8SEeSAS9xlUEy3FQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_boj34x8SEeSAS9xlUEy3FQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_bojQ0B8SEeSAS9xlUEy3FQ" name="regulatingCondEq" type="_uGaqwBf1EeS2famAvgL40A" association="_boj34B8SEeSAS9xlUEy3FQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_bojQ0R8SEeSAS9xlUEy3FQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_bojQ0h8SEeSAS9xlUEy3FQ" value="*"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_WfHRsDGxEeSHlaXd4o4RiA" name="Core"/>
+    <packagedElement xmi:type="uml:Package" xmi:id="_YpWUoDGxEeSHlaXd4o4RiA" clientDependency="_KPVrsDG9EeSHlaXd4o4RiA" name="Wires">
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_KPVrsDG9EeSHlaXd4o4RiA" name="Dependency1" client="_YpWUoDGxEeSHlaXd4o4RiA" supplier="_WfHRsDGxEeSHlaXd4o4RiA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_oAgD0DG8EeSHlaXd4o4RiA" clientDependency="_JwQjADG9EeSHlaXd4o4RiA" name="Topology">
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_JwQjADG9EeSHlaXd4o4RiA" name="Dependency1" client="_oAgD0DG8EeSHlaXd4o4RiA" supplier="_WfHRsDGxEeSHlaXd4o4RiA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_qF_wsDG8EeSHlaXd4o4RiA" clientDependency="_NXqukDG9EeSHlaXd4o4RiA" name="Generation">
+      <packagedElement xmi:type="uml:Package" xmi:id="_rENFYDG8EeSHlaXd4o4RiA" clientDependency="_P_pdcDG9EeSHlaXd4o4RiA" name="Production">
+        <packagedElement xmi:type="uml:Dependency" xmi:id="_P_pdcDG9EeSHlaXd4o4RiA" name="Dependency1" client="_rENFYDG8EeSHlaXd4o4RiA" supplier="_YpWUoDGxEeSHlaXd4o4RiA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_NXqukDG9EeSHlaXd4o4RiA" name="Dependency1" client="_qF_wsDG8EeSHlaXd4o4RiA" supplier="_YpWUoDGxEeSHlaXd4o4RiA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_r5z3sDG8EeSHlaXd4o4RiA" clientDependency="_M8cLIDG9EeSHlaXd4o4RiA" name="LoadModel">
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_M8cLIDG9EeSHlaXd4o4RiA" name="Dependency1" client="_r5z3sDG8EeSHlaXd4o4RiA" supplier="_YpWUoDGxEeSHlaXd4o4RiA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_RQ0IQDNbEeS8BoaDxhPJHw" name="bv_ce" memberEnd="_RQ0IQTNbEeS8BoaDxhPJHw _RQyTEDNbEeS8BoaDxhPJHw">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_RQ0IQTNbEeS8BoaDxhPJHw" name="baseVoltage" type="_qdzJYPY3EeOEH4-6XGzlMA" association="_RQ0IQDNbEeS8BoaDxhPJHw">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_RQ0IQjNbEeS8BoaDxhPJHw"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_RQ0IQzNbEeS8BoaDxhPJHw" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_RQyTEDNbEeS8BoaDxhPJHw" name="conductingEquipment" type="__3d1oPY3EeOEH4-6XGzlMA" association="_RQ0IQDNbEeS8BoaDxhPJHw">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_RQyTETNbEeS8BoaDxhPJHw"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_RQyTEjNbEeS8BoaDxhPJHw" value="*"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_cXotcD2oEeSVuuqcF-6jlQ" name="bv_te" memberEnd="_cXotcT2oEeSVuuqcF-6jlQ _cXmRMD2oEeSVuuqcF-6jlQ">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_cXotcT2oEeSVuuqcF-6jlQ" name="baseVoltage" type="_qdzJYPY3EeOEH4-6XGzlMA" association="_cXotcD2oEeSVuuqcF-6jlQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_cXotcj2oEeSVuuqcF-6jlQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_cXotcz2oEeSVuuqcF-6jlQ" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_cXmRMD2oEeSVuuqcF-6jlQ" name="transformerEnd" type="_HNy7IAtOEeSzb8IuUnmicA" association="_cXotcD2oEeSVuuqcF-6jlQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_cXmRMT2oEeSVuuqcF-6jlQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_cXmRMj2oEeSVuuqcF-6jlQ" value="*"/>
+      </ownedEnd>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="_SV7CECI3EeSzo75hJLGG8g" name="Switch">
+    <packagedElement xmi:type="uml:Class" xmi:id="_VhY4gCI3EeSzo75hJLGG8g" name="Switch">
+      <generalization xmi:type="uml:Generalization" xmi:id="_NWCVwCI5EeSzo75hJLGG8g" general="__3d1oPY3EeOEH4-6XGzlMA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_3GauYCI3EeSzo75hJLGG8g" name="normalOpen">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_HlAnwCI4EeSzo75hJLGG8g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_HlBO0CI4EeSzo75hJLGG8g" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_4RSmECI3EeSzo75hJLGG8g" name="open">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_JUdzMCI4EeSzo75hJLGG8g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_JUeaQCI4EeSzo75hJLGG8g" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_5QsNkCI3EeSzo75hJLGG8g" name="ratedCurrent" type="_Z4_VcCI4EeSzo75hJLGG8g">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_wtFYUCI4EeSzo75hJLGG8g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_wtF_YCI4EeSzo75hJLGG8g" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_6C9_ECI3EeSzo75hJLGG8g" name="retained">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_NY21sCI4EeSzo75hJLGG8g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_NY3cwCI4EeSzo75hJLGG8g" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_DpraoCI4EeSzo75hJLGG8g" name="switchOnCount">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_TSb4MCI4EeSzo75hJLGG8g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_TScfQCI4EeSzo75hJLGG8g" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_EcCEoCI4EeSzo75hJLGG8g" name="switchOnDate">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#long"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_YPJCwCI4EeSzo75hJLGG8g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_YPJp0CI4EeSzo75hJLGG8g" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_WgLcACI3EeSzo75hJLGG8g" name="ProtectedSwitch">
+      <generalization xmi:type="uml:Generalization" xmi:id="_N0l6ACI5EeSzo75hJLGG8g" general="_VhY4gCI3EeSzo75hJLGG8g"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_63NfcCI3EeSzo75hJLGG8g" name="breakingCapacity" type="_Z4_VcCI4EeSzo75hJLGG8g">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_0dE4ICI4EeSzo75hJLGG8g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_0dFfMCI4EeSzo75hJLGG8g" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_XLr3ICI3EeSzo75hJLGG8g" name="Breaker">
+      <generalization xmi:type="uml:Generalization" xmi:id="_Oe7QcCI5EeSzo75hJLGG8g" general="_WgLcACI3EeSzo75hJLGG8g"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_8YqrICI3EeSzo75hJLGG8g" name="inTransitTime">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_4Hq6kCI4EeSzo75hJLGG8g"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_4HrhoCI4EeSzo75hJLGG8g" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_KxY8QFnzEeSRWeM5o6fz_g" name="bk_t_2" memberEnd="_KxY8QVnzEeSRWeM5o6fz_g _KxYVMFnzEeSRWeM5o6fz_g">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_KxY8QVnzEeSRWeM5o6fz_g" name="breaker" type="_XLr3ICI3EeSzo75hJLGG8g" association="_KxY8QFnzEeSRWeM5o6fz_g">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_KxY8QlnzEeSRWeM5o6fz_g" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_KxY8Q1nzEeSRWeM5o6fz_g" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_KxYVMFnzEeSRWeM5o6fz_g" name="terminal" type="_CjSisPY4EeOEH4-6XGzlMA" aggregation="shared" association="_KxY8QFnzEeSRWeM5o6fz_g">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_KxYVMVnzEeSRWeM5o6fz_g" value="2"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_KxYVMlnzEeSRWeM5o6fz_g" value="2"/>
+      </ownedEnd>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="_osvOECwyEeSrv700Aj0ETQ" name="Examples"/>
+  <packagedElement xmi:type="uml:Package" xmi:id="_7PE_QDHBEeSHlaXd4o4RiA" name="TapChanger">
+    <packagedElement xmi:type="uml:Class" xmi:id="__tcA8DHBEeSHlaXd4o4RiA" name="TapChanger">
+      <generalization xmi:type="uml:Generalization" xmi:id="_jMtEADHEEeSHlaXd4o4RiA" general="_ebU1cBf2EeS2famAvgL40A"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_bNj4oDHDEeSHlaXd4o4RiA" name="controlEnabled">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_iSMZADHDEeSHlaXd4o4RiA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_iSNAEDHDEeSHlaXd4o4RiA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_cCMakDHDEeSHlaXd4o4RiA" name="highStep">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_lTyhwDHDEeSHlaXd4o4RiA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_lTzI0DHDEeSHlaXd4o4RiA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_cugG8DHDEeSHlaXd4o4RiA" name="initialDelay" type="_oujT8DzxEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_yUjCUDHDEeSHlaXd4o4RiA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_yUk3gDHDEeSHlaXd4o4RiA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_dhtskDHDEeSHlaXd4o4RiA" name="ltcFlag">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_24K-gDHDEeSHlaXd4o4RiA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_24LlkDHDEeSHlaXd4o4RiA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_eWf_gDHDEeSHlaXd4o4RiA" name="step">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_55Fx0DHDEeSHlaXd4o4RiA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_55GY4DHDEeSHlaXd4o4RiA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_fEfG4DHDEeSHlaXd4o4RiA" name="subsequentDelay" type="_oujT8DzxEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="___XMgDHDEeSHlaXd4o4RiA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="___XzkDHDEeSHlaXd4o4RiA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_3ewusD5LEeSvmevYS_yQLw" name="lowStep">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_Ab0J4DHCEeSHlaXd4o4RiA" name="RatioTapChanger">
+      <generalization xmi:type="uml:Generalization" xmi:id="_etaOMDHEEeSHlaXd4o4RiA" general="__tcA8DHBEeSHlaXd4o4RiA"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_dR-coDdDEeSf_KwyUN8Txw" general="__tcA8DHBEeSHlaXd4o4RiA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_pFnqEDHCEeSHlaXd4o4RiA" name="stepVoltageIncrement" type="_aArOcDzqEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_vN2MkDHCEeSHlaXd4o4RiA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_vN3asDHCEeSHlaXd4o4RiA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_qmK20DHCEeSHlaXd4o4RiA" name="tculControlMode" type="_5TEwIDHCEeSHlaXd4o4RiA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_KjiV4DHEEeSHlaXd4o4RiA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Kji88DHEEeSHlaXd4o4RiA" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_BG_04DHCEeSHlaXd4o4RiA" name="RegulatingControl">
+      <generalization xmi:type="uml:Generalization" xmi:id="_NREoQDHGEeSHlaXd4o4RiA" general="_ebU1cBf2EeS2famAvgL40A"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_0arWcDHFEeSHlaXd4o4RiA" name="discrete">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6tLPQDHFEeSHlaXd4o4RiA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6tL2UDHFEeSHlaXd4o4RiA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_1LlO8DHFEeSHlaXd4o4RiA" name="enabled">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_9KatwDHFEeSHlaXd4o4RiA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_9KbU0DHFEeSHlaXd4o4RiA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_2Et2YDHFEeSHlaXd4o4RiA" name="mode" type="_CbPrADHCEeSHlaXd4o4RiA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ByDnQDHGEeSHlaXd4o4RiA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ByEOUDHGEeSHlaXd4o4RiA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_2uSX0DHFEeSHlaXd4o4RiA" name="monitoredPhase" type="_IMXGEAtXEeSzb8IuUnmicA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_E18PADHGEeSHlaXd4o4RiA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_E182EDHGEeSHlaXd4o4RiA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_3Xz18DHFEeSHlaXd4o4RiA" name="targetValue">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_HktiYDHGEeSHlaXd4o4RiA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_HkuwgDHGEeSHlaXd4o4RiA" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_Bv5A4DHCEeSHlaXd4o4RiA" name="TapChangerControl">
+      <generalization xmi:type="uml:Generalization" xmi:id="_Oe34IDHGEeSHlaXd4o4RiA" general="_BG_04DHCEeSHlaXd4o4RiA"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="_ZQgLQDdDEeSf_KwyUN8Txw" general="_BG_04DHCEeSHlaXd4o4RiA"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_tVU50DHEEeSHlaXd4o4RiA" name="limitVoltage" type="_guj4MDzpEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_0doZQDHEEeSHlaXd4o4RiA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_0dpnYDHEEeSHlaXd4o4RiA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_uWNIADHEEeSHlaXd4o4RiA" name="lineDropCompensation">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_38OnEDHEEeSHlaXd4o4RiA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_38POIDHEEeSHlaXd4o4RiA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_vJg0QDHEEeSHlaXd4o4RiA" name="lineDropR" type="__ZdfQDzpEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6kN9ADHEEeSHlaXd4o4RiA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6kOkEDHEEeSHlaXd4o4RiA" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_wA02wDHEEeSHlaXd4o4RiA" name="lineDropX" type="_AGBDQDzqEeSHQvuGSBvywA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_8k6pcDHEEeSHlaXd4o4RiA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_8k7QgDHEEeSHlaXd4o4RiA" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Enumeration" xmi:id="_CbPrADHCEeSHlaXd4o4RiA" name="RegulatingControlModeKind">
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_O0lmQDHCEeSHlaXd4o4RiA" name="voltage"/>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_QCJlkDHCEeSHlaXd4o4RiA" name="activePower"/>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_RaClkDHCEeSHlaXd4o4RiA" name="reactivePower"/>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_SVycIDHCEeSHlaXd4o4RiA" name="current"/>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_Tb8L4DHCEeSHlaXd4o4RiA" name="admittance"/>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_UVBI8DHCEeSHlaXd4o4RiA" name="timeScheduled"/>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_Vdw5sDHCEeSHlaXd4o4RiA" name="temperature"/>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_WZ9cMDHCEeSHlaXd4o4RiA" name="powerFactor"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Enumeration" xmi:id="_5TEwIDHCEeSHlaXd4o4RiA" name="TransformerControlMode">
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_CEHH8DHDEeSHlaXd4o4RiA" name="voltage"/>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_DSsa8DHDEeSHlaXd4o4RiA" name="reactive"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_gcRR0DHGEeSHlaXd4o4RiA" name="tch_tchC" memberEnd="_gcRR0THGEeSHlaXd4o4RiA _gcQDsDHGEeSHlaXd4o4RiA">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_gcRR0THGEeSHlaXd4o4RiA" name="tapChanger" type="__tcA8DHBEeSHlaXd4o4RiA" association="_gcRR0DHGEeSHlaXd4o4RiA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_gcRR0jHGEeSHlaXd4o4RiA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_gcRR0zHGEeSHlaXd4o4RiA" value="*"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_gcQDsDHGEeSHlaXd4o4RiA" name="tapChangerControl" type="_Bv5A4DHCEeSHlaXd4o4RiA" association="_gcRR0DHGEeSHlaXd4o4RiA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_gcQDsTHGEeSHlaXd4o4RiA"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_gcQDsjHGEeSHlaXd4o4RiA" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_v9rcEDKIEeSe0tD8ViG99A" name="rtc_te" memberEnd="_v9sDIDKIEeSe0tD8ViG99A _v9o_0DKIEeSe0tD8ViG99A">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_v9sDIDKIEeSe0tD8ViG99A" name="ratioTapChanger" type="_Ab0J4DHCEeSHlaXd4o4RiA" association="_v9rcEDKIEeSe0tD8ViG99A">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_v9sDITKIEeSe0tD8ViG99A"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_v9sDIjKIEeSe0tD8ViG99A" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_v9o_0DKIEeSe0tD8ViG99A" name="transformerEnd" type="_HNy7IAtOEeSzb8IuUnmicA" association="_v9rcEDKIEeSe0tD8ViG99A">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_v9o_0TKIEeSe0tD8ViG99A" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_v9o_0jKIEeSe0tD8ViG99A" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="_mcTRgGm0EeSsZ4KGem_DWw" name="Fault Model">
+    <packagedElement xmi:type="uml:Class" xmi:id="_FX-fgGm1EeSsZ4KGem_DWw" name="Fault"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_MZ3N4Gm1EeSsZ4KGem_DWw" name="LineFault"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_ND1X8Gm1EeSsZ4KGem_DWw" name="EquipmentFault"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_NuQN8Gm1EeSsZ4KGem_DWw" name="FaultCaseType"/>
+    <packagedElement xmi:type="uml:Enumeration" xmi:id="_O0UeIGm1EeSsZ4KGem_DWw" name="Enumeration"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_gJBOMGm3EeSsZ4KGem_DWw" name="FaultImpedance"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_jbwTcHDMEeSTWc8ABh3VxA" name="SystemModel1"/>
+</uml:Model>

@@ -1,0 +1,509 @@
+{
+  "files": 556,
+  "shapes": [
+    "Class",
+    "Package",
+    "Operation",
+    "Interface",
+    "Interaction",
+    "Actor",
+    "UseCase",
+    "Lifeline",
+    "Activity",
+    "Enumeration",
+    "ActionExecutionSpecification",
+    "Stereotype",
+    "EnumerationLiteral",
+    "InitialNode",
+    "Component",
+    "StateMachine",
+    "ActivityFinalNode",
+    "State",
+    "Pseudostate",
+    "Port",
+    "OpaqueAction",
+    "DecisionNode",
+    "Region",
+    "FinalState",
+    "Constraint",
+    "CombinedFragment",
+    "ForkNode",
+    "ActivityPartition",
+    "InteractionOperand",
+    "MergeNode",
+    "BehaviorExecutionSpecification",
+    "InstanceSpecification",
+    "InputPin",
+    "ActivityParameterNode",
+    "ExtensionPoint",
+    "OutputPin",
+    "CallBehaviorAction",
+    "JoinNode",
+    "ValueSpecificationAction",
+    "Slot",
+    "InteractionUse",
+    "CallOperationAction",
+    "CreateObjectAction",
+    "ReadSelfAction",
+    "AddStructuralFeatureValueAction",
+    "AcceptEventAction",
+    "Node",
+    "ExecutionEnvironment",
+    "Collaboration",
+    "Device",
+    "StateInvariant",
+    "DestructionOccurrenceSpecification",
+    "FlowFinalNode",
+    "ReadStructuralFeatureAction",
+    "SendSignalAction",
+    "DataStoreNode",
+    "LoopNode",
+    "InterruptibleActivityRegion",
+    "Gate",
+    "ReadExtentAction",
+    "DeploymentSpecification",
+    "SequenceNode",
+    "ConnectionPointReference",
+    "DurationConstraint",
+    "DestroyObjectAction"
+  ],
+  "connectors": [
+    "Association",
+    "Generalization",
+    "Dependency",
+    "InterfaceRealization",
+    "Message",
+    "Usage",
+    "ControlFlow",
+    "Extension",
+    "Realization",
+    "Transition",
+    "Connector",
+    "Include",
+    "Abstraction",
+    "ObjectFlow",
+    "Extend",
+    "AssociationClass",
+    "CommunicationPath",
+    "Deployment",
+    "InformationFlow",
+    "Manifestation"
+  ],
+  "counts_shapes": {
+    "Model": {
+      "models": 500,
+      "median_share": 0.0
+    },
+    "Class": {
+      "models": 336,
+      "median_share": 1.0
+    },
+    "Property": {
+      "models": 278,
+      "median_share": 0.369
+    },
+    "Package": {
+      "models": 199,
+      "median_share": 0.6
+    },
+    "Operation": {
+      "models": 156,
+      "median_share": 1.0
+    },
+    "Interface": {
+      "models": 139,
+      "median_share": 1.0
+    },
+    "Interaction": {
+      "models": 94,
+      "median_share": 1.0
+    },
+    "Comment": {
+      "models": 90,
+      "median_share": 0.114
+    },
+    "Actor": {
+      "models": 84,
+      "median_share": 1.0
+    },
+    "MessageOccurrenceSpecification": {
+      "models": 83,
+      "median_share": 0.0
+    },
+    "PrimitiveType": {
+      "models": 81,
+      "median_share": 0.0
+    },
+    "UseCase": {
+      "models": 81,
+      "median_share": 1.0
+    },
+    "Lifeline": {
+      "models": 68,
+      "median_share": 1.0
+    },
+    "Activity": {
+      "models": 66,
+      "median_share": 1.0
+    },
+    "ExecutionOccurrenceSpecification": {
+      "models": 64,
+      "median_share": 0.0
+    },
+    "Enumeration": {
+      "models": 64,
+      "median_share": 1.0
+    },
+    "ActionExecutionSpecification": {
+      "models": 62,
+      "median_share": 1.0
+    },
+    "Profile": {
+      "models": 52,
+      "median_share": 0.0
+    },
+    "DataType": {
+      "models": 52,
+      "median_share": 0.196
+    },
+    "Stereotype": {
+      "models": 50,
+      "median_share": 1.0
+    },
+    "EnumerationLiteral": {
+      "models": 49,
+      "median_share": 1.0
+    },
+    "InitialNode": {
+      "models": 44,
+      "median_share": 1.0
+    },
+    "Component": {
+      "models": 43,
+      "median_share": 1.0
+    },
+    "StateMachine": {
+      "models": 42,
+      "median_share": 1.0
+    },
+    "ActivityFinalNode": {
+      "models": 38,
+      "median_share": 1.0
+    },
+    "State": {
+      "models": 37,
+      "median_share": 1.0
+    },
+    "Pseudostate": {
+      "models": 36,
+      "median_share": 1.0
+    },
+    "Port": {
+      "models": 35,
+      "median_share": 1.0
+    },
+    "OpaqueAction": {
+      "models": 33,
+      "median_share": 1.0
+    },
+    "DecisionNode": {
+      "models": 31,
+      "median_share": 1.0
+    },
+    "Region": {
+      "models": 29,
+      "median_share": 1.0
+    },
+    "FinalState": {
+      "models": 26,
+      "median_share": 1.0
+    },
+    "Constraint": {
+      "models": 24,
+      "median_share": 0.583
+    },
+    "Artifact": {
+      "models": 24,
+      "median_share": 0.0
+    },
+    "CombinedFragment": {
+      "models": 23,
+      "median_share": 1.0
+    },
+    "ClassifierTemplateParameter": {
+      "models": 20,
+      "median_share": 0.0
+    },
+    "RedefinableTemplateSignature": {
+      "models": 19,
+      "median_share": 0.0
+    },
+    "ForkNode": {
+      "models": 17,
+      "median_share": 1.0
+    },
+    "ActivityPartition": {
+      "models": 17,
+      "median_share": 1.0
+    },
+    "InteractionOperand": {
+      "models": 16,
+      "median_share": 1.0
+    },
+    "MergeNode": {
+      "models": 16,
+      "median_share": 1.0
+    },
+    "BehaviorExecutionSpecification": {
+      "models": 16,
+      "median_share": 1.0
+    },
+    "InstanceSpecification": {
+      "models": 16,
+      "median_share": 0.633
+    },
+    "InputPin": {
+      "models": 14,
+      "median_share": 1.0
+    },
+    "InstanceValue": {
+      "models": 13,
+      "median_share": 0.0
+    },
+    "ActivityParameterNode": {
+      "models": 13,
+      "median_share": 1.0
+    },
+    "ExtensionPoint": {
+      "models": 11,
+      "median_share": 0.5
+    },
+    "OutputPin": {
+      "models": 11,
+      "median_share": 1.0
+    },
+    "CallBehaviorAction": {
+      "models": 11,
+      "median_share": 1.0
+    },
+    "JoinNode": {
+      "models": 10,
+      "median_share": 1.0
+    },
+    "ValueSpecificationAction": {
+      "models": 10,
+      "median_share": 1.0
+    },
+    "OpaqueBehavior": {
+      "models": 8,
+      "median_share": 0.094
+    },
+    "Slot": {
+      "models": 8,
+      "median_share": 0.916
+    },
+    "InteractionUse": {
+      "models": 8,
+      "median_share": 0.976
+    },
+    "CallOperationAction": {
+      "models": 8,
+      "median_share": 1.0
+    },
+    "CreateObjectAction": {
+      "models": 8,
+      "median_share": 1.0
+    },
+    "ReadSelfAction": {
+      "models": 7,
+      "median_share": 1.0
+    },
+    "AddStructuralFeatureValueAction": {
+      "models": 7,
+      "median_share": 1.0
+    },
+    "AcceptEventAction": {
+      "models": 7,
+      "median_share": 1.0
+    },
+    "Node": {
+      "models": 6,
+      "median_share": 1.0
+    },
+    "ExecutionEnvironment": {
+      "models": 6,
+      "median_share": 1.0
+    },
+    "Collaboration": {
+      "models": 6,
+      "median_share": 1.0
+    },
+    "Device": {
+      "models": 5,
+      "median_share": 1.0
+    },
+    "StateInvariant": {
+      "models": 4,
+      "median_share": 1.0
+    },
+    "DestructionOccurrenceSpecification": {
+      "models": 4,
+      "median_share": 1.0
+    },
+    "FlowFinalNode": {
+      "models": 4,
+      "median_share": 1.0
+    },
+    "ReadStructuralFeatureAction": {
+      "models": 4,
+      "median_share": 0.978
+    },
+    "SendSignalAction": {
+      "models": 4,
+      "median_share": 1.0
+    },
+    "DataStoreNode": {
+      "models": 3,
+      "median_share": 1.0
+    },
+    "LoopNode": {
+      "models": 3,
+      "median_share": 1.0
+    },
+    "StructuredActivityNode": {
+      "models": 3,
+      "median_share": 0.0
+    },
+    "Reception": {
+      "models": 2,
+      "median_share": 0.214
+    },
+    "StartObjectBehaviorAction": {
+      "models": 2,
+      "median_share": 0.001
+    },
+    "InterruptibleActivityRegion": {
+      "models": 2,
+      "median_share": 0.5
+    },
+    "Gate": {
+      "models": 2,
+      "median_share": 1.0
+    },
+    "ReadExtentAction": {
+      "models": 2,
+      "median_share": 0.5
+    },
+    "ExpansionRegion": {
+      "models": 2,
+      "median_share": 0.1
+    },
+    "TemplateSignature": {
+      "models": 1,
+      "median_share": 0.4
+    },
+    "DeploymentSpecification": {
+      "models": 1,
+      "median_share": 1.0
+    },
+    "SequenceNode": {
+      "models": 1,
+      "median_share": 1.0
+    },
+    "ConnectionPointReference": {
+      "models": 1,
+      "median_share": 1.0
+    },
+    "DurationConstraint": {
+      "models": 1,
+      "median_share": 1.0
+    },
+    "DestroyObjectAction": {
+      "models": 1,
+      "median_share": 1.0
+    }
+  },
+  "counts_connectors": {
+    "Association": {
+      "models": 290,
+      "median_share": 1.0
+    },
+    "Generalization": {
+      "models": 146,
+      "median_share": 1.0
+    },
+    "Dependency": {
+      "models": 106,
+      "median_share": 1.0
+    },
+    "InterfaceRealization": {
+      "models": 71,
+      "median_share": 1.0
+    },
+    "Message": {
+      "models": 66,
+      "median_share": 0.969
+    },
+    "Usage": {
+      "models": 48,
+      "median_share": 1.0
+    },
+    "ControlFlow": {
+      "models": 47,
+      "median_share": 1.0
+    },
+    "Extension": {
+      "models": 44,
+      "median_share": 1.0
+    },
+    "Realization": {
+      "models": 37,
+      "median_share": 1.0
+    },
+    "Transition": {
+      "models": 25,
+      "median_share": 1.0
+    },
+    "Connector": {
+      "models": 23,
+      "median_share": 1.0
+    },
+    "Include": {
+      "models": 21,
+      "median_share": 1.0
+    },
+    "Abstraction": {
+      "models": 20,
+      "median_share": 1.0
+    },
+    "ObjectFlow": {
+      "models": 15,
+      "median_share": 1.0
+    },
+    "Extend": {
+      "models": 13,
+      "median_share": 1.0
+    },
+    "AssociationClass": {
+      "models": 7,
+      "median_share": 1.0
+    },
+    "CommunicationPath": {
+      "models": 3,
+      "median_share": 1.0
+    },
+    "Deployment": {
+      "models": 2,
+      "median_share": 0.875
+    },
+    "InformationFlow": {
+      "models": 2,
+      "median_share": 0.725
+    },
+    "Manifestation": {
+      "models": 1,
+      "median_share": 1.0
+    }
+  },
+  "note": "Counted by tools/build_uml_drawn.py from the Papyrus .notation files under data/sources/uml and the .uml model next to each: per metaclass and model, the share of the model's elements the diagrams draw; a metaclass is listed when the median share over the models containing it is at least one half."
+}

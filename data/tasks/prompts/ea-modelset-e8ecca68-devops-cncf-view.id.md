@@ -1,0 +1,71 @@
+Gambarlah diagram ArchiMate berikut dalam ArchiMate Model Exchange File Format. Diagram ini memiliki 65 elemen dan 0 hubungan.
+Judul: DevOps CNCF View
+
+Elemen:
+E1. Product "Cloud Native Computing Foundation Landscape"
+E2. ApplicationFunction "App Definition and Development"
+E3. ApplicationFunction "Platform"
+E4. ApplicationFunction "Observability and Analysis"
+E5. ApplicationFunction "Certified Kubernetes - Distribution" (di dalam E3)
+E6. ApplicationFunction "Monitoring" (di dalam E4)
+E7. ApplicationFunction "Database" (di dalam E2)
+E8. ApplicationFunction "Streaming & Messaging" (di dalam E2)
+E9. ApplicationFunction "Application Definition & Image Build" (di dalam E2)
+E10. ApplicationFunction "Continuous Integration & Delivery" (di dalam E2)
+E11. SystemSoftware "OpenShift" (di dalam E5)
+E12. SystemSoftware "Docker" (di dalam E5)
+E13. SystemSoftware "Grafana" (di dalam E6)
+E14. SystemSoftware "Prometheus" (di dalam E6)
+E15. SystemSoftware "ArangoDB" (di dalam E7)
+E16. SystemSoftware "PostgresSQL" (di dalam E7)
+E17. SystemSoftware "Kafka" (di dalam E8)
+E18. SystemSoftware "OPENAPI" (di dalam E9)
+E19. SystemSoftware "Helm" (di dalam E9)
+E20. SystemSoftware "GitLab.com" (di dalam E10)
+E21. SystemSoftware "Packer" (di dalam E9)
+E22. SystemSoftware "Skaffold" (di dalam E9)
+E23. SystemSoftware "Jenkins" (di dalam E10)
+E24. SystemSoftware "Jenkins X" (di dalam E10)
+E25. ApplicationFunction "Certified Kubernetes - Hosted" (di dalam E3)
+E26. ApplicationFunction "Logging" (di dalam E4)
+E27. SystemSoftware "Fluentd" (di dalam E26)
+E28. SystemSoftware "Elastic" (di dalam E26)
+E29. SystemSoftware "Logstash" (di dalam E26)
+E30. ApplicationFunction "Orchestration & Management"
+E31. ApplicationFunction "Scheduling & Orchestration" (di dalam E30)
+E32. ApplicationFunction "Coordinatioin & Service Discovery" (di dalam E30)
+E33. ApplicationFunction "Remote Procedure Call" (di dalam E30)
+E34. ApplicationFunction "Service Proxy" (di dalam E30)
+E35. ApplicationFunction "Certified Kubernetes - Installer" (di dalam E3)
+E36. ApplicationFunction "Tracing" (di dalam E4)
+E37. SystemSoftware "Nomad" (di dalam E31)
+E38. SystemSoftware "Kubernetes" (di dalam E31)
+E39. SystemSoftware "Apache ZooKeeper" (di dalam E32)
+E40. SystemSoftware "CoreDNS" (di dalam E32)
+E41. SystemSoftware "Traefik" (di dalam E34)
+E42. SystemSoftware "NGINX" (di dalam E34)
+E43. SystemSoftware "Envoy" (di dalam E34)
+E44. SystemSoftware "Jaeger" (di dalam E36)
+E45. ApplicationFunction "API Gateway" (di dalam E30)
+E46. ApplicationFunction "Service Mesh" (di dalam E30)
+E47. SystemSoftware "3Scale" (di dalam E45)
+E48. SystemSoftware "Consul" (di dalam E46)
+E49. SystemSoftware "Istio" (di dalam E46)
+E50. ApplicationFunction "PaaS/Container Service" (di dalam E3)
+E51. ApplicationFunction "Chaos Engineering" (di dalam E4)
+E52. ApplicationFunction "Runtime"
+E53. ApplicationFunction "Cloud Native Storage" (di dalam E52)
+E54. ApplicationFunction "Container Runtime" (di dalam E52)
+E55. ApplicationFunction "Cloud Native Network" (di dalam E52)
+E56. ApplicationFunction "Provisioning"
+E57. ApplicationFunction "Automation and Configuration" (di dalam E56)
+E58. ApplicationFunction "Container Registry" (di dalam E56)
+E59. ApplicationFunction "Security and Compliance" (di dalam E56)
+E60. ApplicationFunction "Key Management" (di dalam E56)
+E61. SystemSoftware "puppet" (di dalam E57)
+E62. SystemSoftware "Ansible" (di dalam E57)
+E63. SystemSoftware "JFrog Artifactory" (di dalam E58)
+E64. SystemSoftware "Aqua" (di dalam E59)
+E65. SystemSoftware "Sonatype Nexus Vulnerability Scanner Lifecycle" (di dalam E59)
+
+Hubungan:

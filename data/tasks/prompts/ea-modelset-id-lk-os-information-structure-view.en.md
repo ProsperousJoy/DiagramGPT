@@ -1,0 +1,41 @@
+Draw the following ArchiMate diagram in ArchiMate Model Exchange File Format. It has 15 elements and 20 relationships.
+Title: Information Structure View
+
+Elements:
+E1. BusinessObject "Customer"
+E2. DataObject "Customer File Data"
+E3. BusinessObject "Customer File"
+E4. DataObject "Damage Claim Data"
+E5. DataObject "Insurance Request Data"
+E6. BusinessObject "Insurance Request"
+E7. BusinessObject "Insurance Policy"
+E8. BusinessObject "Damage Claim"
+E9. Representation "Claim Form"
+E10. BusinessObject "Travel Insurance Policy"
+E11. BusinessObject "Car Insurance Policy"
+E12. BusinessObject "Home Insurance Policy"
+E13. BusinessObject "Liability Insurance Policy"
+E14. BusinessObject "Legal aid Insurance Policy"
+E15. DataObject "Insurance Policy Data"
+
+Relationships:
+R1. Specialization from E13 to E7
+R2. Specialization from E14 to E7
+R3. Specialization from E10 to E7
+R4. Specialization from E12 to E7
+R5. Realization from E4 to E8
+R6. Specialization from E11 to E7
+R7. Composition from E3 to E6
+R8. Composition from E3 to E7
+R9. Composition from E3 to E8
+R10. Realization from E2 to E3
+R11. Aggregation from E1 to E3
+R12. Realization from E9 to E8
+R13. Aggregation from E7 to E8
+R14. Aggregation from E7 to E6
+R15. Realization from E5 to E6
+R16. Realization from E15 to E12
+R17. Realization from E15 to E14
+R18. Realization from E15 to E13
+R19. Realization from E15 to E10
+R20. Realization from E15 to E11

@@ -1,0 +1,628 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_tMNHkJzDEeSvJ_417OGNKA" name="Model">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_tMNHkZzDEeSvJ_417OGNKA">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Class" xmi:id="_0E_kUJzDEeSvJ_417OGNKA" name="Drone">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_4pitkJzDEeSvJ_417OGNKA" name="ID" visibility="public">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_5GzRUJzDEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_5G1GgJzDEeSvJ_417OGNKA" value="1"/>
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="_5G3iwJzDEeSvJ_417OGNKA">
+        <value xsi:nil="true"/>
+      </defaultValue>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_JpDisJzEEeSvJ_417OGNKA" name="Type" visibility="public">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_J6Lu8JzEEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_J6NkIJzEEeSvJ_417OGNKA" value="1"/>
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="_J6PZUJzEEeSvJ_417OGNKA">
+        <value xsi:nil="true"/>
+      </defaultValue>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_MuiF4JzEEeSvJ_417OGNKA" name="Coordinate" visibility="public">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_NuPPYJzEEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_NuS5wJzEEeSvJ_417OGNKA" value="1"/>
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="_NuUH4JzEEeSvJ_417OGNKA">
+        <value xsi:nil="true"/>
+      </defaultValue>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_RsvFQJzEEeSvJ_417OGNKA" name="Carico" visibility="public">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_SK8EMJzEEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_SK9SUJzEEeSvJ_417OGNKA" value="1"/>
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="_SK-gcJzEEeSvJ_417OGNKA">
+        <value xsi:nil="true"/>
+      </defaultValue>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ygMycKLyEeSmccMWkcltFg" name="Stato">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_cMJsIKLzEeSmccMWkcltFg" name="Area">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_8vQJQJzEEeSvJ_417OGNKA" name="Get_ID_Drone"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_DyFS0JzFEeSvJ_417OGNKA" name="Decolla"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_GXP-QJzFEeSvJ_417OGNKA" name="Get_Coordinate"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_InC2oJzFEeSvJ_417OGNKA" name="Set_Coordinate"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_LNhJoJzFEeSvJ_417OGNKA" name="Attivazione_Dispositivi"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_PC9KIJzFEeSvJ_417OGNKA" name="Localizza_Vittima"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_SCe2UJzFEeSvJ_417OGNKA" name="Atterra"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_oaFG0Kb_EeSGgP5650HgMg" name="Stato"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_TbOK4JzFEeSvJ_417OGNKA" name="Drone_Soccorso">
+    <generalization xmi:type="uml:Generalization" xmi:id="_nRJzgJzFEeSvJ_417OGNKA" general="_0E_kUJzDEeSvJ_417OGNKA"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_iBge0JzFEeSvJ_417OGNKA" name="Sgancia_Equipaggiamento"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_T0UAUJzFEeSvJ_417OGNKA" name="Droni_Controllo">
+    <generalization xmi:type="uml:Generalization" xmi:id="_oO2K0JzFEeSvJ_417OGNKA" general="_0E_kUJzDEeSvJ_417OGNKA"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_dbYBMJzFEeSvJ_417OGNKA" name="Scansione_Territorio"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_rIiUwJzFEeSvJ_417OGNKA" name="Utente">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_t40rEJzFEeSvJ_417OGNKA" name="Nome" visibility="public">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_uGsvAJzFEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_uGtWEJzFEeSvJ_417OGNKA" value="1"/>
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="_uGukMJzFEeSvJ_417OGNKA">
+        <value xsi:nil="true"/>
+      </defaultValue>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_vlExgJzFEeSvJ_417OGNKA" name="Cognome" visibility="public">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_wArvcJzFEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_wAxPAJzFEeSvJ_417OGNKA" value="1"/>
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="_wAzEMJzFEeSvJ_417OGNKA">
+        <value xsi:nil="true"/>
+      </defaultValue>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_xMy9QJzFEeSvJ_417OGNKA" name="Luogo" visibility="public">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_xbXkwJzFEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_xbYL0JzFEeSvJ_417OGNKA" value="1"/>
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="_xbYy4JzFEeSvJ_417OGNKA">
+        <value xsi:nil="true"/>
+      </defaultValue>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_0njz8JzFEeSvJ_417OGNKA" name="Chiamata" visibility="public">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_0wg7oJzFEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_0wiJwJzFEeSvJ_417OGNKA" value="1"/>
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="_0wj-8JzFEeSvJ_417OGNKA">
+        <value xsi:nil="true"/>
+      </defaultValue>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_2xAMsJzFEeSvJ_417OGNKA" name="Effettua_Chiamata"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_6R_nMJzFEeSvJ_417OGNKA" name="Gestione_Drone">
+    <generalization xmi:type="uml:Generalization" xmi:id="_9jQmUKLpEeSmccMWkcltFg" general="_a1EI8KLpEeSmccMWkcltFg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_C5N7sJzGEeSvJ_417OGNKA" name="Emergenza" visibility="public">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_DHY6kJzGEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_DHaIsJzGEeSvJ_417OGNKA" value="1"/>
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="_DHavwJzGEeSvJ_417OGNKA">
+        <value xsi:nil="true"/>
+      </defaultValue>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_GALFkJzGEeSvJ_417OGNKA" name="Attiva_Drone"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_P0rOkKLyEeSmccMWkcltFg" name="Get_Lista_Droni"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_XX3TMKLyEeSmccMWkcltFg" name="Stato_Drone"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_48VS8KLzEeSmccMWkcltFg" name="Seleziona_Droni"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_JRvkAJzGEeSvJ_417OGNKA" name="Operatore_Ufficio" visibility="package">
+    <generalization xmi:type="uml:Generalization" xmi:id="_7lLJAKLpEeSmccMWkcltFg" general="_a1EI8KLpEeSmccMWkcltFg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_SW-DIJzGEeSvJ_417OGNKA" name="Cod_Emergenza" visibility="public">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Se5QEJzGEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Se7FQJzGEeSvJ_417OGNKA" value="1"/>
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="_Se8TYJzGEeSvJ_417OGNKA">
+        <value xsi:nil="true"/>
+      </defaultValue>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_VfSe8JzGEeSvJ_417OGNKA" name="Chiamata" visibility="public">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_VmghQJzGEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_VmnO8JzGEeSvJ_417OGNKA" value="1"/>
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="_VmodEJzGEeSvJ_417OGNKA">
+        <value xsi:nil="true"/>
+      </defaultValue>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="__R2PEKLpEeSmccMWkcltFg" name="modulo" type="_C3qgoJ_0EeSvUfNrp2Qr1Q" association="__R4EQKLpEeSmccMWkcltFg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="__R2PEaLpEeSmccMWkcltFg" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="__R2PEqLpEeSmccMWkcltFg" value="*"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_Yek6kJzGEeSvJ_417OGNKA" name="Analizza_Chiamata"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_Z-U2EJzGEeSvJ_417OGNKA" name="Comunica_Emergenza"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_cVXl8JzGEeSvJ_417OGNKA" name="Sensore">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_fWdYYJzGEeSvJ_417OGNKA" name="ID" visibility="public">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_fktPwJzGEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_fkud4JzGEeSvJ_417OGNKA" value="1"/>
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="_fkvE8JzGEeSvJ_417OGNKA">
+        <value xsi:nil="true"/>
+      </defaultValue>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_gnMAcJzGEeSvJ_417OGNKA" name="Type" visibility="public">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_g4sAIJzGEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_g41KEJzGEeSvJ_417OGNKA" value="1"/>
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="_g42YMJzGEeSvJ_417OGNKA">
+        <value xsi:nil="true"/>
+      </defaultValue>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_jWh7kJzGEeSvJ_417OGNKA" name="Posizione" visibility="public">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_jh3B0JzGEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_jh4P8JzGEeSvJ_417OGNKA" value="1"/>
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="_jh6FIJzGEeSvJ_417OGNKA">
+        <value xsi:nil="true"/>
+      </defaultValue>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_lHimMJzGEeSvJ_417OGNKA" name="Send_Data"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_mWiI4JzGEeSvJ_417OGNKA" name="Receive_Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_qF-PEJzGEeSvJ_417OGNKA" name="Senori CO2">
+    <generalization xmi:type="uml:Generalization" xmi:id="_9AKBIJzGEeSvJ_417OGNKA" general="_cVXl8JzGEeSvJ_417OGNKA"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_2r2KcJzGEeSvJ_417OGNKA" name="Get_CO2"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_wY9QEJzGEeSvJ_417OGNKA" name="Senori Traffico">
+    <generalization xmi:type="uml:Generalization" xmi:id="_9ldGkJzGEeSvJ_417OGNKA" general="_cVXl8JzGEeSvJ_417OGNKA"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_5TKK8JzGEeSvJ_417OGNKA" name="Get_Traffico"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_yiqHgJzGEeSvJ_417OGNKA" name="Senori Antincendio">
+    <generalization xmi:type="uml:Generalization" xmi:id="_-jussJzGEeSvJ_417OGNKA" general="_cVXl8JzGEeSvJ_417OGNKA"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_6pGDIJzGEeSvJ_417OGNKA" name="Get_Temperatura"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_KHBJYJ4qEeS92N0puXpnUw" name="Area">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_xGrxEJ4sEeS92N0puXpnUw" name="Descrizione" visibility="public">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_xcBu8J4sEeS92N0puXpnUw" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_xcCWAJ4sEeS92N0puXpnUw" value="1"/>
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="_xcDkIJ4sEeS92N0puXpnUw">
+        <value xsi:nil="true"/>
+      </defaultValue>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_2Hx2AJ_lEeSvUfNrp2Qr1Q" name="sensori" type="_cVXl8JzGEeSvJ_417OGNKA" association="_2HydEJ_lEeSvUfNrp2Qr1Q">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_2Hx2AZ_lEeSvUfNrp2Qr1Q" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_2Hx2Ap_lEeSvUfNrp2Qr1Q" value="*"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_dzh9EJ_nEeSvUfNrp2Qr1Q" name="Attribute1" visibility="public">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_eGWycJ_nEeSvUfNrp2Qr1Q" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_eGbD4J_nEeSvUfNrp2Qr1Q" value="1"/>
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="_eGcSAJ_nEeSvUfNrp2Qr1Q">
+        <value xsi:nil="true"/>
+      </defaultValue>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_CaVx4JzHEeSvJ_417OGNKA" name="Dependency1" client="_JRvkAJzGEeSvJ_417OGNKA" supplier="_rIiUwJzFEeSvJ_417OGNKA"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_EMH4kJzHEeSvJ_417OGNKA" name="Dependency2" client="_JRvkAJzGEeSvJ_417OGNKA" supplier="_cVXl8JzGEeSvJ_417OGNKA"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_FHmCUJzHEeSvJ_417OGNKA" name="Dependency3" client="_6R_nMJzFEeSvJ_417OGNKA" supplier="_JRvkAJzGEeSvJ_417OGNKA"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_F63SUJzHEeSvJ_417OGNKA" name="Dependency4" client="_0E_kUJzDEeSvJ_417OGNKA" supplier="_6R_nMJzFEeSvJ_417OGNKA"/>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="_LwNVEJzHEeSvJ_417OGNKA" name="Chiamata" visibility="private">
+    <ownedComment xmi:type="uml:Comment" xmi:id="_7cqJYKLtEeSmccMWkcltFg">
+      <body> Attore: Addetto Drone</body>
+    </ownedComment>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_BL-coKLuEeSmccMWkcltFg" name="" type="__aVWwJ_2EeSvUfNrp2Qr1Q"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_nKNMEJzHEeSvJ_417OGNKA" name="Lifeline"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_Ur4gQJ1vEeSZI42tr3NKTA" name="Lifeline0" represents="_BL-coKLuEeSmccMWkcltFg"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_DF2l4KcAEeSGgP5650HgMg" name="Lifeline1"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="_30uBkJzHEeSvJ_417OGNKA" name="Droni_Di_Controllo">
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_G0VbgJzIEeSvJ_417OGNKA" name="Chiamata"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_9OXxYJzIEeSvJ_417OGNKA" name="Send_Data"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="__82J0JzIEeSvJ_417OGNKA" name="Receive_Data"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_MF178JzJEeSvJ_417OGNKA" name="Attiva_Drone"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_QA7RcJzJEeSvJ_417OGNKA" name="Controlla_Dati_Drone"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_UWT9UJzJEeSvJ_417OGNKA" name="Controlla_Dati_Sensori"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_Z1xPoJzJEeSvJ_417OGNKA" name="Riceve_Chiamate"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_fgAOkJzJEeSvJ_417OGNKA" name="Scansiona_Territorio"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_kFwRsJzJEeSvJ_417OGNKA" name="Send_Rilevazioni"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="_n3v8oJzJEeSvJ_417OGNKA" name="A_send_rilevazioni_droni_controllo" memberEnd="_n3v8oZzJEeSvJ_417OGNKA _n3v8pJzJEeSvJ_417OGNKA">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_n3v8oZzJEeSvJ_417OGNKA" name="send_rilevazioni" type="_kFwRsJzJEeSvJ_417OGNKA" association="_n3v8oJzJEeSvJ_417OGNKA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_n3v8opzJEeSvJ_417OGNKA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_n3v8o5zJEeSvJ_417OGNKA" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_n3v8pJzJEeSvJ_417OGNKA" name="droni_controllo" type="_yePPoJzIEeSvJ_417OGNKA" association="_n3v8oJzJEeSvJ_417OGNKA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_n3v8pZzJEeSvJ_417OGNKA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_n3v8ppzJEeSvJ_417OGNKA" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_pc4ucJzJEeSvJ_417OGNKA" name="Sgancia_Equipaggiamento"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_vhhKYJzJEeSvJ_417OGNKA" name="Decolla"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_w1900JzJEeSvJ_417OGNKA" name="Atterra"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_0VvuYJzJEeSvJ_417OGNKA" name="Localizza_Vittima"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="_4_Ep8JzJEeSvJ_417OGNKA" name="A_localizza_vittima_drone" memberEnd="_4_Ep8ZzJEeSvJ_417OGNKA _4_Ep9JzJEeSvJ_417OGNKA">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_4_Ep8ZzJEeSvJ_417OGNKA" name="localizza_vittima" type="_0VvuYJzJEeSvJ_417OGNKA" association="_4_Ep8JzJEeSvJ_417OGNKA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_4_Ep8pzJEeSvJ_417OGNKA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_4_Ep85zJEeSvJ_417OGNKA" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_4_Ep9JzJEeSvJ_417OGNKA" name="drone" type="_sf0JYJzIEeSvJ_417OGNKA" association="_4_Ep8JzJEeSvJ_417OGNKA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_4_Ep9ZzJEeSvJ_417OGNKA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_4_Ep9pzJEeSvJ_417OGNKA" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_5ZOPUJzJEeSvJ_417OGNKA" name="A_atterra_drone" memberEnd="_5ZOPUZzJEeSvJ_417OGNKA _5ZOPVJzJEeSvJ_417OGNKA">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_5ZOPUZzJEeSvJ_417OGNKA" name="atterra" type="_w1900JzJEeSvJ_417OGNKA" association="_5ZOPUJzJEeSvJ_417OGNKA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_5ZOPUpzJEeSvJ_417OGNKA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_5ZOPU5zJEeSvJ_417OGNKA" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_5ZOPVJzJEeSvJ_417OGNKA" name="drone" type="_sf0JYJzIEeSvJ_417OGNKA" association="_5ZOPUJzJEeSvJ_417OGNKA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_5ZOPVZzJEeSvJ_417OGNKA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_5ZOPVpzJEeSvJ_417OGNKA" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_54TYAJzJEeSvJ_417OGNKA" name="A_decolla_drone" memberEnd="_54TYAZzJEeSvJ_417OGNKA _54TYBJzJEeSvJ_417OGNKA">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_54TYAZzJEeSvJ_417OGNKA" name="decolla" type="_vhhKYJzJEeSvJ_417OGNKA" association="_54TYAJzJEeSvJ_417OGNKA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_54TYApzJEeSvJ_417OGNKA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_54TYA5zJEeSvJ_417OGNKA" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_54TYBJzJEeSvJ_417OGNKA" name="drone" type="_sf0JYJzIEeSvJ_417OGNKA" association="_54TYAJzJEeSvJ_417OGNKA">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_54TYBZzJEeSvJ_417OGNKA" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_54TYBpzJEeSvJ_417OGNKA" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_3KjC4J4qEeS92N0puXpnUw" name="Comunica_Emergenza"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="_CqvIkJ4rEeS92N0puXpnUw" name="A_comunica_emergenza_operatore_ufficio" memberEnd="_CqvIkZ4rEeS92N0puXpnUw _CqvIlJ4rEeS92N0puXpnUw">
+      <ownedEnd xmi:type="uml:Property" xmi:id="_CqvIkZ4rEeS92N0puXpnUw" name="comunica_emergenza" type="_3KjC4J4qEeS92N0puXpnUw" association="_CqvIkJ4rEeS92N0puXpnUw">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_CqvIkp4rEeS92N0puXpnUw" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_CqvIk54rEeS92N0puXpnUw" value="1"/>
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_CqvIlJ4rEeS92N0puXpnUw" name="operatore_ufficio" type="_oAcbEJzIEeSvJ_417OGNKA" association="_CqvIkJ4rEeS92N0puXpnUw">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_CqvvoJ4rEeS92N0puXpnUw" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_CqvvoZ4rEeS92N0puXpnUw" value="1"/>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_Gq1g8J4rEeS92N0puXpnUw" name="Riceve_Emergenza"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_VGljYJ4sEeS92N0puXpnUw" name="Login"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_X6enUJ4sEeS92N0puXpnUw" name="Logout"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_qOmgMJ_zEeSvUfNrp2Qr1Q" name="Controllo_Codice">
+      <extend xmi:type="uml:Extend" xmi:id="_0Ks88J_zEeSvUfNrp2Qr1Q" extendedCase="_3KjC4J4qEeS92N0puXpnUw"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_WHU0MKCIEeSBWoR9g33uVA" name="Compila_Modulo">
+      <include xmi:type="uml:Include" xmi:id="_fdLT0KCJEeSBWoR9g33uVA" addition="_3KjC4J4qEeS92N0puXpnUw"/>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_9GsRgJzHEeSvJ_417OGNKA" name="Utente"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_I9aA0JzIEeSvJ_417OGNKA" name="A_utente_chiamata" memberEnd="_I9aA0ZzIEeSvJ_417OGNKA _I9aA1JzIEeSvJ_417OGNKA">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_I9aA0ZzIEeSvJ_417OGNKA" name="utente" type="_9GsRgJzHEeSvJ_417OGNKA" association="_I9aA0JzIEeSvJ_417OGNKA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_I9aA0pzIEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_I9aA05zIEeSvJ_417OGNKA" value="1"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_I9aA1JzIEeSvJ_417OGNKA" name="chiamata" type="_G0VbgJzIEeSvJ_417OGNKA" association="_I9aA0JzIEeSvJ_417OGNKA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_I9aA1ZzIEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_I9aA1pzIEeSvJ_417OGNKA" value="1"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_J9PGIJzIEeSvJ_417OGNKA" name="Sensore"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_QLHksJzIEeSvJ_417OGNKA" name="Senore CO2">
+    <generalization xmi:type="uml:Generalization" xmi:id="_lW93YJzIEeSvJ_417OGNKA" general="_J9PGIJzIEeSvJ_417OGNKA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_VH7c8JzIEeSvJ_417OGNKA" name="Sensore Traffico">
+    <generalization xmi:type="uml:Generalization" xmi:id="_l7Ml0JzIEeSvJ_417OGNKA" general="_J9PGIJzIEeSvJ_417OGNKA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_b_pisJzIEeSvJ_417OGNKA" name="Sensore Antincendio">
+    <generalization xmi:type="uml:Generalization" xmi:id="_nHuqYJzIEeSvJ_417OGNKA" general="_J9PGIJzIEeSvJ_417OGNKA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_oAcbEJzIEeSvJ_417OGNKA" name="Operatore_Ufficio">
+    <generalization xmi:type="uml:Generalization" xmi:id="_qF9gUJ4sEeS92N0puXpnUw" general="_D-bIkJ4sEeS92N0puXpnUw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_sf0JYJzIEeSvJ_417OGNKA" name="Drone"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_yePPoJzIEeSvJ_417OGNKA" name="Droni_Controllo">
+    <generalization xmi:type="uml:Generalization" xmi:id="_761F4JzIEeSvJ_417OGNKA" general="_sf0JYJzIEeSvJ_417OGNKA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_3F4JIJzIEeSvJ_417OGNKA" name="Droni_Soccorso">
+    <generalization xmi:type="uml:Generalization" xmi:id="_8Z9R4JzIEeSvJ_417OGNKA" general="_sf0JYJzIEeSvJ_417OGNKA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_C3sxYJzJEeSvJ_417OGNKA" name="A_sensore_send_data" memberEnd="_C3sxYZzJEeSvJ_417OGNKA _C3sxZJzJEeSvJ_417OGNKA">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_C3sxYZzJEeSvJ_417OGNKA" name="sensore" type="_J9PGIJzIEeSvJ_417OGNKA" association="_C3sxYJzJEeSvJ_417OGNKA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_C3sxYpzJEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_C3sxY5zJEeSvJ_417OGNKA" value="1"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_C3sxZJzJEeSvJ_417OGNKA" name="send_data" type="_9OXxYJzIEeSvJ_417OGNKA" association="_C3sxYJzJEeSvJ_417OGNKA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_C3sxZZzJEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_C3sxZpzJEeSvJ_417OGNKA" value="1"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_Dc1ewJzJEeSvJ_417OGNKA" name="A_sensore_receive_data" memberEnd="_Dc1ewZzJEeSvJ_417OGNKA _Dc1exJzJEeSvJ_417OGNKA">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_Dc1ewZzJEeSvJ_417OGNKA" name="sensore" type="_J9PGIJzIEeSvJ_417OGNKA" association="_Dc1ewJzJEeSvJ_417OGNKA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Dc1ewpzJEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Dc1ew5zJEeSvJ_417OGNKA" value="1"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_Dc1exJzJEeSvJ_417OGNKA" name="receive_data" type="__82J0JzIEeSvJ_417OGNKA" association="_Dc1ewJzJEeSvJ_417OGNKA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Dc1exZzJEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Dc1expzJEeSvJ_417OGNKA" value="1"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_dWx4QJzJEeSvJ_417OGNKA" name="A_ufficio_controllo_controlla_dati_drone" memberEnd="_dWx4QZzJEeSvJ_417OGNKA _dWx4RJzJEeSvJ_417OGNKA">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_dWx4QZzJEeSvJ_417OGNKA" name="ufficio_controllo" type="_oAcbEJzIEeSvJ_417OGNKA" association="_dWx4QJzJEeSvJ_417OGNKA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_dWx4QpzJEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_dWx4Q5zJEeSvJ_417OGNKA" value="1"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_dWx4RJzJEeSvJ_417OGNKA" name="controlla_dati_drone" type="_QA7RcJzJEeSvJ_417OGNKA" association="_dWx4QJzJEeSvJ_417OGNKA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_dWx4RZzJEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_dWx4RpzJEeSvJ_417OGNKA" value="1"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_dxrrkJzJEeSvJ_417OGNKA" name="A_ufficio_controllo_controlla_dati_sensori" memberEnd="_dxrrkZzJEeSvJ_417OGNKA _dxrrlJzJEeSvJ_417OGNKA">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_dxrrkZzJEeSvJ_417OGNKA" name="ufficio_controllo" type="_oAcbEJzIEeSvJ_417OGNKA" association="_dxrrkJzJEeSvJ_417OGNKA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_dxrrkpzJEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_dxrrk5zJEeSvJ_417OGNKA" value="1"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_dxrrlJzJEeSvJ_417OGNKA" name="controlla_dati_sensori" type="_UWT9UJzJEeSvJ_417OGNKA" association="_dxrrkJzJEeSvJ_417OGNKA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_dxrrlZzJEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_dxrrlpzJEeSvJ_417OGNKA" value="1"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_eNgE4JzJEeSvJ_417OGNKA" name="A_ufficio_controllo_riceve_chiamate" memberEnd="_eNgE4ZzJEeSvJ_417OGNKA _eNgE5JzJEeSvJ_417OGNKA">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_eNgE4ZzJEeSvJ_417OGNKA" name="ufficio_controllo" type="_oAcbEJzIEeSvJ_417OGNKA" association="_eNgE4JzJEeSvJ_417OGNKA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_eNgE4pzJEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_eNgE45zJEeSvJ_417OGNKA" value="1"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_eNgE5JzJEeSvJ_417OGNKA" name="riceve_chiamate" type="_Z1xPoJzJEeSvJ_417OGNKA" association="_eNgE4JzJEeSvJ_417OGNKA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_eNgE5ZzJEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_eNgE5pzJEeSvJ_417OGNKA" value="1"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_jmsXIJzJEeSvJ_417OGNKA" name="A_droni_controllo_scansiona_territorio" memberEnd="_jmsXIZzJEeSvJ_417OGNKA _jmsXJJzJEeSvJ_417OGNKA">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_jmsXIZzJEeSvJ_417OGNKA" name="droni_controllo" type="_yePPoJzIEeSvJ_417OGNKA" association="_jmsXIJzJEeSvJ_417OGNKA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_jmsXIpzJEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_jmsXI5zJEeSvJ_417OGNKA" value="1"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_jmsXJJzJEeSvJ_417OGNKA" name="scansiona_territorio" type="_fgAOkJzJEeSvJ_417OGNKA" association="_jmsXIJzJEeSvJ_417OGNKA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_jmsXJZzJEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_jmsXJpzJEeSvJ_417OGNKA" value="1"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_txW0UJzJEeSvJ_417OGNKA" name="A_droni_soccorso_sgancia_equipaggiamento" memberEnd="_txW0UZzJEeSvJ_417OGNKA _txW0VJzJEeSvJ_417OGNKA">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_txW0UZzJEeSvJ_417OGNKA" name="droni_soccorso" type="_3F4JIJzIEeSvJ_417OGNKA" association="_txW0UJzJEeSvJ_417OGNKA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_txW0UpzJEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_txW0U5zJEeSvJ_417OGNKA" value="1"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_txW0VJzJEeSvJ_417OGNKA" name="sgancia_equipaggiamento" type="_pc4ucJzJEeSvJ_417OGNKA" association="_txW0UJzJEeSvJ_417OGNKA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_txW0VZzJEeSvJ_417OGNKA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_txW0VpzJEeSvJ_417OGNKA" value="1"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="_jC_-wJzKEeSvJ_417OGNKA" name="Operatore" node="_3RX8kJzKEeSvJ_417OGNKA _6R_08JzKEeSvJ_417OGNKA _CF7EQJzLEeSvJ_417OGNKA _GwjAUJzLEeSvJ_417OGNKA _OA958JzLEeSvJ_417OGNKA _2Fe7wJzLEeSvJ_417OGNKA _5-fNoJzLEeSvJ_417OGNKA _Bf7l0JzMEeSvJ_417OGNKA _MxDUwJzMEeSvJ_417OGNKA _bLj2gJzMEeSvJ_417OGNKA _eMiewJzNEeSvJ_417OGNKA _qlpJcJzNEeSvJ_417OGNKA _uWxRsJzNEeSvJ_417OGNKA _0k6O8JzNEeSvJ_417OGNKA _4DnxgJzNEeSvJ_417OGNKA __oXVUJzNEeSvJ_417OGNKA" group="_qTmpIJzLEeSvJ_417OGNKA _EJ_GYJzOEeSvJ_417OGNKA">
+    <ownedComment xmi:type="uml:Comment" xmi:id="_RDNbkJzOEeSvJ_417OGNKA">
+      <body>Emergenza</body>
+    </ownedComment>
+    <edge xmi:type="uml:ControlFlow" xmi:id="__DOIQJzKEeSvJ_417OGNKA" name="ControlFlow" target="_6R_08JzKEeSvJ_417OGNKA" source="_3RX8kJzKEeSvJ_417OGNKA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_CGH4kJzLEeSvJ_417OGNKA" name="ControlFlow1" target="_CF7EQJzLEeSvJ_417OGNKA" source="_6R_08JzKEeSvJ_417OGNKA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_GwpG8JzLEeSvJ_417OGNKA" name="ControlFlow2" target="_GwjAUJzLEeSvJ_417OGNKA" source="_CF7EQJzLEeSvJ_417OGNKA">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_Rsd7UJzLEeSvJ_417OGNKA" annotatedElement="_GwpG8JzLEeSvJ_417OGNKA">
+        <body>No Emergenza</body>
+      </ownedComment>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_MUMPEJzLEeSvJ_417OGNKA" name="ControlFlow3" source="_GwjAUJzLEeSvJ_417OGNKA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_OBEnoJzLEeSvJ_417OGNKA" name="ControlFlow4" target="_OA958JzLEeSvJ_417OGNKA" source="_GwjAUJzLEeSvJ_417OGNKA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_5-lUQJzLEeSvJ_417OGNKA" name="ControlFlow6" target="_5-fNoJzLEeSvJ_417OGNKA" source="_2Fe7wJzLEeSvJ_417OGNKA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_BgBFYJzMEeSvJ_417OGNKA" name="ControlFlow7" target="_Bf7l0JzMEeSvJ_417OGNKA" source="_5-fNoJzLEeSvJ_417OGNKA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_MxJbYJzMEeSvJ_417OGNKA" name="ControlFlow8" target="_MxDUwJzMEeSvJ_417OGNKA" source="_Bf7l0JzMEeSvJ_417OGNKA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_bLsZYJzMEeSvJ_417OGNKA" name="ControlFlow9" target="_bLj2gJzMEeSvJ_417OGNKA" source="_MxDUwJzMEeSvJ_417OGNKA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_7VN6kJzMEeSvJ_417OGNKA" name="Falso_Allarme" target="_2Fe7wJzLEeSvJ_417OGNKA" source="_CF7EQJzLEeSvJ_417OGNKA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_eMn-UJzNEeSvJ_417OGNKA" name="ControlFlow10" target="_eMiewJzNEeSvJ_417OGNKA" source="_bLj2gJzMEeSvJ_417OGNKA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_pMsZgJzNEeSvJ_417OGNKA" name="ControlFlow11" source="_eMiewJzNEeSvJ_417OGNKA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_qlvQEJzNEeSvJ_417OGNKA" name="ControlFlow12" target="_qlpJcJzNEeSvJ_417OGNKA" source="_eMiewJzNEeSvJ_417OGNKA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_uW4mcJzNEeSvJ_417OGNKA" name="ControlFlow13" target="_uWxRsJzNEeSvJ_417OGNKA" source="_bLj2gJzMEeSvJ_417OGNKA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_0k_ugJzNEeSvJ_417OGNKA" name="ControlFlow14" target="_0k6O8JzNEeSvJ_417OGNKA" source="_uWxRsJzNEeSvJ_417OGNKA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_4DtREJzNEeSvJ_417OGNKA" name="ControlFlow15" target="_4DnxgJzNEeSvJ_417OGNKA" source="_0k6O8JzNEeSvJ_417OGNKA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="__oc04JzNEeSvJ_417OGNKA" name="ControlFlow16" target="__oXVUJzNEeSvJ_417OGNKA" source="_4DnxgJzNEeSvJ_417OGNKA"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_qTmpIJzLEeSvJ_417OGNKA" name="Sensori" node="_3RX8kJzKEeSvJ_417OGNKA _GwjAUJzLEeSvJ_417OGNKA _OA958JzLEeSvJ_417OGNKA _CF7EQJzLEeSvJ_417OGNKA _6R_08JzKEeSvJ_417OGNKA">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_K2Nt0JzOEeSvJ_417OGNKA">
+        <body>No Emergenza</body>
+      </ownedComment>
+    </group>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_EJ_GYJzOEeSvJ_417OGNKA" name="Drone">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_Ul6GQJzOEeSvJ_417OGNKA">
+        <body>Falso Allarme</body>
+      </ownedComment>
+      <ownedComment xmi:type="uml:Comment" xmi:id="_YVrjoJzOEeSvJ_417OGNKA">
+        <body>Allarme</body>
+      </ownedComment>
+    </group>
+    <node xmi:type="uml:InitialNode" xmi:id="_3RX8kJzKEeSvJ_417OGNKA" name="InitialNode" outgoing="__DOIQJzKEeSvJ_417OGNKA" inPartition="_qTmpIJzLEeSvJ_417OGNKA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_6R_08JzKEeSvJ_417OGNKA" name="Send_Data" incoming="__DOIQJzKEeSvJ_417OGNKA" outgoing="_CGH4kJzLEeSvJ_417OGNKA" inPartition="_qTmpIJzLEeSvJ_417OGNKA"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_CF7EQJzLEeSvJ_417OGNKA" name="DecisionNode" incoming="_CGH4kJzLEeSvJ_417OGNKA" outgoing="_GwpG8JzLEeSvJ_417OGNKA _7VN6kJzMEeSvJ_417OGNKA" inPartition="_qTmpIJzLEeSvJ_417OGNKA">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_ZrC7cJzLEeSvJ_417OGNKA" annotatedElement="_CF7EQJzLEeSvJ_417OGNKA">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_esajkJzLEeSvJ_417OGNKA" annotatedElement="_ZrC7cJzLEeSvJ_417OGNKA">
+          <body>No Emergenza</body>
+        </ownedComment>
+        <body>No Emergenza</body>
+      </ownedComment>
+    </node>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_GwjAUJzLEeSvJ_417OGNKA" name="Raccolta_Dati" incoming="_GwpG8JzLEeSvJ_417OGNKA" outgoing="_MUMPEJzLEeSvJ_417OGNKA _OBEnoJzLEeSvJ_417OGNKA" inPartition="_qTmpIJzLEeSvJ_417OGNKA"/>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="_OA958JzLEeSvJ_417OGNKA" name="ActivityFinalNode" incoming="_OBEnoJzLEeSvJ_417OGNKA" inPartition="_qTmpIJzLEeSvJ_417OGNKA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_2Fe7wJzLEeSvJ_417OGNKA" name="Allerta_Operatore" incoming="_7VN6kJzMEeSvJ_417OGNKA" outgoing="_5-lUQJzLEeSvJ_417OGNKA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_5-fNoJzLEeSvJ_417OGNKA" name="Attivazione_Drone" incoming="_5-lUQJzLEeSvJ_417OGNKA" outgoing="_BgBFYJzMEeSvJ_417OGNKA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_Bf7l0JzMEeSvJ_417OGNKA" name="Attivazione_Dispositivi" incoming="_BgBFYJzMEeSvJ_417OGNKA" outgoing="_MxJbYJzMEeSvJ_417OGNKA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_MxDUwJzMEeSvJ_417OGNKA" name="Localizzazione Emergenza" incoming="_MxJbYJzMEeSvJ_417OGNKA" outgoing="_bLsZYJzMEeSvJ_417OGNKA"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_bLj2gJzMEeSvJ_417OGNKA" name="DecisionNode1" incoming="_bLsZYJzMEeSvJ_417OGNKA" outgoing="_eMn-UJzNEeSvJ_417OGNKA _uW4mcJzNEeSvJ_417OGNKA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_eMiewJzNEeSvJ_417OGNKA" name="Disattivazione_Allarme" incoming="_eMn-UJzNEeSvJ_417OGNKA" outgoing="_pMsZgJzNEeSvJ_417OGNKA _qlvQEJzNEeSvJ_417OGNKA"/>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="_qlpJcJzNEeSvJ_417OGNKA" name="ActivityFinalNode1" incoming="_qlvQEJzNEeSvJ_417OGNKA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_uWxRsJzNEeSvJ_417OGNKA" name="Monitoraggio_Situazione" incoming="_uW4mcJzNEeSvJ_417OGNKA" outgoing="_0k_ugJzNEeSvJ_417OGNKA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_0k6O8JzNEeSvJ_417OGNKA" name="Invio Soccorsi" incoming="_0k_ugJzNEeSvJ_417OGNKA" outgoing="_4DtREJzNEeSvJ_417OGNKA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_4DnxgJzNEeSvJ_417OGNKA" name="Rientro" incoming="_4DtREJzNEeSvJ_417OGNKA" outgoing="__oc04JzNEeSvJ_417OGNKA"/>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="__oXVUJzNEeSvJ_417OGNKA" name="ActivityFinalNode2" incoming="__oc04JzNEeSvJ_417OGNKA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_ZxF1kJ4qEeS92N0puXpnUw" name="Responsabile Droni">
+    <generalization xmi:type="uml:Generalization" xmi:id="_rLioUJ4sEeS92N0puXpnUw" general="_D-bIkJ4sEeS92N0puXpnUw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_Z_zKgJ4rEeS92N0puXpnUw" name="A_gestore droni_attiva_drone" memberEnd="_Z_zKgZ4rEeS92N0puXpnUw _Z_zKhJ4rEeS92N0puXpnUw">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_Z_zKgZ4rEeS92N0puXpnUw" name="gestore droni" type="_ZxF1kJ4qEeS92N0puXpnUw" association="_Z_zKgJ4rEeS92N0puXpnUw">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Z_zKgp4rEeS92N0puXpnUw" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Z_zKg54rEeS92N0puXpnUw" value="1"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_Z_zKhJ4rEeS92N0puXpnUw" name="attiva_drone" type="_MF178JzJEeSvJ_417OGNKA" association="_Z_zKgJ4rEeS92N0puXpnUw">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Z_zxkJ4rEeS92N0puXpnUw" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Z_zxkZ4rEeS92N0puXpnUw" value="1"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_abwtwJ4rEeS92N0puXpnUw" name="A_gestore droni_riceve_emergenza" memberEnd="_abwtwZ4rEeS92N0puXpnUw _abwtxJ4rEeS92N0puXpnUw">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_abwtwZ4rEeS92N0puXpnUw" name="gestore droni" type="_ZxF1kJ4qEeS92N0puXpnUw" association="_abwtwJ4rEeS92N0puXpnUw">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_abwtwp4rEeS92N0puXpnUw" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_abwtw54rEeS92N0puXpnUw" value="1"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_abwtxJ4rEeS92N0puXpnUw" name="riceve_emergenza" type="_Gq1g8J4rEeS92N0puXpnUw" association="_abwtwJ4rEeS92N0puXpnUw">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_abwtxZ4rEeS92N0puXpnUw" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_abwtxp4rEeS92N0puXpnUw" value="1"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_D-bIkJ4sEeS92N0puXpnUw" name="Impiegato"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_rxzXEJ4sEeS92N0puXpnUw" name="A_ufficio_logout" memberEnd="_rxzXEZ4sEeS92N0puXpnUw _rxzXFJ4sEeS92N0puXpnUw">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_rxzXEZ4sEeS92N0puXpnUw" name="ufficio" type="_D-bIkJ4sEeS92N0puXpnUw" association="_rxzXEJ4sEeS92N0puXpnUw">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_rxzXEp4sEeS92N0puXpnUw" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_rxzXE54sEeS92N0puXpnUw" value="1"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_rxzXFJ4sEeS92N0puXpnUw" name="logout" type="_X6enUJ4sEeS92N0puXpnUw" association="_rxzXEJ4sEeS92N0puXpnUw">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_rxzXFZ4sEeS92N0puXpnUw" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_rxzXFp4sEeS92N0puXpnUw" value="1"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_sS9jYJ4sEeS92N0puXpnUw" name="A_ufficio_login" memberEnd="_sS9jYZ4sEeS92N0puXpnUw _sS9jZJ4sEeS92N0puXpnUw">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_sS9jYZ4sEeS92N0puXpnUw" name="ufficio" type="_D-bIkJ4sEeS92N0puXpnUw" association="_sS9jYJ4sEeS92N0puXpnUw">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_sS9jYp4sEeS92N0puXpnUw" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_sS9jY54sEeS92N0puXpnUw" value="1"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_sS9jZJ4sEeS92N0puXpnUw" name="login" type="_VGljYJ4sEeS92N0puXpnUw" association="_sS9jYJ4sEeS92N0puXpnUw">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_sS9jZZ4sEeS92N0puXpnUw" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_sS9jZp4sEeS92N0puXpnUw" value="1"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="_3Pg2AJ8oEeSrHdkDvU9mPA" name="Operatore" node="_9d_xgJ8oEeSrHdkDvU9mPA __6paIJ8oEeSrHdkDvU9mPA _b4Jm0J8pEeSrHdkDvU9mPA _l1ziwJ8pEeSrHdkDvU9mPA _pERC0J8pEeSrHdkDvU9mPA _wM3dMJ8pEeSrHdkDvU9mPA _1IaxMJ8pEeSrHdkDvU9mPA _5j4P4J8pEeSrHdkDvU9mPA _FShoUJ8qEeSrHdkDvU9mPA _QFWRsJ8qEeSrHdkDvU9mPA _Vc5lMJ8qEeSrHdkDvU9mPA _rrw0EJ8qEeSrHdkDvU9mPA _uLRjcJ8qEeSrHdkDvU9mPA _-tpJkJ8qEeSrHdkDvU9mPA _CzAccJ8rEeSrHdkDvU9mPA _JmeUUJ8rEeSrHdkDvU9mPA _OnuAoJ8rEeSrHdkDvU9mPA" group="_WWOPUJ8pEeSrHdkDvU9mPA _mkUZIJ8qEeSrHdkDvU9mPA">
+    <ownedComment xmi:type="uml:Comment" xmi:id="_qNYfoJ8sEeSrHdkDvU9mPA">
+      <body>Emergenza</body>
+    </ownedComment>
+    <ownedComment xmi:type="uml:Comment" xmi:id="_vN_SwJ8sEeSrHdkDvU9mPA">
+      <body>No Emergenza</body>
+    </ownedComment>
+    <edge xmi:type="uml:ControlFlow" xmi:id="__6zLIJ8oEeSrHdkDvU9mPA" name="ControlFlow" target="__6paIJ8oEeSrHdkDvU9mPA" source="_9d_xgJ8oEeSrHdkDvU9mPA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_b4RioJ8pEeSrHdkDvU9mPA" name="ControlFlow1" target="_b4Jm0J8pEeSrHdkDvU9mPA" source="__6paIJ8oEeSrHdkDvU9mPA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_l1_wAJ8pEeSrHdkDvU9mPA" name="ControlFlow2" target="_l1ziwJ8pEeSrHdkDvU9mPA" source="_b4Jm0J8pEeSrHdkDvU9mPA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_pEXJcJ8pEeSrHdkDvU9mPA" name="ControlFlow3" target="_pERC0J8pEeSrHdkDvU9mPA" source="_l1ziwJ8pEeSrHdkDvU9mPA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_wM-K4J8pEeSrHdkDvU9mPA" name="ControlFlow4" target="_wM3dMJ8pEeSrHdkDvU9mPA" source="_pERC0J8pEeSrHdkDvU9mPA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_1IjUEJ8pEeSrHdkDvU9mPA" name="ControlFlow5" target="_1IaxMJ8pEeSrHdkDvU9mPA" source="_wM3dMJ8pEeSrHdkDvU9mPA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_5j_koJ8pEeSrHdkDvU9mPA" name="ControlFlow6" target="_5j4P4J8pEeSrHdkDvU9mPA" source="_l1ziwJ8pEeSrHdkDvU9mPA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_FSpkIJ8qEeSrHdkDvU9mPA" name="ControlFlow7" target="_FShoUJ8qEeSrHdkDvU9mPA" source="_5j4P4J8pEeSrHdkDvU9mPA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Lf-CAJ8qEeSrHdkDvU9mPA" name="ControlFlow8" target="_FShoUJ8qEeSrHdkDvU9mPA" source="_1IaxMJ8pEeSrHdkDvU9mPA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_QFcYUJ8qEeSrHdkDvU9mPA" name="ControlFlow9" target="_QFWRsJ8qEeSrHdkDvU9mPA" source="_FShoUJ8qEeSrHdkDvU9mPA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_VdBhAJ8qEeSrHdkDvU9mPA" name="ControlFlow10" target="_Vc5lMJ8qEeSrHdkDvU9mPA" source="_QFWRsJ8qEeSrHdkDvU9mPA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_rr5-AJ8qEeSrHdkDvU9mPA" name="ControlFlow11" target="_rrw0EJ8qEeSrHdkDvU9mPA" source="_Vc5lMJ8qEeSrHdkDvU9mPA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_uLXqEJ8qEeSrHdkDvU9mPA" name="ControlFlow12" target="_uLRjcJ8qEeSrHdkDvU9mPA" source="_rrw0EJ8qEeSrHdkDvU9mPA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_1LlkgJ8qEeSrHdkDvU9mPA" name="ControlFlow13" target="_Vc5lMJ8qEeSrHdkDvU9mPA" source="_uLRjcJ8qEeSrHdkDvU9mPA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_-tvQMJ8qEeSrHdkDvU9mPA" name="ControlFlow14" target="_-tpJkJ8qEeSrHdkDvU9mPA" source="_rrw0EJ8qEeSrHdkDvU9mPA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_CzGjEJ8rEeSrHdkDvU9mPA" name="ControlFlow15" target="_CzAccJ8rEeSrHdkDvU9mPA" source="_-tpJkJ8qEeSrHdkDvU9mPA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Jmjz4J8rEeSrHdkDvU9mPA" name="ControlFlow16" target="_JmeUUJ8rEeSrHdkDvU9mPA" source="_CzAccJ8rEeSrHdkDvU9mPA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_On0HQJ8rEeSrHdkDvU9mPA" name="ControlFlow17" target="_OnuAoJ8rEeSrHdkDvU9mPA" source="_JmeUUJ8rEeSrHdkDvU9mPA"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_WWOPUJ8pEeSrHdkDvU9mPA" name="Utente" node="__6paIJ8oEeSrHdkDvU9mPA _9d_xgJ8oEeSrHdkDvU9mPA"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_mkUZIJ8qEeSrHdkDvU9mPA" name="                                                                                                                                                                                 Drone" node="_uLRjcJ8qEeSrHdkDvU9mPA _Vc5lMJ8qEeSrHdkDvU9mPA _CzAccJ8rEeSrHdkDvU9mPA _rrw0EJ8qEeSrHdkDvU9mPA _-tpJkJ8qEeSrHdkDvU9mPA _OnuAoJ8rEeSrHdkDvU9mPA _JmeUUJ8rEeSrHdkDvU9mPA">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_686YAJ8sEeSrHdkDvU9mPA">
+        <body>Non Localizzato</body>
+      </ownedComment>
+      <ownedComment xmi:type="uml:Comment" xmi:id="__A0SUJ8sEeSrHdkDvU9mPA">
+        <body>Localizzato </body>
+      </ownedComment>
+    </group>
+    <node xmi:type="uml:InitialNode" xmi:id="_9d_xgJ8oEeSrHdkDvU9mPA" name="InitialNode" outgoing="__6zLIJ8oEeSrHdkDvU9mPA" inPartition="_WWOPUJ8pEeSrHdkDvU9mPA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="__6paIJ8oEeSrHdkDvU9mPA" name="Chiamata" incoming="__6zLIJ8oEeSrHdkDvU9mPA" outgoing="_b4RioJ8pEeSrHdkDvU9mPA" inPartition="_WWOPUJ8pEeSrHdkDvU9mPA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_b4Jm0J8pEeSrHdkDvU9mPA" name="Segnalazione_Operatore" incoming="_b4RioJ8pEeSrHdkDvU9mPA" outgoing="_l1_wAJ8pEeSrHdkDvU9mPA"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_l1ziwJ8pEeSrHdkDvU9mPA" name="DecisionNode" incoming="_l1_wAJ8pEeSrHdkDvU9mPA" outgoing="_pEXJcJ8pEeSrHdkDvU9mPA _5j_koJ8pEeSrHdkDvU9mPA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_pERC0J8pEeSrHdkDvU9mPA" name="Preparazione_Kit" incoming="_pEXJcJ8pEeSrHdkDvU9mPA" outgoing="_wM-K4J8pEeSrHdkDvU9mPA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_wM3dMJ8pEeSrHdkDvU9mPA" name="Attivazione_Drone" incoming="_wM-K4J8pEeSrHdkDvU9mPA" outgoing="_1IjUEJ8pEeSrHdkDvU9mPA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_1IaxMJ8pEeSrHdkDvU9mPA" name="Localizzazione_Disperso" incoming="_1IjUEJ8pEeSrHdkDvU9mPA" outgoing="_Lf-CAJ8qEeSrHdkDvU9mPA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_5j4P4J8pEeSrHdkDvU9mPA" name="Preparazione_Kit" incoming="_5j_koJ8pEeSrHdkDvU9mPA" outgoing="_FSpkIJ8qEeSrHdkDvU9mPA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_FShoUJ8qEeSrHdkDvU9mPA" name="Invio_Soccorsi" incoming="_FSpkIJ8qEeSrHdkDvU9mPA _Lf-CAJ8qEeSrHdkDvU9mPA" outgoing="_QFcYUJ8qEeSrHdkDvU9mPA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_QFWRsJ8qEeSrHdkDvU9mPA" name="Attivazione_Drone" incoming="_QFcYUJ8qEeSrHdkDvU9mPA" outgoing="_VdBhAJ8qEeSrHdkDvU9mPA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_Vc5lMJ8qEeSrHdkDvU9mPA" name="Localizza_Vittima" incoming="_VdBhAJ8qEeSrHdkDvU9mPA _1LlkgJ8qEeSrHdkDvU9mPA" outgoing="_rr5-AJ8qEeSrHdkDvU9mPA" inPartition="_mkUZIJ8qEeSrHdkDvU9mPA"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_rrw0EJ8qEeSrHdkDvU9mPA" name="DecisionNode1" incoming="_rr5-AJ8qEeSrHdkDvU9mPA" outgoing="_uLXqEJ8qEeSrHdkDvU9mPA _-tvQMJ8qEeSrHdkDvU9mPA" inPartition="_mkUZIJ8qEeSrHdkDvU9mPA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_uLRjcJ8qEeSrHdkDvU9mPA" name="Ricerca_Percorso" incoming="_uLXqEJ8qEeSrHdkDvU9mPA" outgoing="_1LlkgJ8qEeSrHdkDvU9mPA" inPartition="_mkUZIJ8qEeSrHdkDvU9mPA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_-tpJkJ8qEeSrHdkDvU9mPA" name="Sgancio_kit" incoming="_-tvQMJ8qEeSrHdkDvU9mPA" outgoing="_CzGjEJ8rEeSrHdkDvU9mPA" inPartition="_mkUZIJ8qEeSrHdkDvU9mPA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_CzAccJ8rEeSrHdkDvU9mPA" name="Monitoraggio" incoming="_CzGjEJ8rEeSrHdkDvU9mPA" outgoing="_Jmjz4J8rEeSrHdkDvU9mPA" inPartition="_mkUZIJ8qEeSrHdkDvU9mPA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_JmeUUJ8rEeSrHdkDvU9mPA" name="Rientro" incoming="_Jmjz4J8rEeSrHdkDvU9mPA" outgoing="_On0HQJ8rEeSrHdkDvU9mPA" inPartition="_mkUZIJ8qEeSrHdkDvU9mPA"/>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="_OnuAoJ8rEeSrHdkDvU9mPA" name="ActivityFinalNode" incoming="_On0HQJ8rEeSrHdkDvU9mPA" inPartition="_mkUZIJ8qEeSrHdkDvU9mPA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="_t_hx8J_kEeSvUfNrp2Qr1Q" name="Interaction1">
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_vpbH8J_kEeSvUfNrp2Qr1Q" name="Lifeline"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_2HydEJ_lEeSvUfNrp2Qr1Q" name="area_sensori_1" memberEnd="_2HydEZ_lEeSvUfNrp2Qr1Q _2Hx2AJ_lEeSvUfNrp2Qr1Q">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_2HydEZ_lEeSvUfNrp2Qr1Q" name="area" type="_KHBJYJ4qEeS92N0puXpnUw" association="_2HydEJ_lEeSvUfNrp2Qr1Q">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_2HydEp_lEeSvUfNrp2Qr1Q" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_2HydE5_lEeSvUfNrp2Qr1Q" value="1"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_rxhg8J_yEeSvUfNrp2Qr1Q" name="Gestione_Login">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_6U3OkJ_yEeSvUfNrp2Qr1Q" name="Login"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_D_JhYKJKEeSiLpFdtYbbqg" name="Logout"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_SdRiIKLqEeSmccMWkcltFg" name="Registrazione"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_C3qgoJ_0EeSvUfNrp2Qr1Q" name="Modulo">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_GKfjUJ_0EeSvUfNrp2Qr1Q" name="ID" visibility="public">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_GWSjoJ_0EeSvUfNrp2Qr1Q" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_GWTKsJ_0EeSvUfNrp2Qr1Q" value="1"/>
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="_GWU_4J_0EeSvUfNrp2Qr1Q">
+        <value xsi:nil="true"/>
+      </defaultValue>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_7a9XIJ_2EeSvUfNrp2Qr1Q" name="Stato" visibility="public">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_7ll50J_2EeSvUfNrp2Qr1Q" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_7loWEJ_2EeSvUfNrp2Qr1Q" value="1"/>
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="_7lpkMJ_2EeSvUfNrp2Qr1Q">
+        <value xsi:nil="true"/>
+      </defaultValue>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_JZyvcKLqEeSmccMWkcltFg" name="gestione_Moduli" type="__aVWwJ_2EeSvUfNrp2Qr1Q" association="_JZz9kKLqEeSmccMWkcltFg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_JZyvcaLqEeSmccMWkcltFg" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_JZyvcqLqEeSmccMWkcltFg" value="*"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_5gHTUKcCEeSGgP5650HgMg" name="Contenuto">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_RsnisJ_0EeSvUfNrp2Qr1Q" name="Stampa"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_JTeT0KcCEeSGgP5650HgMg" name="Modifica_Modulo"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_NydAkKcCEeSGgP5650HgMg" name="Get_Modulo"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_kYCtYKcCEeSGgP5650HgMg" name="Set_Modulo"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_X_VZYKcEEeSGgP5650HgMg" name="Crea_Modulo"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="__aVWwJ_2EeSvUfNrp2Qr1Q" name="Gestione_Moduli">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_622igKAMEeSR-YU5HpHJ9A" name="Crea_Modulo"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_84LrMKCHEeSBWoR9g33uVA" name="Invia_Moduli"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_iZtsgKLxEeSmccMWkcltFg" name="Modifica_Modulo"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_qOciMKLzEeSmccMWkcltFg" name="Get_Lista"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_a1EI8KLpEeSmccMWkcltFg" name="Impiegato">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ePj54KLpEeSmccMWkcltFg" name="ID">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_hjS7gKLpEeSmccMWkcltFg" name="Nome">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_kksP8KLpEeSmccMWkcltFg" name="Cognome">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_o-5KYKLpEeSmccMWkcltFg" name="Password">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ZLyokKLqEeSmccMWkcltFg" name="Username">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_wE4VoKLpEeSmccMWkcltFg" name="Login"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_xw2vQKLpEeSmccMWkcltFg" name="Logout"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_1dZScKLpEeSmccMWkcltFg" client="_a1EI8KLpEeSmccMWkcltFg" supplier="_rxhg8J_yEeSvUfNrp2Qr1Q"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="__R4EQKLpEeSmccMWkcltFg" memberEnd="__R4EQaLpEeSmccMWkcltFg __R2PEKLpEeSmccMWkcltFg">
+    <ownedEnd xmi:type="uml:Property" xmi:id="__R4EQaLpEeSmccMWkcltFg" name="operatore_Ufficio" type="_JRvkAJzGEeSvJ_417OGNKA" association="__R4EQKLpEeSmccMWkcltFg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="__R4EQqLpEeSmccMWkcltFg" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="__R4EQ6LpEeSmccMWkcltFg" value="1"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_JZz9kKLqEeSmccMWkcltFg" memberEnd="_JZz9kaLqEeSmccMWkcltFg _JZyvcKLqEeSmccMWkcltFg">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_JZz9kaLqEeSmccMWkcltFg" name="modulo" type="_C3qgoJ_0EeSvUfNrp2Qr1Q" association="_JZz9kKLqEeSmccMWkcltFg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_JZz9kqLqEeSmccMWkcltFg" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_JZz9k6LqEeSmccMWkcltFg" value="1"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_PA_ZwKLwEeSmccMWkcltFg" client="_6R_nMJzFEeSvJ_417OGNKA" supplier="__aVWwJ_2EeSvUfNrp2Qr1Q"/>
+</uml:Model>

@@ -1,5 +1,0 @@
-The DPMPTSP office of Sleman Regency runs the Permit Portal for applicants and officers. Create a UML use case diagram of the portal, showing which actors take part in which use cases.
-
-The system boundary "Permit Portal" contains thirteen use cases. Outside it, the actor "Applicant" is associated with "Submit application", "Track application status", "Pay retribution" and "Download permit". The "Front-desk officer" is associated with "Check documents" and "Issue payment bill", and the "Technical verifier" with "Verify technical plan". The external actor "Dinas PUPR" is also associated with "Verify technical plan". The "Field inspector" is associated with "Record inspection result", and the "Head of office" with "Sign permit". The "OSS System" is associated with "Sync status with OSS", and the external "Regional Bank" with "Pay retribution".
-
-Several use cases are linked to each other. "Submit application" includes "Upload documents". "Issue payment bill" includes "Calculate retribution". "Request revision" extends "Check documents", so it is an optional addition to that use case.

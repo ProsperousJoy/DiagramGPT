@@ -1,5 +1,0 @@
-Perpustakaan Daerah Mekar Jaya adalah perpustakaan umum kecil di sebuah kota kabupaten di Indonesia. Orang bergabung sebagai anggota dengan kartu, dan setiap anggota boleh meminjam hingga tiga buku selama empat belas hari. Pustakawan bekerja di meja layanan depan, dan keanggotaan yang sudah habis masa berlakunya harus diperpanjang di meja sebelum peminjaman apa pun.
-
-Buatlah diagram proses BPMN tentang prosedur peminjaman di meja layanan depan.
-
-Proses dimulai ketika anggota tiba di meja ("Anggota di meja layanan"). Pustakawan lebih dulu melakukan "Pindai kartu anggota", lalu membuat keputusan "Kartu valid?". Cabang "ya" langsung menuju titik penggabungan tanpa label tempat kedua jalur bertemu. Jika kartu tidak valid, cabang "tidak" menuju tugas "Perpanjang keanggotaan", dan dari sana alur juga berlanjut ke titik penggabungan yang sama. Dari titik penggabungan alur berlanjut ke "Pindai barcode buku", dan setelah itu ke "Cetak slip jatuh tempo". Proses berakhir dengan peristiwa akhir "Buku dipinjam".

@@ -1,7 +1,0 @@
-ArchiSurance adalah perusahaan asuransi fiktif yang terbentuk dari penggabungan tiga perusahaan asuransi yang sebelumnya independen: Home & Away, yang menjual asuransi pemilik rumah dan asuransi perjalanan; PRO-FIT, yang menjual asuransi otomotif; dan Legally Yours, yang menjual asuransi biaya hukum. Setiap perusahaan terdahulu kini menjadi divisi dengan back office-nya sendiri, dan ArchiSurance menjual langsung kepada nasabah melalui cetak, web, dan pemasaran langsung.
-
-Buatlah tampilan Implementasi dan Penerapan ArchiMate tentang bagaimana aplikasi keuangan dan aplikasi bank dipasang pada server dan perangkat, serta jaringan yang menghubungkannya.
-
-Tampilan ini menampilkan node "Firewall", node "Server Farm Unix", perangkat lunak sistem "Perangkat Lunak Keuangan", jaringan komunikasi "LAN", perangkat "Server BIBIT", komponen aplikasi "Aplikasi Keuangan", perangkat "NAS File Server", jaringan komunikasi "LAN (2)", jaringan komunikasi "BIBIT", komponen aplikasi "Sistem Bank" dan node "Firewall (2)".
-
-"Firewall" berasosiasi dengan "LAN". "Server Farm Unix" berasosiasi dengan "LAN (2)". "Perangkat Lunak Keuangan" merealisasikan "Aplikasi Keuangan". "LAN" berasosiasi dengan "Server BIBIT". "Server BIBIT" merealisasikan "Sistem Bank". "LAN (2)" berasosiasi dengan "NAS File Server". "LAN (2)" berasosiasi dengan "Firewall (2)". "BIBIT" berasosiasi dengan "Firewall". "Firewall (2)" berasosiasi dengan "BIBIT".

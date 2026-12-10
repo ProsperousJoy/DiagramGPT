@@ -1,7 +1,0 @@
-The Investment and One-Stop Integrated Service Office (DPMPTSP) of Sleman Regency issues building approval permits (PBG) for shops, offices and warehouses. Create an ArchiMate layered view of the permit service, showing its business, application and technology layers.
-
-In the business layer, the actor "Applicant" is served by the business service "Building permit service", which is realized by the business process "Process permit application". The process is assigned to three business roles: "Front-desk officer", "Technical verifier" and "Head of office". The process accesses the business objects "Permit application" and "Permit", and it is served by the application processing service. "Permit application" is realized by the data object "Application record".
-
-In the application layer, the application component "Permit Portal" realizes the application service "Application processing service" and composes the application interface "Online application form", which serves the "Applicant". The "Document Management System" and the "E-Signature Service" both serve the Permit Portal. The Permit Portal accesses the data object "Application record".
-
-In the technology layer, the node "Government Data Centre" composes the system software "Application server" and the system software "Database server". The Database server realizes the technology service "Database service", which serves the Permit Portal, and the Application server also serves the Permit Portal.
