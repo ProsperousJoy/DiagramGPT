@@ -109,6 +109,13 @@ def write(runs_dir, out):
             f = site / "refs" / f"{rk}.puml"
             f.write_text((ROOT / ref["plantuml"]).read_text(encoding="utf-8", errors="replace"), encoding="utf-8")
             pictures.append(f)
+    for tid in used:  # the prompts the runs were given, as files, for the prompt pages
+        for lang, rel in (tasks.get(tid, {}).get("prompts") or {}).items():
+            src = ROOT / rel
+            if src.exists():
+                dst = site / "prompts" / f"{tid}.{lang}.md"
+                dst.parent.mkdir(parents=True, exist_ok=True)
+                dst.write_text(src.read_text(encoding="utf-8", errors="replace"), encoding="utf-8")
     drawn = uml_picture.render(pictures)
     print(f"leaderboard pictures: {len(drawn)} of {len(pictures)} drawn"
           + ("" if uml_picture.available() else " (PlantUML is not installed)"))
@@ -179,6 +186,7 @@ td.wrap{white-space:normal;min-width:220px}
 .cmp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
 .pic{display:flex;align-items:center;justify-content:center;height:clamp(260px,62vh,680px);padding:12px;background:#fff;border-radius:0 0 12px 12px;overflow:hidden}
 .pic a{display:block;width:100%;height:100%}
+.prompt{white-space:pre-wrap;font:14px/1.55 ui-sans-serif,system-ui,sans-serif;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;max-height:340px;overflow:auto;margin:0 0 18px}
 .pic img{display:block;width:100%;height:100%;object-fit:contain;cursor:zoom-in}
 .pic .empty{color:#5b6370;background:none}
 @media(max-width:860px){.cmp{grid-template-columns:minmax(0,1fr)}}
@@ -357,6 +365,7 @@ async function promptPage(split,dir,key){
   let h=`<div class="crumb"><a href="#/">Leaderboard</a> / <a href="#/run/${encodeURIComponent(split)}/${encodeURIComponent(dir)}">${esc(dir)}</a> / ${esc(tid)}</div><h1>${esc(t.title||tid)}</h1>
   <p class="lead">${esc(langOf(t))} · prompt <b>${esc(lang)}</b> · source ${esc(t.source||"")} (${esc(t.licence||"")})${refFile?` · <a href="${esc(D.repo+refFile)}">answer key file</a>`:""} · <a href="runs/${encodeURIComponent(dir)}/out/${encodeURIComponent(tid+"."+lang+(EXT[t.language]||".xml"))}">output file</a></p>`;
   if(row)h+=`<div class="facts">${D.metrics.map((m,j)=>`<div><b class="${cls(m,row[3+j])}">${f(row[3+j])}</b><span>${NAME[m]}</span></div>`).join("")}</div>`;
+  h+=`<h2>Prompt (input)</h2><pre class="prompt" id="prompt">loading…</pre><h2>Output compared with the answer key</h2>`;
   if(det.pe)h+=`<div class="empty b">The output does not parse as XML: ${esc(det.pe)}</div>`;
   const pics=D.pictures&&det.ref&&det.ref.plantuml;
   if(pics)h+=`<div class="bar"><div class="seg" id="view"><button data-v="pic" class="on">PlantUML pictures</button><button data-v="map">Element map (paired / missed / added)</button></div></div>
@@ -376,6 +385,7 @@ async function promptPage(split,dir,key){
   h+=`<details><summary>All ${(R.paired||[]).length} paired elements</summary>${items(R.paired,x=>`<code>${esc(x[0])}</code> ${esc(x[1])} → ${esc(x[2])}`)}</details>`;
   app.innerHTML=h;
   const kp=document.getElementById("kpane"),op=document.getElementById("opane");
+  fetch(`prompts/${encodeURIComponent(tid+"."+lang)}.md`).then(r=>r.ok?r.text():Promise.reject()).then(x=>{document.getElementById("prompt").textContent=x}).catch(()=>{document.getElementById("prompt").textContent="Prompt not available."});
   const vw=document.getElementById("view");
   if(vw)vw.onclick=e=>{const b=e.target.closest("button");if(!b)return;vw.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));document.getElementById("picwrap").hidden=b.dataset.v!=="pic";const m=document.getElementById("mapwrap");m.hidden=b.dataset.v!=="map";if(!m.hidden)window.dispatchEvent(new Event("resize"))};
   const outPaired=new Set(Object.values(nm)),outEdges=new Set(Object.values(em));
