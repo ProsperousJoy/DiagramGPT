@@ -19,8 +19,8 @@ from pathlib import Path
 
 from lxml import etree
 
-from . import archimate, bpmn, uml
-from .common import ROOT, parse, schema
+from . import archimate, bpmn, plantuml, uml
+from .common import ROOT, Graph, parse, schema
 from .match import compare
 from .syntax import read, syntactic_accuracy
 
@@ -49,7 +49,27 @@ def _papyrus(notation):
     return uml.read_papyrus_all(_path(notation))  # every diagram of a .notation from one parse
 
 
-def _ref(language, file, view=None, notation=None, diagram=None):
+@lru_cache(maxsize=256)
+def _plantuml(file, kind):
+    return plantuml.read(_path(file), kind)
+
+
+def _without(g, ids):
+    """A copy of g without the listed nodes (and the edges and nesting that touch them)."""
+    if not ids:
+        return g
+    ids = set(ids)
+    out = Graph(g.language, notes=list(g.notes), extra=dict(g.extra))
+    out.nodes = {i: n for i, n in g.nodes.items() if i not in ids}
+    out.edges = [e for e in g.edges if e["source"] not in ids and e["target"] not in ids and e["id"] not in ids]
+    out.nesting = {(p, c) for p, c in g.nesting if p not in ids and c not in ids}
+    out.notes.append(f"left out of the reference (see the task's 'exclude'): {sorted(ids)}")
+    return out
+
+
+def _ref(language, file, view=None, notation=None, diagram=None, plantuml_file=None, kind=None):
+    if plantuml_file:
+        return _plantuml(plantuml_file, kind)
     if language == "bpmn":
         return _bpmn(file)
     if language == "archimate":
@@ -66,8 +86,20 @@ def _ref(language, file, view=None, notation=None, diagram=None):
 def reference_graphs(task):
     out = []
     for r in task["references"]:
-        out.append(_ref(task["language"], r.get("file"), r.get("view"), r.get("notation"), r.get("diagram")))
+        g = _ref(task["language"], r.get("file"), r.get("view"), r.get("notation"), r.get("diagram"),
+                 r.get("plantuml"), r.get("kind"))
+        out.append(_without(g, r.get("exclude")))
     return out
+
+
+def plantuml_kind(task):
+    """The PlantUML diagram kind of a task whose references are PlantUML, else None."""
+    kinds = {r.get("kind") for r in task["references"] if r.get("plantuml")}
+    if not kinds:
+        return None
+    if len(kinds) > 1:
+        raise ValueError(f"task {task['id']} mixes PlantUML kinds {kinds}")
+    return kinds.pop()
 
 
 def _headline(m):
@@ -105,9 +137,24 @@ def score(output_path, task, finish_reason=None, pair_by="type"):
     except Exception as e:  # noqa: BLE001
         row["fail_reason"] = f"cannot read as {language}: {type(e).__name__}: {e}"[:300]
         return row, detail
+    g_cmp = g
+    kind = plantuml_kind(task)
+    if kind:
+        # compare only what this kind of PlantUML diagram can express; report what was left out of the output
+        node_types, edge_types = plantuml.KINDS[kind]
+        g_cmp = uml.read_xmi(p, shapes=node_types, connectors=edge_types, attributes=(kind == "class"))
+        kept = set(g_cmp.nodes) | {e["id"] for e in g_cmp.edges}
+        left = {}
+        drawn_shapes = uml.load_drawn()[0]
+        for i, el in g.extra.get("by_id", {}).items():
+            mc = uml.metaclass(el)
+            if i not in kept and (mc in drawn_shapes or mc in uml.EDGE_METACLASSES):
+                left[mc] = left.get(mc, 0) + 1
+        detail["filtered_out"] = dict(sorted(left.items()))
+        detail["compared_types"] = {"nodes": sorted(node_types), "edges": sorted(edge_types)}
     best, best_ref, best_i = None, None, 0
     for k, ref in enumerate(reference_graphs(task)):
-        m = compare(g, ref, pair_by)
+        m = compare(g_cmp, ref, pair_by)
         m["match"] = _headline(m)
         if best is None or m["match"] > best["match"]:
             best, best_ref, best_i = m, ref, k
@@ -115,8 +162,8 @@ def score(output_path, task, finish_reason=None, pair_by="type"):
         row[k] = best[k]
     syn = syntactic_accuracy(language, p, g)
     row["syntax"] = syn["score"]
-    detail.update(match={k: v for k, v in best.items()}, readable=readable(best, g, best_ref), syntax=syn,
-                  reader_notes=g.notes[:50], reference=task["references"][best_i], output_graph=compact(g))
+    detail.update(match={k: v for k, v in best.items()}, readable=readable(best, g_cmp, best_ref), syntax=syn,
+                  reader_notes=g.notes[:50], reference=task["references"][best_i], output_graph=compact(g_cmp))
     return row, detail
 
 
@@ -149,6 +196,12 @@ def readable(m, out, ref):
             "extra_elements": [n(out, i) for i in m["extra_elements"]],
             "missed_relations": [e(ref, i) for i in m["missed_relations"]],
             "extra_relations": [e(out, i) for i in m["extra_relations"]]}
+
+
+def round_task_ids(name):
+    """Task ids of a benchmark round (data/tasks/rounds/<name>.json, drawn by tools/sample_round.py)."""
+    f = ROOT / "data" / "tasks" / "rounds" / f"{name}.json"
+    return json.loads(f.read_text())["tasks"]
 
 
 def load_tasks(manifest=None):

@@ -1,0 +1,22 @@
+' Blob ID: c111e4d1d36e3cd86faeb47a804e962d5c3911c2
+' Original Path: /docs/Tech.puml
+' Source: World of Code
+
+@startuml
+'https://plantuml.com/deployment-diagram
+
+Entity MailService
+
+package DiscountCode {
+    component Apache
+    component "PHP-FPM" as FPM
+    database PostgreSQL
+    queue Redis
+    Apache --> FPM
+    FPM --> PostgreSQL
+    FPM --> Redis
+    FPM --> MailService
+}
+
+
+@enduml

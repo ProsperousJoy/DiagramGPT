@@ -1,0 +1,27 @@
+' Blob ID: 283c84f0d316498395016479bea25504f5d49fb5
+' Original Path: /diagrams/importPO_UseCase.puml
+' Source: World of Code
+
+@startuml
+:Hessage with PO data received";
+
+:Validate Data;
+
+:Find PO by Key;
+
+if (PO exists) then (yes)
+    :Merge existing PO with imported PO;
+    :Update PO;
+    :Create new PO users;
+    :Import Order Lines for new Order;
+    :Calculate difference in attributes;
+    :Raise OrderUpdatedEvent;
+else (no)
+    :Create new PO;
+    :Create PO Users;
+    :Import Order lines for existing Order;
+    :Raise OrderPlacedEvent;
+endif
+
+
+@enduml

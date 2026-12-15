@@ -26,7 +26,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build  # noqa: E402
 import common as C  # noqa: E402
-from xmlscore.score import load_tasks  # noqa: E402
+from xmlscore.score import load_tasks, round_task_ids  # noqa: E402
 
 
 def run_one(client, method, task, prompt, a):
@@ -84,23 +84,30 @@ def main(argv=None):
     ap.add_argument("--no-schema", action="store_true", help="json method without response_format")
     ap.add_argument("--max-minutes", type=float, default=None,
                     help="stop starting new prompts after this many minutes (resume later by re-running)")
+    ap.add_argument("--round", help="run the tasks of data/tasks/rounds/<ROUND>.json (instead of --split/--tasks)")
     ap.add_argument("--run-id")
     ap.add_argument("--runs-dir", default=str(C.ROOT / "runs"))
     a = ap.parse_args(argv)
     langs = a.langs.split(",")
     rid = a.run_id or f"{a.person}-{a.model.replace('/', '_').replace(':', '_')}-{a.method}-" \
-        f"{'greedy' if a.temperature == 0 else f's{a.seed}'}"
+        f"{'greedy' if a.temperature == 0 else f's{a.seed}'}" + (f"-{a.round}" if a.round else "")
     approach = {"plain": "control: plain prompt", "constrained": "control: GBNF-constrained XML",
                 "json": "control: JSON + auto-layout"}[a.method]
     run_json = {"run_id": rid, "person": a.person, "profile": a.profile, "model": a.model, "runtime": a.runtime,
                 "approach": approach, "layout": "tool-layout" if a.method == "json" else "model-layout",
                 "temperature": a.temperature, "seed": a.seed, "max_new_tokens": a.max_tokens,
                 "context": a.context, "langs": langs, "peak_mem_gb": a.peak_mem_gb}
+    if a.round:
+        run_json["round"] = a.round
     w = C.RunWriter(Path(a.runs_dir) / rid, run_json)
     client = C.Client(a.endpoint, a.model, timeout=a.timeout)
     si, sn = (int(x) for x in a.shard.split("/"))
-    tasks = [t for t in load_tasks().values() if t["split"] == a.split and fnmatch.fnmatch(t["id"], a.tasks)
-             and (a.language is None or t["language"] == a.language)]
+    if a.round:
+        all_tasks = load_tasks()
+        tasks = [all_tasks[i] for i in round_task_ids(a.round)]
+    else:
+        tasks = [t for t in load_tasks().values() if t["split"] == a.split and fnmatch.fnmatch(t["id"], a.tasks)]
+    tasks = [t for t in tasks if a.language is None or t["language"] == a.language]
     tasks = [t for k, t in enumerate(tasks) if k % sn == si]
     start = C.now()
     for k, t in enumerate(tasks):

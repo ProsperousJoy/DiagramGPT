@@ -1,0 +1,22 @@
+Modelkan teks berikut sebagai sebuah view ArchiMate.
+
+Viewpoint Keamanan dan Privasi Interoperabilitas memodelkan Architecture Building Blocks yang paling menonjol yang berkaitan dengan keamanan dan privasi dalam domain interoperabilitas. Warga negara dan bisnis harus yakin bahwa ketika mereka berinteraksi dengan otoritas publik, mereka melakukannya dalam lingkungan yang aman dan tepercaya serta sepenuhnya sesuai dengan peraturan yang relevan, misalnya Regulation dan Directive tentang perlindungan data, dan Regulation tentang identifikasi elektronik dan layanan kepercayaan. Administrasi publik harus menjamin privasi warga negara, serta kerahasiaan, keaslian, integritas, dan nir-penyangkalan (non-repudiation) informasi yang diberikan oleh warga negara dan bisnis.
+
+Keamanan dan privasi merupakan perhatian utama dalam penyediaan layanan publik. Ketika administrasi publik dan entitas lain bertukar informasi resmi, informasi tersebut harus dikirim, bergantung pada persyaratan keamanan, melalui jaringan yang aman, terharmonisasi, terkelola, dan terkendali. Mekanisme transfer harus memfasilitasi pertukaran informasi antara administrasi, bisnis, dan warga negara. Mekanisme yang sesuai harus memungkinkan pertukaran pesan, catatan, formulir, dan jenis informasi lain yang terverifikasi secara elektronik dengan aman di antara sistem yang berbeda; harus menangani persyaratan keamanan tertentu serta layanan identifikasi elektronik dan layanan kepercayaan seperti pembuatan dan verifikasi tanda tangan/segel elektronik; dan harus memantau lalu lintas untuk mendeteksi intrusi, perubahan data, dan jenis serangan lainnya.
+
+Sumber: The New EIF
+https://ec.europa.eu/isa2/sites/isa/files/eif_brochure_final.pdf
+
+Narasi: Viewpoint ini memilih Architecture Building Blocks dari lima view yang berbeda dengan menyoroti aspek Keamanan dan Privasi dari EIRA©:
+
+1. Architecture Building Block yang dipilih dari view legal menunjukkan [Kebijakan Publik], yang merupakan sumber utama solusi tersebut.
+
+2. Architecture Building Block yang dipilih dari view organisasional menunjukkan [Kerangka Keamanan], yang terkait dengan [Tata Kelola Keamanan] yang merupakan sumber utama solusi tersebut.
+
+3. Architecture Building Block yang dipilih dari view semantik menunjukkan [Kebijakan Keamanan], yang merupakan sumber utama solusi tersebut.
+
+4. Architecture Building Blocks yang dipilih dari view teknis Aplikasi menunjukkan bahwa [Solusi Digital yang Interoperabel], yang mempertimbangkan [Antarmuka Manusia] dan [Antarmuka Machine to Machine], didukung oleh [Platform Bersama] yang menggunakan [Pendorong Kepercayaan], [Pendorong Keamanan Aplikasi], [Pendorong Identifikasi dan Akses], dan [Pendorong Pertukaran Data]. [Pendorong Kepercayaan] seperti [Layanan Verifikasi Integritas], [Layanan Pembuatan e-Signature], [Layanan Pembuatan e-Seal], [Layanan Pembuatan e-Timestamp], [Layanan Verifikasi dan Validasi e-Signature], [Layanan Verifikasi dan Validasi e-Seal], [Layanan Verifikasi dan Validasi e-Timestamp], [Layanan Pelestarian e-Signature], [Layanan Pelestarian e-Seal], dan [Layanan Pengiriman Elektronik Terdaftar], semuanya diwujudkan oleh [Komponen Penyediaan Layanan Kepercayaan]. [Pendorong Identifikasi dan Akses] tersusun dari [Layanan Autentikasi], [Layanan Validasi Permintaan], dan [Layanan Registrasi] yang diwujudkan oleh [Komponen Identifikasi], dan yang menyediakan akses ke [Direktori], yang juga diakses oleh [Layanan Manajemen Akses], yang diwujudkan oleh [Komponen Manajemen Akses]. [Pendorong Keamanan Aplikasi] diwujudkan oleh [Layanan Firewall], yang tersusun dari [Komponen Firewall] dan [Layanan Audit], yang diwujudkan oleh [Komponen Audit]. [Pendorong Pertukaran Data] yang tersusun dari [Layanan Pertukaran Data] diwujudkan oleh [Komponen Pertukaran Data].
+
+5. Architecture Building Blocks yang dipilih dari view teknis Infrastruktur menunjukkan [Fasilitas Outsourcing] dan [Fasilitas On-Premise] yang tersusun dari [Firewall Back End] dan [Firewall Extranet].
+
+5. Architecture Building Blocks yang dipilih dari view Prinsip Dasar EIF menunjukkan bahwa [Spesifikasi Interoperabilitas] mewujudkan [Prinsip EIF], yaitu properti umum yang dimaksudkan untuk mencapai interoperabilitas, di mana [Keamanan dan Privasi] merupakan spesialisasinya. Spesifikasi interoperabilitas dapat digunakan untuk mendefinisikan aspek interoperabilitas dari Architecture Building Blocks mana pun.

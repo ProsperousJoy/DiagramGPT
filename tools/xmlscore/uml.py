@@ -176,29 +176,98 @@ def load_drawn():
     return set(d["shapes"]), set(d["connectors"])
 
 
-def read_xmi(path):
-    """A model output: XMI with UML elements, no diagram."""
+def read_xmi(path, shapes=None, connectors=None, attributes=False):
+    """A model output: XMI with UML elements, no diagram.
+
+    By default the metaclasses compared are the ones real diagrams draw (schema/rules/uml/drawn_metaclasses.json).
+    For a task whose reference is PlantUML, score.py passes the node and edge metaclasses that kind of PlantUML
+    diagram can express (plantuml.KINDS) as shapes/connectors; then
+      - attributes=True (class diagrams) also reads owned attributes: Property elements owned by a classifier
+        that are not association ends, nested under their owner;
+      - an AssociationClass is read as an edge between its ends and also as a node of type "Class" with the same id,
+        because PlantUML draws it as a class attached to an association;
+      - edges are kept only when both ends are compared nodes;
+      - a ControlFlow without a name takes the text of its guard as its label.
+    """
     root = parse(path).getroot()
     by_id = index([root])
-    shapes, connectors = load_drawn()
+    override = shapes is not None
+    if not override:
+        shapes, connectors = load_drawn()
     g = Graph("uml")
     # the file's own top container (the uml:Model/Package that holds everything) is not a diagram element
     tops = [root] if metaclass(root) else [c for c in root if isinstance(c.tag, str) and metaclass(c)]
     top_ids = {xattr(t, "id") for t in tops if metaclass(t) in ("Model", "Package", "Profile")}
     for i, el in by_id.items():
         mc = metaclass(el)
+        if override and mc == "AssociationClass" and "Class" in shapes:
+            g.nodes[i] = {"type": "Class", "label": _label(el), "bounds": None}
+            continue
         if mc in EDGE_METACLASSES or i in top_ids:
+            continue
+        if mc == "Property":
+            if attributes and _is_attribute(el):
+                g.nodes[i] = {"type": "Property", "label": _label(el), "bounds": None}
             continue
         if mc in shapes:
             g.nodes[i] = {"type": node_type(el, mc), "label": _label(el), "bounds": None}
     all_edges = _all_edges(by_id)
     for e in all_edges:
         if e["metaclass"] in connectors:
+            if override and (e["source"] not in g.nodes or e["target"] not in g.nodes):
+                continue
+            label = _label(e["el"])
+            if override and not label and e["metaclass"] in ("ControlFlow", "ObjectFlow"):
+                label = _guard_text(e["el"])
             g.edges.append({"id": e["id"], "type": e["type"], "source": e["source"], "target": e["target"],
-                            "label": _label(e["el"])})
+                            "label": label})
     _nest(g, by_id)
+    if override:
+        _nest_by_reference(g, by_id, all_edges)
     g.extra.update(by_id=by_id, all_edges=all_edges)
     return g
+
+
+def _nest_by_reference(g, by_id, all_edges):
+    """Containment that XMI states by reference rather than by XML nesting: an activity node in a partition
+    (ActivityPartition.node / ActivityNode.inPartition) and an artifact deployed on a node (Deployment)."""
+    for i, el in by_id.items():
+        mc = metaclass(el)
+        if mc == "ActivityPartition" and i in g.nodes:
+            for n in refs(el, "node"):
+                if n in g.nodes:
+                    g.nesting.add((i, n))
+        elif i in g.nodes:
+            for p in refs(el, "inPartition"):
+                if p in g.nodes:
+                    g.nesting.add((p, i))
+    for e in all_edges:
+        if e["metaclass"] == "Deployment":
+            owner_el = e["el"].getparent()
+            owner = xattr(owner_el, "id") if owner_el is not None else None
+            for a in refs(e["el"], "deployedArtifact"):
+                if owner in g.nodes and a in g.nodes:
+                    g.nesting.add((owner, a))
+
+
+def _is_attribute(el):
+    """An owned attribute of a classifier that is not the end of an association."""
+    parent = el.getparent()
+    if parent is None or metaclass(parent) not in ("Class", "Interface", "DataType", "Component", "AssociationClass",
+                                                    "Enumeration", "PrimitiveType", "Signal"):
+        return False
+    return not refs(el, "association")
+
+
+def _guard_text(el):
+    g = el.find("guard")
+    if g is None:
+        return ""
+    v = g.get("value")
+    if v is None:
+        b = g.find("body")
+        v = b.text if b is not None else (g.get("body") or g.get("name") or "")
+    return clean(v)
 
 
 def _notation_view_type(v):

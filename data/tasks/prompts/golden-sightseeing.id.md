@@ -1,0 +1,3 @@
+Modelkan teks berikut sebagai diagram kelas UML.
+
+Setiap kota memiliki beberapa atraksi. Sebuah kota memiliki nama dan jumlah penduduk tertentu, sedangkan sebuah atraksi memiliki nama dan alamat. Berbagai tur berpemandu ditawarkan untuk sebuah atraksi wisata, dan durasi serta nomor setiap tur berpemandu diketahui. Maksimal 20 pengunjung dapat mengikuti sebuah tur berpemandu, dan pengunjung tertentu dapat diberikan diskon untuk tur berpemandu tertentu; besar diskon ini harus diketahui. Tentu saja, sebuah tur berpemandu juga memerlukan seorang pemandu. Pengunjung dan pemandu adalah orang-orang yang memiliki nama.

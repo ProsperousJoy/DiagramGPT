@@ -39,7 +39,8 @@ def types(language):
         elems = sorted(k for k, v in mapper.items() if not v.endswith("Relationship")) + ["Container", "Label"]
         return (elems, rels)
     shapes, connectors = uml.load_drawn()
-    return (sorted(shapes), sorted(connectors & uml.EDGE_METACLASSES))
+    # attributes (Property) and Artifact are compared for tasks whose reference is PlantUML (xmlscore.plantuml.KINDS)
+    return (sorted(shapes | {"Property", "Artifact"}), sorted(connectors & uml.EDGE_METACLASSES))
 
 
 DETAILS = {"bpmn": "events: the tag names of their event definitions (e.g. timerEventDefinition, messageEventDefinition) "

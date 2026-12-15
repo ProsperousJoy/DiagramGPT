@@ -1,0 +1,16 @@
+' Blob ID: 6f47234a27d78733382888bd5513980c1569ea26
+' Original Path: /diagrams/self_sovereign_identity.puml
+' Source: World of Code
+
+@startuml
+
+actor "contacted Person" as Person2
+actor "ill Person" as Person
+actor Doctor
+actor "Health Office" as Government
+
+Person <-> Doctor : diagnoses Person with Corona
+Doctor -> Government : reports
+Government -> Person : issues credential
+Person --> Person2 : presents Proof
+@enduml

@@ -1,0 +1,45 @@
+' Blob ID: ab155f6c6f9d1ad135fe70916da7dcc7141d8f0b
+' Original Path: /design/02-design/02-04_ACT_getChoikini.puml
+' Source: World of Code
+
+@startuml
+    title ちょい気に取得
+
+    start
+    partition ルーティング {
+        
+        :GETリクエストの受信;
+        :リクエストヘッダからトークンの取得;
+        :パラメータ整理・変数保持;
+
+        :取得処理|
+        partition 取得処理 {
+            
+            :ユーザ名とトークンに対応するドキュメントを取得;
+            if (取得処理例外発生? \n or 該当データなし?) then (yes)
+                :処理エラー「ユーザ情報取得失敗」;
+                stop
+                
+            endif
+
+            :ユーザの_idに紐づくちょい気にを取得;
+            if (取得処理例外発生?) then (yes)
+                :処理エラー「ちょい気に取得失敗」;
+                stop
+                
+            endif
+
+            :ちょい気にのリストをUserオブジェクトに格納;
+        }
+
+        if (例外ない?) then (yes)
+            :Userオブジェクトから\nHAL生成;
+        else (no)
+            :Errorオブジェクトから\nHAL生成;
+        endif
+        
+    }
+    end
+    
+
+@enduml

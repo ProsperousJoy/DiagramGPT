@@ -1,0 +1,64 @@
+' Blob ID: e32f19bd3b5c40226192d4f9324e26a2d61efcc7
+' Original Path: /puml/Splunk in detail.puml
+' Source: World of Code
+
+@startuml
+'skinparam linetype ortho
+'skinparam linetype polyline
+'skinparam nodesep 35
+'skinparam nodesep 3
+'skinparam ranksep 60
+'skinparam ranksep 6
+!theme hacker
+'!theme spacelab
+'!theme black-knight
+'!theme bluegray
+'!theme cerulean
+'!theme cyborg
+'!theme lightgray
+'!theme materia
+'!theme metal
+'!theme minty
+'!theme sandstone
+'!theme silver
+'!theme sketchy
+'!theme spacelab
+'!theme superhero
+'!theme superhero-outline
+'!theme united
+skinparam backgroundColor #3C3F41
+skinparam defaultTextAlignment center
+
+cloud "<img:include/splunk.png{scale=0.6}>\n\n**Splunk**" as Splunk
+
+cloud "<color:#e5e5e5>**AWS SES**\n<color:#e5e5e5>(Email Provider)" as awsses
+cloud "<color:#e5e5e5>**Adyen**\n<color:#e5e5e5>(Payment)" as adyen
+cloud "<color:#e5e5e5>**Assently**\n<color:#e5e5e5>(Identification)" as assently
+cloud "<color:#e5e5e5>**Azure AD B2C**\n<color:#e5e5e5>(Access Management)" as azureadb2c
+cloud "<color:#e5e5e5>**Bazaarvoice**\n<color:#e5e5e5>(Consumer-Generated Content)" as bazaarvoice
+cloud "<color:#e5e5e5>**Dynamic Yield**\n<color:#e5e5e5>(Experience Optimization)" as dy
+cloud "<color:#e5e5e5>**FACT-Finder**\n<color:#e5e5e5>(Search Engine) " as ff
+cloud "<color:#e5e5e5>**bring**\n<color:#e5e5e5>(Pickup Point)" as bring
+cloud "<color:#e5e5e5>**Testautomation**" as ta
+cloud "<color:#e5e5e5>**SSO**\n<color:#e5e5e5>(Authentication)" as sso
+cloud "<color:#e5e5e5>**Posti**\n<color:#e5e5e5>(Pickup Point)" as posti
+cloud "<color:#e5e5e5>**Mirakl**\n<color:#e5e5e5>(Marketplace)" as mirakl
+cloud "<color:#e5e5e5>**ITDS**\n<color:#e5e5e5>(Elkjop Services)" as itds
+cloud "<color:#e5e5e5>**HERE**\n<color:#e5e5e5>(Location)" as here
+
+Splunk .up. dy : <<Apollo>>
+Splunk ..up. bazaarvoice : <<SPA>>
+Splunk ..up. azureadb2c : <<Apollo>>
+Splunk ..up. assently : <<SPA>>
+Splunk ..up. adyen : <<SAP Commerce>>
+Splunk .up. awsses : <<SAP Commerce>>
+Splunk .right. ff : <<SPA>>\n<<Apollo>>
+Splunk ..down. mirakl : <<Apollo>>
+Splunk ..down. itds : <<SAP Commerce>>\n<<SPA>>\n<<Apollo>>
+Splunk .down. here : <<Apollo>>
+Splunk ..down. posti : <<Apollo>>
+Splunk ..down. sso : <<SAP Commerce>>
+Splunk .down. ta : <<SPA>>
+Splunk .left. bring : <<Apollo>>
+
+@enduml

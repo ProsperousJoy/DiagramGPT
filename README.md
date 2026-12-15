@@ -7,7 +7,7 @@ Benchmark for local LLMs (16 GB or less) that generate BPMN, ArchiMate and UML d
 | Folder | Contents |
 | --- | --- |
 | `data/sources/` | The real diagrams: original files unchanged, with source, version and licence per folder ([overview](data/sources/README.md)) |
-| `data/tasks/` | `manifest.jsonl` (one task per reference diagram, split test/dev) and `prompts/` (`en`/`id` generated from the reference by one fixed template; `en-text`/`de-text` the sources' own descriptions) |
+| `data/tasks/` | `manifest.jsonl` (one task per real text + real diagram, split test/dev), `prompts/` (`en` = the text people wrote, `id` = its translation by Claude), `rounds/` (the randomly drawn tasks of each benchmark round), `template/` (old element-list prompts, not scored) |
 | `schema/` | Official XSDs (OMG BPMN 2.0.2, Open Group ArchiMate exchange format) and the ArchiMate relationship table ([provenance](schema/README.md)) |
 | `tools/xmlscore/` | The scorer: readers for BPMN / ArchiMate / UML XML, pairing, syntactic accuracy |
 | `tools/` | `run_all.py` (score a run), `make_tasks.py` (build the manifest), `validate_scoring.py`, leaderboard |
@@ -43,8 +43,8 @@ Never commit the PDFs (already in `.gitignore`; the licences forbid it).
 
 ### 4. Score a run
 ```bash
-python3 tools/run_all.py runs/<run_id> --split test               # every task, in the run's prompt languages
-python3 tools/run_all.py runs/<run_id> --split dev --tasks 'miwg-*' # a subset
+python3 tools/run_all.py runs/<run_id> --split test               # every task (a round's run: that round's tasks)
+python3 tools/run_all.py runs/<run_id> --split dev --tasks 'golden-*' # a subset
 python3 tools/leaderboard.py --split test
 ```
 Writes `runs/<run_id>/scores.<split>.csv` (one row per prompt), `summary`, `report` and `details` (what paired, what
@@ -57,7 +57,7 @@ embedding model (~240 MB) to `~/.cache/diagramgpt/`.
 | cutoff (lower is better) | truncated XML, or `finish_reason: length` |
 | element_f1, relation_f1 | elements paired with the reference's by type and label; relationships by type and paired ends |
 | nesting_f1 | containment reproduced (lanes, pools, sub-processes, nested nodes, UML ownership) |
-| layout_match | the reference's left/right and above/below relations reproduced |
+| layout_match | the reference's left/right and above/below relations reproduced (none for UML: PlantUML has no positions) |
 | syntax | syntactic accuracy: official XSD + rules quoted from the BPMN spec, the ArchiMate 3.2 relationship table and the OCL constraints of OMG's `UML.xmi` |
 | match | mean of element F1 and relation F1 (the leaderboard's order) |
 
@@ -77,7 +77,10 @@ Three fixed approaches every idea should beat, one LLM call per prompt, against 
 llama-server -m <model>.gguf -c 16384 --port 8080
 python3 baselines/run_baseline.py --method plain --model <name> --person A --profile gpu --split dev --langs en,id
 python3 tools/run_all.py runs/A-<name>-plain-greedy --split dev
+python3 baselines/run_baseline.py --method plain --model <name> --person A --profile gpu --round round-001  # a round
 ```
+A benchmark round (`data/tasks/rounds/round-NNN.json`, drawn with `python3 tools/sample_round.py`) is 3 random test
+tasks per category; runs of the same round are compared with each other.
 Ollama: add `--endpoint http://localhost:11434/v1` (plain and json only). Re-running resumes.
 
 ### 6. Live leaderboard

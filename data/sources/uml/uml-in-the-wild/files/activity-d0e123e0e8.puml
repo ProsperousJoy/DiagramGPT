@@ -1,0 +1,17 @@
+' Blob ID: d0e123e0e85c1a2d22f5fc1b79110302e81f9638
+' Original Path: /uml/dc1775cd274cabde5881553e43f4a981.uml
+' Source: World of Code
+
+@startuml
+
+start
+
+repeat
+  :fetch;
+  :decode;
+  :execute;
+repeat while (continue?)
+
+stop
+
+@enduml

@@ -24,7 +24,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
-from xmlscore.score import METRICS, load_tasks, score  # noqa: E402
+from xmlscore.score import METRICS, load_tasks, round_task_ids, score  # noqa: E402
 
 MAX_CALLS = 5
 EXT = {"bpmn": [".bpmn", ".xml"], "archimate": [".xml"], "uml": [".uml", ".xmi", ".xml"]}
@@ -125,6 +125,9 @@ def main(argv=None):
     run_json = json.loads((run / "run.json").read_text()) if (run / "run.json").exists() else {}
     langs = run_json.get("langs", ["en"])
     tasks = [t for t in load_tasks().values() if t["split"] == a.split and fnmatch.fnmatch(t["id"], a.tasks)]
+    if run_json.get("round"):  # a run of a benchmark round is scored on that round's tasks only
+        in_round = set(round_task_ids(run_json["round"]))
+        tasks = [t for t in tasks if t["id"] in in_round]
     log = load_log(run)
     rows, details, t0 = [], {}, time.time()
     for t in tasks:

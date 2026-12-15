@@ -1,0 +1,6 @@
+Modelkan teks berikut sebagai sebuah view ArchiMate.
+
+Model Konseptual untuk Penyediaan Layanan Publik Terintegrasi mendorong penggunaan ulang sebagai pendorong interoperabilitas, dengan menyadari bahwa layanan publik Eropa harus menggunakan ulang informasi dan layanan yang sudah ada dan mungkin tersedia dari berbagai sumber di dalam maupun di luar batas organisasi administrasi publik. Informasi dan layanan harus dapat diambil kembali dan disediakan dalam format yang interoperabel. Persyaratan keamanan dan privasi harus dipertimbangkan, dan langkah-langkah untuk penyediaan setiap layanan publik sesuai dengan rencana manajemen risiko harus diidentifikasi. Layanan kepercayaan harus digunakan sesuai dengan Regulation tentang eID dan Layanan Kepercayaan sebagai mekanisme yang menjamin pertukaran data yang aman dan terlindungi dalam layanan publik.
+
+Narasi:
+[Layanan Publik Digital] disediakan melalui [Mode Penyampaian Layanan]. [Layanan Publik] ini dapat menggunakan [Layanan Publik] lain untuk mewujudkan [Kapabilitas Bisnis Digital] dan dikoordinasikan melalui [Layanan Orkestrasi]. Layanan ini menggunakan sumber internal atau eksternal ([Data], [Layanan Solusi Digital]). Sumber informasi dan layanan. Prinsip [Pendorong Interoperabilitas Utama] berlaku untuk seluruh model konseptual.

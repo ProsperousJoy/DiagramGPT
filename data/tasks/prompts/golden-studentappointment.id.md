@@ -1,0 +1,3 @@
+Modelkan teks berikut sebagai diagram kelas UML.
+
+Mahasiswa dapat mengajukan pertanyaan tentang mata kuliah yang mereka ikuti dengan membuat janji temu dengan asisten pengajar dari mata kuliah yang bersangkutan. Untuk dapat mengelola tingginya permintaan janji temu dengan asisten pengajar, dibuat sebuah sistem untuk melacak setiap janji temu antara asisten pengajar dan mahasiswa. Seorang mahasiswa hanya dapat mengajukan janji temu untuk mata kuliah tertentu ketika ia juga terdaftar pada mata kuliah tersebut. Seorang asisten pengajar juga hanya dapat memberikan bantuan untuk mata kuliah yang ia ajarkan. Sebuah janji temu selalu untuk satu mata kuliah tertentu, dan dengan satu asisten tertentu yang merupakan TA (teaching assistant) untuk mata kuliah tersebut.

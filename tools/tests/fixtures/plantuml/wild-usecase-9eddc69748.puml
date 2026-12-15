@@ -1,0 +1,31 @@
+' Blob ID: 9eddc697486b05901f6a830b2dbbe50e96fde4a6
+' Original Path: /illustrations/actors.puml
+' Source: World of Code
+
+@startuml
+
+left to right direction 
+skinparam handwritten true
+
+usecase app
+usecase mongodb
+usecase prometheus
+usecase grafana
+usecase broswerApp
+usecase browserMon
+
+actor user
+
+user -> (broswerApp) : ip and port
+broswerApp -> app
+app -> (external_config) : app reading external configs
+app -> (mongodb) : CRUD and data 
+
+app <|-- (prometheus) : scraping the metrics
+prometheus <|-- grafana : graph the metrics
+
+user -> browserMon 
+browserMon  -> grafana : review app performance
+
+
+@enduml

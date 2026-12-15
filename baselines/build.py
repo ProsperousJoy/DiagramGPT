@@ -59,7 +59,7 @@ def clean_input(d, language):
         s, t = orig.get(str(r.get("source"))), orig.get(str(r.get("target")))
         if s is None or t is None:
             continue
-        rels.append({"id": _xid(f"r{k}_{r.get('id', '')}"), "type": r["type"],
+        rels.append({"id": _xid(f"r{k}_{r.get('id', '')}"), "orig": str(r.get("id")), "type": r["type"],
                      "details": [str(x) for x in (r.get("details") or []) if isinstance(x, (str, int))],
                      "source": s, "target": t, "label": str(r.get("label") or "")})
     return els, rels
@@ -481,6 +481,10 @@ def to_uml(d, title="model"):
             return made[i]
         e = els[i]
         owner = e["parent"] if e["parent"] in els and e["parent"] not in done else None
+        in_partition = None
+        if owner and els[owner]["type"] == "ActivityPartition" and e["type"] != "ActivityPartition":
+            # an action in a partition is owned by the activity; the partition lists it (ActivityPartition.node)
+            in_partition, owner = owner, els[owner]["parent"] if els[owner]["parent"] in els else None
         owner_el = place(owner, done + (i,)) if owner else root
         owner_mc = els[owner]["type"] if owner else "Model"
         f = feature(owner_mc, e["type"])
@@ -495,6 +499,9 @@ def to_uml(d, title="model"):
             k, _, v = det.partition("=")
             if e["type"] == "Pseudostate" and k == "kind" and v:
                 el.set("kind", v)
+        if in_partition:
+            part = place(in_partition, done + (i,))
+            part.set("node", " ".join(x for x in (part.get("node") or "").split() + [i]))
         made[i], mc_of[i] = el, e["type"]
         return el
     for i in els:
@@ -516,7 +523,21 @@ def to_uml(d, title="model"):
             new(made[s], "generalization", general=g)
         elif t in ("Association", "CommunicationPath", "AssociationClass", "Extension"):
             pkg = ancestor_of(s, "Package")
-            a = new(pkg, "packagedElement", memberEnd=f"{rid}_src {rid}_tgt")
+            cls = None
+            if t == "AssociationClass":
+                # the association class is also a class: the Class element with the relationship's id, or else the
+                # one Class element with the relationship's label, becomes the AssociationClass itself
+                same = [i for i, e in els.items() if e["type"] == "Class" and e["orig"] == r["orig"]]
+                named = [i for i, e in els.items() if e["type"] == "Class" and r["label"] and e["label"] == r["label"]]
+                pick = same or (named if len(named) == 1 else [])
+                cls = made.get(pick[0]) if pick else None
+            if cls is not None:
+                rid = cls.get(XID)
+                cls.set(XT, "uml:AssociationClass")
+                cls.set("memberEnd", f"{rid}_src {rid}_tgt")
+                a = cls
+            else:
+                a = new(pkg, "packagedElement", memberEnd=f"{rid}_src {rid}_tgt")
             for end, typ in ((f"{rid}_src", s), (f"{rid}_tgt", g)):
                 p = etree.SubElement(a, "ownedEnd", {XT: "uml:Property", XID: end, "type": typ, "association": rid})
                 if end.endswith("_tgt"):

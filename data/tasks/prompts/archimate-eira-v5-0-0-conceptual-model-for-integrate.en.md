@@ -1,0 +1,6 @@
+Model the following as an ArchiMate view.
+
+The Conceptual Model for Integrated Public Service Provisioning promotes reusability as a driver for interoperability, recognising that the European public services should reuse information and services that already exist and may be available from various sources inside or beyond the organisational boundaries of public administrations. Information and services should be retrievable and be made available in interoperable formats. Security and privacy requirements should be considered and measures for the provision of each public service according to risk management plans should be identified. Trust services should be used according to the Regulation on eID and Trust Services as mechanisms that ensure secure and protected data exchange in public services.
+
+Narrative: 
+A [Digital Public Service] is provided via a [Service Delivery Mode]. This [Public Service] can use other [Public Service] to realise a [Digital Business Capability] and are coordinated via [Orchestration Service]. This service use internal or external ([Data], [Digital Solution Services]). Information source and services . [Key Interoperability Enablers] principles apply to the entire conceptual model.

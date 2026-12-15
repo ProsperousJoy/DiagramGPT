@@ -14,30 +14,40 @@ written or converted by us.
 
 - `data/sources/<language>/<source>/` — the real diagrams, original files unchanged in `files/`, and a `README.md` with
   where they come from, the exact version, and their licence. Overview: [`data/sources/README.md`](../data/sources/README.md).
-- `data/tasks/manifest.jsonl` — one task per reference diagram (built by `tools/make_tasks.py`):
+- `data/tasks/manifest.jsonl` — one task per real text + real diagram pair (built by `tools/make_text_tasks.py`):
 
 ```json
-{"id": "miwg-a-1-0", "language": "bpmn", "split": "test", "source": "bpmn/miwg", "licence": "CC BY 3.0",
- "title": "A.1.0", "references": [{"file": "data/sources/bpmn/miwg/files/Reference/A.1.0.bpmn"}],
- "prompts": {}, "size": {"elements": 5, "relationships": 4}}
+{"id": "viadee-zoo", "language": "bpmn", "category": "bpmn", "group": "bpmn/viadee-coherence", "split": "test",
+ "source": "bpmn/viadee-coherence", "licence": "GPL-3.0", "title": "Zoo",
+ "references": [{"file": "data/sources/bpmn/viadee-coherence/files/Experiment Data/Zoo/Zoo.bpmn"}],
+ "prompts": {"en": "data/tasks/prompts/viadee-zoo.en.md", "id": "data/tasks/prompts/viadee-zoo.id.md"},
+ "prompt_origin": {"en": "...", "id": "..."}, "text_coverage": {"labelled": 25, "named": 20, "coverage": 0.8},
+ "size": {"elements": 35, "relationships": 33}}
 ```
 
-  An ArchiMate reference is a view: `{"file": ..., "view": "<view identifier>"}`. A UML reference is a Papyrus diagram:
-  `{"notation": "....notation", "diagram": "<diagram xmi:id>"}`. A task may have several references (e.g. all models an
-  expert graded best); the output is scored against each and keeps the best.
-- `data/tasks/prompts/<task_id>.<lang>.md` — prompts, two kinds that are never mixed:
-  - `en`, `id` (every task): generated from the task's first reference diagram by one fixed template
-    (`template_prompt` in `tools/make_tasks.py`): every element with a number, its standard type and its exact label
-    ("(no label)" when it has none), the element it is drawn inside, and every relationship with its type and ends.
-    Elements are listed in reading order of the drawing (top to bottom, left to right) when it has positions.
-    No wording by hand; scored against the reference they describe.
-  - `en-text`, `de-text` (32 tasks): the source's own description: the 24 Mangler et al. process descriptions (copied
-    unchanged) and the 4 Camunda exercise sheets in English and German (text extracted from the PDF with
-    `pdftotext -layout`, unchanged); scored against all the task's references.
-- Splits: `test` = curated sources (BPMN: MIWG, OMG "BPMN 2.0 by Example", Mangler et al., Camunda, Process Model
-  Matching Contest; ArchiMate: Open Group ArchiSurance 3.1 and ArchiMetal 3.1, EIRA v5, GEMMA; UML: PSSM test suite,
-  uml-diagrams.org examples in Papyrus, Papyrus ProjectManagement). `dev` = openly licensed models of the large
-  collections (EA ModelSet, Lindholmen GitHub models).
+  References: BPMN `{"file"}`; ArchiMate `{"file", "view"}`; UML `{"plantuml", "kind"}` (a PlantUML diagram written by
+  people, read by `tools/xmlscore/plantuml.py`; kind = class, usecase, sequence, activity, component or deployment).
+  A reference may list `"exclude"`: element ids left out of the comparison, with `"exclude_reason"` (used for the text
+  annotation in which the PET/CCC19 authors pasted the prompt text onto the diagram). A task may have several
+  references (e.g. all models an expert graded best); the output is scored against each and keeps the best.
+- `data/tasks/prompts/<task_id>.<lang>.md` — the prompt: one fixed line naming the notation and diagram kind, a blank
+  line, then the text.
+  - `en`: a text people wrote about this process or system, unchanged: an exercise (Golden UML ModelSet, Camunda),
+    a process description (Mangler et al., Friedrich et al. and Eid-Sabbagh et al. via viadee, PET via PMo, CCC19 via
+    PMo), the documentation stored in an ArchiMate view, or the section of a repository's documentation that describes
+    the diagram (UML-in-the-Wild).
+  - `id`: an Indonesian translation of the English text made by Claude (AI), recorded as such in `prompt_origin`.
+- Categories: `bpmn`, `archimate`, `uml-class`, `uml-usecase`, `uml-sequence`, `uml-activity`, `uml-component`,
+  `uml-deployment`.
+- Splits: `test` = the text names at least 70% of the diagram's labelled elements, every content word of a label
+  matching a whole word of the text (`tools/text_coverage.py`, at least 4 checkable labels). ArchiMate views and mined UML
+  diagrams are also read before they are accepted (`data/tasks/curation/archimate_views.json`,
+  `data/sources/uml/uml-in-the-wild/selection.json`, each with the reason). `dev` = real pairs below the 70% line.
+- Rounds: `tools/sample_round.py` draws 3 test tasks per category at random (spread across source models) and writes
+  `data/tasks/rounds/<round>.json` with the seed. Every model in a round runs the same tasks; runs record the round in
+  `run.json` and are scored on the round's tasks only. The leaderboard compares runs within a round.
+- `data/tasks/template/`: the earlier element-list prompts (generated from the answer key), kept for reference and for
+  later datasets, not scored.
 
 ## 3. Output format
 

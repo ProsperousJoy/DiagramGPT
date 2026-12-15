@@ -43,7 +43,7 @@ def _slim(det):
 
 
 def write(runs_dir, out):
-    from xmlscore.score import load_tasks, _ref
+    from xmlscore.score import load_tasks, _ref, _without
     out = Path(out)
     site = out.parent
     tasks = load_tasks()
@@ -83,7 +83,8 @@ def write(runs_dir, out):
     (site / "refs").mkdir(parents=True, exist_ok=True)
     for rk, (tid, ref) in refs.items():
         try:
-            g = _ref(tasks[tid]["language"], ref.get("file"), ref.get("view"), ref.get("notation"), ref.get("diagram"))
+            g = _without(_ref(tasks[tid]["language"], ref.get("file"), ref.get("view"), ref.get("notation"),
+                              ref.get("diagram"), ref.get("plantuml"), ref.get("kind")), ref.get("exclude"))
             rd = lambda b: [round(v, 1) for v in b] if b else None  # noqa: E731
             graph = {"nodes": {i: [n["type"], n["label"], rd(n.get("bounds"))] for i, n in g.nodes.items()},
                      "edges": [[e["id"], e["type"], e["source"], e["target"], e["label"]] for e in g.edges],
@@ -214,13 +215,16 @@ function board(){
   const n=r=>state.lang==="all"?r.overall.n:(r.lang[state.lang]||{}).n;
   let h=`<h1>Leaderboard</h1><p class="lead">Local models (16 GB or less) generating BPMN, ArchiMate and UML diagrams. Every output is compared with a real reference diagram read from its original XML. Ranked by match, the mean of element and relation F1. <a href="#/about">How scoring works</a></p>
   <div class="bar">${seg("sp",splits.map(s=>[s,s==="test"?"Test split":"Dev split"]),state.split)}${seg("lg",[["all","All"],["bpmn","BPMN"],["archimate","ArchiMate"],["uml","UML"]],state.lang)}</div>`;
-  for(const prof of [...new Set(runs.map(r=>r.run.profile||"?"))].sort()){
-    const rs=runs.filter(r=>(r.run.profile||"?")===prof).sort((a,b)=>(v(b,"match")??-1)-(v(a,"match")??-1));
-    h+=`<h2>${esc(prof==="cpu"?"CPU profile":prof==="gpu"?"GPU profile":prof)} <span class="sub">${prof==="cpu"?"16 GB RAM":prof==="gpu"?"RAM + VRAM ≤ 16 GB":""}</span></h2><div class="scroll"><table><thead><tr><th class="n">#</th><th>Run</th><th>Model</th><th>Approach</th><th class="n">Prompts</th>${D.metrics.map(m=>`<th class="n">${NAME[m]}</th>`).join("")}</tr></thead><tbody>`;
+  const key=r=>(r.run.round||"")+"\u0000"+(r.run.profile||"?");
+  const keys=[...new Set(runs.map(key))].sort((a,b)=>b.localeCompare(a));
+  for(const k of keys){
+    const [rnd,prof]=k.split("\u0000");
+    const rs=runs.filter(r=>key(r)===k).sort((a,b)=>(v(b,"match")??-1)-(v(a,"match")??-1));
+    h+=`<h2>${rnd?esc(rnd)+" · ":""}${esc(prof==="cpu"?"CPU profile":prof==="gpu"?"GPU profile":prof)} <span class="sub">${rnd?"same randomly drawn tasks for every run in this table · ":""}${prof==="cpu"?"16 GB RAM":prof==="gpu"?"RAM + VRAM ≤ 16 GB":""}</span></h2><div class="scroll"><table><thead><tr><th class="n">#</th><th>Run</th><th>Model</th><th>Approach</th><th class="n">Prompts</th>${D.metrics.map(m=>`<th class="n">${NAME[m]}</th>`).join("")}</tr></thead><tbody>`;
     rs.forEach((r,i)=>{h+=`<tr class="go" data-href="#/run/${encodeURIComponent(state.split)}/${encodeURIComponent(r.dir)}"><td class="n">${i+1}</td><td>${esc(r.run.run_id||r.dir)}<div class="sub">${esc(r.run.person||"")}${r.branch?" · "+esc(r.branch):""}</div></td><td>${esc(r.run.model)}</td><td>${esc(r.run.approach)}</td><td class="n">${n(r)??"–"}</td>${D.metrics.map(m=>cell(m,v(r,m),m==="match")).join("")}</tr>`});
     h+=`</tbody></table></div>`;
   }
-  h+=`<p class="note">Runs are compared only within a hardware profile. Cutoff: share of truncated outputs, lower is better. Click a run to see every prompt.</p>`;
+  h+=`<p class="note">Runs are compared only within one table: the same benchmark round (the same randomly drawn tasks) and the same hardware profile. Cutoff: share of truncated outputs, lower is better. Click a run to see every prompt.</p>`;
   app.innerHTML=h;
   onSeg("sp",s=>{state.split=s;board()});onSeg("lg",l=>{state.lang=l;board()});
   app.querySelectorAll("tr.go").forEach(t=>t.onclick=()=>location.hash=t.dataset.href);
@@ -322,7 +326,7 @@ async function promptPage(split,dir,key){
   if(!det){app.querySelector(".lead").textContent="No details recorded for this prompt.";return}
   try{ref=det.rk?await getJSON(`refs/${det.rk}.json`):null}catch(e){ref=null}
   const nm=det.nm||{},em=det.em||{},out=det.og,R=det.r||{},S=det.s||{};
-  const refFile=det.ref&&(det.ref.file||det.ref.notation);
+  const refFile=det.ref&&(det.ref.file||det.ref.notation||det.ref.plantuml);
   let h=`<div class="crumb"><a href="#/">Leaderboard</a> / <a href="#/run/${encodeURIComponent(split)}/${encodeURIComponent(dir)}">${esc(dir)}</a> / ${esc(tid)}</div><h1>${esc(t.title||tid)}</h1>
   <p class="lead">${esc(LANGS[t.language]||"")} · prompt <b>${esc(lang)}</b> · source ${esc(t.source||"")} (${esc(t.licence||"")})${refFile?` · <a href="${esc(D.repo+refFile)}">answer key file</a>`:""} · <a href="runs/${encodeURIComponent(dir)}/out/${encodeURIComponent(tid+"."+lang+(EXT[t.language]||".xml"))}">output file</a></p>`;
   if(row)h+=`<div class="facts">${D.metrics.map((m,j)=>`<div><b class="${cls(m,row[3+j])}">${f(row[3+j])}</b><span>${NAME[m]}</span></div>`).join("")}</div>`;
@@ -362,7 +366,7 @@ function about(){
   app.innerHTML=`<div class="about"><h1>About the benchmark</h1>
   <p class="lead">DiagramGPT measures how well local language models (16 GB or less) draw BPMN, ArchiMate and UML diagrams. Each output is compared with a real diagram made by people or organisations, read straight from its original XML file. Nothing in the answer keys was written by the team.</p>
   <h2>What a model must produce</h2>
-  <p>The same kind of file as the answer key: BPMN 2.0 XML with its diagram layout, an ArchiMate exchange file with one view, or a UML model in XMI. Prompts in English and Indonesian list every element and relationship of the answer key with one fixed template; 32 tasks also have the source's own written description.</p>
+  <p>The same kind of file as the answer key: BPMN 2.0 XML with its diagram layout, an ArchiMate exchange file with one view, or a UML model in XMI. Every prompt is a text people wrote about the process or system (an exercise, a process description, a model's own documentation, a README section), unchanged, after one fixed line that names the diagram kind. A task is in the test set only if its text names at least 70% of the answer key's labelled elements (strict word match). Indonesian prompts are translations of the English text by Claude and are marked as such. Each benchmark round draws 3 test tasks per category at random; runs are compared within a round.</p>
   <h2>How a score is made</h2>
   <div class="scroll"><table><thead><tr><th>Metric</th><th>What it measures</th></tr></thead><tbody>
   <tr><td>Match</td><td class="wrap">The headline: mean of element F1 and relation F1. Ranks the leaderboard.</td></tr>
@@ -376,7 +380,7 @@ function about(){
   ${V.self?`<h2>Is the scorer trustworthy?</h2><p>Every answer key compared with itself scores 1.0 (${V.self[0]} of ${V.self[1]}). On ${V.n} BPMN diagrams graded 0 to 5 by a human expert, the match score rises with the grade (Spearman ${(+V.rho).toFixed(2)}). Details in <a href="${esc(D.repo)}docs/scoring-validation.md">docs/scoring-validation.md</a>.</p>`:""}
   <h2>Where the answer keys come from</h2>
   <div class="scroll"><table><thead><tr><th>Source</th><th>Language</th><th class="n">Test</th><th class="n">Dev</th><th>Licence</th></tr></thead><tbody>${rows.map(([k,v])=>`<tr><td><a href="${esc(D.repo)}data/sources/${esc(k)}/README.md">${esc(k)}</a></td><td>${esc(LANGS[v.language]||v.language)}</td><td class="n">${v.test}</td><td class="n">${v.dev}</td><td class="wrap sub">${esc(v.licence)}</td></tr>`).join("")}</tbody></table></div>
-  <h2>Rules for runs</h2><ul><li>Local models only: CPU profile 16 GB RAM, GPU profile RAM + VRAM ≤ 16 GB; runs are compared within a profile.</li><li>At most 5 LLM calls per prompt.</li><li>Tune on the dev split; test answer keys and prompts never go into few-shot examples, RAG or training.</li></ul>
+  <h2>Rules for runs</h2><ul><li>Local models only: CPU profile 16 GB RAM, GPU profile RAM + VRAM ≤ 16 GB; runs are compared within a benchmark round and a profile.</li><li>At most 5 LLM calls per prompt.</li><li>Tune on the dev split; test answer keys and prompts never go into few-shot examples, RAG or training.</li></ul>
   <p class="note">Full rules: <a href="${esc(D.repo)}spec/BENCHMARK_SPEC.md">spec/BENCHMARK_SPEC.md</a>.</p></div>`;
 }
 

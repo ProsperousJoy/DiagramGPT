@@ -1,0 +1,16 @@
+' Blob ID: 932a51f8cdae5afacdce361c07e29bdbd4be41bd
+' Original Path: /docs/red/1161140/sp1/us.puml
+' Source: World of Code
+
+@startuml
+
+skinparam monochrome true
+skinparam shadowing false
+hide footbox
+
+User -> (US4: Delete Event)
+User -> (US3: Edit Event)
+User -> (US2: Create Event)
+User -> (US1: View Events)
+
+@enduml

@@ -1,0 +1,33 @@
+' Blob ID: 9bcf4f0615e058fe685f657684693b32a4a98628
+' Original Path: /src/main/documentation/UML/ParkhausLeaveSequence.puml
+' Source: World of Code
+
+@startuml
+actor Kunden
+boundary ParkhausSeite
+control Controller
+control Parkhaus
+control Etage
+entity Parkplatz
+entity Ticket
+entity Kunde
+database PostgresDB
+
+Parkhaus --> PostgresDB : statische Werte (alte Kunden, Admin Accounts) können abgefragt werden bei der Initialisierung
+
+Kunden -> ParkhausSeite : Leave Button (auf Auto) klicken
+ParkhausSeite -> Controller : Get Request
+Controller -> Parkhaus : leave() aufrufen
+
+Parkhaus <-- Kunde : mit getParkingPlace() Parkplatz zurückgeben
+Parkhaus -> Parkplatz: Parkplatz Status auf nicht belegt setzen
+Parkhaus <-- Kunde: mit getTicket() Ticket zurückgeben
+Parkhaus -> Ticket: Ticket Endzeitpunkt setzen und isActive auf false
+Parkhaus -> PostgresDB: updateUser() um Daten zu aktualisieren
+
+Controller <-- Parkhaus : Preis zurückgeben
+
+ParkhausSeite <-- Controller : Kundenstatus in der Liste aktualisieren
+Kunden <-- ParkhausSeite : Kann Infos ansehen
+
+@enduml

@@ -29,12 +29,12 @@ on:
       rounds:
         description: 'How many more times the workflow may re-dispatch itself while prompts remain'
         default: '8'
-      timeout:
-        description: 'Seconds per LLM request'
-        default: '10800'
       tasks:
         description: 'Glob on task id (use one task id for a smoke test)'
         default: '*'
+      bench_round:
+        description: 'Benchmark round to run (data/tasks/rounds/<name>.json); empty = the whole split'
+        default: ''
 
 permissions:
   contents: write
@@ -68,7 +68,8 @@ jobs:
         id: work
         run: |
           n=$(python baselines/remaining.py --split ${{ inputs.split }} --tasks '${{ inputs.tasks }}' --langs ${{ inputs.langs }} \
-                --model "${{ inputs.model_name }}" --methods ${{ matrix.method }} --shard ${{ matrix.shard }}/20)
+                --model "${{ inputs.model_name }}" --methods ${{ matrix.method }} --shard ${{ matrix.shard }}/20 \
+                ${{ inputs.bench_round != '' && format('--round {0}', inputs.bench_round) || '' }})
           echo "prompts left in shard: $n"; echo "n=$n" >> "$GITHUB_OUTPUT"
 
       - name: Install
@@ -101,8 +102,9 @@ jobs:
             python baselines/run_baseline.py --method ${{ matrix.method }} --endpoint http://localhost:8080/v1 \
               --model "${{ inputs.model_name }}" --person control --profile cpu \
               --runtime "llama.cpp $LLAMA_TAG (CPU, $(nproc) threads, GitHub ubuntu-latest)" \
-              --split ${{ inputs.split }} --tasks '${{ inputs.tasks }}' --shard ${{ matrix.shard }}/20 --timeout ${{ inputs.timeout }} \
-              --langs ${{ inputs.langs }} --max-minutes ${{ inputs.max_minutes }}
+              --split ${{ inputs.split }} --tasks '${{ inputs.tasks }}' --shard ${{ matrix.shard }}/20 --timeout 10800 \
+              --langs ${{ inputs.langs }} --max-minutes ${{ inputs.max_minutes }} \
+              ${{ inputs.bench_round != '' && format('--round {0}', inputs.bench_round) || '' }}
           done
 
       - name: Record peak memory
@@ -186,11 +188,13 @@ jobs:
         run: |
           git pull -q origin main || true
           left=$(python baselines/remaining.py --split ${{ inputs.split }} --tasks '*' --langs ${{ inputs.langs }} \
-                 --model "${{ inputs.model_name }}" --methods '${{ join(fromJSON(inputs.methods), ',') }}')
+                 --model "${{ inputs.model_name }}" --methods '${{ join(fromJSON(inputs.methods), ',') }}' \
+                 ${{ inputs.bench_round != '' && format('--round {0}', inputs.bench_round) || '' }})
           echo "prompts left: $left"
           if [ "$left" != "0" ]; then
             gh workflow run baseline.yml --ref main -f methods='${{ inputs.methods }}' -f model_repo='${{ inputs.model_repo }}' \
               -f model_file='${{ inputs.model_file }}' -f model_name='${{ inputs.model_name }}' -f split='${{ inputs.split }}' \
-              -f timeout='${{ inputs.timeout }}' -f tasks='*' -f langs='${{ inputs.langs }}' \
-              -f max_minutes='${{ inputs.max_minutes }}' -f rounds="$(( ${{ inputs.rounds }} - 1 ))"
+              -f tasks='*' -f langs='${{ inputs.langs }}' \
+              -f max_minutes='${{ inputs.max_minutes }}' -f rounds="$(( ${{ inputs.rounds }} - 1 ))" \
+              -f bench_round='${{ inputs.bench_round }}'
           fi

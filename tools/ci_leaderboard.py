@@ -20,7 +20,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 LB = ROOT / "leaderboard" / "runs"
 WORK = ROOT / ".lb_work"
 HARNESS_GLOBS = ["tools/run_all.py", "tools/xmlscore/*.py", "schema/xsd/*/*.xsd", "schema/rules/*/*",
-                 "data/tasks/manifest.jsonl"]
+                 "data/tasks/manifest.jsonl", "data/tasks/rounds/*.json"]
 
 
 def git(*args, binary=False):

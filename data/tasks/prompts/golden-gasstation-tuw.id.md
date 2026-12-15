@@ -1,0 +1,5 @@
+Modelkan teks berikut sebagai diagram kelas UML.
+
+Sebuah rantai stasiun pengisian bahan bakar ingin mengelola stasiun-stasiunnya secara elektronik di masa mendatang. Modelkan situasi berikut menggunakan diagram kelas UML berdasarkan informasi berikut:
+Setiap stasiun pengisian memiliki ID unik dan alamat. Stasiun tersebut juga memiliki sejumlah pompa bahan bakar (maksimal 12), yang masing-masing diidentifikasi dengan sebuah nomor. Juga dicatat apakah pompa bahan bakar tersebut merupakan layanan mandiri (self-service) atau tidak. Untuk setiap pompa bahan bakar, diketahui bahan bakar apa saja yang ditawarkan di pompa tersebut. Sebuah bahan bakar diidentifikasi secara unik dengan namanya, dan angka oktannya juga dicatat.
+Setiap stasiun pengisian mengarsipkan semua harga bahan bakar harian. Harga harian diidentifikasi dengan tanggal, bahan bakar yang berlaku, dan stasiun pengisian. Harga per liter juga dicatat. Sebuah pembelian bahan bakar diidentifikasi secara unik dengan ID, dan dicatat di pompa bahan bakar mana bahan bakar dibeli serta bahan bakar apa yang dibeli pada harga harian yang mana. Selain itu, jumlah liter bahan bakar yang disalurkan juga disimpan.

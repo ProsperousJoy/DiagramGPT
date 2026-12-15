@@ -1,0 +1,5 @@
+Model the following as a BPMN 2.0 process diagram.
+
+The MSPN sends a dismissal to the MSPO.
+The MSPO reviews the dismissal.
+The MSPO rejects the dismissal of the MSPN or The MSPO confirms the dismissal of the MSPN.

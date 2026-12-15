@@ -1,0 +1,24 @@
+' Blob ID: 7655610067a6879231fc1f10a6c8cde0317faece
+' Original Path: /diagrams/states/automation-is-relevant.puml
+' Source: World of Code
+
+@startuml
+skinparam backgroundcolor transparent
+
+start
+
+if (Is Deployment or Service?) then (yes)
+    if (Is Part of the Mesh?) then (yes)
+        if (Object-Type?) then (Deployment)
+            :Inject Proxy;
+            :Inject Translator;
+        else (Service)
+            :Reconfigure Ports;
+        endif
+    else (no)
+    endif
+else (no)
+endif
+
+stop
+@enduml

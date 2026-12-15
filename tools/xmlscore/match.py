@@ -6,7 +6,8 @@ Pairing elements (the one rule that is ours, since a model cannot know the refer
   camelCase/underscores; a pair counts when sim >= THRESHOLD (0.7). Embedding model:
   sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 (via fastembed), so an Indonesian label can still pair
   with an English one.
-- One-to-one assignment (Hungarian method); near-ties are broken by how many already paired neighbours agree.
+- One-to-one assignment (Hungarian method); near-ties are broken by how many already paired neighbours agree
+  (neighbours: elements linked by a relationship, and the element's container and contents).
 - Unlabelled reference elements (gateways, start events, pseudostates...) are paired afterwards by neighbours.
 Metrics:
 - element P/R/F1: paired elements / output elements, / reference elements.
@@ -83,11 +84,16 @@ def _assign(S, thr):
 
 
 def _neighbours(g):
+    """Neighbours used to break near-ties: elements linked by a relationship, and the element's container and
+    contents (so two attributes called "name" pair with the attributes of the right classes)."""
     nb = defaultdict(set)
     for e in g.edges:
         both = undirected(e["type"])
         nb[e["source"]].add(("-" if both else "o", e["target"]))
         nb[e["target"]].add(("-" if both else "i", e["source"]))
+    for parent, child in g.nesting:
+        nb[child].add(("p", parent))
+        nb[parent].add(("c", child))
     return nb
 
 

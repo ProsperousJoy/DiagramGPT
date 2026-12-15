@@ -1,0 +1,27 @@
+' Blob ID: 8040ef4e656278e3d6938cf5b0b9390492ff72e0
+' Original Path: /docs/diagrams/container_admin_logging.puml
+' Source: World of Code
+
+@startuml
+
+title Container Diagram (admin)
+
+actor Admin
+node gateway
+node infrastructure
+
+
+package "admin" {
+  [admin-panel]
+  [fluentd]
+  [grafana]
+  [influxdb]
+}
+
+Admin --> [gateway]
+[gateway] --> [admin-panel]
+[admin-panel] -right-> [grafana]
+[fluentd] -left-> [influxdb]
+[influxdb] -left-> [grafana]
+infrastructure -up-> [fluentd]
+@enduml

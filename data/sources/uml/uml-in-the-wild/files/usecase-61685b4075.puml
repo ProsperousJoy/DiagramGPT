@@ -1,0 +1,17 @@
+' Blob ID: 61685b40757b36454d5e778a0b62767c96aeec24
+' Original Path: /asciidocs/plantuml/ucd.puml
+' Source: World of Code
+
+@startuml
+left to right direction
+rectangle optician {
+    usecase "register new customer" as register
+    usecase "buy product" as buy
+    usecase "get customer statistic" as statistic
+    usecase "add new products to inventory" as newProducts
+}
+Customer -- buy
+Employee -- register
+Employee -- statistic
+Employee -- newProducts
+@enduml

@@ -26,7 +26,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 from xmlscore import archimate, bpmn, common, uml  # noqa: E402
 
 S = ROOT / "data" / "sources"
-OUT = ROOT / "data" / "tasks"
+OUT = ROOT / "data" / "tasks" / "template"  # element-list prompts: kept, not scored (data/tasks/README.md)
 PROMPTS = OUT / "prompts"
 OPEN = {"MIT", "MIT License", "Apache License 2.0", "Apache-2.0", "GNU General Public License v3.0", "GPL 3.0",
         "GPL-3.0", "GPL-2.0", "CC0-1.0", "Creative Commons Zero v1.0 Universal", "CC-BY-4.0", "WTFPL", "BSD", "LGPL",

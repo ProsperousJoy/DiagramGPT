@@ -1,0 +1,22 @@
+' Blob ID: 3a9553ca7c850c14d1e92becf8c151a2d10b9e64
+' Original Path: /atividade-01/front-end/documentation/src/result-table.wsd
+' Source: World of Code
+
+@startuml
+
+title result-table
+
+[ResultTable]
+
+package "Requires" {
+    ResultTableFoot <-- [ResultTable]
+}
+
+package "Providers" {
+    [ResultTable] --> correctOrder
+    [ResultTable] --> somaMinhaResp
+    [ResultTable] --> somaGrupoResp
+    [ResultTable] --> resultadoFinal
+
+}
+@enduml
