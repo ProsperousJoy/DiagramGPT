@@ -92,7 +92,7 @@ def write(runs_dir, out):
         except Exception as e:  # noqa: BLE001
             graph = {"error": str(e)[:200]}
         (site / "refs" / f"{rk}.json").write_text(json.dumps(graph, ensure_ascii=False, separators=(",", ":")))
-    meta = {t: {k: tasks[t].get(k) for k in ("title", "language", "source", "licence", "split", "references")}
+    meta = {t: {k: tasks[t].get(k) for k in ("title", "language", "category", "source", "licence", "split", "references")}
             for t in used if t in tasks}
     counts = {}
     for t in tasks.values():
@@ -193,7 +193,9 @@ footer{border-top:1px solid var(--line);padding:16px max(4vw,16px);font-size:12.
 {
 const D=__DATA__, app=document.getElementById("app");
 const NAME={match:"Match",element_f1:"Elements",relation_f1:"Relations",nesting_f1:"Nesting",layout_match:"Layout",syntax:"Syntax",valid:"Valid",cutoff:"Cutoff"};
-const LANGS={bpmn:"BPMN",archimate:"ArchiMate",uml:"UML"},EXT={bpmn:".bpmn",archimate:".xml",uml:".uml"};
+const LANGS={bpmn:"BPMN",archimate:"ArchiMate",uml:"UML"},
+KIND={"uml-class":"Class","uml-usecase":"Use case","uml-sequence":"Sequence","uml-activity":"Activity","uml-component":"Component","uml-deployment":"Deployment"},
+langOf=t=>(LANGS[t.language]||t.language||"")+(KIND[t.category]?` (${KIND[t.category]})`:""),EXT={bpmn:".bpmn",archimate:".xml",uml:".uml"};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const f=v=>v==null?"–":(+v).toFixed(3);
 const cls=(k,v)=>v==null?"":k==="cutoff"?(v<=.05?"g":v<=.2?"m":"b"):(v>=.8?"g":v>=.5?"m":"b");
@@ -240,7 +242,7 @@ function runPage(split,dir){
     const mi=D.metrics.indexOf(st.sort);
     rows.sort((a,b)=>st.sort==="task"?a[0].localeCompare(b[0])*st.dir:(((a[3+mi]??-1)-(b[3+mi]??-1))*st.dir));
     const shown=rows.slice(0,st.limit);
-    document.getElementById("rows").innerHTML=shown.map(x=>{const t=D.tasks[x[0]]||{};return `<tr class="go" data-k="${esc(x[0]+"|"+x[1])}"><td class="wrap">${esc(t.title||x[0])}<div class="sub">${esc(x[0])}</div></td><td>${esc(LANGS[t.language]||t.language||"")}</td><td>${esc(x[1])}</td>${D.metrics.map((m,j)=>cell(m,x[3+j],m==="match")).join("")}<td class="sub wrap">${esc(x[2])}</td></tr>`}).join("")||`<tr><td colspan="12" class="sub">No prompts match these filters.</td></tr>`;
+    document.getElementById("rows").innerHTML=shown.map(x=>{const t=D.tasks[x[0]]||{};return `<tr class="go" data-k="${esc(x[0]+"|"+x[1])}"><td class="wrap">${esc(t.title||x[0])}<div class="sub">${esc(x[0])}</div></td><td>${esc(langOf(t))}</td><td>${esc(x[1])}</td>${D.metrics.map((m,j)=>cell(m,x[3+j],m==="match")).join("")}<td class="sub wrap">${esc(x[2])}</td></tr>`}).join("")||`<tr><td colspan="12" class="sub">No prompts match these filters.</td></tr>`;
     document.getElementById("more").innerHTML=rows.length>st.limit?`<button class="mbtn">Show ${Math.min(200,rows.length-st.limit)} more of ${rows.length-st.limit}</button>`:`<span class="note">${rows.length} prompts</span>`;
     const mb=document.querySelector(".mbtn");if(mb)mb.onclick=()=>{st.limit+=200;render()};
     document.querySelectorAll("#rows tr.go").forEach(t=>t.onclick=()=>location.hash=`#/run/${encodeURIComponent(split)}/${encodeURIComponent(dir)}/${encodeURIComponent(t.dataset.k)}`);
@@ -320,7 +322,7 @@ function panZoom(svg){
 async function promptPage(split,dir,key){
   tabs("board");
   const [tid,lang]=key.split("|"),t=D.tasks[tid]||{},r=(D.runs[split]||[]).find(x=>x.dir===dir),row=r&&r.rows.find(x=>x[0]===tid&&x[1]===lang);
-  app.innerHTML=`<div class="crumb"><a href="#/">Leaderboard</a> / <a href="#/run/${encodeURIComponent(split)}/${encodeURIComponent(dir)}">${esc(dir)}</a></div><h1>${esc(t.title||tid)}</h1><p class="lead">${esc(LANGS[t.language]||"")} · prompt ${esc(lang)} · ${esc(t.source||"")} · loading…</p>`;
+  app.innerHTML=`<div class="crumb"><a href="#/">Leaderboard</a> / <a href="#/run/${encodeURIComponent(split)}/${encodeURIComponent(dir)}">${esc(dir)}</a></div><h1>${esc(t.title||tid)}</h1><p class="lead">${esc(langOf(t))} · prompt ${esc(lang)} · ${esc(t.source||"")} · loading…</p>`;
   let det,ref;
   try{det=(await getJSON(`runs/${encodeURIComponent(dir)}/details.${split}.json`))[key]}catch(e){det=null}
   if(!det){app.querySelector(".lead").textContent="No details recorded for this prompt.";return}
@@ -328,7 +330,7 @@ async function promptPage(split,dir,key){
   const nm=det.nm||{},em=det.em||{},out=det.og,R=det.r||{},S=det.s||{};
   const refFile=det.ref&&(det.ref.file||det.ref.notation||det.ref.plantuml);
   let h=`<div class="crumb"><a href="#/">Leaderboard</a> / <a href="#/run/${encodeURIComponent(split)}/${encodeURIComponent(dir)}">${esc(dir)}</a> / ${esc(tid)}</div><h1>${esc(t.title||tid)}</h1>
-  <p class="lead">${esc(LANGS[t.language]||"")} · prompt <b>${esc(lang)}</b> · source ${esc(t.source||"")} (${esc(t.licence||"")})${refFile?` · <a href="${esc(D.repo+refFile)}">answer key file</a>`:""} · <a href="runs/${encodeURIComponent(dir)}/out/${encodeURIComponent(tid+"."+lang+(EXT[t.language]||".xml"))}">output file</a></p>`;
+  <p class="lead">${esc(langOf(t))} · prompt <b>${esc(lang)}</b> · source ${esc(t.source||"")} (${esc(t.licence||"")})${refFile?` · <a href="${esc(D.repo+refFile)}">answer key file</a>`:""} · <a href="runs/${encodeURIComponent(dir)}/out/${encodeURIComponent(tid+"."+lang+(EXT[t.language]||".xml"))}">output file</a></p>`;
   if(row)h+=`<div class="facts">${D.metrics.map((m,j)=>`<div><b class="${cls(m,row[3+j])}">${f(row[3+j])}</b><span>${NAME[m]}</span></div>`).join("")}</div>`;
   if(det.pe)h+=`<div class="empty b">The output does not parse as XML: ${esc(det.pe)}</div>`;
   h+=`<div class="legend"><span><svg width="26" height="14"><rect x="1" y="1" width="24" height="12" rx="3" fill="none" stroke="currentColor"/></svg>Paired</span><span><svg width="26" height="14"><rect x="1" y="1" width="24" height="12" rx="3" fill="none" stroke="var(--miss)" stroke-width="2" stroke-dasharray="6 3"/></svg>Missed (in the key, not in the output) ×</span><span><svg width="26" height="14"><rect x="1" y="1" width="24" height="12" rx="3" fill="none" stroke="var(--extra)" stroke-width="2" stroke-dasharray="2 3"/></svg>Added (in the output, not in the key) +</span><span>Hover an element to find its pair · scroll to zoom · drag to pan · double-click resets</span></div>
