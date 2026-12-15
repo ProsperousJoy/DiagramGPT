@@ -52,8 +52,9 @@ INSTRUCTION = {
            "uml-deployment": "Modelkan teks berikut sebagai diagram deployment UML."},
 }
 ORIGIN = {"en": "fixed instruction line + the source's own text, unchanged",
-          "id": "fixed instruction line + translation of the English text into Indonesian by Claude (AI); "
-                "names and labels kept as written in the source"}
+          "id": "fixed instruction line + translation of the English text into Indonesian by Claude (AI): code "
+                "identifiers, CamelCase names, product names and URLs kept; ordinary words, including element names "
+                "written in the prose, translated; obvious typos of the source corrected"}
 
 
 def rel(p):
