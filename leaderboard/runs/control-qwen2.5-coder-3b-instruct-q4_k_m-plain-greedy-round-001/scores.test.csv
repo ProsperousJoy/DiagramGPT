@@ -1,0 +1,49 @@
+task_id,lang,language,source,split,exists,failed,fail_reason,valid,cutoff,element_f1,relation_f1,nesting_f1,layout_match,syntax,match,n_out_elements,n_ref_elements,seconds,llm_calls,finish_reason
+mangler-2023-v-k09,en,bpmn,bpmn/mangler-2023,test,True,False,"does not parse: Attribute di:waypoint redefined, line 63, column 103 (mangler-2023-v-k09.en.bpmn, line 63)",0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,,,138.34,1,stop
+mangler-2023-v-k09,id,bpmn,bpmn/mangler-2023,test,True,False,,0,0,0.0,0.0,,0.0,0.6958333333333333,0.0,12,20,222.37,1,stop
+camunda-bpmn-for-research-02-recourse-en,en,bpmn,bpmn/camunda-bpmn-for-research,test,True,False,"does not parse: Attribute di:waypoint redefined, line 143, column 100 (camunda-bpmn-for-research-02-recourse-en.en.bpmn, line 143)",0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,,,260.85,1,stop
+camunda-bpmn-for-research-02-recourse-en,id,bpmn,bpmn/camunda-bpmn-for-research,test,True,False,,1,0,0.0,0.0,0.0,0.0,1.0,0.0,14,21,219.38,1,stop
+pmo-53,en,bpmn,bpmn/pmo,test,True,False,,0,0,0.8571428571428571,0.42857142857142855,,0.21428571428571427,0.9920634920634921,0.6428571428571428,6,8,108.34,1,stop
+pmo-53,id,bpmn,bpmn/pmo,test,True,False,,1,0,0.4615384615384615,0.0,,0.10714285714285714,0.96875,0.23076923076923075,5,8,68.13,1,stop
+golden-musicmatic,en,uml,uml/golden-uml-modelset,test,True,False,,1,0,0.7317073170731707,0.0,0.7826086956521738,,0.5,0.36585365853658536,19,22,91.79,1,stop
+golden-musicmatic,id,uml,uml/golden-uml-modelset,test,True,False,,1,0,0.6530612244897959,0.0,0.5,,,0.32653061224489793,27,22,81.06,1,stop
+golden-teamsportsscoutingsystem,en,uml,uml/golden-uml-modelset,test,True,False,,1,0,0.28571428571428564,0.0,0.17142857142857143,,,0.14285714285714282,17,39,53.92,1,stop
+golden-teamsportsscoutingsystem,id,uml,uml/golden-uml-modelset,test,True,False,"does not parse: Opening and ending tag mismatch: ownedAttribute line 27 and packagedElement, line 70, column 21 (golden-teamsportsscoutingsystem.id.uml, line 70)",0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,,,67.59,1,stop
+golden-treatmentplans,en,uml,uml/golden-uml-modelset,test,True,False,"does not parse: Opening and ending tag mismatch: ownedAttribute line 9 and treatmentPlans, line 13, column 22 (golden-treatmentplans.en.uml, line 13)",0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,,,116.19,1,stop
+golden-treatmentplans,id,uml,uml/golden-uml-modelset,test,True,False,"does not parse: AttValue: ' expected, line 239, column 34 (golden-treatmentplans.id.uml, line 239)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,960.03,1,length
+wild-usecase-61685b4075,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,1.0,0.0,0.0,,1.0,0.5,6,6,76.19,1,stop
+wild-usecase-61685b4075,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.8,0.0,0.0,,1.0,0.4,9,6,41.37,1,stop
+wild-usecase-8d8df0a99e,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.9333333333333333,0.0,0.0,,1.0,0.4666666666666667,8,7,54.97,1,stop
+wild-usecase-8d8df0a99e,id,uml,uml/uml-in-the-wild,test,True,False,"does not parse: AttValue: ' expected, line 89, column 261 (wild-usecase-8d8df0a99e.id.uml, line 89)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,979.32,1,length
+wild-usecase-932a51f8cd,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.5454545454545454,0.0,0.0,,0.7,0.2727272727272727,6,5,34.54,1,stop
+wild-usecase-932a51f8cd,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,,,,0.0,0,5,85.29,1,stop
+wild-sequence-35b0b8156b,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,,,,0.0,0,4,157.42,1,stop
+wild-sequence-35b0b8156b,id,uml,uml/uml-in-the-wild,test,True,False,"does not parse: Opening and ending tag mismatch: packagedElement line 48 and uml:Model, line 51, column 15 (wild-sequence-35b0b8156b.id.uml, line 51)",0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,,,108.89,1,stop
+wild-sequence-f0f61cd9c6,en,uml,uml/uml-in-the-wild,test,True,False,"does not parse: AttValue: ' expected, line 286, column 34 (wild-sequence-f0f61cd9c6.en.uml, line 286)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,1212.49,1,length
+wild-sequence-f0f61cd9c6,id,uml,uml/uml-in-the-wild,test,True,False,"does not parse: Specification mandates value for attribute type, line 388, column 97 (wild-sequence-f0f61cd9c6.id.uml, line 388)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,1205.64,1,length
+wild-sequence-6f47234a27,en,uml,uml/uml-in-the-wild,test,True,False,"does not parse: expected '>', line 480, column 9 (wild-sequence-6f47234a27.en.uml, line 480)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,788.67,1,length
+wild-sequence-6f47234a27,id,uml,uml/uml-in-the-wild,test,True,False,"does not parse: Specification mandates value for attribute type, line 468, column 29 (wild-sequence-6f47234a27.id.uml, line 468)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,777.37,1,length
+wild-activity-d0e123e0e8,en,uml,uml/uml-in-the-wild,test,True,False,"does not parse: Premature end of data in tag ownedNode line 278, line 279, column 158 (wild-activity-d0e123e0e8.en.uml, line 279)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,566.26,1,length
+wild-activity-d0e123e0e8,id,uml,uml/uml-in-the-wild,test,True,False,"does not parse: AttValue: ' expected, line 435, column 92 (wild-activity-d0e123e0e8.id.uml, line 435)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,564.79,1,length
+wild-activity-283c84f0d3,en,uml,uml/uml-in-the-wild,test,True,False,"does not parse: Opening and ending tag mismatch: ownedRegion line 5 and ControlFlow_1, line 8, column 23 (wild-activity-283c84f0d3.en.uml, line 8)",0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,,,183.63,1,stop
+wild-activity-283c84f0d3,id,uml,uml/uml-in-the-wild,test,True,False,"does not parse: Specification mandates value for attribute name, line 307, column 165 (wild-activity-283c84f0d3.id.uml, line 307)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,975.64,1,length
+wild-activity-580debb936,en,uml,uml/uml-in-the-wild,test,True,False,"does not parse: attributes construct error, line 328, column 206 (wild-activity-580debb936.en.uml, line 328)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,1226.58,1,length
+wild-activity-580debb936,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,,,,0.0,0,6,66.27,1,stop
+wild-component-c4af211fd7,en,uml,uml/uml-in-the-wild,test,True,False,"does not parse: Couldn't find end of Start Tag packaged line 256, line 256, column 106 (wild-component-c4af211fd7.en.uml, line 256)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,785.35,1,length
+wild-component-c4af211fd7,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,,,,0.0,0,9,27.09,1,stop
+wild-component-8040ef4e65,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,0.0,,0.0,0.0,5,8,56.99,1,stop
+wild-component-8040ef4e65,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,0.0,,0.5,0.0,0,8,66.97,1,stop
+wild-component-8bb3565e84,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.4615384615384615,0.0,0.0,,0.0,0.23076923076923075,6,7,110.96,1,stop
+wild-component-8bb3565e84,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,0.0,,0.5,0.0,0,7,23.51,1,stop
+wild-deployment-c111e4d1d3,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.1818181818181818,0.0,0.0,,0.0,0.0909090909090909,5,6,69.85,1,stop
+wild-deployment-c111e4d1d3,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,0.0,,,0.0,0,6,26.71,1,stop
+wild-deployment-343d581771,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,0.0,,,0.0,1,20,40.79,1,stop
+wild-deployment-343d581771,id,uml,uml/uml-in-the-wild,test,True,False,"does not parse: Specification mandates value for attribute id, line 261, column 218 (wild-deployment-343d581771.id.uml, line 261)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,677.71,1,length
+wild-deployment-dca08c8493,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.22222222222222224,0.0,0.0,,0.0,0.11111111111111112,2,7,82.56,1,stop
+wild-deployment-dca08c8493,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.5,0.0,0.16666666666666666,,0.0,0.25,9,7,63.85,1,stop
+archimate-nordicsmartgovernmen-cash-register-sales,en,archimate,archimate/ea-modelset,test,True,False,,0,0,0.23529411764705882,0.0,0.0,0.0,0.7689393939393939,0.11764705882352941,5,12,111.38,1,stop
+archimate-nordicsmartgovernmen-cash-register-sales,id,archimate,archimate/ea-modelset,test,True,False,,0,0,0.26666666666666666,0.0,0.0,0.0,0.8620689655172413,0.13333333333333333,3,12,78.43,1,stop
+archimate-eira-v5-0-0-eira-ontology-viewpoint,en,archimate,archimate/ea-modelset,test,True,False,"does not parse: Opening and ending tag mismatch: node line 97 and name, line 97, column 189 (archimate-eira-v5-0-0-eira-ontology-viewpoint.en.xml, line 97)",0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,,,325.23,1,stop
+archimate-eira-v5-0-0-eira-ontology-viewpoint,id,archimate,archimate/ea-modelset,test,True,False,"does not parse: AttValue: ' expected, line 317, column 26 (archimate-eira-v5-0-0-eira-ontology-viewpoint.id.xml, line 317)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,772.29,1,length
+archimate-bian-metamodel-bian-metamodel-layer,en,archimate,archimate/ea-modelset,test,True,False,,0,0,0.0,0.0,0.0,0.0,0.7956140350877193,0.0,17,19,302.79,1,stop
+archimate-bian-metamodel-bian-metamodel-layer,id,archimate,archimate/ea-modelset,test,True,False,,1,0,0.17647058823529413,0.0,0.0,0.0,0.7142857142857143,0.08823529411764706,15,19,223.02,1,stop

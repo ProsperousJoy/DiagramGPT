@@ -1,0 +1,186 @@
+{
+  "overall": {
+    "valid": 0.875,
+    "cutoff": 0.125,
+    "element_f1": 0.1854,
+    "relation_f1": 0.0017,
+    "nesting_f1": 0.0,
+    "layout_match": 0.0143,
+    "syntax": 0.8702,
+    "match": 0.0936,
+    "n": 48,
+    "failed": 0,
+    "seconds": 165.9506
+  },
+  "by_lang": {
+    "en": {
+      "valid": 0.9167,
+      "cutoff": 0.0833,
+      "element_f1": 0.2161,
+      "relation_f1": 0.0035,
+      "nesting_f1": 0.0,
+      "layout_match": 0.0153,
+      "syntax": 0.9071,
+      "match": 0.1098,
+      "n": 24,
+      "failed": 0,
+      "seconds": 128.2471
+    },
+    "id": {
+      "valid": 0.8333,
+      "cutoff": 0.1667,
+      "element_f1": 0.1547,
+      "relation_f1": 0.0,
+      "nesting_f1": 0.0,
+      "layout_match": 0.0134,
+      "syntax": 0.8333,
+      "match": 0.0774,
+      "n": 24,
+      "failed": 0,
+      "seconds": 203.6542
+    }
+  },
+  "by_language": {
+    "archimate": {
+      "valid": 0.8333,
+      "cutoff": 0.1667,
+      "element_f1": 0.0282,
+      "relation_f1": 0.0,
+      "nesting_f1": 0.0,
+      "layout_match": 0.0,
+      "syntax": 0.8333,
+      "match": 0.0141,
+      "n": 6,
+      "failed": 0,
+      "seconds": 236.9483
+    },
+    "bpmn": {
+      "valid": 0.6667,
+      "cutoff": 0.3333,
+      "element_f1": 0.1681,
+      "relation_f1": 0.0,
+      "nesting_f1": 0.0,
+      "layout_match": 0.0357,
+      "syntax": 0.6606,
+      "match": 0.0841,
+      "n": 6,
+      "failed": 0,
+      "seconds": 280.2367
+    },
+    "uml": {
+      "valid": 0.9167,
+      "cutoff": 0.0833,
+      "element_f1": 0.2145,
+      "relation_f1": 0.0023,
+      "nesting_f1": 0.0,
+      "layout_match": 0.0,
+      "syntax": 0.9113,
+      "match": 0.1084,
+      "n": 36,
+      "failed": 0,
+      "seconds": 135.07
+    }
+  },
+  "by_source": {
+    "archimate/ea-modelset": {
+      "valid": 0.8333,
+      "cutoff": 0.1667,
+      "element_f1": 0.0282,
+      "relation_f1": 0.0,
+      "nesting_f1": 0.0,
+      "layout_match": 0.0,
+      "syntax": 0.8333,
+      "match": 0.0141,
+      "n": 6,
+      "failed": 0,
+      "seconds": 236.9483
+    },
+    "bpmn/camunda-bpmn-for-research": {
+      "valid": 0.5,
+      "cutoff": 0.5,
+      "element_f1": 0.0556,
+      "relation_f1": 0.0,
+      "nesting_f1": 0.0,
+      "layout_match": 0.0,
+      "syntax": 0.4818,
+      "match": 0.0278,
+      "n": 2,
+      "failed": 0,
+      "seconds": 325.04
+    },
+    "bpmn/mangler-2023": {
+      "valid": 0.5,
+      "cutoff": 0.5,
+      "element_f1": 0.0488,
+      "relation_f1": 0.0,
+      "nesting_f1": 0.0,
+      "layout_match": 0.0,
+      "syntax": 0.5,
+      "match": 0.0244,
+      "n": 2,
+      "failed": 0,
+      "seconds": 447.115
+    },
+    "bpmn/pmo": {
+      "valid": 1.0,
+      "cutoff": 0.0,
+      "element_f1": 0.4,
+      "relation_f1": 0.0,
+      "nesting_f1": null,
+      "layout_match": 0.1071,
+      "syntax": 1.0,
+      "match": 0.2,
+      "n": 2,
+      "failed": 0,
+      "seconds": 68.555
+    },
+    "uml/golden-uml-modelset": {
+      "valid": 0.8333,
+      "cutoff": 0.1667,
+      "element_f1": 0.3168,
+      "relation_f1": 0.0139,
+      "nesting_f1": 0.0,
+      "layout_match": 0.0,
+      "syntax": 0.8083,
+      "match": 0.1654,
+      "n": 6,
+      "failed": 0,
+      "seconds": 224.7083
+    },
+    "uml/uml-in-the-wild": {
+      "valid": 0.9333,
+      "cutoff": 0.0667,
+      "element_f1": 0.194,
+      "relation_f1": 0.0,
+      "nesting_f1": 0.0,
+      "layout_match": 0.0,
+      "syntax": 0.9319,
+      "match": 0.097,
+      "n": 30,
+      "failed": 0,
+      "seconds": 117.1423
+    }
+  },
+  "run": {
+    "run_id": "control-qwen2.5-coder-3b-instruct-q4_k_m-json-greedy-round-001",
+    "person": "control",
+    "profile": "cpu",
+    "model": "qwen2.5-coder-3b-instruct-q4_k_m",
+    "runtime": "llama.cpp b13056 (CPU, 4 threads, GitHub ubuntu-latest)",
+    "approach": "control: JSON + auto-layout",
+    "layout": "tool-layout",
+    "temperature": 0.0,
+    "seed": 0,
+    "max_new_tokens": 8192,
+    "context": 16384,
+    "langs": [
+      "en",
+      "id"
+    ],
+    "peak_mem_gb": 3.4,
+    "round": "round-001"
+  },
+  "split": "test",
+  "branch": "main",
+  "scored_at": "2026-12-15 19:39 UTC"
+}

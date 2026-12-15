@@ -1,0 +1,49 @@
+task_id,lang,language,source,split,exists,failed,fail_reason,valid,cutoff,element_f1,relation_f1,nesting_f1,layout_match,syntax,match,n_out_elements,n_ref_elements,seconds,llm_calls,finish_reason
+mangler-2023-v-k09,en,bpmn,bpmn/mangler-2023,test,True,False,"does not parse: Start tag expected, '<' not found, line 1, column 1 (mangler-2023-v-k09.en.bpmn, line 1)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,760.39,1,length
+mangler-2023-v-k09,id,bpmn,bpmn/mangler-2023,test,True,False,,1,0,0.0975609756097561,0.0,0.0,0.0,1.0,0.04878048780487805,21,20,133.84,1,stop
+camunda-bpmn-for-research-02-recourse-en,en,bpmn,bpmn/camunda-bpmn-for-research,test,True,False,,1,0,0.1111111111111111,0.0,0.0,0.0,0.9636363636363636,0.05555555555555555,15,21,76.84,1,stop
+camunda-bpmn-for-research-02-recourse-en,id,bpmn,bpmn/camunda-bpmn-for-research,test,True,False,"does not parse: Start tag expected, '<' not found, line 1, column 1 (camunda-bpmn-for-research-02-recourse-en.id.bpmn, line 1)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,573.24,1,length
+pmo-53,en,bpmn,bpmn/pmo,test,True,False,,1,0,0.39999999999999997,0.0,,0.10714285714285714,1.0,0.19999999999999998,7,8,70.65,1,stop
+pmo-53,id,bpmn,bpmn/pmo,test,True,False,,1,0,0.39999999999999997,0.0,,0.10714285714285714,1.0,0.19999999999999998,7,8,66.46,1,stop
+golden-musicmatic,en,uml,uml/golden-uml-modelset,test,True,False,,1,0,0.41379310344827586,0.0,0.0,,1.0,0.20689655172413793,7,22,61.4,1,stop
+golden-musicmatic,id,uml,uml/golden-uml-modelset,test,True,False,"does not parse: Start tag expected, '<' not found, line 1, column 1 (golden-musicmatic.id.uml, line 1)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,927.27,1,length
+golden-teamsportsscoutingsystem,en,uml,uml/golden-uml-modelset,test,True,False,,1,0,0.18181818181818182,0.0,0.0,,0.85,0.09090909090909091,5,39,53.02,1,stop
+golden-teamsportsscoutingsystem,id,uml,uml/golden-uml-modelset,test,True,False,,1,0,0.19999999999999996,0.0,0.0,,1.0,0.09999999999999998,11,39,72.1,1,stop
+golden-treatmentplans,en,uml,uml/golden-uml-modelset,test,True,False,,1,0,0.5454545454545454,0.08333333333333333,0.0,,1.0,0.3143939393939394,6,16,126.8,1,stop
+golden-treatmentplans,id,uml,uml/golden-uml-modelset,test,True,False,,1,0,0.56,0.0,0.0,,1.0,0.28,9,16,107.66,1,stop
+wild-usecase-61685b4075,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.8,0.0,,,1.0,0.4,4,6,31.56,1,stop
+wild-usecase-61685b4075,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,1.0,0.0,,,1.0,0.5,6,6,25.34,1,stop
+wild-usecase-8d8df0a99e,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.588235294117647,0.0,0.0,,1.0,0.2941176470588235,10,7,73.05,1,stop
+wild-usecase-8d8df0a99e,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.13333333333333333,0.0,0.0,,1.0,0.06666666666666667,8,7,60.77,1,stop
+wild-usecase-932a51f8cd,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.5,0.0,,,1.0,0.25,3,5,20.01,1,stop
+wild-usecase-932a51f8cd,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,,,1.0,0.0,4,5,16.25,1,stop
+wild-sequence-35b0b8156b,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,,,1.0,0.0,0,4,87.66,1,stop
+wild-sequence-35b0b8156b,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,,,1.0,0.0,0,4,50.83,1,stop
+wild-sequence-f0f61cd9c6,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,,,1.0,0.0,0,5,62.18,1,stop
+wild-sequence-f0f61cd9c6,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,,,1.0,0.0,0,5,58.53,1,stop
+wild-sequence-6f47234a27,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,,,1.0,0.0,0,4,46.26,1,stop
+wild-sequence-6f47234a27,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,,,1.0,0.0,0,4,54.96,1,stop
+wild-activity-d0e123e0e8,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.25,0.0,,,0.9565217391304348,0.125,1,7,104.79,1,stop
+wild-activity-d0e123e0e8,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,,,1.0,0.0,0,7,50.85,1,stop
+wild-activity-283c84f0d3,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,,,1.0,0.0,0,15,132.86,1,stop
+wild-activity-283c84f0d3,id,uml,uml/uml-in-the-wild,test,True,False,"does not parse: Start tag expected, '<' not found, line 1, column 1 (wild-activity-283c84f0d3.id.uml, line 1)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,1274.01,1,length
+wild-activity-580debb936,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,,,1.0,0.0,0,6,105.96,1,stop
+wild-activity-580debb936,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,,,1.0,0.0,0,6,44.68,1,stop
+wild-component-c4af211fd7,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,,,1.0,0.0,3,9,50.02,1,stop
+wild-component-c4af211fd7,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,,,1.0,0.0,3,9,35.16,1,stop
+wild-component-8040ef4e65,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.6153846153846154,0.0,0.0,,1.0,0.3076923076923077,5,8,44.48,1,stop
+wild-component-8040ef4e65,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.6153846153846154,0.0,0.0,,1.0,0.3076923076923077,5,8,41.69,1,stop
+wild-component-8bb3565e84,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.5,0.0,0.0,,1.0,0.25,9,7,93.43,1,stop
+wild-component-8bb3565e84,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.375,0.0,0.0,,1.0,0.1875,9,7,89.67,1,stop
+wild-deployment-c111e4d1d3,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,0.0,,1.0,0.0,5,6,42.05,1,stop
+wild-deployment-c111e4d1d3,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,0.0,,1.0,0.0,5,6,28.77,1,stop
+wild-deployment-343d581771,en,uml,uml/uml-in-the-wild,test,True,False,"does not parse: Start tag expected, '<' not found, line 1, column 1 (wild-deployment-343d581771.en.uml, line 1)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,603.04,1,length
+wild-deployment-343d581771,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.21428571428571425,0.0,0.0,,1.0,0.10714285714285712,8,20,39.17,1,stop
+wild-deployment-dca08c8493,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.1111111111111111,0.0,0.0,,1.0,0.05555555555555555,11,7,74.31,1,stop
+wild-deployment-dca08c8493,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.11764705882352941,0.0,0.0,,1.0,0.058823529411764705,10,7,71.93,1,stop
+archimate-nordicsmartgovernmen-cash-register-sales,en,archimate,archimate/ea-modelset,test,True,False,,1,0,0.125,0.0,0.0,0.0,1.0,0.0625,4,12,39.94,1,stop
+archimate-nordicsmartgovernmen-cash-register-sales,id,archimate,archimate/ea-modelset,test,True,False,"does not parse: Start tag expected, '<' not found, line 1, column 1 (archimate-nordicsmartgovernmen-cash-register-sales.id.xml, line 1)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,779.91,1,length
+archimate-eira-v5-0-0-eira-ontology-viewpoint,en,archimate,archimate/ea-modelset,test,True,False,,1,0,0.04444444444444444,0.0,0.0,0.0,1.0,0.02222222222222222,23,22,219.85,1,stop
+archimate-eira-v5-0-0-eira-ontology-viewpoint,id,archimate,archimate/ea-modelset,test,True,False,,1,0,0.0,0.0,0.0,0.0,1.0,0.0,19,22,149.67,1,stop
+archimate-bian-metamodel-bian-metamodel-layer,en,archimate,archimate/ea-modelset,test,True,False,,1,0,0.0,0.0,0.0,0.0,1.0,0.0,11,19,97.38,1,stop
+archimate-bian-metamodel-bian-metamodel-layer,id,archimate,archimate/ea-modelset,test,True,False,,1,0,0.0,0.0,0.0,0.0,1.0,0.0,19,19,134.94,1,stop
