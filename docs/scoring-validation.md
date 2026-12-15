@@ -2,7 +2,7 @@
 
 ## 1. Every reference compared with itself
 
-780 of 780 test references score 1.0 on elements, relationships, nesting and layout.
+82 of 82 test references score 1.0 on elements, relationships, nesting and layout.
 
 ## 2. Agreement with expert grades (Mangler et al. 2023)
 
@@ -10,15 +10,15 @@
 
 | metric | n | Spearman rho with the grade | p |
 |---|---|---|---|
-| match | 219 | 0.352 | 9e-08 |
+| match | 219 | 0.351 | 9.4e-08 |
 | element_f1 | 219 | 0.345 | 1.6e-07 |
-| relation_f1 | 219 | 0.268 | 5.8e-05 |
+| relation_f1 | 219 | 0.267 | 6.5e-05 |
 | nesting_f1 | 85 | -0.014 | 0.9 |
-| layout_match | 219 | 0.314 | 2.1e-06 |
+| layout_match | 219 | 0.312 | 2.5e-06 |
 | syntax | 219 | 0.239 | 0.00035 |
 | valid | 219 | 0.224 | 0.00082 |
 | kind_match | 219 | 0.245 | 0.00025 |
-| kind_type_accuracy | 219 | 0.177 | 0.0086 |
+| kind_type_accuracy | 219 | 0.175 | 0.0093 |
 
 `kind_match` is the alternative pairing rule (BPMN activities pair with activities, events with events, gateways with gateways, by the supertype directly below tFlowNode in Semantic.xsd; exact type counted separately as `kind_type_accuracy`). It agrees less with the expert grades than pairing by exact type (the scorer's rule).
 
@@ -37,7 +37,7 @@ Mean scores per expert grade:
 | 3.25 | 2 | 0.140 | 0.263 | 0.018 | 0.000 | 0.020 | 0.989 | 1.000 |
 | 3.5 | 18 | 0.191 | 0.323 | 0.059 | 0.000 | 0.029 | 0.999 | 0.944 |
 | 3.75 | 1 | 0.132 | 0.239 | 0.025 | 0.000 | 0.001 | 1.000 | 1.000 |
-| 4 | 38 | 0.235 | 0.370 | 0.099 | 0.005 | 0.053 | 0.999 | 1.000 |
+| 4 | 38 | 0.235 | 0.370 | 0.100 | 0.009 | 0.054 | 0.999 | 1.000 |
 | 4.25 | 1 | 0.650 | 0.711 | 0.588 | 0.000 | 0.353 | 1.000 | 1.000 |
 | 4.5 | 26 | 0.222 | 0.359 | 0.086 | 0.000 | 0.042 | 0.941 | 0.885 |
 | 4.75 | 4 | 0.223 | 0.341 | 0.105 | 0.000 | 0.052 | 1.000 | 1.000 |
@@ -45,15 +45,11 @@ Mean scores per expert grade:
 
 ## 3. Camunda training participants vs Camunda's model solution
 
-350 participant diagrams (every n-th file of each exercise), quartiles (25% / median / 75%):
+197 participant diagrams (every n-th file of each exercise), quartiles (25% / median / 75%):
 
 | task | n | match | element_f1 | relation_f1 | syntax |
 |---|---|---|---|---|---|
 | camunda-bpmn-for-research-01-dispatch-of-goods-en | 67 | 0.19 / 0.26 / 0.32 | 0.32 / 0.43 / 0.51 | 0.05 / 0.06 / 0.12 | 0.99 / 1.00 / 1.00 |
-| camunda-bpmn-for-research-01-vorbereitung-des-warenversands-de | 39 | 0.31 / 0.36 / 0.42 | 0.54 / 0.60 / 0.67 | 0.10 / 0.14 / 0.21 | 1.00 / 1.00 / 1.00 |
 | camunda-bpmn-for-research-02-recourse-en | 47 | 0.23 / 0.33 / 0.40 | 0.36 / 0.47 / 0.54 | 0.11 / 0.15 / 0.27 | 1.00 / 1.00 / 1.00 |
-| camunda-bpmn-for-research-02-regressnahme-de | 38 | 0.37 / 0.45 / 0.51 | 0.51 / 0.56 / 0.62 | 0.21 / 0.35 / 0.40 | 1.00 / 1.00 / 1.00 |
 | camunda-bpmn-for-research-03-credit-scoring-en | 34 | 0.14 / 0.18 / 0.23 | 0.24 / 0.31 / 0.36 | 0.00 / 0.04 / 0.11 | 1.00 / 1.00 / 1.00 |
-| camunda-bpmn-for-research-03-schufascoring-de | 38 | 0.21 / 0.25 / 0.30 | 0.39 / 0.43 / 0.50 | 0.00 / 0.08 / 0.13 | 1.00 / 1.00 / 1.00 |
-| camunda-bpmn-for-research-04-selbstbedienungsrestaurant-de | 38 | 0.34 / 0.45 / 0.52 | 0.52 / 0.60 / 0.68 | 0.20 / 0.31 / 0.40 | 0.99 / 1.00 / 1.00 |
 | camunda-bpmn-for-research-04-self-service-restaurant-en | 49 | 0.28 / 0.32 / 0.41 | 0.40 / 0.45 / 0.54 | 0.15 / 0.23 / 0.31 | 0.99 / 1.00 / 1.00 |
