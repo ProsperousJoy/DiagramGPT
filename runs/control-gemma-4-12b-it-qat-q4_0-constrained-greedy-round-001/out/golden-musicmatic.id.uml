@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Class" xmi:id="Song" name="Song">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="s1" name="judul"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="s2" name="tahun"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="s3" name="durasi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="s4" name="genre"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Artis" name="Artis">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="a1" name="nama"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="a2" name="tanggalLahir"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="a3" name="urlWebsite"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Pengguna" name="Pengguna">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="p1" name="ID"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="p2" name="nama"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="p3" name="alamat"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PenggunaReguler" name="PenggunaReguler">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pr1" name="perilakuPembelian"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PenggunaBisnis" name="PenggunaBisnis">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pb1" name="nomorVAT"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Album" name="Album">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="alb1" name="judul"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Single" name="Single">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="si1" name="judul"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Hit" name="Hit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="hi1" name="judul"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="hi2" name="nomorTrack"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Generalization" xmi:id="g1" name="Generalization_PenggunaReguler" source="PenggunaReguler" target="Pengguna"/>
+  <packagedElement xmi:type="uml:Generalization" xmi:id="g2" name="Generalization_PenggunaBisnis" source="PenggunaBisnis" target="Pengguna"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc1" name="dimilikiOleh" source="Song" target="Artis">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="assoc1_name" name="owner"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc2" name="mengunggah" source="PenggunaBisnis" target="Single"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc3" name="membeli" source="PenggunaReguler" target="Single"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc4" name="menyusun" source="PenggunaReguler" target="Album"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc5" name="terdiriDari" source="Album" target="Hit"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc6" name="disarankanKe" source="Album" target="PenggunaReguler"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc7" name="peran" source="Pengguna" target="PenggunaReguler"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc8" name="peran" source="Pengguna" target="PenggunaBisnis"/>
+</uml:Model>

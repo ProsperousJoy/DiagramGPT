@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:DeploymentDiagram" xmi:id="dd1" name="Discount Code Architecture">
+    <ownedElement xmi:type="uml:Node" xmi:id="node1" name="Web Server">
+      <ownedElement xmi:type="uml:Artifact" xmi:id="art1" name="Apache">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="p1" name="Language">
+          <attribute xmi:id="a1" type="uml:String">PHP</attribute>
+        </ownedAttribute>
+      </ownedElement>
+    </ownedElement>
+    <ownedElement xmi:type="uml:Node" xmi:id="node2" name="Database Server">
+      <ownedElement xmi:type="uml:Artifact" xmi:id="art2" name="PostgreSQL"/>
+      <ownedElement xmi:type="uml:Artifact" xmi:id="art3" name="Redis"/>
+    </ownedElement>
+    <ownedElement xmi:type="uml:Node" xmi:id="node3" name="Mail Service">
+      <ownedElement xmi:type="uml:Artifact" xmi:id="art4" name="Transactional Mail Service"/>
+    </ownedElement>
+    <ownedElement xmi:type="uml:DeploymentSpecification" xmi:id="ds1" name="Web Server Node">
+      <ownedElement xmi:type="uml:Node" xmi:id="node1"/>
+    </ownedElement>
+    <ownedElement xmi:type="uml:DeploymentSpecification" xmi:id="ds2" name="Database Node">
+      <ownedElement xmi:type="uml:Node" xmi:id="node2"/>
+    </ownedElement>
+    <ownedElement xmi:type="uml:DeploymentSpecification" xmi:id="ds3" name="Mail Node">
+      <ownedElement xmi:type="uml:Node" xmi:id="node3"/>
+    </ownedElement>
+    <ownedElement xmi:type="uml:CommunicationPath" xmi:id="cp1" name="SQL Connection">
+      <memberEnd xmi:id="me1" type="uml:CommunicationPath.EndType">
+        <source>node1</source>
+        <target>node2</target>
+      </memberEnd>
+    </ownedElement>
+    <ownedElement xmi:type="uml:CommunicationPath" xmi:id="cp2" name="Cache Connection">
+      <memberEnd xmi:id="me2" type="uml:CommunicationPath.EndType">
+        <source>node1</source>
+        <target>node2</target>
+      </memberEnd>
+    </ownedElement>
+    <ownedElement xmi:type="uml:CommunicationPath" xmi:id="cp3" name="SMTP/API">
+      <memberEnd xmi:id="me3" type="uml:CommunicationPath.EndType">
+        <source>node1</source>
+        <target>node3</target>
+      </memberEnd>
+    </ownedElement>
+  </packagedElement>
+</uml:Model>

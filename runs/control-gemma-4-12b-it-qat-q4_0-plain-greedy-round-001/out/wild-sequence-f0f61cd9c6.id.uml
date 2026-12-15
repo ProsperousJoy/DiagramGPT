@@ -1,0 +1,78 @@
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="Manajemen Relasi">
+  <packagedElement xmi:type="uml:Class" xmi:id="DeviceManager" name="Administrator">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="admin_id" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="GCP_IoT_Core" name="GCP IoT Core">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="gcp_id" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ForgeRock" name="ForgeRock Platform">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="fr_id" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="User" name="Pengguna">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="user_id" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="Sequence_1" name="Manajemen Relasi">
+    <ownedChild xmi:type="uml:Lifeline" xmi:id="L1" name="Administrator">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="pos1" name="position">
+        <uml:Position>
+          <uml:X>100</uml:X>
+          <uml:Y>100</uml:Y>
+        </uml:Position>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Lifeline" xmi:id="L2" name="GCP IoT Core">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="pos2" name="position">
+        <uml:Position>
+          <uml:X>300</uml:X>
+          <uml:Y>100</uml:Y>
+        </uml:Position>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Lifeline" xmi:id="L3" name="ForgeRock Platform">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="pos3" name="position">
+        <uml:Position>
+          <uml:X>500</uml:X>
+          <uml:Y>100</uml:Y>
+        </uml:Position>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Lifeline" xmi:id="L4" name="Pengguna">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="pos4" name="position">
+        <uml:Position>
+          <uml:X>700</uml:X>
+          <uml:Y>100</uml:Y>
+        </uml:Position>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="M1" name="Membuat perangkat">
+      <uml:Source>L1</uml:Source>
+      <uml:Target>L2</uml:Target>
+      <uml:MessageSort>synchCall</uml:MessageSort>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="M2" name="Sinkronisasi identitas perangkat">
+      <uml:Source>L2</uml:Source>
+      <uml:Target>L3</uml:Target>
+      <uml:MessageSort>asynchSignal</uml:MessageSort>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="M3" name="Kelola relasi / Ubah konfigurasi">
+      <uml:Source>L1</uml:Source>
+      <uml:Target>L3</uml:Target>
+      <uml:MessageSort>synchCall</uml:MessageSort>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="M4" name="Sinkronisasi otomatis ke GCP">
+      <uml:Source>L3</uml:Source>
+      <uml:Target>L2</uml:Target>
+      <uml:MessageSort>asynchSignal</uml:MessageSort>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="M5" name="Meminta akses perangkat">
+      <uml:Source>L4</uml:Source>
+      <uml:Target>L3</uml:Target>
+      <uml:MessageSort>synchCall</uml:MessageSort>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="M6" name="Otorisasi akses">
+      <uml:Source>L3</uml:Source>
+      <uml:Target>L4</uml:Target>
+      <uml:MessageSort>reply</uml:MessageSort>
+    </ownedChild>
+  </packagedElement>
+</uml:Model>

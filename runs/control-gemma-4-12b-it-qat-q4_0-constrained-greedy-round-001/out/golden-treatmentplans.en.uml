@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Class" xmi:id="Hospital" name="Hospital">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="h1" name="name"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Doctor" name="Doctor">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d1" name="name"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Patient" name="Patient">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="p1" name="name"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ExaminationType" name="ExaminationType">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="et1" name="description"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Examination" name="Examination">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="e1" name="date"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="TreatmentPlan" name="TreatmentPlan">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="tp1" name="problemType"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ActualTreatment" name="ActualTreatment">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="at1" name="status"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="MedicalAction" name="MedicalAction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="ma1" name="description"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc1" name="affiliatedWith">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" repr="true" name="doctor"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" repr="true" name="hospital"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="general" name="source" type="uml:String">Doctor</ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target_1" name="target" type="uml:String">Hospital</ownedAttribute>
+    <general>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source" type="uml:String">Doctor</ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target" type="uml:String">Hospital</ownedAttribute>
+    </general>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source_ref" name="source" type="uml:String">Doctor</ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target_ref" name="target" type="uml:String">Hospital</ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc2" name="visits">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" repr="true" name="patient"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" repr="true" name="hospital"/>
+    <general>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source" type="uml:String">Patient</ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target" type="uml:String">Hospital</ownedAttribute>
+    </general>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source_ref" name="source" type="uml:String">Patient</ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target_ref" name="target" type="uml:String">Hospital</ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc3" name="prescribes">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" repr="true" name="doctor"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" repr="true" name="examination"/>
+    <general>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source" type="uml:String">Doctor</ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target" type="uml:String">Examination</ownedAttribute>
+    </general>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source_ref" name="source" type="uml:String">Doctor</ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target_ref" name="target" type="uml:String">Examination</ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc4" name="hasPermission">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" repr="true" name="hospital"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" repr="true" name="examinationType"/>
+    <general>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source" type="uml:String">Hospital</ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target" type="uml:String">ExaminationType</ownedAttribute>
+    </general>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source_ref" name="source" type="uml:String">Hospital</ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target_ref" name="target" type="uml:String">ExaminationType</ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc5" name="defines">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" repr="true" name="treatmentPlan"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" repr="true" name="examinationType"/>
+    <general>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source" type="uml:String">TreatmentPlan</ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target" type="uml:String">ExaminationType</ownedAttribute>
+    </general>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source_ref" name="source" type="uml:String">TreatmentPlan</ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target_ref" name="target" type="uml:String">ExaminationType</ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc6" name="basedOn">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" repr="true" name="actualTreatment"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" repr="true" name="treatmentPlan"/>
+    <general>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source" type="uml:String">ActualTreatment</ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target" type="uml:String">TreatmentPlan</ownedAttribute>
+    </general>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source_ref" name="source" type="uml:String">ActualTreatment</ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target_ref" name="target" type="uml:String">TreatmentPlan</ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc7" name="consistsOf">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" repr="true" name="actualTreatment"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" repr="true" name="examination"/>
+    <general>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source" type="uml:String">ActualTreatment</ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target" type="uml:String">Examination</ownedAttribute>
+    </general>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source_ref" name="source" type="uml:String">ActualTreatment</ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target_ref" name="target" type="uml:String">Examination</ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc8" name="consistsOfActions">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" repr="true" name="actualTreatment"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" repr="true" name="medicalAction"/>
+    <general>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source" type="uml:String">ActualTreatment</ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target" type="uml:String">MedicalAction</ownedAttribute>
+    </general>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source_ref" name="source" type="uml:String">ActualTreatment</ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target_ref" name="target" type="uml:String">MedicalAction</ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc9" name="performedAt">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" repr="true" name="examination"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" repr="true" name="hospital"/>
+    <general>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source" type="uml:String">Examination</ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target" type="uml:String">Hospital</ownedAttribute>
+    </general>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source_ref" name="source" type="uml:String">Examination</ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target_ref" name="target" type="uml:String">Hospital</ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc10" name="typeOf">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" repr="true" name="examination"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" repr="true" name="examinationType"/>
+    <general>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source" type="uml:String">Examination</ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target" type="uml:String">ExaminationType</ownedAttribute>
+    </general>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source_ref" name="source" type="uml:String">Examination</ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target_ref" name="target" type="uml:String">ExaminationType</ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc11" name="assignedTo">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" repr="true" name="patient"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" repr="true" name="actualTreatment"/>
+    <general>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source" type="uml:String">Patient</ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target" type="uml:String">ActualTreatment</ownedAttribute>
+    </general>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source_ref" name="source" type="uml:String">Patient</ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target_ref" name="target" type="uml:String">ActualTreatment</ownedAttribute>
+  </packagedElement>
+</uml:Model>

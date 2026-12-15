@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="OctopodDeployment">
+  <packagedElement xmi:type="uml:Package" xmi:id="p1" name="OctopodSystem">
+    <packagedElement xmi:type="uml:Node" xmi:id="n1" name="StagingEnvironment">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="a1" name="Infrastructure">
+        <uml:Stereotype>
+          <uml:name>CommonInfrastructure</uml:name>
+        </uml:Stereotype>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="a2" name="WebUI">
+        <uml:Stereotype>
+          <uml:name>OctopodUI</uml:name>
+        </uml:Stereotype>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="a3" name="nginx">
+        <uml:Stereotype>
+          <uml:name>Proxy</uml:name>
+        </uml:Stereotype>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="a4" name="Postgres">
+        <uml:Stereotype>
+          <uml:name>Database</uml:name>
+        </uml:Stereotype>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="a5" name="Redis">
+        <uml:Stereotype>
+          <uml:name>Cache</uml:name>
+        </uml:Stereotype>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="a6" name="SSL_Certificates">
+        <uml:Stereotype>
+          <uml:name>Security</uml:name>
+        </uml:Stereotype>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="a7" name="Subdomains">
+        <uml:Stereotype>
+          <uml:name>Networking</uml:name>
+        </uml:Stereotype>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="a8" name="Server">
+        <uml:Stereotype>
+          <uml:name>ApplicationServer</uml:name>
+        </uml:Stereotype>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="a9" name="ButtonFeature1">
+        <uml:Stereotype>
+          <uml:name>FeatureSpecific</uml:name>
+        </uml:Stereotype>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="a10" name="ButtonFeature2">
+        <uml:Stereotype>
+          <uml:name>FeatureSpecific</uml:name>
+        </uml:Stereotype>
+      </ownedAttribute>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

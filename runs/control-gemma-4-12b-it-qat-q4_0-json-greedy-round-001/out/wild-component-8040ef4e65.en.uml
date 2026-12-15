@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" name="jamro/oversort: docs/diagrams/container_admin_logging.puml" xmi:version="20131001" xmi:id="model">
+  <packagedElement xmi:type="uml:Component" xmi:id="e1" name="Log Management">
+    <nestedClassifier xmi:type="uml:Component" xmi:id="e2" name="docker images"/>
+    <nestedClassifier xmi:type="uml:Component" xmi:id="e3" name="fluentd"/>
+    <nestedClassifier xmi:type="uml:Component" xmi:id="e4" name="influxdb"/>
+    <nestedClassifier xmi:type="uml:Component" xmi:id="e5" name="Grafana"/>
+    <nestedClassifier xmi:type="uml:Component" xmi:id="e6" name="admin-panel"/>
+  </packagedElement>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r0_r1" source="e2" target="e3" name="forwarded to"/>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r1_r2" source="e3" target="e4" name="stored in"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r2_r3" client="e5" supplier="e4" name="displays"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r3_r4" client="e5" supplier="e6" name="available through"/>
+</uml:Model>

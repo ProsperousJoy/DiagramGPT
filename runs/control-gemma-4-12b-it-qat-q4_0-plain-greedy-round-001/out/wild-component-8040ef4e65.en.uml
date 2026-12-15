@@ -1,0 +1,50 @@
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="LogManagementSystem">
+  <packagedElement xmi:type="uml:Component" xmi:id="DockerImages" name="Docker Images">
+    <ownedPort xmi:type="uml:Port" xmi:id="port1" name="LogOutput"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="fluentd" name="fluentd">
+    <ownedPort xmi:type="uml:Port" xmi:id="port2" name="Input"/>
+    <ownedPort xmi:type="uml:Port" xmi:id="port3" name="Output"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="influxdb" name="influxdb">
+    <ownedPort xmi:type="uml:Port" xmi:id="port4" name="Write"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="Grafana" name="Grafana">
+    <ownedPort xmi:type="uml:Port" xmi:id="port5" name="Query"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="admin_panel" name="admin-panel">
+    <ownedPort xmi:type="uml:Port" xmi:id="port6" name="UI"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Connector" xmi:id="conn1" name="ForwardLogs">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source">
+      <reference>DockerImages.port1</reference>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target">
+      <reference>fluentd.port2</reference>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Connector" xmi:id="conn2" name="StoreLogs">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source">
+      <reference>fluentd.port3</reference>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target">
+      <reference>influxdb.port4</reference>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Connector" xmi:id="conn3" name="DisplayLogs">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source">
+      <reference>influxdb.port4</reference>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target">
+      <reference>Grafana.port5</reference>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Connector" xmi:id="conn4" name="AccessGrafana">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source">
+      <reference>admin_panel.port6</reference>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target">
+      <reference>Grafana.port5</reference>
+    </ownedAttribute>
+  </packagedElement>
+</uml:Model>

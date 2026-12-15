@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="UseCaseDiagram">
+  <packagedElement xmi:type="uml:Package" xmi:id="package" name="System">
+    <packagedElement xmi:type="uml:Actor" xmi:id="actor_employee" name="Employee">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_employee_1" name="name">
+        <attribute>Employee</attribute>
+      </ownedAttribute>
+      <uml:Position x="100" y="100" width="100" height="300"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="actor_customer" name="Customer">
+      <uml:Position x="600" y="100" width="100" height="300"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc1" name="Register new customers">
+      <uml:Position x="300" y="50" width="200" height="80"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc2" name="Buy products">
+      <uml:Position x="450" y="200" width="200" height="80"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc3" name="Get statistic over a given period">
+      <uml:Position x="300" y="350" width="200" height="80"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc4" name="Add new products to the inventory">
+      <uml:Position x="300" y="500" width="200" height="80"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc1" name="Association1">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source1" name="source">
+        <attribute>actor_employee</attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target1" name="target">
+        <attribute>uc1</attribute>
+      </ownedAttribute>
+      <uml:Position x="200" y="100" width="100" height="300"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc2" name="Association2">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source2" name="source">
+        <attribute>actor_employee</attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target2" name="target">
+        <attribute>uc3</attribute>
+      </ownedAttribute>
+      <uml:Position x="200" y="350" width="100" height="300"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc3" name="Association3">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source3" name="source">
+        <attribute>actor_employee</attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target3" name="target">
+        <attribute>uc4</attribute>
+      </ownedAttribute>
+      <uml:Position x="200" y="500" width="100" height="300"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc4" name="Association4">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source4" name="source">
+        <attribute>actor_customer</attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target4" name="target">
+        <attribute>uc2</attribute>
+      </ownedAttribute>
+      <uml:Position x="500" y="200" width="100" height="300"/>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

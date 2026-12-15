@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model xmlns="http://www.opengroup.org/xsd/archimate/3.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="id-model">
+  <name xml:lang="en">Bank Strategy and Information Architecture</name>
+  <elements>
+    <element identifier="Bank" xsi:type="BusinessActor">
+      <name xml:lang="en">Bank</name>
+    </element>
+    <element identifier="StrategicGoals" xsi:type="Goal">
+      <name xml:lang="en">Strategic Goals</name>
+    </element>
+    <element identifier="BankingStrategy" xsi:type="Capability">
+      <name xml:lang="en">Banking Strategy</name>
+    </element>
+    <element identifier="ISStrategy" xsi:type="Capability">
+      <name xml:lang="en">Information System Strategy</name>
+    </element>
+    <element identifier="BIAN_CapabilityModel" xsi:type="Capability">
+      <name xml:lang="en">BIAN's Business Capability Model</name>
+    </element>
+    <element identifier="OrgSpecificCapabilityModel" xsi:type="Capability">
+      <name xml:lang="en">Organization specific Banking Business Capability model</name>
+    </element>
+    <element identifier="ServiceDomain" xsi:type="Capability">
+      <name xml:lang="en">Service Domain (Capacity)</name>
+    </element>
+    <element identifier="BusinessCapability" xsi:type="Capability">
+      <name xml:lang="en">Banking Business Capabilities</name>
+    </element>
+    <element identifier="BusinessScenario" xsi:type="BusinessProcess">
+      <name xml:lang="en">Business Scenario's</name>
+    </element>
+    <element identifier="BusinessService" xsi:type="BusinessService">
+      <name xml:lang="en">Business Service</name>
+    </element>
+    <element identifier="ServiceOperation" xsi:type="ApplicationFunction">
+      <name xml:lang="en">Service Operation</name>
+    </element>
+    <element identifier="Message" xsi:type="DataObject">
+      <name xml:lang="en">Messages</name>
+    </element>
+    <element identifier="ControlRecord" xsi:type="DataObject">
+      <name xml:lang="en">Control Record</name>
+    </element>
+    <element identifier="AssetType" xsi:type="DataObject">
+      <name xml:lang="en">Asset Type</name>
+    </element>
+    <element identifier="BehaviorQualifier" xsi:type="DataObject">
+      <name xml:lang="en">Behavior Qualifier</name>
+    </element>
+    <element identifier="BusinessObject" xsi:type="DataObject">
+      <name xml:lang="en">Business Objects</name>
+    </element>
+    <element identifier="BusinessInformationLayer" xsi:type="Grouping">
+      <name xml:lang="en">Business Information Layer</name>
+    </element>
+    <element identifier="BusinessObjectLayer" xsi:type="Grouping">
+      <name xml:lang="en">Business Object Layer</name>
+    </element>
+    <element identifier="BehaviorLayer" xsi:type="Grouping">
+      <name xml:lang="en">Behavior Layer</name>
+    </element>
+    <element identifier="EnterpriseWideInfoModel" xsi:type="DataObject">
+      <name xml:lang="en">Enterprise Wide Information Model</name>
+    </element>
+  </elements>
+  <relationships>
+    <relationship identifier="rel1" source="BankingStrategy" target="StrategicGoals" xsi:type="Realization"/>
+    <relationship identifier="rel2" source="Bank" target="BankingStrategy" xsi:type="Assignment"/>
+    <relationship identifier="rel3" source="ISStrategy" target="BankingStrategy" xsi:type="Serving"/>
+    <relationship identifier="rel4" source="OrgSpecificCapabilityModel" target="BankingStrategy" xsi:type="Serving"/>
+    <relationship identifier="rel5" source="BIAN_CapabilityModel" target="OrgSpecificCapabilityModel" xsi:type="Association"/>
+    <relationship identifier="rel6" source="ISStrategy" target="ServiceDomain" xsi:type="Realization"/>
+    <relationship identifier="rel7" source="ServiceDomain" target="BusinessCapability" xsi:type="Association"/>
+    <relationship identifier="rel8" source="BusinessScenario" target="BusinessService" xsi:type="Realization"/>
+    <relationship identifier="rel9" source="BusinessScenario" target="ServiceOperation" xsi:type="Composition"/>
+    <relationship identifier="rel10" source="Message" target="ServiceOperation" xsi:type="Access"/>
+    <relationship identifier="rel11" source="Message" target="BusinessObject" xsi:type="Access"/>
+    <relationship identifier="rel12" source="ControlRecord" target="AssetType" xsi:type="Access"/>
+    <relationship identifier="rel13" source="AssetType" target="BusinessObject" xsi:type="Composition"/>
+    <relationship identifier="rel14" source="BehaviorQualifier" target="BusinessObject" xsi:type="Access"/>
+    <relationship identifier="rel15" source="BusinessObjectLayer" target="EnterpriseWideInfoModel" xsi:type="Realization"/>
+    <relationship identifier="rel16" source="BusinessObjectLayer" target="BusinessInformationLayer" xsi:type="Association"/>
+    <relationship identifier="rel17" source="BusinessInformationLayer" target="BehaviorLayer" xsi:type="Serving"/>
+    <relationship identifier="rel18" source="BehaviorLayer" target="BusinessScenario" xsi:type="Composition"/>
+    <relationship identifier="rel19" source="BehaviorLayer" target="BusinessCapability" xsi:type="Composition"/>
+    <relationship identifier="rel20" source="BehaviorLayer" target="ServiceDomain" xsi:type="Composition"/>
+    <relationship identifier="rel21" source="BusinessInformationLayer" target="ControlRecord" xsi:type="Association"/>
+    <relationship identifier="rel22" source="BusinessInformationLayer" target="AssetType" xsi:type="Association"/>
+    <relationship identifier="rel23" source="BusinessInformationLayer" target="BehaviorQualifier" xsi:type="Association"/>
+    <relationship identifier="rel24" source="BusinessInformationLayer" target="Message" xsi:type="Association"/>
+  </relationships>
+  <views>
+    <diagrams>
+      <view identifier="view1" xsi:type="Diagram">
+        <name xml:lang="en">Bank Architecture View</name>
+        <node identifier="n1" elementRef="Bank" xsi:type="Element" x="100" y="100" w="120" h="40"/>
+        <node identifier="n2" elementRef="StrategicGoals" xsi:type="Element" x="400" y="100" w="120" h="40"/>
+        <node identifier="n3" elementRef="BankingStrategy" xsi:type="Element" x="250" y="180" w="150" h="40"/>
+        <node identifier="n4" elementRef="ISStrategy" xsi:type="Element" x="100" y="280" w="150" h="40"/>
+        <node identifier="n5" elementRef="BIAN_CapabilityModel" xsi:type="Element" x="400" y="280" w="150" h="40"/>
+        <node identifier="n6" elementRef="OrgSpecificCapabilityModel" xsi:type="Element" x="650" y="280" w="150" h="40"/>
+        <node identifier="n7" elementRef="ServiceDomain" xsi:type="Element" x="400" y="400" w="150" h="40"/>
+        <node identifier="n8" elementRef="BusinessCapability" xsi:type="Element" x="600" y="400" w="150" h="40"/>
+        <node identifier="n9" elementRef="BusinessScenario" xsi:type="Element" x="100" y="550" w="150" h="40"/>
+        <node identifier="n10" elementRef="BusinessService" xsi:type="Element" x="300" y="550" w="120" h="40"/>
+        <node identifier="n11" elementRef="ServiceOperation" xsi:type="Element" x="500" y="550" w="120" h="40"/>
+        <node identifier="n12" elementRef="Message" xsi:type="Element" x="700" y="550" w="100" h="40"/>
+        <node identifier="n13" elementRef="ControlRecord" xsi:type="Element" x="300" y="700" w="120" h="40"/>
+        <node identifier="n14" elementRef="AssetType" xsi:type="Element" x="500" y="700" w="120" h="40"/>
+        <node identifier="n15" elementRef="BehaviorQualifier" xsi:type="Element" x="700" y="700" w="120" h="40"/>
+        <node identifier="n16" elementRef="BusinessObject" xsi:type="Element" x="900" y="700" w="120" h="40"/>
+        <node identifier="n17" elementRef="BusinessObjectLayer" xsi:type="Element" x="850" y="850" w="200" h="60"/>
+        <node identifier="n18" elementRef="BusinessInformationLayer" xsi:type="Element" x="400" y="850" w="200" h="60"/>
+        <node identifier="n19" elementRef="BehaviorLayer" xsi:type="Element" x="100" y="850" w="200" h="60"/>
+        <node identifier="n20" elementRef="EnterpriseWideInfoModel" xsi:type="Element" x="850" y="600" w="150" h="40"/>
+        <connection identifier="c1" relationshipRef="rel1" xsi:type="Relationship" source="n3" target="n2"/>
+        <connection identifier="c2" relationshipRef="rel2" xsi:type="Relationship" source="n1" target="n3"/>
+        <connection identifier="c3" relationshipRef="rel3" xsi:type="Relationship" source="n4" target="n3"/>
+        <connection identifier="c4" relationshipRef="rel4" xsi:type="Relationship" source="n6" target="n3"/>
+        <connection identifier="c5" relationshipRef="rel5" xsi:type="Relationship" source="n5" target="n6"/>
+        <connection identifier="c6" relationshipRef="rel6" xsi:type="Relationship" source="n4" target="n7"/>
+        <connection identifier="c7" relationshipRef="rel7" xsi:type="Relationship" source="n7" target="n8"/>
+        <connection identifier="c8" relationshipRef="rel8" xsi:type="Relationship" source="n9" target="n10"/>
+        <connection identifier="c9" relationshipRef="rel9" xsi:type="Relationship" source="n9" target="n11"/>
+        <connection identifier="c10" relationshipRef="rel10" xsi:type="Relationship" source="n12" target="n11"/>
+        <connection identifier="c11" relationshipRef="rel11" xsi:type="Relationship" source="n12" target="n16"/>
+        <connection identifier="c12" relationshipRef="rel12" xsi:type="Relationship" source="n13" target="n14"/>
+        <connection identifier="c13" relationshipRef="rel13" xsi:type="Relationship" source="n14" target="n16"/>
+        <connection identifier="c14" relationshipRef="rel14" xsi:type="Relationship" source="n15" target="n16"/>
+        <connection identifier="c15" relationshipRef="rel15" xsi:type="Relationship" source="n17" target="n20"/>
+        <connection identifier="c16" relationshipRef="rel16" xsi:type="Relationship" source="n17" target="n18"/>
+        <connection identifier="c17" relationshipRef="rel17" xsi:type="Relationship" source="n18" target="n19"/>
+        <connection identifier="c18" relationshipRef="rel18" xsi:type="Relationship" source="n19" target="n9"/>
+        <connection identifier="c19" relationshipRef="rel19" xsi:type="Relationship" source="n19" target="n8"/>
+        <connection identifier="c20" relationshipRef="rel20" xsi:type="Relationship" source="n19" target="n7"/>
+        <connection identifier="c21" relationshipRef="rel21" xsi:type="Relationship" source="n18" target="n13"/>
+        <connection identifier="c22" relationshipRef="rel22" xsi:type="Relationship" source="n18" target="n14"/>
+        <connection identifier="c23" relationshipRef="rel23" xsi:type="Relationship" source="n18" target="n15"/>
+        <connection identifier="c24" relationshipRef="rel24" xsi:type="Relationship" source="n18" target="n12"/>
+      </view>
+    </diagrams>
+  </views>
+</model>

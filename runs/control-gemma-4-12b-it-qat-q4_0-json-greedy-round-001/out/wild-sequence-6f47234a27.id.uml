@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" name="c-diary/documents: diagrams/self_sovereign_identity.puml" xmi:version="20131001" xmi:id="model">
+  <packagedElement xmi:type="uml:Lifeline" xmi:id="e1" name="Dokter"/>
+  <packagedElement xmi:type="uml:Lifeline" xmi:id="e2" name="Dinas Kesehatan"/>
+  <packagedElement xmi:type="uml:Lifeline" xmi:id="e3" name="Orang Terinfeksi"/>
+  <packagedElement xmi:type="uml:Lifeline" xmi:id="e4" name="Orang Lain"/>
+  <packagedElement xmi:type="uml:ActionExecutionSpecification" xmi:id="e5" name="Membuat Diagnosis"/>
+  <packagedElement xmi:type="uml:ActionExecutionSpecification" xmi:id="e6" name="Melaporkan Orang Sakit"/>
+  <packagedElement xmi:type="uml:ActionExecutionSpecification" xmi:id="e7" name="Menerbitkan Kredensial"/>
+  <packagedElement xmi:type="uml:ActionExecutionSpecification" xmi:id="e8" name="Memberi Tahu"/>
+  <packagedElement xmi:type="uml:ActionExecutionSpecification" xmi:id="e9" name="Meminta Bukti"/>
+  <packagedElement xmi:type="uml:ActionExecutionSpecification" xmi:id="e10" name="Memberikan Bukti (Anonim)"/>
+  <message xmi:type="uml:Message" xmi:id="r0_r1" sendEvent="r0_r1_send" receiveEvent="r0_r1_recv" messageSort="asynchSignal" name="Laporan Sakit"/>
+  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="r0_r1_send" covered="e1" message="r0_r1"/>
+  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="r0_r1_recv" covered="e2" message="r0_r1"/>
+  <message xmi:type="uml:Message" xmi:id="r1_r2" sendEvent="r1_r2_send" receiveEvent="r1_r2_recv" messageSort="asynchSignal" name="Kredensial Terbit"/>
+  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="r1_r2_send" covered="e2" message="r1_r2"/>
+  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="r1_r2_recv" covered="e3" message="r1_r2"/>
+  <message xmi:type="uml:Message" xmi:id="r2_r3" sendEvent="r2_r3_send" receiveEvent="r2_r3_recv" messageSort="asynchSignal" name="Informasi Sakit"/>
+  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="r2_r3_send" covered="e3" message="r2_r3"/>
+  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="r2_r3_recv" covered="e4" message="r2_r3"/>
+  <message xmi:type="uml:Message" xmi:id="r3_r4" sendEvent="r3_r4_send" receiveEvent="r3_r4_recv" messageSort="synchCall" name="Permintaan Bukti"/>
+  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="r3_r4_send" covered="e4" message="r3_r4"/>
+  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="r3_r4_recv" covered="e3" message="r3_r4"/>
+  <message xmi:type="uml:Message" xmi:id="r4_r5" sendEvent="r4_r5_send" receiveEvent="r4_r5_recv" messageSort="reply" name="Bukti Kunci Publik"/>
+  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="r4_r5_send" covered="e3" message="r4_r5"/>
+  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="r4_r5_recv" covered="e4" message="r4_r5"/>
+</uml:Model>

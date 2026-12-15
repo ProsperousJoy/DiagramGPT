@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Package" xmi:id="package" name="Use Case Diagram">
+    <packagedElement xmi:type="uml:Actor" xmi:id="actor_employee" name="Employee">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_emp_1" name="employee"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="actor_customer" name="Customer">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_cust_1" name="customer"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc_register" name="Register new customers">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_reg_1" name="description"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc_buy" name="Buy products">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_buy_1" name="description"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc_stats" name="Get statistics over a given period">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_stats_1" name="description"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc_add_prod" name="Add new products to the inventory">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_add_1" name="description"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc_emp_reg" name="Association">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source_reg" name="source">
+        <referred>actor_employee</referred>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target_reg" name="target">
+        <referred>uc_register</referred>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc_emp_stats" name="Association">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source_stats" name="source">
+        <referred>actor_employee</referred>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target_stats" name="target">
+        <referred>uc_stats</referred>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc_emp_add" name="Association">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source_add" name="source">
+        <referred>actor_employee</referred>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target_add" name="target">
+        <referred>uc_add_prod</referred>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc_cust_buy" name="Association">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source_buy" name="source">
+        <referred>actor_customer</referred>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target_buy" name="target">
+        <referred>uc_buy</referred>
+      </ownedAttribute>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

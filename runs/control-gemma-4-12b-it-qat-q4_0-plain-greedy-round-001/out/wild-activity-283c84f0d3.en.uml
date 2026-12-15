@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="Purchase Order Import">
+  <packagedElement xmi:type="uml:Activity" xmi:id="activity_import" name="Purchase Order Import" xmi:position="-100,-100" xmi:size="800,600">
+    <ownedInitialNode xmi:type="uml:InitialNode" xmi:id="start_node" name="Start">
+      <uml:position x="50" y="250"/>
+    </ownedInitialNode>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_receive" name="Message with PO is received">
+      <uml:position x="120" y="230"/>
+      <uml:position x="180" y="270"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_validate" name="Validate Data">
+      <uml:position x="220" y="230"/>
+      <uml:position x="280" y="270"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_check_exists" name="Check if PO exists">
+      <uml:position x="330" y="230"/>
+      <uml:position x="390" y="270"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:DecisionNode" xmi:id="decision_exists" name="Exists?">
+      <uml:position x="450" y="250"/>
+      <uml:position x="470" y="270"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_create_po" name="Create PO with Lines">
+      <uml:position x="520" y="150"/>
+      <uml:position x="580" y="190"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_create_addr" name="Create addresses">
+      <uml:position x="600" y="150"/>
+      <uml:position x="660" y="190"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_create_users" name="Create users">
+      <uml:position x="680" y="150"/>
+      <uml:position x="740" y="190"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_raise_placed" name="Raise Order placed event">
+      <uml:position x="760" y="150"/>
+      <uml:position x="820" y="190"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_update_po" name="Update existing PO and Lines">
+      <uml:position x="520" y="350"/>
+      <uml:position x="580" y="390"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_calc_diff" name="Calculate differences">
+      <uml:position x="600" y="350"/>
+      <uml:position x="660" y="390"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_raise_updated" name="Raise Order updated event">
+      <uml:position x="680" y="350"/>
+      <uml:position x="740" y="390"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_import" name="Log Import (Success/Error)">
+      <uml:position x="880" y="250"/>
+      <uml:position x="940" y="290"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_fail_customer" name="Import fails (Customer doesn't exist)">
+      <uml:position x="300" y="400"/>
+      <uml:position x="360" y="440"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_success" name="Success">
+      <uml:position x="980" y="270"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_fail" name="Failure">
+      <uml:position x="400" y="460"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_fail_validation" name="Validation Failed">
+      <uml:position x="300" y="300"/>
+      <uml:position x="360" y="340"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_create_parties" name="Create parties in other system">
+      <uml:position x="280" y="230"/>
+      <uml:position x="340" y="270"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_check_customer" name="Check Customer Exists">
+      <uml:position x="300" y="230"/>
+      <uml:position x="360" y="270"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_check_attrs" name="Check required attributes">
+      <uml:position x="360" y="230"/>
+      <uml:position x="420" y="270"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_check_collaboration" name="Check collaboration parties">
+      <uml:position x="240" y="230"/>
+      <uml:position x="300" y="270"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_fail" name="Log Error">
+      <uml:position x="400" y="400"/>
+      <uml:position x="460" y="440"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_success" name="Log Success">
+      <uml:position x="940" y="290"/>
+      <uml:position x="1000" y="330"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_fail_final" name="Log Failure">
+      <uml:position x="460" y="440"/>
+      <uml:position x="520" y="480"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_fail_node" name="End">
+      <uml:position x="540" y="480"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final" name="Log Final">
+      <uml:position x="1000" y="330"/>
+      <uml:position x="1060" y="370"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end" name="End">
+      <uml:position x="1080" y="370"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_2" name="Log Final 2">
+      <uml:position x="540" y="480"/>
+      <uml:position x="600" y="520"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_2" name="End 2">
+      <uml:position x="620" y="520"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_3" name="Log Final 3">
+      <uml:position x="620" y="520"/>
+      <uml:position x="680" y="560"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_3" name="End 3">
+      <uml:position x="700" y="560"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_4" name="Log Final 4">
+      <uml:position x="700" y="560"/>
+      <uml:position x="760" y="600"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_4" name="End 4">
+      <uml:position x="780" y="600"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_5" name="Log Final 5">
+      <uml:position x="780" y="600"/>
+      <uml:position x="840" y="640"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_5" name="End 5">
+      <uml:position x="860" y="640"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_6" name="Log Final 6">
+      <uml:position x="860" y="640"/>
+      <uml:position x="920" y="680"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_6" name="End 6">
+      <uml:position x="940" y="680"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_7" name="Log Final 7">
+      <uml:position x="940" y="680"/>
+      <uml:position x="1000" y="720"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_7" name="End 7">
+      <uml:position x="1020" y="720"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_8" name="Log Final 8">
+      <uml:position x="1020" y="720"/>
+      <uml:position x="1080" y="760"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_8" name="End 8">
+      <uml:position x="1100" y="760"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_9" name="Log Final 9">
+      <uml:position x="1100" y="760"/>
+      <uml:position x="1160" y="800"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_9" name="End 9">
+      <uml:position x="1180" y="800"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_10" name="Log Final 10">
+      <uml:position x="1180" y="800"/>
+      <uml:position x="1240" y="840"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_10" name="End 10">
+      <uml:position x="1260" y="840"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_11" name="Log Final 11">
+      <uml:position x="1260" y="840"/>
+      <uml:position x="1320" y="880"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_11" name="End 11">
+      <uml:position x="1340" y="880"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_12" name="Log Final 12">
+      <uml:position x="1340" y="880"/>
+      <uml:position x="1400" y="920"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_12" name="End 12">
+      <uml:position x="1420" y="920"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_13" name="Log Final 13">
+      <uml:position x="1420" y="920"/>
+      <uml:position x="1480" y="960"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_13" name="End 13">
+      <uml:position x="1500" y="960"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_14" name="Log Final 14">
+      <uml:position x="1500" y="960"/>
+      <uml:position x="1560" y="1000"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_14" name="End 14">
+      <uml:position x="1580" y="1000"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_15" name="Log Final 15">
+      <uml:position x="1580" y="1000"/>
+      <uml:position x="1640" y="1040"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_15" name="End 15">
+      <uml:position x="1660" y="1040"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_16" name="Log Final 16">
+      <uml:position x="1660" y="1040"/>
+      <uml:position x="1720" y="1080"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_16" name="End 16">
+      <uml:position x="1740" y="1080"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_17" name="Log Final 17">
+      <uml:position x="1740" y="1080"/>
+      <uml:position x="1800" y="1120"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_17" name="End 17">
+      <uml:position x="1820" y="1120"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_18" name="Log Final 18">
+      <uml:position x="1820" y="1120"/>
+      <uml:position x="1880" y="1160"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_18" name="End 18">
+      <uml:position x="1900" y="1160"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_19" name="Log Final 19">
+      <uml:position x="1900" y="1160"/>
+      <uml:position x="1960" y="1200"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_19" name="End 19">
+      <uml:position x="1980" y="1200"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_20" name="Log Final 20">
+      <uml:position x="1980" y="1200"/>
+      <uml:position x="2040" y="1240"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_20" name="End 20">
+      <uml:position x="2060" y="1240"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_21" name="Log Final 21">
+      <uml:position x="2060" y="1240"/>
+      <uml:position x="2120" y="1280"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_21" name="End 21">
+      <uml:position x="2140" y="1280"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_22" name="Log Final 22">
+      <uml:position x="2140" y="1280"/>
+      <uml:position x="2200" y="1320"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_22" name="End 22">
+      <uml:position x="2220" y="1320"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_23" name="Log Final 23">
+      <uml:position x="2220" y="1320"/>
+      <uml:position x="2280" y="1360"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_23" name="End 23">
+      <uml:position x="2300" y="1360"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_24" name="Log Final 24">
+      <uml:position x="2300" y="1360"/>
+      <uml:position x="2360" y="1400"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_24" name="End 24">
+      <uml:position x="2380" y="1400"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_25" name="Log Final 25">
+      <uml:position x="2380" y="1400"/>
+      <uml:position x="2440" y="1440"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_25" name="End 25">
+      <uml:position x="2460" y="1440"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_26" name="Log Final 26">
+      <uml:position x="2460" y="1440"/>
+      <uml:position x="2520" y="1480"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_26" name="End 26">
+      <uml:position x="2540" y="1480"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_27" name="Log Final 27">
+      <uml:position x="2540" y="1480"/>
+      <uml:position x="2600" y="1520"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_27" name="End 27">
+      <uml:position x="2620" y="1520"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_28" name="Log Final 28">
+      <uml:position x="2620" y="1520"/>
+      <uml:position x="2680" y="1560"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_28" name="End 28">
+      <uml:position x="2700" y="1560"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_29" name="Log Final 29">
+      <uml:position x="2700" y="1560"/>
+      <uml:position x="2760" y="1600"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_29" name="End 29">
+      <uml:position x="2780" y="1600"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_30" name="Log Final 30">
+      <uml:position x="2780" y="1600"/>
+      <uml:position x="2840" y="1640"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_30" name="End 30">
+      <uml:position x="2860" y="1640"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_31" name="Log Final 31">
+      <uml:position x="2860" y="1640"/>
+      <uml:position x="2920" y="1680"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_31" name="End 31">
+      <uml:position x="2940" y="1680"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_32" name="Log Final 32">
+      <uml:position x="2940" y="1680"/>
+      <uml:position x="3000" y="1720"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_32" name="End 32">
+      <uml:position x="3020" y="1720"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_33" name="Log Final 33">
+      <uml:position x="3020" y="1720"/>
+      <uml:position x="3080" y="1760"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_33" name="End 33">
+      <uml:position x="3100" y="1760"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_34" name="Log Final 34">
+      <uml:position x="3100" y="1760"/>
+      <uml:position x="3160" y="1800"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_34" name="End 34">
+      <uml:position x="3180" y="1800"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_35" name="Log Final 35">
+      <uml:position x="3180" y="1800"/>
+      <uml:position x="3240" y="1840"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_35" name="End 35">
+      <uml:position x="3260" y="1840"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_36" name="Log Final 36">
+      <uml:position x="3260" y="1840"/>
+      <uml:position x="3320" y="1880"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_36" name="End 36">
+      <uml:position x="3340" y="1880"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_37" name="Log Final 37">
+      <uml:position x="3340" y="1880"/>
+      <uml:position x="3400" y="1920"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_37" name="End 37">
+      <uml:position x="3420" y="1920"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_38" name="Log Final 38">
+      <uml:position x="3420" y="1920"/>
+      <uml:position x="3480" y="1960"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_38" name="End 38">
+      <uml:position x="3500" y="1960"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_39" name="Log Final 39">
+      <uml:position x="3500" y="1960"/>
+      <uml:position x="3560" y="2000"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_39" name="End 39">
+      <uml:position x="3580" y="2000"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_40" name="Log Final 40">
+      <uml:position x="3580" y="2000"/>
+      <uml:position x="3640" y="2040"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_40" name="End 40">
+      <uml:position x="3660" y="2040"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_41" name="Log Final 41">
+      <uml:position x="3660" y="2040"/>
+      <uml:position x="3720" y="2080"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_41" name="End 41">
+      <uml:position x="3740" y="2080"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_42" name="Log Final 42">
+      <uml:position x="3740" y="2080"/>
+      <uml:position x="3800" y="2120"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_42" name="End 42">
+      <uml:position x="3820" y="2120"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_43" name="Log Final 43">
+      <uml:position x="3820" y="2120"/>
+      <uml:position x="3880" y="2160"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_43" name="End 43">
+      <uml:position x="3900" y="2160"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:OpaqueAction" xmi:id="action_log_final_44" name="Log Final 44">
+      <uml:position x="3900" y="2160"/>
+      <uml:position x="3960" y="2200"/>
+    </ownedAction>
+    <ownedAction xmi:type="uml:FinalState" xmi:id="final_end_44" name="End 44">
+      <uml:position x="3980" y="2200"/>
+    </ownedAction>
+    <ownedAction xmi:type="

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model xmlns="http://www.opengroup.org/xsd/archimate/3.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="id-model">
+  <name xml:lang="en">Banking Strategy and Information Architecture</name>
+  <elements>
+    <element identifier="goal-1" xsi:type="Goal">
+      <name xml:lang="en">Tujuan Strategis Bank</name>
+    </element>
+    <element identifier="strat-1" xsi:type="Capability">
+      <name xml:lang="en">Strategi Perbankan</name>
+    </element>
+    <element identifier="strat-2" xsi:type="Capability">
+      <name xml:lang="en">Strategi Sistem Informasi</name>
+    </element>
+    <element identifier="cap-bian" xsi:type="Capability">
+      <name xml:lang="en">Model Kapabilitas Bisnis BIAN</name>
+    </element>
+    <element identifier="cap-bank" xsi:type="Capability">
+      <name xml:lang="en">Model Kapabilitas Bisnis Perbankan</name>
+    </element>
+    <element identifier="domain-1" xsi:type="Capability">
+      <name xml:lang="en">Service Domain (Capacity)</name>
+    </element>
+    <element identifier="scenario-1" xsi:type="BusinessProcess">
+      <name xml:lang="en">Business Scenario</name>
+    </element>
+    <element identifier="service-1" xsi:type="BusinessService">
+      <name xml:lang="en">Business Service</name>
+    </element>
+    <element identifier="op-1" xsi:type="ApplicationFunction">
+      <name xml:lang="en">Service Operation</name>
+    </element>
+    <element identifier="msg-1" xsi:type="DataObject">
+      <name xml:lang="en">Pesan</name>
+    </element>
+    <element identifier="control-1" xsi:type="DataObject">
+      <name xml:lang="en">Control Record</name>
+    </element>
+    <element identifier="asset-1" xsi:type="DataObject">
+      <name xml:lang="en">Asset Type</name>
+    </element>
+    <element identifier="obj-1" xsi:type="DataObject">
+      <name xml:lang="en">Business Object</name>
+    </element>
+    <element identifier="qual-1" xsi:type="DataObject">
+      <name xml:lang="en">Behavior Qualifier</name>
+    </element>
+    <element identifier="layer-obj" xsi:type="Grouping">
+      <name xml:lang="en">Lapisan Business Object</name>
+    </element>
+    <element identifier="layer-info" xsi:type="Grouping">
+      <name xml:lang="en">Lapisan Business Information</name>
+    </element>
+    <element identifier="layer-beh" xsi:type="Grouping">
+      <name xml:lang="en">Lapisan Perilaku (Behavior Layer)</name>
+    </element>
+  </elements>
+  <relationships>
+    <relationship identifier="rel-1" source="strat-1" target="goal-1" xsi:type="Realization"/>
+    <relationship identifier="rel-2" source="cap-bank" target="strat-1" xsi:type="Serving"/>
+    <relationship identifier="rel-3" source="cap-bian" target="cap-bank" xsi:type="Association"/>
+    <relationship identifier="rel-4" source="strat-2" target="strat-1" xsi:type="Serving"/>
+    <relationship identifier="rel-5" source="domain-1" target="strat-2" xsi:type="Realization"/>
+    <relationship identifier="rel-6" source="scenario-1" target="domain-1" xsi:type="Realization"/>
+    <relationship identifier="rel-7" source="scenario-1" target="service-1" xsi:type="Realization"/>
+    <relationship identifier="rel-8" source="op-1" target="scenario-1" xsi:type="Composition"/>
+    <relationship identifier="rel-9" source="msg-1" target="op-1" xsi:type="Access"/>
+    <relationship identifier="rel-10" source="control-1" target="asset-1" xsi:type="Composition"/>
+    <relationship identifier="rel-11" source="asset-1" target="obj-1" xsi:type="Composition"/>
+    <relationship identifier="rel-12" source="qual-1" target="obj-1" xsi:type="Association"/>
+    <relationship identifier="rel-13" source="obj-1" target="layer-obj" xsi:type="Composition"/>
+    <relationship identifier="rel-14" source="control-1" target="layer-info" xsi:type="Composition"/>
+    <relationship identifier="rel-15" source="qual-1" target="layer-info" xsi:type="Composition"/>
+    <relationship identifier="rel-16" source="layer-obj" target="layer-info" xsi:type="Association"/>
+    <relationship identifier="rel-17" source="layer-info" target="layer-beh" xsi:type="Serving"/>
+    <relationship identifier="rel-18" source="scenario-1" target="layer-beh" xsi:type="Composition"/>
+    <relationship identifier="rel-19" source="cap-bank" target="layer-beh" xsi:type="Composition"/>
+    <relationship identifier="rel-20" source="domain-1" target="layer-beh" xsi:type="Composition"/>
+  </relationships>
+  <views>
+    <diagrams>
+      <view identifier="view-1" xsi:type="Diagram">
+        <name xml:lang="en">Banking Architecture View</name>
+        <node identifier="n-goal" elementRef="goal-1" xsi:type="Element" x="600" y="50" w="150" h="50"/>
+        <node identifier="n-strat1" elementRef="strat-1" xsi:type="Element" x="400" y="150" w="150" h="50"/>
+        <node identifier="n-strat2" elementRef="strat-2" xsi:type="Element" x="400" y="250" w="150" h="50"/>
+        <node identifier="n-capbian" elementRef="cap-bian" xsi:type="Element" x="150" y="150" w="150" h="50"/>
+        <node identifier="n-capbank" elementRef="cap-bank" xsi:type="Element" x="150" y="250" w="150" h="50"/>
+        <node identifier="n-domain" elementRef="domain-1" xsi:type="Element" x="400" y="350" w="150" h="50"/>
+        <node identifier="n-scenario" elementRef="scenario-1" xsi:type="Element" x="650" y="350" w="150" h="50"/>
+        <node identifier="n-service" elementRef="service-1" xsi:type="Element" x="850" y="350" w="150" h="50"/>
+        <node identifier="n-op" elementRef="op-1" xsi:type="Element" x="850" y="450" w="150" h="50"/>
+        <node identifier="n-msg" elementRef="msg-1" xsi:type="Element" x="700" y="450" w="100" h="50"/>
+        <node identifier="n-control" elementRef="control-1" xsi:type="Element" x="400" y="500" w="100" h="50"/>
+        <node identifier="n-asset" elementRef="asset-1" xsi:type="Element" x="550" y="500" w="100" h="50"/>
+        <node identifier="n-obj" elementRef="obj-1" xsi:type="Element" x="700" y="500" w="100" h="50"/>
+        <node identifier="n-qual" elementRef="qual-1" xsi:type="Element" x="850" y="500" w="100" h="50"/>
+        <node identifier="n-layerobj" elementRef="layer-obj" xsi:type="Element" x="650" y="600" w="250" h="80"/>
+        <node identifier="n-layerinfo" elementRef="layer-info" xsi:type="Element" x="350" y="600" w="350" h="80"/>
+        <node identifier="n-layerbeh" elementRef="layer-beh" xsi:type="Element" x="350" y="750" w="350" h="80"/>
+        <connection identifier="c-1" relationshipRef="rel-1" xsi:type="Relationship" source="n-strat1" target="n-goal"/>
+        <connection identifier="c-2" relationshipRef="rel-2" xsi:type="Relationship" source="n-capbank" target="n-strat1"/>
+        <connection identifier="c-3" relationshipRef="rel-3" xsi:type="Relationship" source="n-capbian" target="n-capbank"/>
+        <connection identifier="c-4" relationshipRef="rel-4" xsi:type="Relationship" source="n-strat2" target="n-strat1"/>
+        <connection identifier="c-5" relationshipRef="rel-5" xsi:type="Relationship" source="n-domain" target="n-strat2"/>
+        <connection identifier="c-6" relationshipRef="rel-6" xsi:type="Relationship" source="n-scenario" target="n-domain"/>
+        <connection identifier="c-7" relationshipRef="rel-7" xsi:type="Relationship" source="n-scenario" target="n-service"/>
+        <connection identifier="c-8" relationshipRef="rel-8" xsi:type="Relationship" source="n-op" target="n-scenario"/>
+        <connection identifier="c-9" relationshipRef="rel-9" xsi:type="Relationship" source="n-msg" target="n-op"/>
+        <connection identifier="c-10" relationshipRef="rel-10" xsi:type="Relationship" source="n-control" target="n-asset"/>
+        <connection identifier="c-11" relationshipRef="rel-11" xsi:type="Relationship" source="n-asset" target="n-obj"/>
+        <connection identifier="c-12" relationshipRef="rel-12" xsi:type="Relationship" source="n-qual" target="n-obj"/>
+        <connection identifier="c-13" relationshipRef="rel-13" xsi:type="Relationship" source="n-obj" target="n-layerobj"/>
+        <connection identifier="c-14" relationshipRef="rel-14" xsi:type="Relationship" source="n-control" target="n-layerinfo"/>
+        <connection identifier="c-15" relationshipRef="rel-15" xsi:type="Relationship" source="n-qual" target="n-layerinfo"/>
+        <connection identifier="c-16" relationshipRef="rel-16" xsi:type="Relationship" source="n-layerobj" target="n-layerinfo"/>
+        <connection identifier="c-17" relationshipRef="rel-17" xsi:type="Relationship" source="n-layerinfo" target="n-layerbeh"/>
+        <connection identifier="c-18" relationshipRef="rel-18" xsi:type="Relationship" source="n-scenario" target="n-layerbeh"/>
+        <connection identifier="c-19" relationshipRef="rel-19" xsi:type="Relationship" source="n-capbank" target="n-layerbeh"/>
+        <connection identifier="c-20" relationshipRef="rel-20" xsi:type="Relationship" source="n-domain" target="n-layerbeh"/>
+      </view>
+    </diagrams>
+  </views>
+</model>

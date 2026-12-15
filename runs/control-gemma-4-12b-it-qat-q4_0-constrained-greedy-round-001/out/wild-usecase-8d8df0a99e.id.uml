@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:UseCaseDiagram" xmi:id="useCaseDiagram" name="RideHailingSystem">
+    <packagedElement xmi:type="uml:Actor" xmi:id="actor1" name="Penumpang">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="actor1_pos" name="position">
+        <attribute xmi:type="uml:String" xmi:id="actor1_pos_val" value="100,200"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="actor2" name="Pengemudi">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="actor2_pos" name="position">
+        <attribute xmi:type="uml:String" xmi:id="actor2_pos_val" value="600,200"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc1" name="Membuat Pesanan Perjalanan">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="uc1_pos" name="position">
+        <attribute xmi:type="uml:String" xmi:id="uc1_pos_val" value="250,100"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc2" name="Mengubah Harga Pesanan">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="uc2_pos" name="position">
+        <attribute xmi:type="uml:String" xmi:id="uc2_pos_val" value="250,200"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc3" name="Menerima Pesanan">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="uc3_pos" name="position">
+        <attribute xmi:type="uml:String" xmi:id="uc3_pos_val" value="450,100"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc4" name="Menyelesaikan Pesanan">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="uc4_pos" name="position">
+        <attribute xmi:type="uml:String" xmi:id="uc4_pos_val" value="450,200"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc5" name="Membatalkan Pesanan">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="uc5_pos" name="position">
+        <attribute xmi:type="uml:String" xmi:id="uc5_pos_val" value="350,300"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="rel1" name="Association1">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="rel1_source" name="source">
+        <attribute xmi:type="uml:String" xmi:id="rel1_source_val" value="actor1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="rel1_target" name="target">
+        <attribute xmi:type="uml:String" xmi:id="rel1_target_val" value="uc1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="rel2" name="Association2">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="rel2_source" name="source">
+        <attribute xmi:type="uml:String" xmi:id="rel2_source_val" value="actor1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="rel2_target" name="target">
+        <attribute xmi:type="uml:String" xmi:id="rel2_target_val" value="uc2"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="rel3" name="Association3">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="rel3_source" name="source">
+        <attribute xmi:type="uml:String" xmi:id="rel3_source_val" value="actor2"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="rel3_target" name="target">
+        <attribute xmi:type="uml:String" xmi:id="rel3_target_val" value="uc3"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="rel4" name="Association4">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="rel4_source" name="source">
+        <attribute xmi:type="uml:String" xmi:id="rel4_source_val" value="actor2"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="rel4_target" name="target">
+        <attribute xmi:type="uml:String" xmi:id="rel4_target_val" value="uc4"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="rel5" name="Association5">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="rel5_source" name="source">
+        <attribute xmi:type="uml:String" xmi:id="rel5_source_val" value="actor1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="rel5_target" name="target">
+        <attribute xmi:type="uml:String" xmi:id="rel5_target_val" value="uc5"/>
+      </ownedAttribute>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Package" xmi:id="p1" name="Octopod Deployment Model">
+    <packagedElement xmi:type="uml:Node" xmi:id="n1" name="Staging Environment">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="a1" name="Infrastructure">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="a2" name="nginx"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="a3" name="Postgres"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="a4" name="Redis"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="a5" name="SSL Certificates"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="a6" name="Subdomains"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="a7" name="Common Infrastructure (Blue)"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="a8" name="Web UI"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="a9" name="Git Commit Hash"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="a10" name="Automated Build"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="a11" name="Server Component"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="a12" name="Feature: Orange Button"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="a13" name="Feature: Green Button"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="a14" name="Undesirable Change: Pink Background"/>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

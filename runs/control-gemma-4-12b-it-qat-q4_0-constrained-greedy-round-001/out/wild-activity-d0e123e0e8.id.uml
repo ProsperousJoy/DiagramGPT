@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Activity" xmi:id="activity_fetch_decode_execute" name="Siklus Fetch, Decode, Execute" xmi:position="-100,-100" xmi:size="600,400">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_cpu" name="cpu">
+      <attribute>Fungsi cpu</attribute>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="op_run" name="jalankan siklus"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_ip" name="instruction pointer"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_instr_set" name="kumpulan instruksi">
+      <attribute>[0xFF0D, 0xAB0A]</attribute>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_word" name="word 16 bit"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_stop" name="berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_increment" name="ditambah nilainya"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_action" name="tindakan yang sesuai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_continue" name="proses berlanjut"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_fetch" name="mengambil"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decode" name="di-decode"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_execute" name="mengeksekusi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_final" name="CPU berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_start" name="Mulai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_end" name="Selesai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_loop" name="Looping"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_fetch_action" name="Fetch instruksi dari kumpulan instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decode_action" name="Decode instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_execute_action" name="Execute instruksi (tindakan yang sesuai)"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_update_ip" name="Update instruction pointer (ditambah nilainya)"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decision" name="CPU berhenti?"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_continue_flow" name="Proses berlanjut"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_final_node" name="Selesai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_initial_node" name="Mulai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_fetch_node" name="Fetch"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decode_node" name="Decode"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_execute_node" name="Execute"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_update_node" name="Update IP"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decision_node" name="Cek Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_final_action" name="Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_loop_back" name="Kembali ke Fetch"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_flow_continue" name="Lanjut"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_flow_stop" name="Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_fetch_desc" name="Mengambil instruksi dari kumpulan instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decode_desc" name="Instruksi di-decode"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_execute_desc" name="CPU mengeksekusi dengan tindakan yang sesuai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_update_desc" name="Instruction pointer ditambah nilainya"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decision_desc" name="Apakah CPU berhenti?"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_continue_desc" name="Proses berlanjut"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_stop_desc" name="CPU berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_initial_desc" name="Mulai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_final_desc" name="Selesai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_fetch_desc_2" name="Fetch instruksi dari kumpulan instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decode_desc_2" name="Decode instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_execute_desc_2" name="Execute instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_update_desc_2" name="Update IP"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decision_desc_2" name="Cek Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_continue_desc_2" name="Lanjut"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_stop_desc_2" name="Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_initial_desc_3" name="Mulai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_final_desc_3" name="Selesai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_fetch_desc_3" name="Fetch instruksi dari kumpulan instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decode_desc_3" name="Decode instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_execute_desc_3" name="Execute instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_update_desc_3" name="Update IP"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decision_desc_3" name="Cek Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_continue_desc_3" name="Lanjut"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_stop_desc_3" name="Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_initial_desc_4" name="Mulai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_final_desc_4" name="Selesai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_fetch_desc_4" name="Fetch instruksi dari kumpulan instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decode_desc_4" name="Decode instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_execute_desc_4" name="Execute instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_update_desc_4" name="Update IP"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decision_desc_4" name="Cek Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_continue_desc_4" name="Lanjut"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_stop_desc_4" name="Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_initial_desc_5" name="Mulai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_final_desc_5" name="Selesai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_fetch_desc_5" name="Fetch instruksi dari kumpulan instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decode_desc_5" name="Decode instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_execute_desc_5" name="Execute instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_update_desc_5" name="Update IP"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decision_desc_5" name="Cek Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_continue_desc_5" name="Lanjut"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_stop_desc_5" name="Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_initial_desc_6" name="Mulai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_final_desc_6" name="Selesai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_fetch_desc_6" name="Fetch instruksi dari kumpulan instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decode_desc_6" name="Decode instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_execute_desc_6" name="Execute instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_update_desc_6" name="Update IP"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decision_desc_6" name="Cek Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_continue_desc_6" name="Lanjut"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_stop_desc_6" name="Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_initial_desc_7" name="Mulai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_final_desc_7" name="Selesai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_fetch_desc_7" name="Fetch instruksi dari kumpulan instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decode_desc_7" name="Decode instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_execute_desc_7" name="Execute instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_update_desc_7" name="Update IP"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decision_desc_7" name="Cek Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_continue_desc_7" name="Lanjut"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_stop_desc_7" name="Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_initial_desc_8" name="Mulai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_final_desc_8" name="Selesai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_fetch_desc_8" name="Fetch instruksi dari kumpulan instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decode_desc_8" name="Decode instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_execute_desc_8" name="Execute instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_update_desc_8" name="Update IP"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decision_desc_8" name="Cek Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_continue_desc_8" name="Lanjut"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_stop_desc_8" name="Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_initial_desc_9" name="Mulai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_final_desc_9" name="Selesai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_fetch_desc_9" name="Fetch instruksi dari kumpulan instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decode_desc_9" name="Decode instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_execute_desc_9" name="Execute instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_update_desc_9" name="Update IP"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decision_desc_9" name="Cek Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_continue_desc_9" name="Lanjut"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_stop_desc_9" name="Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_initial_desc_10" name="Mulai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_final_desc_10" name="Selesai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_fetch_desc_10" name="Fetch instruksi dari kumpulan instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decode_desc_10" name="Decode instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_execute_desc_10" name="Execute instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_update_desc_10" name="Update IP"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decision_desc_10" name="Cek Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_continue_desc_10" name="Lanjut"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_stop_desc_10" name="Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_initial_desc_11" name="Mulai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_final_desc_11" name="Selesai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_fetch_desc_11" name="Fetch instruksi dari kumpulan instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decode_desc_11" name="Decode instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_execute_desc_11" name="Execute instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_update_desc_11" name="Update IP"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decision_desc_11" name="Cek Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_continue_desc_11" name="Lanjut"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_stop_desc_11" name="Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_initial_desc_12" name="Mulai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_final_desc_12" name="Selesai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_fetch_desc_12" name="Fetch instruksi dari kumpulan instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decode_desc_12" name="Decode instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_execute_desc_12" name="Execute instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_update_desc_12" name="Update IP"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decision_desc_12" name="Cek Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_continue_desc_12" name="Lanjut"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_stop_desc_12" name="Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_initial_desc_13" name="Mulai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_final_desc_13" name="Selesai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_fetch_desc_13" name="Fetch instruksi dari kumpulan instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decode_desc_13" name="Decode instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_execute_desc_13" name="Execute instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_update_desc_13" name="Update IP"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decision_desc_13" name="Cek Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_continue_desc_13" name="Lanjut"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_stop_desc_13" name="Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_initial_desc_14" name="Mulai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_final_desc_14" name="Selesai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_fetch_desc_14" name="Fetch instruksi dari kumpulan instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decode_desc_14" name="Decode instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_execute_desc_14" name="Execute instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_update_desc_14" name="Update IP"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decision_desc_14" name="Cek Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_continue_desc_14" name="Lanjut"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_stop_desc_14" name="Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_initial_desc_15" name="Mulai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_final_desc_15" name="Selesai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_fetch_desc_15" name="Fetch instruksi dari kumpulan instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decode_desc_15" name="Decode instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_execute_desc_15" name="Execute instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_update_desc_15" name="Update IP"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decision_desc_15" name="Cek Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_continue_desc_15" name="Lanjut"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_stop_desc_15" name="Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_initial_desc_16" name="Mulai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_final_desc_16" name="Selesai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_fetch_desc_16" name="Fetch instruksi dari kumpulan instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decode_desc_16" name="Decode instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_execute_desc_16" name="Execute instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_update_desc_16" name="Update IP"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decision_desc_16" name="Cek Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_continue_desc_16" name="Lanjut"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_stop_desc_16" name="Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_initial_desc_17" name="Mulai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_final_desc_17" name="Selesai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_fetch_desc_17" name="Fetch instruksi dari kumpulan instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decode_desc_17" name="Decode instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_execute_desc_17" name="Execute instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_update_desc_17" name="Update IP"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decision_desc_17" name="Cek Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_continue_desc_17" name="Lanjut"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_stop_desc_17" name="Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_initial_desc_18" name="Mulai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_final_desc_18" name="Selesai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_fetch_desc_18" name="Fetch instruksi dari kumpulan instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decode_desc_18" name="Decode instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_execute_desc_18" name="Execute instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_update_desc_18" name="Update IP"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decision_desc_18" name="Cek Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_continue_desc_18" name="Lanjut"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_stop_desc_18" name="Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_initial_desc_19" name="Mulai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_final_desc_19" name="Selesai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_fetch_desc_19" name="Fetch instruksi dari kumpulan instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decode_desc_19" name="Decode instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_execute_desc_19" name="Execute instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_update_desc_19" name="Update IP"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decision_desc_19" name="Cek Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_continue_desc_19" name="Lanjut"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_stop_desc_19" name="Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_initial_desc_20" name="Mulai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_final_desc_20" name="Selesai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_fetch_desc_20" name="Fetch instruksi dari kumpulan instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decode_desc_20" name="Decode instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_execute_desc_20" name="Execute instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_update_desc_20" name="Update IP"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decision_desc_20" name="Cek Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_continue_desc_20" name="Lanjut"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_stop_desc_20" name="Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_initial_desc_21" name="Mulai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_final_desc_21" name="Selesai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_fetch_desc_21" name="Fetch instruksi dari kumpulan instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decode_desc_21" name="Decode instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_execute_desc_21" name="Execute instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_update_desc_21" name="Update IP"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decision_desc_21" name="Cek Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_continue_desc_21" name="Lanjut"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_stop_desc_21" name="Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_initial_desc_22" name="Mulai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_final_desc_22" name="Selesai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_fetch_desc_22" name="Fetch instruksi dari kumpulan instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decode_desc_22" name="Decode instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_execute_desc_22" name="Execute instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_update_desc_22" name="Update IP"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decision_desc_22" name="Cek Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_continue_desc_22" name="Lanjut"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_stop_desc_22" name="Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_initial_desc_23" name="Mulai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_final_desc_23" name="Selesai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_fetch_desc_23" name="Fetch instruksi dari kumpulan instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decode_desc_23" name="Decode instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_execute_desc_23" name="Execute instruksi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_update_desc_23" name="Update IP"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_decision_desc_23" name="Cek Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_continue_desc_23" name="Lanjut"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_stop_desc_23" name="Berhenti"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_initial_desc_24" name="Mulai"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_final_desc_24" name="Selesai"/>
+    <ownedAttribute xmi

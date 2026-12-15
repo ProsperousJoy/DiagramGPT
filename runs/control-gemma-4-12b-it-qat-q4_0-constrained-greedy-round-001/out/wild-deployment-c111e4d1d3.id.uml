@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:DeploymentDiagram" xmi:id="deploymentDiagram" name="Arsitektur Kode Diskon">
+    <ownedElement xmi:type="uml:Node" xmi:id="node_webserver" name="Webserver (Apache)">
+      <ownedElement xmi:type="uml:Artifact" xmi:id="artifact_php_app" name="PHP Application">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_lang" name="Language">
+          <attribute>PHP</attribute>
+        </ownedAttribute>
+      </ownedElement>
+    </ownedElement>
+    <ownedElement xmi:type="uml:Node" xmi:id="node_db_server" name="Database Server">
+      <ownedElement xmi:type="uml:Artifact" xmi:id="artifact_postgresql" name="PostgreSQL">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_db1" name="Type">
+          <attribute>Relational Database</attribute>
+        </ownedAttribute>
+      </ownedElement>
+      <ownedElement xmi:type="uml:Artifact" xmi:id="artifact_redis" name="Redis">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_db2" name="Type">
+          <attribute>In-memory Cache</attribute>
+        </ownedAttribute>
+      </ownedElement>
+    </ownedElement>
+    <ownedElement xmi:type="uml:Node" xmi:id="node_mail_service" name="Email Service">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_mail" name="Type">
+        <attribute>Transactional Email Service</attribute>
+      </ownedAttribute>
+    </ownedElement>
+    <ownedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploy_spec_web" name="Web Environment">
+      <ownedElement xmi:type="uml:Property" xmi:id="prop_web" name="Webserver">
+        <attribute>Apache</attribute>
+      </ownedElement>
+    </ownedElement>
+    <ownedElement xmi:type="uml:CommunicationPath" xmi:id="path1" source="node_webserver" target="node_db_server"/>
+    <ownedElement xmi:type="uml:CommunicationPath" xmi:id="path2" source="node_webserver" target="node_mail_service"/>
+  </packagedElement>
+</uml:Model>

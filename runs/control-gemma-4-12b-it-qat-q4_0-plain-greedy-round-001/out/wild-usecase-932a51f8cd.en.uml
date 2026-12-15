@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="CalendarSystem">
+  <packagedElement xmi:type="uml:Package" xmi:id="package_calendar" name="CalendarSystem">
+    <packagedElement xmi:type="uml:Actor" xmi:id="actor_user" name="User">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_user_name" name="name">
+        <attribute>User</attribute>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc_view_calendar" name="View Events">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_view_desc" name="description">
+        <attribute>Access calendar to view events ordered by timestamp</attribute>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc_create_event" name="Create Event">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_create_desc" name="description">
+        <attribute>Create a new event with title, description, timestamp, and duration</attribute>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc_delete_event" name="Delete Event">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_delete_desc" name="description">
+        <attribute>Delete an existing event from the calendar</attribute>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc_edit_event" name="Edit Event">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_edit_desc" name="description">
+        <attribute>Edit details of an existing event</attribute>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc_user_view" name="View Events">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source">
+        <attribute>actor_user</attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target">
+        <attribute>uc_view_calendar</attribute>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc_user_create" name="Create Event">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source">
+        <attribute>actor_user</attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target">
+        <attribute>uc_create_event</attribute>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc_user_delete" name="Delete Event">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source">
+        <attribute>actor_user</attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target">
+        <attribute>uc_delete_event</attribute>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc_user_edit" name="Edit Event">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source">
+        <attribute>actor_user</attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target">
+        <attribute>uc_edit_event</attribute>
+      </ownedAttribute>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

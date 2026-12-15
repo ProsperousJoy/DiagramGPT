@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="Musicmatic">
+  <packagedElement xmi:type="uml:Class" xmi:id="Song" name="Song">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="title" name="title">
+      <attributeType xmi:type="uml:PrimitiveType" xmi:id="title_type"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="year" name="year">
+      <attributeType xmi:type="uml:PrimitiveType" xmi:id="year_type"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="length" name="length">
+      <attributeType xmi:type="uml:PrimitiveType" xmi:id="length_type"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="genre" name="genre">
+      <attributeType xmi:type="uml:PrimitiveType" xmi:id="genre_type"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Artist" name="Artist">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="name" name="name">
+      <attributeType xmi:type="uml:PrimitiveType" xmi:id="artist_name_type"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dateOfBirth" name="dateOfBirth">
+      <attributeType xmi:type="uml:PrimitiveType" xmi:id="dob_type"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="url" name="url">
+      <attributeType xmi:type="uml:PrimitiveType" xmi:id="url_type"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="User" name="User">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="id" name="id">
+      <attributeType xmi:type="uml:PrimitiveType" xmi:id="user_id_type"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="name" name="name">
+      <attributeType xmi:type="uml:PrimitiveType" xmi:id="user_name_type"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="address" name="address">
+      <attributeType xmi:type="uml:PrimitiveType" xmi:id="address_type"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="RegularUser" name="RegularUser">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="purchasingBehavior" name="purchasingBehavior">
+      <attributeType xmi:type="uml:PrimitiveType" xmi:id="behavior_type"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="BusinessUser" name="BusinessUser">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="vatNumber" name="vatNumber">
+      <attributeType xmi:type="uml:PrimitiveType" xmi:id="vat_type"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Album" name="Album">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="title" name="title">
+      <attributeType xmi:type="uml:PrimitiveType" xmi:id="album_title_type"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Single" name="Single">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="title" name="title">
+      <attributeType xmi:type="uml:PrimitiveType" xmi:id="single_title_type"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Hit" name="Hit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="title" name="title">
+      <attributeType xmi:type="uml:PrimitiveType" xmi:id="hit_title_type"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="trackNumber" name="trackNumber">
+      <attributeType xmi:type="uml:PrimitiveType" xmi:id="track_num_type"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="songArtist" name="belongsTo">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source">
+      <attribute xmi:id="song_id" type="Song"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target">
+      <attribute xmi:id="artist_id" type="Artist"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Generalization" xmi:id="regUserGen" name="Generalization">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="base" name="base">
+      <attribute xmi:id="user_id" type="User"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="sub" name="sub">
+      <attribute xmi:id="reg_id" type="RegularUser"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Generalization" xmi:id="bizUserGen" name="Generalization">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="base" name="base">
+      <attribute xmi:id="user_id_2" type="User"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="sub" name="sub">
+      <attribute xmi:id="biz_id" type="BusinessUser"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="upload" name="uploads">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source">
+      <attribute xmi:id="biz_id_3" type="BusinessUser"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target">
+      <attribute xmi:id="single_id" type="Single"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="buySingle" name="buys">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source">
+      <attribute xmi:id="reg_id_2" type="RegularUser"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target">
+      <attribute xmi:id="single_id_2" type="Single"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="composeAlbum" name="composes">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source">
+      <attribute xmi:id="reg_id_3" type="RegularUser"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target">
+      <attribute xmi:id="album_id" type="Album"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="albumHits" name="contains">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source">
+      <attribute xmi:id="album_id_2" type="Album"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target">
+      <attribute xmi:id="hit_id" type="Hit"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="suggestion" name="suggests">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source">
+      <attribute xmi:id="reg_id_4" type="RegularUser"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target">
+      <attribute xmi:id="reg_id_5" type="RegularUser"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="songType" name="isType">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source">
+      <attribute xmi:id="song_id_2" type="Song"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target">
+      <attribute xmi:id="single_id_3" type="Single"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="songType2" name="isType2">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source">
+      <attribute xmi:id="song_id_3" type="Song"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target">
+      <attribute xmi:id="hit_id_2" type="Hit"/>
+    </ownedAttribute>
+  </packagedElement>
+</uml:Model>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="MQTTSystem">
+  <packagedElement xmi:type="uml:Component" xmi:id="MQTTClient" name="MQTT Client">
+    <ownedPort xmi:type="uml:Port" xmi:id="clientPort" name="Connection">
+      <ownedInterface xmi:type="uml:Interface" xmi:id="mqttInterface" name="MQTT_Protocol"/>
+    </ownedPort>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="MQTTBroker" name="MQTT Broker">
+    <ownedPort xmi:type="uml:Port" xmi:id="brokerInPort" name="ClientIn">
+      <ownedInterface xmi:type="uml:Interface" xmi:id="mqttInterface1" name="MQTT_Protocol"/>
+    </ownedPort>
+    <ownedPort xmi:type="uml:Port" xmi:id="brokerOutPort" name="PeerOut">
+      <ownedInterface xmi:type="uml:Interface" xmi:id="mqttInterface2" name="MQTT_Protocol"/>
+    </ownedPort>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="SiloHost" name="SiloHost">
+    <ownedPort xmi:type="uml:Port" xmi:id="siloPort" name="Validation">
+      <ownedInterface xmi:type="uml:Interface" xmi:id="validationInterface" name="Validation_API"/>
+    </ownedPort>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="conn1" name="Connects To">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source">
+      <reference xmi:id="MQTTClient"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target">
+      <reference xmi:id="MQTTBroker"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="conn2" name="Validated By">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source">
+      <reference xmi:id="MQTTBroker"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target">
+      <reference xmi:id="SiloHost"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="conn3" name="Forwards To">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source">
+      <reference xmi:id="MQTTBroker"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target">
+      <reference xmi:id="MQTTBroker"/>
+    </ownedAttribute>
+  </packagedElement>
+</uml:Model>

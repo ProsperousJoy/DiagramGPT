@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="TeamSportsScoutingSystem">
+  <packagedElement xmi:type="uml:Class" xmi:id="Employee" name="Employee">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="e1" name="name"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="HeadCoach" name="HeadCoach">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="e2" name="name"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Director" name="Director">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="e3" name="name"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Scout" name="Scout">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="e4" name="name"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="HeadScout" name="HeadScout">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="e5" name="name"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PlayerProfile" name="PlayerProfile">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="e6" name="targetPosition"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="e7" name="attributes"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Player" name="Player">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="e8" name="name"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="LongList" name="LongList">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="e9" name="entries"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ScoutingAssignment" name="ScoutingAssignment">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="e10" name="status"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ScoutingReport" name="ScoutingReport">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="e11" name="pros"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="e12" name="cons"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="e13" name="recommendation"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ShortList" name="ShortList">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="e14" name="players"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="OfficialOffer" name="OfficialOffer">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="e15" name="offerDetails"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Generalization" xmi:id="g1" name="EmployeeGeneralization">
+    <ownedAttribute xmi:id="g1_source" name="source" type="uml:String" value="HeadCoach"/>
+    <ownedAttribute xmi:id="g1_target" name="target" type="uml:String" value="Employee"/>
+    <generalization xmi:id="g1_gen" source="HeadCoach" target="Employee"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Generalization" xmi:id="g2" name="EmployeeGeneralization2">
+    <generalization xmi:id="g2_gen" source="Director" target="Employee"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Generalization" xmi:id="g3" name="EmployeeGeneralization3">
+    <generalization xmi:id="g3_gen" source="Scout" target="Employee"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Generalization" xmi:id="g4" name="EmployeeGeneralization4">
+    <generalization xmi:id="g4_gen" source="HeadScout" target="Scout"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="a1" name="identifies">
+    <ownedAttribute xmi:id="a1_source" name="source" type="uml:String" value="HeadCoach"/>
+    <ownedAttribute xmi:id="a1_target" name="target" type="uml:String" value="PlayerProfile"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="a2" name="notes">
+    <ownedAttribute xmi:id="a2_source" name="source" type="uml:String" value="Scout"/>
+    <ownedAttribute xmi:id="a2_target" name="target" type="uml:String" value="LongList"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="a3" name="assigns">
+    <ownedAttribute xmi:id="a3_source" name="source" type="uml:String" value="HeadScout"/>
+    <ownedAttribute xmi:id="a3_target" name="target" type="uml:String" value="ScoutingAssignment"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="a4" name="submits">
+    <ownedAttribute xmi:id="a4_source" name="source" type="uml:String" value="Scout"/>
+    <ownedAttribute xmi:id="a4_target" name="target" type="uml:String" value="ScoutingReport"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="a5" name="movesToShortList">
+    <ownedAttribute xmi:id="a5_source" name="source" type="uml:String" value="HeadCoach"/>
+    <ownedAttribute xmi:id="a5_target" name="target" type="uml:String" value="ShortList"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="a6" name="makesOffer">
+    <ownedAttribute xmi:id="a6_source" name="source" type="uml:String" value="Director"/>
+    <ownedAttribute xmi:id="a6_target" name="target" type="uml:String" value="OfficialOffer"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="a7" name="targets">
+    <ownedAttribute xmi:id="a7_source" name="source" type="uml:String" value="ScoutingAssignment"/>
+    <ownedAttribute xmi:id="a7_target" name="target" type="uml:String" value="Player"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="a8" name="contains">
+    <ownedAttribute xmi:id="a8_source" name="source" type="uml:String" value="ShortList"/>
+    <ownedAttribute xmi:id="a8_target" name="target" type="uml:String" value="Player"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="a9" name="about">
+    <ownedAttribute xmi:id="a9_source" name="source" type="uml:String" value="ScoutingReport"/>
+    <ownedAttribute xmi:id="a9_target" name="target" type="uml:String" value="Player"/>
+  </packagedElement>
+</uml:Model>

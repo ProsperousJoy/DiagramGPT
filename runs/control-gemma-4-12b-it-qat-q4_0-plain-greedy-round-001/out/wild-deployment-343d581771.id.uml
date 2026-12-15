@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="OctopodDeploymentModel">
+  <packagedElement xmi:type="uml:Package" xmi:id="package_deployment" name="DeploymentDiagram" position="-100,-1000 1000,1000">
+    <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="staging_env" name="Feature Staging Environment" position="100,100 800,800">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="prop_shared_infra" name="Shared Infrastructure (Blue)">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="prop_nginx" name="nginx"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="prop_postgres" name="Postgres"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="prop_redis" name="Redis"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="prop_ssl" name="SSL Certificates"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="prop_subdomain" name="Subdomains"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="prop_security" name="Security &amp; Auth"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="prop_octopod_ui" name="Octopod Web UI">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="prop_git_hash" name="Git Commit Hash"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="prop_feature_server" name="Feature Specific Server">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="prop_button_logic" name="Button Color Logic"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="prop_shared_build" name="Automated Build Process"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Node" xmi:id="node_nginx" name="nginx" position="150,200 250,300">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="prop_nginx_type" name="Proxy/Load Balancer"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Node" xmi:id="node_postgres" name="Postgres" position="150,350 250,450">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="prop_postgres_type" name="Database"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Node" xmi:id="node_redis" name="Redis" position="150,500 250,600">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="prop_redis_type" name="Caching"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Node" xmi:id="node_server" name="Feature Specific Server" position="500,300 700,700">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="prop_server_logic" name="Application Logic"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Node" xmi:id="node_ui" name="Octopod Web UI" position="100,50 300,150">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="prop_ui_type" name="Management Console"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="shared_infra_group" name="Shared Infrastructure" position="100,200 400,650">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="prop_group_color" name="Color: Blue"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="dep_ui_to_infra" name="Configures" source="node_ui" target="shared_infra_group"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="dep_infra_to_server" name="Supports" source="shared_infra_group" target="node_server"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="dep_build_to_server" name="Deploys" source="prop_shared_build" target="node_server"/>
+  </packagedElement>
+</uml:Model>

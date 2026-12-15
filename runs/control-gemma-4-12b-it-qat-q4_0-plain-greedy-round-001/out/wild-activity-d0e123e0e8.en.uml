@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="FetchDecodeExecuteCycle">
+  <packagedElement xmi:type="uml:Activity" xmi:id="Activity_Cycle" name="cpu" position="-100,-100" size="600,400">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_ip" name="instructionPointer" visibility="private"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_is" name="instructionSet" visibility="private"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_currentInst" name="currentInstruction" visibility="private"/>
+    <ownedChild xmi:type="uml:InitialNode" xmi:id="Initial_Cycle" name="Start" position="20,200" size="30,30">
+      <ownedOutProperty xmi:type="uml:FlowEdge" xmi:id="Edge1" source="Initial_Cycle" target="Action_Fetch" position="50,215" size="10,10"/>
+    </ownedChild>
+    <ownedChild xmi:type="uml:OpaqueAction" xmi:id="Action_Fetch" name="Fetch Instruction" position="100,180" size="120,60">
+      <ownedOutProperty xmi:type="uml:FlowEdge" xmi:id="Edge2" source="Action_Fetch" target="Action_Decode" position="230,210" size="10,10"/>
+    </ownedChild>
+    <ownedChild xmi:type="uml:OpaqueAction" xmi:id="Action_Decode" name="Decode Instruction" position="280,180" size="120,60">
+      <ownedOutProperty xmi:type="uml:FlowEdge" xmi:id="Edge3" source="Action_Decode" target="Action_Execute" position="410,210" size="10,10"/>
+    </ownedChild>
+    <ownedChild xmi:type="uml:OpaqueAction" xmi:id="Action_Execute" name="Execute Instruction" position="470,180" size="120,60">
+      <ownedOutProperty xmi:type="uml:FlowEdge" xmi:id="Edge4" source="Action_Execute" target="Action_Increment" position="600,210" size="10,10"/>
+    </ownedChild>
+    <ownedChild xmi:type="uml:OpaqueAction" xmi:id="Action_Increment" name="Increment Instruction Pointer" position="650,180" size="150,60">
+      <ownedOutProperty xmi:type="uml:FlowEdge" xmi:id="Edge5" source="Action_Increment" target="Decision_Halt" position="810,210" size="10,10"/>
+    </ownedChild>
+    <ownedChild xmi:type="uml:DecisionNode" xmi:id="Decision_Halt" name="Halt?" position="850,180" size="40,60">
+      <ownedOutProperty xmi:type="uml:FlowEdge" xmi:id="Edge6" source="Decision_Halt" target="Action_Fetch" position="870,240" size="10,10">
+        <outProperty xmi:id="HaltFalse" name="No"/>
+      </ownedOutProperty>
+      <ownedOutProperty xmi:type="uml:FlowEdge" xmi:id="Edge7" source="Decision_Halt" target="Final_Cycle" position="870,140" size="10,10">
+        <outProperty xmi:id="HaltTrue" name="Yes"/>
+      </ownedOutProperty>
+    </ownedChild>
+    <ownedChild xmi:type="uml:FlowFinalNode" xmi:id="Final_Cycle" name="End" position="950,200" size="30,30"/>
+  </packagedElement>
+</uml:Model>

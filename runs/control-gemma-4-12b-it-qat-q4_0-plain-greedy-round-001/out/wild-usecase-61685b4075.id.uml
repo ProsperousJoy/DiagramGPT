@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="Use Case Diagram">
+  <packagedElement xmi:type="uml:Package" xmi:id="package" name="System">
+    <packagedElement xmi:type="uml:Actor" xmi:id="actor_karyawan" name="Karyawan">
+      <position x="100" y="100"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="actor_pelanggan" name="Pelanggan">
+      <position x="600" y="100"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc1" name="Mendaftarkan Pelanggan Baru">
+      <position x="300" y="50"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc2" name="Membeli Produk">
+      <position x="500" y="200"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc3" name="Memperoleh Statistik Periode">
+      <position x="300" y="350"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc4" name="Menambahkan Produk Baru ke Inventaris">
+      <position x="300" y="500"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc1" name="Association">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc1_source" name="source">
+        <reference xmi:id="actor_karyawan"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc1_target" name="target">
+        <reference xmi:id="uc1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc2" name="Association">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc2_source">
+        <reference xmi:id="actor_pelanggan"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc2_target">
+        <reference xmi:id="uc2"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc3" name="Association">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc3_source">
+        <reference xmi:id="actor_karyawan"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc3_target">
+        <reference xmi:id="uc3"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc4" name="Association">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc4_source">
+        <reference xmi:id="actor_karyawan"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc4_target">
+        <reference xmi:id="uc4"/>
+      </ownedAttribute>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

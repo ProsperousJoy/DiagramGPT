@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="Haskell Debug Adapter Deployment">
+  <packagedElement xmi:type="uml:DeploymentDiagram" xmi:id="deploymentDiagram" name="Haskell Debug Adapter Deployment">
+    <ownedElement xmi:type="uml:Node" xmi:id="node_host" name="Development Host">
+      <ownedElement xmi:type="uml:Artifact" xmi:id="art_haskell_debug_adapter" name="haskell-debug-adapter">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="prop_lib" name="Library">
+          <attribute>haskell-debug-adapter</attribute>
+        </ownedAttribute>
+      </ownedElement>
+      <ownedElement xmi:type="uml:Artifact" xmi:id="art_haskell_dap" name="haskell-dap">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="prop_dap" name="DAP Interface">
+          <attribute>Haskell implementation of DAP interface data</attribute>
+        </ownedAttribute>
+      </ownedElement>
+      <ownedElement xmi:type="uml:Artifact" xmi:id="art_ghci_dap" name="ghci-dap">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="prop_ghci" name="GHCi">
+          <attribute>GHCi having DAP interface</attribute>
+        </ownedAttribute>
+      </ownedElement>
+    </ownedElement>
+    <ownedElement xmi:type="uml:Node" xmi:id="node_vscode" name="VSCode Environment">
+      <ownedElement xmi:type="uml:Artifact" xmi:id="art_phoityne_vscode" name="phoityne-vscode">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="prop_vsc" name="Extension">
+          <attribute>Extension for VSCode</attribute>
+        </ownedAttribute>
+      </ownedElement>
+    </ownedElement>
+    <ownedElement xmi:type="uml:Node" xmi:id="node_vim" name="Vim Environment">
+      <ownedElement xmi:type="uml:Artifact" xmi:id="art_hdx4vim" name="hdx4vim">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="prop_vim" name="Configuration">
+          <attribute>Configuration for vimspector</attribute>
+        </ownedAttribute>
+      </ownedElement>
+    </ownedElement>
+    <ownedElement xmi:type="uml:Node" xmi:id="node_emacs" name="Emacs Environment">
+      <ownedElement xmi:type="uml:Artifact" xmi:id="art_hdx4emacs" name="hdx4emacs">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="prop_emacs" name="Configuration">
+          <attribute>Configuration for dap-mode</attribute>
+        </ownedAttribute>
+      </ownedElement>
+    </ownedElement>
+    <ownedElement xmi:type="uml:Node" xmi:id="node_vs" name="Visual Studio Environment">
+      <ownedElement xmi:type="uml:Artifact" xmi:id="art_hdx4vs" name="hdx4vs">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="prop_vs" name="Extension">
+          <attribute>Extension for Visual Studio</attribute>
+        </ownedAttribute>
+      </ownedElement>
+    </ownedElement>
+    <ownedElement xmi:type="uml:DeploymentSpecification" xmi:id="dep_spec" name="Debug Adapter Protocol Connection">
+      <ownedElement xmi:type="uml:Artifact" xmi:id="art_dap_proto" name="Debug Adapter Protocol">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="prop_proto" name="Protocol">
+          <attribute>DAP Interface</attribute>
+        </ownedAttribute>
+      </ownedElement>
+    </ownedElement>
+  </packagedElement>
+</uml:Model>

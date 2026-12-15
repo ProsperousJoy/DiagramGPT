@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" name="Musicmatic" xmi:version="20131001" xmi:id="model">
+  <packagedElement xmi:type="uml:Class" xmi:id="e1" name="Lagu">
+    <nestedClassifier xmi:type="uml:Class" xmi:id="e2" name="Judul"/>
+    <nestedClassifier xmi:type="uml:Class" xmi:id="e3" name="Tahun"/>
+    <nestedClassifier xmi:type="uml:Class" xmi:id="e4" name="Durasi"/>
+    <nestedClassifier xmi:type="uml:Class" xmi:id="e5" name="Genre"/>
+    <nestedClassifier xmi:type="uml:Class" xmi:id="e17" name="Single"/>
+    <nestedClassifier xmi:type="uml:Class" xmi:id="e18" name="Hit"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="e6" name="Artis">
+    <nestedClassifier xmi:type="uml:Class" xmi:id="e7" name="Tanggal Lahir"/>
+    <nestedClassifier xmi:type="uml:Class" xmi:id="e8" name="Nama"/>
+    <nestedClassifier xmi:type="uml:Class" xmi:id="e9" name="URL"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="e10" name="Pengguna">
+    <nestedClassifier xmi:type="uml:Class" xmi:id="e11" name="ID"/>
+    <nestedClassifier xmi:type="uml:Class" xmi:id="e12" name="Nama"/>
+    <nestedClassifier xmi:type="uml:Class" xmi:id="e13" name="Alamat"/>
+    <nestedClassifier xmi:type="uml:Class" xmi:id="e14" name="PenggunaReguler">
+      <generalization xmi:type="uml:Generalization" xmi:id="r1_r2" general="e10"/>
+    </nestedClassifier>
+    <nestedClassifier xmi:type="uml:Class" xmi:id="e15" name="PenggunaBisnis">
+      <nestedClassifier xmi:type="uml:Class" xmi:id="e16" name="Nomor VAT"/>
+      <generalization xmi:type="uml:Generalization" xmi:id="r2_r3" general="e10"/>
+    </nestedClassifier>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="e19" name="Album">
+    <nestedClassifier xmi:type="uml:Class" xmi:id="e20" name="Nomor Track"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r0_r1" memberEnd="r0_r1_src r0_r1_tgt" name="dimiliki oleh">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r0_r1_src" type="e1" association="r0_r1"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r0_r1_tgt" type="e6" association="r0_r1" aggregation="composite"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r3_r4" memberEnd="r3_r4_src r3_r4_tgt" name="mengunggah">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r3_r4_src" type="e15" association="r3_r4"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r3_r4_tgt" type="e1" association="r3_r4"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r4_r5" memberEnd="r4_r5_src r4_r5_tgt" name="membeli">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r4_r5_src" type="e14" association="r4_r5"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r4_r5_tgt" type="e17" association="r4_r5"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r5_r6" memberEnd="r5_r6_src r5_r6_tgt" name="terdiri dari">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r5_r6_src" type="e19" association="r5_r6"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r5_r6_tgt" type="e18" association="r5_r6"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r6_r7" memberEnd="r6_r7_src r6_r7_tgt" name="disarankan kepada">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r6_r7_src" type="e19" association="r6_r7"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r6_r7_tgt" type="e14" association="r6_r7"/>
+  </packagedElement>
+</uml:Model>

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" name="evgeniy-khist/postgresql-event-sourcing: img/plantuml/domain-1.puml" xmi:version="20131001" xmi:id="model">
+  <packagedElement xmi:type="uml:UseCase" xmi:id="uc1" name="Membuat Pesanan Perjalanan"/>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="uc2" name="Mengubah Harga Pesanan"/>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="uc3" name="Menerima Pesanan"/>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="uc4" name="Menyelesaikan Pesanan"/>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="uc5" name="Membatalkan Pesanan"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="actor1" name="Penumpang"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="actor2" name="Pengemudi"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="r0_r1" memberEnd="r0_r1_src r0_r1_tgt">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r0_r1_src" type="actor1" association="r0_r1"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r0_r1_tgt" type="uc1" association="r0_r1"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r1_r2" memberEnd="r1_r2_src r1_r2_tgt">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r1_r2_src" type="actor1" association="r1_r2"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r1_r2_tgt" type="uc2" association="r1_r2"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r2_r3" memberEnd="r2_r3_src r2_r3_tgt">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r2_r3_src" type="actor2" association="r2_r3"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r2_r3_tgt" type="uc3" association="r2_r3"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r3_r4" memberEnd="r3_r4_src r3_r4_tgt">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r3_r4_src" type="actor2" association="r3_r4"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r3_r4_tgt" type="uc4" association="r3_r4"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r4_r5" memberEnd="r4_r5_src r4_r5_tgt">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r4_r5_src" type="actor1" association="r4_r5"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r4_r5_tgt" type="uc5" association="r4_r5"/>
+  </packagedElement>
+</uml:Model>

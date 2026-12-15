@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Package" xmi:id="package_root" name="Hyperon System" position="-100,-1000 1000,1000">
+    <packagedElement xmi:type="uml:Component" xmi:id="comp_libhyperon" name="libhyperon.rlib" position="100,200 300,400">
+      <packagedElement xmi:type="uml:Component" xmi:id="comp_hyperon_common" name="hyperon-common" position="120,220 280,380">
+        <packagedElement xmi:type="uml:Property" xmi:id="prop_common_1" name="Utilities"/>
+        <packagedElement xmi:type="uml:Property" xmi:id="prop_common_2" name="Collections"/>
+        <packagedElement xmi:type="uml:Property" xmi:id="prop_common_3" name="Reference Implementations"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="comp_hyperon_atom" name="hyperon-atom" position="320,220 480,380">
+        <packagedElement xmi:type="uml:Property" xmi:id="prop_atom_1" name="Core API"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="comp_lib" name="lib" position="520,220 680,380">
+        <packagedElement xmi:type="uml:Property" xmi:id="prop_lib_1" name="MeTTa atomspace"/>
+        <packagedElement xmi:type="uml:Property" xmi:id="prop_lib_2" name="Interpreter"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="comp_libhyperonc" name="libhyperonc" position="100,500 300,700">
+      <packagedElement xmi:type="uml:Property" xmi:id="prop_c_1" name="Rust C API Bindings"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="comp_libhyperonpy" name="libhyperonpy" position="400,500 600,700">
+      <packagedElement xmi:type="uml:Property" xmi:id="prop_py_1" name="pybind11"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="comp_hyperon_py" name="hyperon" position="700,500 900,700">
+      <packagedElement xmi:type="uml:Property" xmi:id="prop_py_2" name="Python Library"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="comp_cmake" name="CMake" position="100,800 300,950">
+      <packagedElement xmi:type="uml:Property" xmi:id="prop_cmake_1" name="Build Tool"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="dep_c_to_rlib" name="Depends on" source="comp_libhyperonc" target="comp_libhyperon" />
+    <packagedElement xmi:type="uml:Dependency" xmi:id="dep_py_to_c" name="Proxy for C API" source="comp_hyperon_py" target="comp_libhyperonpy" />
+    <packagedElement xmi:type="uml:Dependency" xmi:id="dep_py_to_c_api" name="Calls C API" source="comp_libhyperonpy" target="comp_libhyperonc" />
+    <packagedElement xmi:type="uml:Dependency" xmi:id="dep_cmake_to_c" name="Builds" source="comp_cmake" target="comp_libhyperonc" />
+  </packagedElement>
+</uml:Model>

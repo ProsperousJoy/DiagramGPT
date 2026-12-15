@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="HospitalSystem">
+  <packagedElement xmi:type="uml:Class" xmi:id="Hospital" name="Hospital">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="h1" name="name" visibility="public"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Doctor" name="Doctor">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d1" name="name" visibility="public"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Patient" name="Patient">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="p1" name="name" visibility="public"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ExaminationType" name="ExaminationType">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="et1" name="typeName" visibility="public"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Examination" name="Examination">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="e1" name="date" visibility="public"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="TreatmentPlan" name="TreatmentPlan">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="tp1" name="problemType" visibility="public"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ActualTreatment" name="ActualTreatment">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="at1" name="description" visibility="public"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="MedicalAction" name="MedicalAction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="ma1" name="actionDetails" visibility="public"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc1" name="affiliatedWith">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" visibility="private">
+      <reference>Doctor</reference>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" visibility="private">
+      <reference>Hospital</reference>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc2" name="visits">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" visibility="private">
+      <reference>Patient</reference>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" visibility="private">
+      <reference>Hospital</reference>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc3" name="prescribes">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" visibility="private">
+      <reference>Doctor</reference>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" visibility="private">
+      <reference>Examination</reference>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc4" name="hasType">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" visibility="private">
+      <reference>Examination</reference>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" visibility="private">
+      <reference>ExaminationType</reference>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc5" name="hasPermission">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" visibility="private">
+      <reference>Hospital</reference>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" visibility="private">
+      <reference>ExaminationType</reference>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc6" name="defines">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" visibility="private">
+      <reference>TreatmentPlan</reference>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" visibility="private">
+      <reference>ExaminationType</reference>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc7" name="containsAdvised">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" visibility="private">
+      <reference>TreatmentPlan</reference>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" visibility="private">
+      <reference>ExaminationType</reference>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc8" name="definesActual">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" visibility="private">
+      <reference>Doctor</reference>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" visibility="private">
+      <reference>ActualTreatment</reference>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc9" name="appliesTo">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" visibility="private">
+      <reference>ActualTreatment</reference>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" visibility="private">
+      <reference>Patient</reference>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc10" name="basedOn">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" visibility="private">
+      <reference>ActualTreatment</reference>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" visibility="private">
+      <reference>TreatmentPlan</reference>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc11" name="includesExamination">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" visibility="private">
+      <reference>ActualTreatment</reference>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" visibility="private">
+      <reference>Examination</reference>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc12" name="includesAction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" visibility="private">
+      <reference>ActualTreatment</reference>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" visibility="private">
+      <reference>MedicalAction</reference>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc13" name="performedAt">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" visibility="private">
+      <reference>Examination</reference>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" visibility="private">
+      <reference>Hospital</reference>
+    </ownedAttribute>
+  </packagedElement>
+</uml:Model>

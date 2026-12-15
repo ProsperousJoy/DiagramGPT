@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Class" xmi:id="Hospital" name="RumahSakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="h1" name="nama" type="java.lang.String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Doctor" name="Dokter">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d1" name="nama" type="java.lang.String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Patient" name="Pasien">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="p1" name="nama" type="java.lang.String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ExaminationType" name="JenisPemeriksaan">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="et1" name="namaJenis" type="java.lang.String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Examination" name="Pemeriksaan">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="e1" name="idPemeriksaan" type="java.lang.String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="TreatmentPlan" name="RencanaPerawatan">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="tp1" name="masalah" type="java.lang.String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ActualTreatment" name="PerawatanAktual">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="at1" name="tanggal" type="java.lang.Date"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="MedicalAction" name="TindakanMedis">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="ma1" name="deskripsi" type="java.lang.String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc1" name="berafiliasi" source="Dokter" target="RumahSakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="s1" name="hospitalID" type="java.lang.String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc2" name="memilikiIzin" source="RumahSakit" target="JenisPemeriksaan">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="s2" name="izinStatus" type="java.lang.Boolean"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc3" name="termasukDalam" source="Examination" target="JenisPemeriksaan">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="s3" name="kategori" type="java.lang.String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc4" name="menerimaPasien" source="RumahSakit" target="Pasien">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="s4" name="statusKunjungan" type="java.lang.String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc5" name="mendiagnosis" source="Dokter" target="Pasien">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="s5" name="diagnosis" type="java.lang.String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc6" name="menetapkan" source="Dokter" target="ActualTreatment">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="s6" name="catatanDokter" type="java.lang.String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc7" name="mencantumkan" source="TreatmentPlan" target="JenisPemeriksaan">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="s7" name="rekomendasi" type="java.lang.String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc8" name="berdasarkan" source="ActualTreatment" target="TreatmentPlan">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="s8" name="deviasi" type="java.lang.String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc9" name="melakukan" source="ActualTreatment" target="Examination">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="s9" name="lokasiPemeriksaan" type="java.lang.String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc10" name="terdiriDari" source="ActualTreatment" target="MedicalAction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="s10" name="detailTindakan" type="java.lang.String"/>
+  </packagedElement>
+</uml:Model>

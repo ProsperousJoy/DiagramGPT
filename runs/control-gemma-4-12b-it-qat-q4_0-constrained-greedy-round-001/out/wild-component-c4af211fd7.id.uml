@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Component" xmi:id="MQTTClient" name="Klien MQTT">
+    <ownedPort xmi:type="uml:Port" xmi:id="port1" name="MQTT_Connection">
+      <ownedConnector xmi:type="uml:Connector" xmi:id="conn1">
+        <source>port1</source>
+        <target>port2</target>
+      </ownedConnector>
+    </ownedPort>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="SiloHost" name="SiloHost">
+    <ownedPort xmi:type="uml:Port" xmi:id="port2" name="Validation_Interface">
+      <ownedConnector xmi:type="uml:Connector" xmi:id="conn2">
+        <source>port2</source>
+        <target>port3</target>
+      </ownedConnector>
+    </ownedPort>
+    <ownedPort xmi:type="uml:Port" xmi:id="port3" name="Broker_Interface">
+      <ownedConnector xmi:type="uml:Connector" xmi:id="conn3">
+        <source>port3</source>
+        <target>port4</target>
+      </ownedConnector>
+    </ownedPort>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="MQTTBroker" name="Broker MQTT">
+    <ownedPort xmi:type="uml:Port" xmi:id="port4" name="Broker_Connection">
+      <ownedConnector xmi:type="uml:Connector" xmi:id="conn4">
+        <source>port4</source>
+        <target>port5</target>
+      </ownedConnector>
+    </ownedPort>
+    <ownedPort xmi:type="uml:Port" xmi:id="port5" name="Peer_Broker_Connection">
+      <ownedConnector xmi:type="uml:Connector" xmi:id="conn5">
+        <source>port5</source>
+        <target>port4</target>
+      </ownedConnector>
+    </ownedPort>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="MQTTBroker2" name="Broker MQTT (Peer)">
+    <ownedPort xmi:type="uml:Port" xmi:id="port6" name="Broker_Connection">
+      <ownedConnector xmi:type="uml:Connector" xmi:id="conn6">
+        <source>port6</source>
+        <target>port5</target>
+      </ownedConnector>
+    </ownedPort>
+  </packagedElement>
+</uml:Model>

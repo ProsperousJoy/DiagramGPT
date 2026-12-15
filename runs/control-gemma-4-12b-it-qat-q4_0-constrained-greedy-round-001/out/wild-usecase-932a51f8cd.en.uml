@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Package" xmi:id="package" name="CalendarSystem">
+    <packagedElement xmi:type="uml:Actor" xmi:id="actor_user" name="User">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_user" name="name">
+        <attribute>User</attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_user_pos" name="position">
+        <attribute>100,200</attribute>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc1" name="Access Calendar">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_uc1_pos" name="position">
+        <attribute>400,100</attribute>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc2" name="Create Event">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_uc2_pos" name="position">
+        <attribute>400,250</attribute>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc4" name="Delete Event">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_uc4_pos" name="position">
+        <attribute>400,400</attribute>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc1" name="Access">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source">
+        <attribute>actor_user</attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target">
+        <attribute>uc1</attribute>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc2" name="Create">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source">
+        <attribute>actor_user</attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target">
+        <attribute>uc2</attribute>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc3" name="Delete">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source">
+        <attribute>actor_user</attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target">
+        <attribute>uc4</attribute>
+      </ownedAttribute>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

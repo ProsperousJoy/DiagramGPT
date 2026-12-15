@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="HospitalSystem">
+  <packagedElement xmi:type="uml:Class" xmi:id="Hospital" name="RumahSakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="h1" name="nama" type="java.lang.String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Doctor" name="Dokter">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d1" name="nama" type="java.lang.String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Patient" name="Pasien">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="p1" name="nama" type="java.lang.String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ExaminationType" name="JenisPemeriksaan">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="et1" name="namaJenis" type="java.lang.String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Examination" name="Pemeriksaan">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="e1" name="idPemeriksaan" type="java.lang.String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="TreatmentPlan" name="RencanaPerawatan">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="tp1" name="masalah" type="java.lang.String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ActualTreatment" name="PerawatanAktual">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="at1" name="tanggal" type="java.lang.Date"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="MedicalAction" name="TindakanMedis">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="ma1" name="deskripsi" type="java.lang.String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc1" name="berafiliasi">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="src1" name="source" type="uml:Class" visibility="private"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="tgt1" name="target" type="uml:Class" visibility="private"/>
+    <reference xmi:id="ref1" type="uml:AssociationEnd" target="assoc1">
+      <uml:source>assoc1</uml:source>
+      <uml:target>assoc1</uml:target>
+      <uml:type>Doctor</uml:type>
+    </reference>
+    <reference xmi:id="ref2" type="uml:AssociationEnd" target="assoc1">
+      <uml:source>assoc1</uml:source>
+      <uml:target>assoc1</uml:target>
+      <uml:type>RumahSakit</uml:type>
+    </reference>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc2" name="memilikiIzin">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="src2" name="source" type="uml:Class" visibility="private"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="tgt2" name="target" type="uml:Class" visibility="private"/>
+    <reference xmi:id="ref3" type="uml:AssociationEnd" target="assoc2">
+      <uml:source>assoc2</uml:source>
+      <uml:target>assoc2</uml:target>
+      <uml:type>RumahSakit</uml:type>
+    </reference>
+    <reference xmi:id="ref4" type="uml:AssociationEnd" target="assoc2">
+      <uml:source>assoc2</uml:source>
+      <uml:target>assoc2</uml:target>
+      <uml:type>JenisPemeriksaan</uml:type>
+    </reference>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc3" name="memeriksa">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="src3" name="source" type="uml:Class" visibility="private"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="tgt3" name="target" type="uml:Class" visibility="private"/>
+    <reference xmi:id="ref5" type="uml:AssociationEnd" target="assoc3">
+      <uml:source>assoc3</uml:source>
+      <uml:target>assoc3</uml:target>
+      <uml:type>Dokter</uml:type>
+    </reference>
+    <reference xmi:id="ref6" type="uml:AssociationEnd" target="assoc3">
+      <uml:source>assoc3</uml:source>
+      <uml:target>assoc3</uml:target>
+      <uml:type>Pasien</uml:type>
+    </reference>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc4" name="terdiriDari">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="src4" name="source" type="uml:Class" visibility="private"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="tgt4" name="target" type="uml:Class" visibility="private"/>
+    <reference xmi:id="ref7" type="uml:AssociationEnd" target="assoc4">
+      <uml:source>assoc4</uml:source>
+      <uml:target>assoc4</uml:target>
+      <uml:type>RencanaPerawatan</uml:type>
+    </reference>
+    <reference xmi:id="ref8" type="uml:AssociationEnd" target="assoc4">
+      <uml:source>assoc4</uml:source>
+      <uml:target>assoc4</uml:target>
+      <uml:type>JenisPemeriksaan</uml:type>
+    </reference>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc5" name="melakukan">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="src5" name="source" type="uml:Class" visibility="private"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="tgt5" name="target" type="uml:Class" visibility="private"/>
+    <reference xmi:id="ref9" type="uml:AssociationEnd" target="assoc5">
+      <uml:source>assoc5</uml:source>
+      <uml:target>assoc5</uml:target>
+      <uml:type>Pasien</uml:type>
+    </reference>
+    <reference xmi:id="ref10" type="uml:AssociationEnd" target="assoc5">
+      <uml:source>assoc5</uml:source>
+      <uml:target>assoc5</uml:target>
+      <uml:type>PerawatanAktual</uml:type>
+    </reference>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc6" name="memeriksaJenis">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="src6" name="source" type="uml:Class" visibility="private"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="tgt6" name="target" type="uml:Class" visibility="private"/>
+    <reference xmi:id="ref11" type="uml:AssociationEnd" target="assoc6">
+      <uml:source>assoc6</uml:source>
+      <uml:target>assoc6</uml:target>
+      <uml:type>Pemeriksaan</uml:type>
+    </reference>
+    <reference xmi:id="ref12" type="uml:AssociationEnd" target="assoc6">
+      <uml:source>assoc6</uml:source>
+      <uml:target>assoc6</uml:target>
+      <uml:type>JenisPemeriksaan</uml:type>
+    </reference>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc7" name="memeriksaJenis">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="src7" name="source" type="uml:Class" visibility="private"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="tgt7" name="target" type="uml:Class" visibility="private"/>
+    <reference xmi:id="ref13" type="uml:AssociationEnd" target="assoc7">
+      <uml:source>assoc7</uml:source>
+      <uml:target>assoc7</uml:target>
+      <uml:type>PerawatanAktual</uml:type>
+    </reference>
+    <reference xmi:id="ref14" type="uml:AssociationEnd" target="assoc7">
+      <uml:source>assoc7</uml:source>
+      <uml:target>assoc7</uml:target>
+      <uml:type>JenisPemeriksaan</uml:type>
+    </reference>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc8" name="memeriksaJenis">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="src8" name="source" type="uml:Class" visibility="private"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="tgt8" name="target" type="uml:Class" visibility="private"/>
+    <reference xmi:id="ref15" type="uml:AssociationEnd" target="assoc8">
+      <uml:source>assoc8</uml:source>
+      <uml:target>assoc8</uml:target>
+      <uml:type>PerawatanAktual</uml:type>
+    </reference>
+    <reference xmi:id="ref16" type="uml:AssociationEnd" target="assoc8">
+      <uml:source>assoc8</uml:source>
+      <uml:target>assoc8</uml:target>
+      <uml:type>TindakanMedis</uml:type>
+    </reference>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc9" name="menentukan">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="src9" name="source" type="uml:Class" visibility="private"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="tgt9" name="target" type="uml:Class" visibility="private"/>
+    <reference xmi:id="ref17" type="uml:AssociationEnd" target="assoc9">
+      <uml:source>assoc9</uml:source>
+      <uml:target>assoc9</uml:target>
+      <uml:type>Dokter</uml:type>
+    </reference>
+    <reference xmi:id="ref18" type="uml:AssociationEnd" target="assoc9">
+      <uml:source>assoc9</uml:source>
+      <uml:target>assoc9</uml:target>
+      <uml:type>PerawatanAktual</uml:type>
+    </reference>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="assoc10" name="berdasarkan">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="src10" name="source" type="uml:Class" visibility="private"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="tgt10" name="target" type="uml:Class" visibility="private"/>
+    <reference xmi:id="ref19" type="uml:AssociationEnd" target="assoc10">
+      <uml:source>assoc10</uml:source>
+      <uml:target>assoc10</uml:target>
+      <uml:type>PerawatanAktual</uml:type>
+    </reference>
+    <reference xmi:id="ref20" type="uml:AssociationEnd" target="assoc10">
+      <uml:source>assoc10</uml:source>
+      <uml:target>assoc10</uml:target>
+      <uml:type>RencanaPerawatan</uml:type>
+    </reference>
+  </packagedElement>
+</uml:Model>

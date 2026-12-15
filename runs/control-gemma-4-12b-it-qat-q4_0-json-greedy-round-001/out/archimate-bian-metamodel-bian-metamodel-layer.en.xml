@@ -1,0 +1,165 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<model xmlns="http://www.opengroup.org/xsd/archimate/3.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="id-model">
+  <name xml:lang="en">BIAN Metamodel: BIAN Metamodel_Layer</name>
+  <elements>
+    <element identifier="e1" xsi:type="BusinessActor">
+      <name xml:lang="en">Bank</name>
+    </element>
+    <element identifier="e2" xsi:type="Goal">
+      <name xml:lang="en">Strategic Goals</name>
+    </element>
+    <element identifier="e3" xsi:type="Capability">
+      <name xml:lang="en">Banking Strategy</name>
+    </element>
+    <element identifier="e4" xsi:type="Capability">
+      <name xml:lang="en">BIAN's Business Capability Model</name>
+    </element>
+    <element identifier="e5" xsi:type="Capability">
+      <name xml:lang="en">Organization specific Banking Business Capability model</name>
+    </element>
+    <element identifier="e6" xsi:type="Capability">
+      <name xml:lang="en">Information System Strategy</name>
+    </element>
+    <element identifier="e7" xsi:type="Principle">
+      <name xml:lang="en">no-redundancy of data and functionality</name>
+    </element>
+    <element identifier="e8" xsi:type="Capability">
+      <name xml:lang="en">Service Domains</name>
+    </element>
+    <element identifier="e9" xsi:type="Capability">
+      <name xml:lang="en">Business Scenario's</name>
+    </element>
+    <element identifier="e10" xsi:type="BusinessService">
+      <name xml:lang="en">Business Service</name>
+    </element>
+    <element identifier="e11" xsi:type="BusinessFunction">
+      <name xml:lang="en">Service Operations</name>
+    </element>
+    <element identifier="e12" xsi:type="DataObject">
+      <name xml:lang="en">Messages</name>
+    </element>
+    <element identifier="e13" xsi:type="DataObject">
+      <name xml:lang="en">Business Objects</name>
+    </element>
+    <element identifier="e14" xsi:type="DataObject">
+      <name xml:lang="en">Control Record</name>
+    </element>
+    <element identifier="e15" xsi:type="DataObject">
+      <name xml:lang="en">Asset Type</name>
+    </element>
+    <element identifier="e16" xsi:type="DataObject">
+      <name xml:lang="en">Behavior Qualifier</name>
+    </element>
+    <element identifier="e17" xsi:type="DataObject">
+      <name xml:lang="en">Analytical Objects</name>
+    </element>
+    <element identifier="e18" xsi:type="DataObject">
+      <name xml:lang="en">Business Documents</name>
+    </element>
+    <element identifier="e19" xsi:type="DataObject">
+      <name xml:lang="en">Reports</name>
+    </element>
+    <element identifier="e20" xsi:type="DataObject">
+      <name xml:lang="en">Balanced Score Cards</name>
+    </element>
+    <element identifier="e21" xsi:type="DataObject">
+      <name xml:lang="en">Dash Boards</name>
+    </element>
+    <element identifier="e22" xsi:type="DataObject">
+      <name xml:lang="en">Enterprise Wide Information Model</name>
+    </element>
+  </elements>
+  <relationships>
+    <relationship identifier="r0_r1" source="e3" target="e2" xsi:type="Realization">
+      <name xml:lang="en">realizes</name>
+    </relationship>
+    <relationship identifier="r1_r2" source="e5" target="e3" xsi:type="Association" isDirected="true">
+      <name xml:lang="en">supports</name>
+    </relationship>
+    <relationship identifier="r2_r3" source="e6" target="e3" xsi:type="Association" isDirected="true">
+      <name xml:lang="en">supports</name>
+    </relationship>
+    <relationship identifier="r3_r4" source="e7" target="e6" xsi:type="Association" isDirected="true">
+      <name xml:lang="en">expresses</name>
+    </relationship>
+    <relationship identifier="r4_r5" source="e6" target="e8" xsi:type="Association" isDirected="true">
+      <name xml:lang="en">proposes</name>
+    </relationship>
+    <relationship identifier="r5_r6" source="e9" target="e10" xsi:type="Realization">
+      <name xml:lang="en">realizes</name>
+    </relationship>
+    <relationship identifier="r6_r7" source="e9" target="e11" xsi:type="Association" isDirected="true">
+      <name xml:lang="en">interaction</name>
+    </relationship>
+    <relationship identifier="r7_r8" source="e12" target="e13" xsi:type="Association" isDirected="true">
+      <name xml:lang="en">contains</name>
+    </relationship>
+    <relationship identifier="r8_r9" source="e12" target="e14" xsi:type="Association" isDirected="true">
+      <name xml:lang="en">represents</name>
+    </relationship>
+    <relationship identifier="r9_r10" source="e14" target="e15" xsi:type="Association" isDirected="true">
+      <name xml:lang="en">captures</name>
+    </relationship>
+    <relationship identifier="r10_r11" source="e16" target="e13" xsi:type="Association" isDirected="true">
+      <name xml:lang="en">expression</name>
+    </relationship>
+  </relationships>
+  <views>
+    <diagrams>
+      <view identifier="id-view" xsi:type="Diagram">
+        <name xml:lang="en">BIAN Metamodel: BIAN Metamodel_Layer</name>
+        <node identifier="n-e1" x="80" y="80" w="140" h="60" elementRef="e1" xsi:type="Element"/>
+        <node identifier="n-e2" x="650" y="80" w="140" h="60" elementRef="e2" xsi:type="Element"/>
+        <node identifier="n-e3" x="460" y="80" w="140" h="60" elementRef="e3" xsi:type="Element"/>
+        <node identifier="n-e4" x="80" y="190" w="140" h="60" elementRef="e4" xsi:type="Element"/>
+        <node identifier="n-e5" x="80" y="300" w="140" h="60" elementRef="e5" xsi:type="Element"/>
+        <node identifier="n-e6" x="270" y="80" w="140" h="60" elementRef="e6" xsi:type="Element"/>
+        <node identifier="n-e7" x="80" y="410" w="140" h="60" elementRef="e7" xsi:type="Element"/>
+        <node identifier="n-e8" x="460" y="190" w="140" h="60" elementRef="e8" xsi:type="Element"/>
+        <node identifier="n-e9" x="80" y="520" w="140" h="60" elementRef="e9" xsi:type="Element"/>
+        <node identifier="n-e10" x="270" y="190" w="140" h="60" elementRef="e10" xsi:type="Element"/>
+        <node identifier="n-e11" x="270" y="300" w="140" h="60" elementRef="e11" xsi:type="Element"/>
+        <node identifier="n-e12" x="80" y="630" w="140" h="60" elementRef="e12" xsi:type="Element"/>
+        <node identifier="n-e13" x="270" y="410" w="140" h="60" elementRef="e13" xsi:type="Element"/>
+        <node identifier="n-e14" x="270" y="520" w="140" h="60" elementRef="e14" xsi:type="Element"/>
+        <node identifier="n-e15" x="460" y="300" w="140" h="60" elementRef="e15" xsi:type="Element"/>
+        <node identifier="n-e16" x="80" y="740" w="140" h="60" elementRef="e16" xsi:type="Element"/>
+        <node identifier="n-e17" x="80" y="850" w="140" h="60" elementRef="e17" xsi:type="Element"/>
+        <node identifier="n-e18" x="80" y="960" w="140" h="60" elementRef="e18" xsi:type="Element"/>
+        <node identifier="n-e19" x="80" y="1070" w="140" h="60" elementRef="e19" xsi:type="Element"/>
+        <node identifier="n-e20" x="80" y="1180" w="140" h="60" elementRef="e20" xsi:type="Element"/>
+        <node identifier="n-e21" x="80" y="1290" w="140" h="60" elementRef="e21" xsi:type="Element"/>
+        <node identifier="n-e22" x="840" y="80" w="140" h="60" elementRef="e22" xsi:type="Element"/>
+        <node identifier="n-e23" x="650" y="190" w="140" h="60" xsi:type="Container">
+          <label xml:lang="en">Business Object Layer</label>
+        </node>
+        <node identifier="n-e24" x="460" y="410" w="140" h="60" xsi:type="Container">
+          <label xml:lang="en">Business Information Layer</label>
+        </node>
+        <node identifier="n-e25" x="650" y="300" w="140" h="60" xsi:type="Container">
+          <label xml:lang="en">Behavior Layer</label>
+        </node>
+        <node identifier="n-e26" x="80" y="1400" w="140" h="60" xsi:type="Label">
+          <label xml:lang="en">Business Information Layer</label>
+        </node>
+        <node identifier="n-e27" x="80" y="1510" w="140" h="60" xsi:type="Label">
+          <label xml:lang="en">Business Object Layer</label>
+        </node>
+        <node identifier="n-e28" x="80" y="1620" w="140" h="60" xsi:type="Label">
+          <label xml:lang="en">Behavior Layer</label>
+        </node>
+        <connection identifier="c-r0_r1" relationshipRef="r0_r1" xsi:type="Relationship" source="n-e3" target="n-e2"/>
+        <connection identifier="c-r1_r2" relationshipRef="r1_r2" xsi:type="Relationship" source="n-e5" target="n-e3"/>
+        <connection identifier="c-r2_r3" relationshipRef="r2_r3" xsi:type="Relationship" source="n-e6" target="n-e3"/>
+        <connection identifier="c-r3_r4" relationshipRef="r3_r4" xsi:type="Relationship" source="n-e7" target="n-e6"/>
+        <connection identifier="c-r4_r5" relationshipRef="r4_r5" xsi:type="Relationship" source="n-e6" target="n-e8"/>
+        <connection identifier="c-r5_r6" relationshipRef="r5_r6" xsi:type="Relationship" source="n-e9" target="n-e10"/>
+        <connection identifier="c-r6_r7" relationshipRef="r6_r7" xsi:type="Relationship" source="n-e9" target="n-e11"/>
+        <connection identifier="c-r7_r8" relationshipRef="r7_r8" xsi:type="Relationship" source="n-e12" target="n-e13"/>
+        <connection identifier="c-r8_r9" relationshipRef="r8_r9" xsi:type="Relationship" source="n-e12" target="n-e14"/>
+        <connection identifier="c-r9_r10" relationshipRef="r9_r10" xsi:type="Relationship" source="n-e14" target="n-e15"/>
+        <connection identifier="c-r10_r11" relationshipRef="r10_r11" xsi:type="Relationship" source="n-e16" target="n-e13"/>
+      </view>
+    </diagrams>
+  </views>
+</model>

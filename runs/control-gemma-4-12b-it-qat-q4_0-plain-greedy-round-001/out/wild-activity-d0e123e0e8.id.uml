@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="Siklus_CPU">
+  <packagedElement xmi:type="uml:Activity" xmi:id="Activity_CPU" name="cpu" xmi:position="-100,-100" xmi:size="600,400">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_ip" name="instruction_pointer"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr_instr_set" name="kumpulan_instruksi"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="op_run" name="jalankan_siklus"/>
+    <ownedChild xmi:type="uml:InitialNode" xmi:id="Initial_1" name="Start" xmi:position="-70,-150" xmi:size="40,20">
+      <ownedChild xmi:type="uml:ActionExecutionSpecification" xmi:id="Exec_Initial_1">
+        <uml:Action xmi:id="Action_Initial_1" name="Mulai"/>
+      </ownedChild>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Action" xmi:id="Action_Fetch" name="Mengambil (Fetch) instruksi dari kumpulan instruksi" xmi:position="50,-150" xmi:size="200,60">
+      <ownedChild xmi:type="uml:ActionExecutionSpecification" xmi:id="Exec_Fetch">
+        <uml:Action xmi:id="Action_Fetch_Inner" name="Fetch"/>
+      </ownedChild>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Action" xmi:id="Action_Decode" name="Di-decode" xmi:position="300,-150" xmi:size="150,60">
+      <ownedChild xmi:type="uml:ActionExecutionSpecification" xmi:id="Exec_Decode">
+        <uml:Action xmi:id="Action_Decode_Inner" name="Decode"/>
+      </ownedChild>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Action" xmi:id="Action_Execute" name="Mengeksekusi (Execute) tindakan sesuai" xmi:position="500,-150" xmi:size="150,60">
+      <ownedChild xmi:type="uml:ActionExecutionSpecification" xmi:id="Exec_Execute">
+        <uml:Action xmi:id="Action_Execute_Inner" name="Execute"/>
+      </ownedChild>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Action" xmi:id="Action_Increment" name="Instruction pointer ditambah nilainya" xmi:position="500,-50" xmi:size="200,60">
+      <ownedChild xmi:type="uml:ActionExecutionSpecification" xmi:id="Exec_Increment">
+        <uml:Action xmi:id="Action_Increment_Inner" name="Increment IP"/>
+      </ownedChild>
+    </ownedChild>
+    <ownedChild xmi:type="uml:DecisionNode" xmi:id="Decision_Stop" name="CPU Berhenti?" xmi:position="500,100" xmi:size="100,40">
+      <ownedChild xmi:type="uml:FlowFinalNode" xmi:id="Final_Stop" name="Selesai" xmi:position="700,100" xmi:size="40,20">
+        <uml:Action xmi:id="Action_Final_Stop" name="Stop"/>
+      </ownedChild>
+    </ownedChild>
+    <ownedChild xmi:type="uml:FlowFinalNode" xmi:id="Final_Loop" name="Loop" xmi:position="500,250" xmi:size="40,20">
+      <uml:Action xmi:id="Action_Final_Loop" name="Loop"/>
+    </ownedChild>
+    <ownedChild xmi:type="uml:ControlFlow" xmi:id="Flow_1" source="Initial_1" target="Action_Fetch"/>
+    <ownedChild xmi:type="uml:ControlFlow" xmi:id="Flow_2" source="Action_Fetch" target="Action_Decode"/>
+    <ownedChild xmi:type="uml:ControlFlow" xmi:id="Flow_3" source="Action_Decode" target="Action_Execute"/>
+    <ownedChild xmi:type="uml:ControlFlow" xmi:id="Flow_4" source="Action_Execute" target="Action_Increment"/>
+    <ownedChild xmi:type="uml:ControlFlow" xmi:id="Flow_5" source="Action_Increment" target="Decision_Stop"/>
+    <ownedChild xmi:type="uml:ControlFlow" xmi:id="Flow_6" source="Decision_Stop" target="Action_Fetch"/>
+    <ownedChild xmi:type="uml:ControlFlow" xmi:id="Flow_7" source="Decision_Stop" target="Final_Stop"/>
+  </packagedElement>
+</uml:Model>

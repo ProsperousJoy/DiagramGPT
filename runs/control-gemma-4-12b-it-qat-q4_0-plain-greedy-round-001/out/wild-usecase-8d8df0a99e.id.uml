@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="RideHailingSystem">
+  <packagedElement xmi:type="uml:UseCaseDiagram" xmi:id="useCaseDiagram" name="RideHailingSystem">
+    <packagedElement xmi:type="uml:Actor" xmi:id="actor_penumpang" name="Penumpang">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_penumpang" name="penumpang"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="actor_pengemudi" name="Pengemudi">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_pengemudi" name="pengemudi"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc_buat_pesanan" name="Membuat Pesanan Perjalanan">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_buat_pesanan" name="membuat pesanan"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc_ubah_harga" name="Mengubah Harga Pesanan">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_ubah_harga" name="mengubah harga"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc_terima_pesanan" name="Menerima Pesanan">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_terima_pesanan" name="menerima pesanan"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc_selesaikan_pesanan" name="Menyelesaikan Pesanan">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_selesaikan_pesanan" name="menyelesaikan pesanan"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc_batalkan_pesanan" name="Membatalkan Pesanan">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_batalkan_pesanan" name="membatalkan pesanan"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc1" name="Association1">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" ref="actor_penumpang"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" ref="uc_buat_pesanan"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc2" name="Association2">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" ref="actor_penumpang"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" ref="uc_ubah_harga"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc3" name="Association3">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" ref="actor_pengemudi"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" ref="uc_terima_pesanan"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc4" name="Association4">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" ref="actor_pengemudi"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" ref="uc_selesaikan_pesanan"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc5" name="Association5">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" ref="actor_penumpang"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" ref="uc_batalkan_pesanan"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc6" name="Association6">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" ref="actor_pengemudi"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" ref="uc_batalkan_pesanan"/>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

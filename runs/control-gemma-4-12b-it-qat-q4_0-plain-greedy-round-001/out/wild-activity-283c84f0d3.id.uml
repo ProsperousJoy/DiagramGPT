@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="Purchase Order Import Activity">
+  <packagedElement xmi:type="uml:Activity" xmi:id="activity_import_po" name="Purchase Order Import">
+    <ownedNode xmi:type="uml:InitialNode" xmi:id="start_node" name="Start">
+      <position x="50" y="100"/>
+    </ownedNode>
+    <ownedNode xmi:type="uml:OpaqueAction" xmi:id="action_receive_po" name="Pesan dengan PO diterima">
+      <position x="150" y="100"/>
+    </ownedNode>
+    <ownedNode xmi:type="uml:OpaqueAction" xmi:id="action_validate_data" name="Data divalidasi">
+      <position x="250" y="100"/>
+    </ownedNode>
+    <ownedNode xmi:type="uml:DecisionNode" xmi:id="decision_customer_exists" name="Customer ada?">
+      <position x="350" y="100"/>
+    </ownedNode>
+    <ownedNode xmi:type="uml:OpaqueAction" xmi:id="action_fail_no_customer" name="Impor gagal">
+      <position x="450" y="50"/>
+    </ownedNode>
+    <ownedNode xmi:type="uml:OpaqueAction" xmi:id="action_validate_collaboration" name="Pihak kolaborasi dapat diproses">
+      <position x="450" y="150"/>
+    </ownedNode>
+    <ownedNode xmi:type="uml:OpaqueAction" xmi:id="action_create_party" name="Buat pihak (Supplier/Factory) di sistem lain">
+      <position x="550" y="150"/>
+    </ownedNode>
+    <ownedNode xmi:type="uml:OpaqueAction" xmi:id="action_validate_attributes" name="Validasi atribut wajib">
+      <position x="650" y="150"/>
+    </ownedNode>
+    <ownedNode xmi:type="uml:DecisionNode" xmi:id="decision_po_exists" name="PO sudah ada?">
+      <position x="750" y="150"/>
+    </ownedNode>
+    <ownedNode xmi:type="uml:OpaqueAction" xmi:id="action_create_po_new" name="Buat PO beserta Lines di dalam sistem">
+      <position x="850" y="50"/>
+    </ownedNode>
+    <ownedNode xmi:type="uml:OpaqueAction" xmi:id="action_create_address" name="Buat alamat">
+      <position x="950" y="50"/>
+    </ownedNode>
+    <ownedNode xmi:type="uml:OpaqueAction" xmi:id="action_create_user" name="Buat pengguna (microservice lain)">
+      <position x="1050" y="50"/>
+    </ownedNode>
+    <ownedNode xmi:type="uml:OpaqueAction" xmi:id="action_event_placed" name="Munculkan event Order placed">
+      <position x="1150" y="50"/>
+    </ownedNode>
+    <ownedNode xmi:type="uml:OpaqueAction" x:id="action_update_po_existing" name="Perbarui PO dan Lines yang ada, buat lines baru">
+      <position x="850" y="250"/>
+    </ownedNode>
+    <ownedNode xmi:type="uml:OpaqueAction" xmi:id="action_calc_diff" name="Hitung selisih atribut">
+      <position x="950" y="250"/>
+    </ownedNode>
+    <ownedNode xmi:type="uml:OpaqueAction" xmi:id="action_event_updated" name="Munculkan event Order updated">
+      <position x="1050" y="250"/>
+    </ownedNode>
+    <ownedNode xmi:type="uml:OpaqueAction" xmi:id="action_log_import" name="Impor PO dicatat (termasuk kesalahan)">
+      <position x="1250" y="150"/>
+    </ownedNode>
+    <ownedNode xmi:type="uml:FinalNode" xmi:id="final_node_success" name="End Success">
+      <position x="1350" y="150"/>
+    </ownedNode>
+    <ownedNode xmi:type="uml:FinalNode" xmi:id="final_node_fail" name="End Fail">
+      <position x="1350" y="50"/>
+    </ownedNode>
+    <ownedNode xmi:type="uml:FinalNode" xmi:id="final_node_fail_2" name="End Fail 2">
+      <position x="1350" y="250"/>
+    </ownedNode>
+    <ownedNode xmi:type="uml:FlowFinalNode" xmi:id="flow_final_fail" name="Fail">
+      <position x="1350" y="50"/>
+    </ownedNode>
+    <ownedNode xmi:type="uml:FlowFinalNode" xmi:id="flow_final_success" name="Success">
+      <position x="1350" y="150"/>
+    </ownedNode>
+    <ownedNode xmi:type="uml:FlowFinalNode" xmi:id="flow_final_fail_2_node" name="Fail 2">
+      <position x="1350" y="250"/>
+    </ownedNode>
+    <ownedNode xmi:type="uml:ControlFlow" xmi:id="flow1" source="start_node" target="action_receive_po"/>
+    <ownedNode xmi:type="uml:ControlFlow" xmi:id="flow2" source="action_receive_po" target="action_validate_data"/>
+    <ownedNode xmi:type="uml:ControlFlow" xmi:id="flow3" source="action_validate_data" target="decision_customer_exists"/>
+    <ownedNode xmi:type="uml:ControlFlow" xmi:id="flow4" source="decision_customer_exists" target="action_fail_no_customer"/>
+    <ownedNode xmi:type="uml:ControlFlow" xmi:id="flow5" source="decision_customer_exists" target="action_validate_collaboration"/>
+    <ownedNode xmi:type="uml:ControlFlow" xmi:id="flow6" source="action_validate_collaboration" target="action_create_party"/>
+    <ownedNode xmi:type="uml:ControlFlow" xmi:id="flow7" source="action_create_party" target="action_validate_attributes"/>
+    <ownedNode xmi:type="uml:ControlFlow" xmi:id="flow8" source="action_validate_attributes" target="decision_po_exists"/>
+    <ownedNode xmi:type="uml:ControlFlow" xmi:id="flow9" source="decision_po_exists" target="action_create_po_new"/>
+    <ownedNode xmi:type="uml:ControlFlow" xmi:id="flow10" source="decision_po_exists" target="action_update_po_existing"/>
+    <ownedNode xmi:type="uml:ControlFlow" xmi:id="flow11" source="action_create_po_new" target="action_create_address"/>
+    <ownedNode xmi:type="uml:ControlFlow" xmi:id="flow12" source="action_create_address" target="action_create_user"/>
+    <ownedNode xmi:type="uml:ControlFlow" xmi:id="flow13" source="action_create_user" target="action_event_placed"/>
+    <ownedNode xmi:type="uml:ControlFlow" xmi:id="flow14" source="action_event_placed" target="action_log_import"/>
+    <ownedNode xmi:type="uml:ControlFlow" xmi:id="flow15" source="action_update_po_existing" target="action_calc_diff"/>
+    <ownedNode xmi:type="uml:ControlFlow" xmi:id="flow16" source="action_calc_diff" target="action_event_updated"/>
+    <ownedNode xmi:type="uml:ControlFlow" xmi:id="flow17" source="action_event_updated" target="action_log_import"/>
+    <ownedNode xmi:type="uml:ControlFlow" xmi:id="flow18" source="action_log_import" target="flow_final_success"/>
+    <ownedNode xmi:type="uml:ControlFlow" xmi:id="flow19" source="action_fail_no_customer" target="flow_final_fail"/>
+  </ownedNode>
+</uml:Model>

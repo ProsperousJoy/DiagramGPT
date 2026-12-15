@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" name="andor0/octopod: docs/diagrams/src/sample_deployment.puml" xmi:version="20131001" xmi:id="model">
+  <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="e1" name="Staging Environment (Octopod)"/>
+  <packagedElement xmi:type="uml:ExecutionEnvironment" xmi:id="e2" name="Shared Infrastructure (Blue)">
+    <nestedNode xmi:type="uml:ExecutionEnvironment" xmi:id="e3" name="Nginx"/>
+    <nestedNode xmi:type="uml:ExecutionEnvironment" xmi:id="e4" name="Postgres"/>
+    <nestedNode xmi:type="uml:ExecutionEnvironment" xmi:id="e5" name="Redis"/>
+    <nestedNode xmi:type="uml:ExecutionEnvironment" xmi:id="e6" name="SSL Certificates"/>
+    <nestedNode xmi:type="uml:ExecutionEnvironment" xmi:id="e7" name="Subdomain Management"/>
+    <nestedNode xmi:type="uml:ExecutionEnvironment" xmi:id="e8" name="Security &amp; Auth Layer"/>
+    <deployment xmi:type="uml:Deployment" xmi:id="r0_r1" client="e2" supplier="e1" deployedArtifact="e1"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:ExecutionEnvironment" xmi:id="e9" name="Feature-Specific Server (Button 1: Orange)"/>
+  <packagedElement xmi:type="uml:ExecutionEnvironment" xmi:id="e10" name="Feature-Specific Server (Button 2: Green)"/>
+  <packagedElement xmi:type="uml:Artifact" xmi:id="e11" name="Git Commit Hash"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="e12" name="Octopod Web UI"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="r1_r2" memberEnd="r1_r2_src r1_r2_tgt">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r1_r2_src" type="e3" association="r1_r2"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r1_r2_tgt" type="e2" association="r1_r2" aggregation="composite"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r2_r3" memberEnd="r2_r3_src r2_r3_tgt">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r2_r3_src" type="e4" association="r2_r3"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r2_r3_tgt" type="e2" association="r2_r3" aggregation="composite"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r3_r4" memberEnd="r3_r4_src r3_r4_tgt">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r3_r4_src" type="e5" association="r3_r4"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r3_r4_tgt" type="e2" association="r3_r4" aggregation="composite"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r4_r5" memberEnd="r4_r5_src r4_r5_tgt">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r4_r5_src" type="e6" association="r4_r5"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r4_r5_tgt" type="e2" association="r4_r5" aggregation="composite"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r5_r6" memberEnd="r5_r6_src r5_r6_tgt">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r5_r6_src" type="e7" association="r5_r6"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r5_r6_tgt" type="e2" association="r5_r6" aggregation="composite"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r6_r7" memberEnd="r6_r7_src r6_r7_tgt">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r6_r7_src" type="e8" association="r6_r7"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r6_r7_tgt" type="e2" association="r6_r7" aggregation="composite"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r7_r8" client="e12" supplier="e1" name="Configures"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="r8_r9" client="e12" supplier="e1"/>
+</uml:Model>

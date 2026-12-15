@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" name="TeamSportsScoutingSystem" xmi:version="20131001" xmi:id="model">
+  <packagedElement xmi:type="uml:Class" xmi:id="e1" name="Employee">
+    <nestedClassifier xmi:type="uml:Class" xmi:id="e2" name="Head Coach">
+      <generalization xmi:type="uml:Generalization" xmi:id="r0_r1" general="e1"/>
+    </nestedClassifier>
+    <nestedClassifier xmi:type="uml:Class" xmi:id="e3" name="Director">
+      <generalization xmi:type="uml:Generalization" xmi:id="r1_r2" general="e1"/>
+    </nestedClassifier>
+    <nestedClassifier xmi:type="uml:Class" xmi:id="e4" name="Scout">
+      <nestedClassifier xmi:type="uml:Class" xmi:id="e5" name="Head Scout">
+        <generalization xmi:type="uml:Generalization" xmi:id="r3_r4" general="e4"/>
+      </nestedClassifier>
+      <generalization xmi:type="uml:Generalization" xmi:id="r2_r3" general="e1"/>
+    </nestedClassifier>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="e6" name="PlayerProfile">
+    <nestedClassifier xmi:type="uml:Class" xmi:id="e7" name="TargetPosition"/>
+    <nestedClassifier xmi:type="uml:Class" xmi:id="e8" name="PlayerAttribute"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="e9" name="LongList"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="e10" name="ScoutingAssignment">
+    <nestedClassifier xmi:type="uml:Class" xmi:id="e11" name="ScoutingReport"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="e12" name="ShortList"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="e13" name="OfficialOffer"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="r4_r5" memberEnd="r4_r5_src r4_r5_tgt" name="identifies">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r4_r5_src" type="e2" association="r4_r5"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r4_r5_tgt" type="e6" association="r4_r5"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r5_r6" memberEnd="r5_r6_src r5_r6_tgt" name="has">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r5_r6_src" type="e6" association="r5_r6"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r5_r6_tgt" type="e7" association="r5_r6"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r6_r7" memberEnd="r6_r7_src r6_r7_tgt" name="has">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r6_r7_src" type="e6" association="r6_r7"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r6_r7_tgt" type="e8" association="r6_r7"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r7_r8" memberEnd="r7_r8_src r7_r8_tgt" name="notes">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r7_r8_src" type="e4" association="r7_r8"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r7_r8_tgt" type="e9" association="r7_r8"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r8_r9" memberEnd="r8_r9_src r8_r9_tgt" name="evaluates">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r8_r9_src" type="e5" association="r8_r9"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r8_r9_tgt" type="e9" association="r8_r9"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r9_r10" memberEnd="r9_r10_src r9_r10_tgt" name="sets up">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r9_r10_src" type="e5" association="r9_r10"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r9_r10_tgt" type="e10" association="r9_r10"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r10_r11" memberEnd="r10_r11_src r10_r11_tgt" name="submits">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r10_r11_src" type="e4" association="r10_r11"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r10_r11_tgt" type="e11" association="r10_r11"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r11_r12" memberEnd="r11_r12_src r11_r12_tgt" name="moves to">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r11_r12_src" type="e2" association="r11_r12"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r11_r12_tgt" type="e12" association="r11_r12"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r12_r13" memberEnd="r12_r13_src r12_r13_tgt" name="makes">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r12_r13_src" type="e3" association="r12_r13"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r12_r13_tgt" type="e13" association="r12_r13"/>
+  </packagedElement>
+</uml:Model>

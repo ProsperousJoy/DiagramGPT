@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="Discount Code Architecture">
+  <packagedElement xmi:type="uml:DeploymentDiagram" xmi:id="deploymentDiagram" name="Discount Code Architecture">
+    <ownedElement xmi:type="uml:Node" xmi:id="webServer" name="Web Server">
+      <ownedElement xmi:type="uml:Artifact" xmi:id="apache" name="Apache">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="apache_lang" name="Language">
+          <attribute>PHP</attribute>
+        </ownedAttribute>
+      </ownedElement>
+    </ownedElement>
+    <ownedElement xmi:type="uml:Node" xmi:id="dbServer" name="Database Server">
+      <ownedElement xmi:type="uml:Artifact" xmi:id="postgresql" name="PostgreSQL"/>
+      <ownedElement xmi:type="uml:Artifact" xmi:id="redis" name="Redis"/>
+    </ownedElement>
+    <ownedElement xmi:type="uml:Node" xmi:id="mailService" name="Mail Service">
+      <ownedElement xmi:type="uml:Artifact" xmi:id="transactionalMail" name="Transactional Mail Service"/>
+    </ownedElement>
+    <ownedElement xmi:type="uml:DeploymentSpecification" xmi:id="webSpec" name="Web Server Spec">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="webSpec_pos" name="Position">
+        <attribute>x=100, y=100, w=200, h=150</attribute>
+      </ownedAttribute>
+    </ownedElement>
+    <ownedElement xmi:type="uml:DeploymentSpecification" xmi:id="dbSpec" name="DB Server Spec">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="dbSpec_pos" name="Position">
+        <attribute>x=400, y=100, w=200, h=150</attribute>
+      </ownedAttribute>
+    </ownedElement>
+    <ownedElement xmi:type="uml:DeploymentSpecification" xmi:id="mailSpec" name="Mail Service Spec">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="mailSpec_pos" name="Position">
+        <attribute>x=100, y=350, w=200, h=150</attribute>
+      </ownedAttribute>
+    </ownedElement>
+    <ownedElement xmi:type="uml:CommunicationPath" xmi:id="path1" name="Data Access">
+      <memberEnd xmi:id="end1" xmi:type="uml:InteractionOperand" name="Web Server"/>
+      <memberEnd xmi:id="end2" xmi:type="uml:InteractionOperand" name="Database Server"/>
+      <source>end1</source>
+      <target>end2</target>
+    </ownedElement>
+    <ownedElement xmi:type="uml:CommunicationPath" xmi:id="path2" name="Mail Request">
+      <memberEnd xmi:id="end3" xmi:type="uml:InteractionOperand" name="Web Server"/>
+      <memberEnd xmi:id="end4" xmi:type="uml:InteractionOperand" name="Mail Service"/>
+      <source>end3</source>
+      <target>end4</target>
+    </ownedElement>
+  </packagedElement>
+</uml:Model>

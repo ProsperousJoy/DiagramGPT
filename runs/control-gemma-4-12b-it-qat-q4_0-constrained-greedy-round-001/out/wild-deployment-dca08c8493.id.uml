@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Package" xmi:id="package_haskell_debug_adapter" name="Haskell Debug Adapter" xmi:position="-100,-1000" xmi:size="1000,1200">
+    <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploy_haskell_debugger" name="Haskell Debugger" xmi:position="0,0" xmi:size="400,500">
+      <packagedElement xmi:type="uml:Artifact" xmi:id="art_haskell_debug_adapter" name="haskell-debug-adapter" xmi:position="50,50" xmi:size="300,100"/>
+      <packagedElement xmi:type="uml:Artifact" xmi:id="art_haskell_dap" name="haskell-dap" xmi:position="50,180" xmi:size="300,100"/>
+      <packagedElement xmi:type="uml:Artifact" xmi:id="art_ghci_dap" name="ghci-dap" xmi:position="50,310" xmi:size="300,100"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploy_debug_clients" name="Klien debug adapter" xmi:position="500,0" xmi:size="400,500">
+      <packagedElement xmi:type="uml:Artifact" xmi:id="art_phoityne_vscode" name="phoityne-vscode (hdx4vsc)" xmi:position="550,50" xmi:size="300,100"/>
+      <packagedElement xmi:type="uml:Artifact" xmi:id="art_hdx4vim" name="hdx4vim (vimspector config)" xmi:position="550,180" xmi:size="300,100"/>
+      <packagedElement xmi:type="uml:Artifact" xmi:id="art_hdx4emacs" name="hdx4emacs (dap-mode config)" xmi:position="550,310" xmi:size="300,100"/>
+      <packagedElement xmi:type="uml:Artifact" xmi:id="art_hdx4vs" name="hdx4vs" xmi:position="550,440" xmi:size="300,100"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploy_dap_protocol" name="Debug Adapter Protocol" xmi:position="250,-400" xmi:size="400,100"/>
+    <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploy_base_package" name="phoityne-vscode-0.0.28.0" xmi:position="250,-600" xmi:size="400,100"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="dep1" name="Uses" source="deploy_haskell_debugger" target="deploy_dap_protocol"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="dep2" name="Uses" source="deploy_debug_clients" target="deploy_dap_protocol"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="dep3" name="Based on" source="deploy_haskell_debugger" target="deploy_base_package"/>
+  </packagedElement>
+</uml:Model>

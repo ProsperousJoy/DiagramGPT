@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Component" xmi:id="DockerImages" name="Docker Images" xmi:position="-100,-100" xmi:size="150,100">
+    <ownedPort xmi:type="uml:Port" xmi:id="port1" name="LogOutput" xmi:position="150,0" xmi:size="20,20"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="fluentd" name="fluentd" xmi:position="100,0" xmi:size="150,100">
+    <ownedPort xmi:type="uml:Port" xmi:id="port2" name="Input" xmi:position="-150,0" xmi:size="20,20"/>
+    <ownedPort xmi:type="uml:Port" xmi:id="port3" name="Output" xmi:position="150,0" xmi:size="20,20"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="influxdb" name="influxdb" xmi:position="350,0" xmi:size="150,100">
+    <ownedPort xmi:type="uml:Port" xmi:id="port4" name="Write" xmi:position="-150,0" xmi:size="20,20"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="Grafana" name="Grafana" xmi:position="600,0" xmi:size="150,100">
+    <ownedPort xmi:type="uml:Port" xmi:id="port5" name="Query" xmi:position="-150,0" xmi:size="20,20"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="admin_panel" name="admin-panel" xmi:position="850,0" xmi:size="150,100">
+    <ownedPort xmi:type="uml:Port" xmi:id="port6" name="UI" xmi:position="-150,0" xmi:size="20,20"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Connector" xmi:id="conn1" name="Forward Logs" xmi:position="200,0" xmi:size="100,20">
+    <memberEnd xmi:id="e1" xmi:type="uml:PortReference" xmi:id="e1" xmi:position="150,0" xmi:size="20,20" source="DockerImages" target="port1"/>
+    <memberEnd xmi:id="e2" xmi:type="uml:PortReference" xmi:id="e2" xmi:position="-150,0" xmi:size="20,20" source="fluentd" target="port2"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Connector" xmi:id="conn2" name="Store" xmi:position="400,0" xmi:size="100,20">
+    <memberEnd xmi:id="e3" xmi:type="uml:PortReference" xmi:id="e3" xmi:position="150,0" xmi:size="20,20" source="fluentd" target="port3"/>
+    <memberEnd xmi:id="e4" xmi:type="uml:PortReference" xmi:id="e4" xmi:position="-150,0" xmi:size="20,20" source="influxdb" target="port4"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Connector" xmi:id="conn3" name="Display" xmi:position="700,0" xmi:size="100,20">
+    <memberEnd xmi:id="e5" xmi:type="uml:PortReference" xmi:id="e5" xmi:position="-150,0" xmi:size="20,20" source="Grafana" target="port5"/>
+    <memberEnd xmi:id="e6" xmi:type="uml:PortReference" xmi:id="e6" xmi:position="150,0" xmi:size="20,20" source="influxdb" target="port4"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Connector" xmi:id="conn4" name="Access" xmi:position="900,0" xmi:size="100,20">
+    <memberEnd xmi:id="e7" xmi:type="uml:PortReference" xmi:id="e7" xmi:position="-150,0" xmi:size="20,20" source="admin_panel" target="port6"/>
+    <memberEnd xmi:id="e8" xmi:type="uml:PortReference" xmi:id="e8" xmi:position="150,0" xmi:size="20,20" source="Grafana" target="port5"/>
+  </packagedElement>
+</uml:Model>

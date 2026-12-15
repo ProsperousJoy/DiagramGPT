@@ -1,0 +1,90 @@
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="Relationship Management">
+  <packagedElement xmi:type="uml:Class" xmi:id="DeviceManager" name="Device Manager">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dm_id" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="GCP_IoT_Core" name="GCP IoT Core">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="gcp_id" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ForgeRock_Platform" name="ForgeRock Platform">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="fr_id" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Administrator" name="Administrator">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="admin_id" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="User" name="User">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="user_id" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="Seq_RelationshipManagement" name="Relationship Management">
+    <ownedChild xmi:type="uml:Lifeline" xmi:id="L_Admin" name="Administrator">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="L_Admin_id" name="id"/>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Lifeline" xmi:id="L_DeviceManager" name="Device Manager">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="L_DeviceManager_id" name="id"/>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Lifeline" xmi:id="L_GCP" name="GCP IoT Core">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="L_GCP_id" name="id"/>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Lifeline" xmi:id="L_ForgeRock" name="ForgeRock Platform">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="L_ForgeRock_id" name="id"/>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Lifeline" xmi:id="L_User" name="User">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="L_User_id" name="id"/>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="M1" name="create device">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="M1_source" name="source">
+        <reference xmi:id="L_Admin"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="M1_target" name="target">
+        <reference xmi:id="L_DeviceManager"/>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="M2" name="register device">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="M2_source" name="source">
+        <reference xmi:id="L_DeviceManager"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="M2_target" name="target">
+        <reference xmi:id="L_GCP"/>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="M3" name="sync identity">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="M3_source" name="source">
+        <reference xmi:id="L_GCP"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="M3_target" name="target">
+        <reference xmi:id="L_ForgeRock"/>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="M4" name="manage relationships / config">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="M4_source" name="source">
+        <reference xmi:id="L_Admin"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="M4_target" name="target">
+        <reference xmi:id="L_ForgeRock"/>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="M5" name="sync configuration">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="M5_source" name="source">
+        <reference xmi:id="L_ForgeRock"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="M5_target" name="target">
+        <reference xmi:id="L_GCP"/>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="M6" name="request access">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="M6_source" name="source">
+        <reference xmi:id="L_User"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="M6_target" name="target">
+        <reference xmi:id="L_ForgeRock"/>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="M7" name="authorize access">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="M7_source" name="source">
+        <reference xmi:id="L_ForgeRock"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="M7_target" name="target">
+        <reference xmi:id="L_User"/>
+      </ownedAttribute>
+    </ownedChild>
+  </packagedElement>
+</uml:Model>

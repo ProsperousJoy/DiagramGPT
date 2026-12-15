@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" name="gattytto/haskell-debug-adapter: haskell-debug-adapter/docs/design/101_deploy.pu" xmi:version="20131001" xmi:id="model">
+  <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="e1" name="Haskell Debug Adapter System"/>
+  <packagedElement xmi:type="uml:ExecutionEnvironment" xmi:id="e2" name="Haskell Debugger">
+    <nestedClassifier xmi:type="uml:Artifact" xmi:id="e3" name="haskell-debug-adapter"/>
+    <nestedClassifier xmi:type="uml:Artifact" xmi:id="e4" name="haskell-dap"/>
+    <nestedClassifier xmi:type="uml:Artifact" xmi:id="e5" name="ghci-dap"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:ExecutionEnvironment" xmi:id="e6" name="Debug Adapter Clients">
+    <nestedClassifier xmi:type="uml:Artifact" xmi:id="e7" name="phoityne-vscode (hdx4vsc)"/>
+    <nestedClassifier xmi:type="uml:Artifact" xmi:id="e8" name="hdx4vim"/>
+    <nestedClassifier xmi:type="uml:Artifact" xmi:id="e9" name="hdx4emacs"/>
+    <nestedClassifier xmi:type="uml:Artifact" xmi:id="e10" name="hdx4vs"/>
+    <nestedClassifier xmi:type="uml:Artifact" xmi:id="e11" name="vimspector"/>
+    <nestedClassifier xmi:type="uml:Artifact" xmi:id="e12" name="dap-mode"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r0_r1" client="e3" supplier="e4" name="uses"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r1_r2" client="e3" supplier="e5" name="uses"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r2_r3" client="e8" supplier="e11" name="configures"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r3_r4" client="e9" supplier="e12" name="configures"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r4_r5" client="e7" supplier="e3" name="communicates with"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r5_r6" client="e10" supplier="e3" name="communicates with"/>
+</uml:Model>

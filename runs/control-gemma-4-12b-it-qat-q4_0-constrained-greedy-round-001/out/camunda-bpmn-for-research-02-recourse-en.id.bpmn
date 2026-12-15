@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_1" targetNamespace="http://example.org/bpmn">
+  <bpmn:process id="Process_Regres" name="Regres (Recourse)" isExecutable="false">
+    <bpmn:startEvent id="StartEvent_1" name="Informasi mengenai kemungkinan regres">
+      <bpmn:outgoing>BPMN_Flow_1</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:task id="Task_PeriksaKasus" name="Memeriksa kasus">
+      <bpmn:incoming>BPMN_Flow_1</bpmn:incoming>
+      <bpmn:outgoing>BPMN_Flow_2</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:exclusiveGateway id="Gateway_RegresMungkin" name="Kemungkinan ada?">
+      <bpmn:incoming>BPMN_Flow_2</bpmn:incoming>
+      <bpmn:outgoing>BPMN_Flow_Mungkin</bpmn:outgoing>
+      <bpmn:outgoing>BPMN_Flow_TidakMungkin</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:task id="Task_KirimPermintaan" name="Mengirim permintaan pembayaran kepada tertanggung dan membuat pengingat">
+      <bpmn:incoming>BPMN_Flow_Mungkin</bpmn:incoming>
+      <bpmn:outgoing>BPMN_Flow_TungguUang</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="EndEvent_TutupKasus_TidakMungkin" name="Menutup kasus">
+      <bpmn:incoming>BPMN_Flow_TidakMungkin</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:intermediateCatchEvent id="Event_TerimaUang" name="Menerima uang">
+      <bpmn:incoming>BPMN_Flow_TungguUang</bpmn:incoming>
+      <bpmn:outgoing>BPMN_Flow_CatatUang</bpmn:outgoing>
+      <bpmn:messageEventDefinition id="MessageEventDefinition_1" />
+    </bpmn:intermediateCatchEvent>
+    <bpmn:task id="Task_CatatUang" name="Membuat pencatatan">
+      <bpmn:incoming>BPMN_Flow_CatatUang</bpmn:incoming>
+      <bpmn:outgoing>BPMN_Flow_TutupUang</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="EndEvent_TutupUang" name="Menutup kasus">
+      <bpmn:incoming>BPMN_Flow_TutupUang</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:exclusiveGateway id="Gateway_Setuju" name="Tertanggung setuju?">
+      <bpmn:incoming>BPMN_Flow_TungguUang</bpmn:incoming>
+      <bpmn:outgoing>BPMN_Flow_TidakSetuju</bpmn:outgoing>
+      <bpmn:outgoing>BPMN_Flow_Setuju</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:task id="Task_PeriksaAlasan" name="Memeriksa alasan ketidaksetujuan">
+      <bpmn:incoming>BPMN_Flow_TidakSetuju</bpmn:incoming>
+      <bpmn:outgoing>BPMN_Flow_AlasanBenar</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:exclusiveGateway id="Gateway_AlasanBenar" name="Alasan benar?">
+      <bpmn:incoming>BPMN_Flow_AlasanBenar</bpmn:incoming>
+      <bpmn:outgoing>BPMN_Flow_Benar</bpmn:outgoing>
+      <bpmn:outgoing>BPMN_Flow_Salah</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:endEvent id="EndEvent_TutupAlasanBenar" name="Menutup kasus">
+      <bpmn:incoming>BPMN_Flow_Benar</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:task id="Task_TeruskanAgen" name="Meneruskan kasus ke agen penagihan">
+      <bpmn:incoming>BPMN_Flow_Salah</bpmn:incoming>
+      <bpmn:incoming>BPMN_Flow_BatasWaktu</bpmn:incoming>
+      <bpmn:outgoing>BPMN_Flow_SelesaiAgen</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="EndEvent_Agen" name="Selesai">
+      <bpmn:incoming>BPMN_Flow_SelesaiAgen</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:boundaryEvent id="Event_BatasWaktu" name="Batas waktu tercapai">
+      <bpmn:incoming>BPMN_Flow_TungguUang</bpmn:incoming>
+      <bpmn:outgoing>BPMN_Flow_BatasWaktu</bpmn:outgoing>
+      <bpmn:timerEventDefinition id="TimerEventDefinition_1" />
+    </bpmn:boundaryEvent>
+    <bpmn:sequenceFlow id="BPMN_Flow_1" sourceRef="StartEvent_1" targetRef="Task_PeriksaKasus" />
+    <bpmn:sequenceFlow id="BPMN_Flow_2" sourceRef="Task_PeriksaKasus" targetRef="Gateway_RegresMungkin" />
+    <bpmn:sequenceFlow id="BPMN_Flow_Mungkin" name="Ya" sourceRef="Gateway_RegresMungkin" targetRef="Task_KirimPermintaan" />
+    <bpmn:sequenceFlow id="BPMN_Flow_TidakMungkin" name="Tidak" sourceRef="Gateway_RegresMungkin" targetRef="EndEvent_TutupKasus_TidakMungkin" />
+    <bpmn:sequenceFlow id="BPMN_Flow_TungguUang" sourceRef="Task_KirimPermintaan" targetRef="Event_TerimaUang" />
+    <bpmn:sequenceFlow id="BPMN_Flow_CatatUang" sourceRef="Event_TerimaUang" targetRef="Task_CatatUang" />
+    <bpmn:sequenceFlow id="BPMN_Flow_TutupUang" sourceRef="Task_CatatUang" targetRef="EndEvent_TutupUang" />
+    <bpmn:sequenceFlow id="BPMN_Flow_Setuju" name="Ya" sourceRef="Gateway_Setuju" targetRef="EndEvent_TutupUang" />
+    <bpmn:sequenceFlow id="BPMN_Flow_TidakSetuju" name="Tidak" sourceRef="Gateway_Setuju" targetRef="Task_PeriksaAlasan" />
+    <bpmn:sequenceFlow id="BPMN_Flow_AlasanBenar" sourceRef="Task_PeriksaAlasan" targetRef="Gateway_AlasanBenar" />
+    <bpmn:sequenceFlow id="BPMN_Flow_Benar" name="Ya" sourceRef="Gateway_AlasanBenar" targetRef="EndEvent_TutupAlasanBenar" />
+    <bpmn:sequenceFlow id="BPMN_Flow_Salah" name="Tidak" sourceRef="Gateway_AlasanBenar" targetRef="Task_TeruskanAgen" />
+    <bpmn:sequenceFlow id="BPMN_Flow_SelesaiAgen" sourceRef="Task_TeruskanAgen" targetRef="EndEvent_Agen" />
+    <bpmn:sequenceFlow id="BPMN_Flow_BatasWaktu_Link" sourceRef="Event_BatasWaktu" targetRef="Task_TeruskanAgen" />
+    <bpmn:boundaryEvent id="Event_BatasWaktu_Boundary" name="Batas waktu tercapai" boundaryEventID="Event_BatasWaktu" boundaryEventBorderType="flowAttached">
+      <bpmn:incoming>BPMN_Flow_TungguUang</bpmn:incoming>
+      <bpmn:outgoing>BPMN_Flow_BatasWaktu</bpmn:outgoing>
+    </bpmn:boundaryEvent>
+    <bpmn:sequenceFlow id="BPMN_Flow_TungguUang_Split" sourceRef="Task_KirimPermintaan" targetRef="Gateway_Setuju">
+      <bpmn:multiInstanceLoopCharacteristics>
+        <bpmn:loopCondition>true</bpmn:loopCondition>
+        <bpmn:loopCondition/>
+      </bpmn:multiInstanceLoopCharacteristics>
+    </bpmn:sequenceFlow>
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diagram_1">
+    <bpmndi:BPMNPlane id="Plane_1" bpmnElement="Process_Regres">
+      <bpmndi:BPMNShape id="StartEvent_1_di" bpmnElement="StartEvent_1">
+        <dc:Bounds x="150" y="100" width="34" height="34" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_PeriksaKasus_di" bpmnElement="Task_PeriksaKasus">
+        <dc:Bounds x="240" y="80" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_RegresMungkin_di" bpmnElement="Gateway_RegresMungkin">
+        <dc:Bounds x="405" y="95" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_KirimPermintaan_di" bpmnElement="Task_KirimPermintaan">
+        <dc:Bounds x="520" y="80" width="120" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="EndEvent_TutupKasus_TidakMungkin_di" bpmnElement="EndEvent_TutupKasus_TidakMungkin">
+        <dc:Bounds x="485" y="117" width="40" height="34" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_TerimaUang_di" bpmnElement="Event_TerimaUang">
+        <dc:Bounds x="710" y="100" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_CatatUang_di" bpmnElement="Task_CatatUang">
+        <dc:Bounds x="820" y="80" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="EndEvent_TutupUang_di" bpmnElement="EndEvent_TutupUang">
+        <dc:Bounds x="980" y="117" width="40" height="34" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Setuju_di" bpmnElement="Gateway_Setuju">
+        <dc:Bounds x="685" y="95" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_PeriksaAlasan_di" bpmnElement="Task_PeriksaAlasan">
+        <dc:Bounds x="820" y="200" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_AlasanBenar_di" bpmnElement="Gateway_AlasanBenar">
+        <dc:Bounds x="985" y="215" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="EndEvent_TutupAlasanBenar_di" bpmnElement="EndEvent_TutupAlasanBenar">
+        <dc:Bounds x="1100" y="232" width="40" height="34" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_TeruskanAgen_di" bpmnElement="Task_TeruskanAgen">
+        <dc:Bounds x="1150" y="200" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="EndEvent_Agen_di" bpmnElement="EndEvent_Agen">
+        <dc:Bounds x="1320" y="232" width="40" height="34" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_BatasWaktu_di" bpmnElement="Event_BatasWaktu">
+        <dc:Bounds x="685" y="200" width="40" height="40" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="BPMN_Flow_1_di" bpmnElement="BPMN_Flow_1">
+        <di:waypoint x="184" y="117" />
+        <di:waypoint x="240" y="117" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMN_Flow_2_di" bpmnElement="BPMN_Flow_2">
+        <di:waypoint x="340" y="120" />
+        <di:waypoint x="405" y="120" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMN_Flow_Mungkin_di" bpmnElement="BPMN_Flow_Mungkin">
+        <di:waypoint x="455" y="120" />
+        <di:waypoint x="520" y="120" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMN_Flow_TidakMungkin_di" bpmnElement="BPMN_Flow_TidakMungkin">
+        <di:waypoint x="425" y="145" />
+        <di:waypoint x="485" y="145" />
+        <di:waypoint x="485" y="134" />
+        <di:waypoint x="505" y="134" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMN_Flow_TungguUang_di" bpmnElement="BPMN_Flow_TungguUang">
+        <di:waypoint x="640" y="120" />
+        <di:waypoint x="710" y="120" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMN_Flow_CatatUang_di" bpmnElement="BPMN_Flow_CatatUang">
+        <di:waypoint x="760" y="125" />
+        <di:waypoint x="820" y="125" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMN_Flow_TutupUang_di" bpmnElement="BPMN_Flow_TutupUang">
+        <di:waypoint x="920" y="120" />
+        <di:waypoint x="980" y="120" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMN_Flow_Setuju_di" bpmnElement="BPMN_Flow_Setuju">
+        <di:waypoint x="705" y="145" />
+        <di:waypoint x="705" y="145" />
+        <di:waypoint x="980" y="145" />
+        <di:waypoint x="980" y="134" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMN_Flow_TidakSetuju_di" bpmnElement="BPMN_Flow_TidakSetuju">
+        <di:waypoint x="705" y="170" />
+        <di:waypoint x="705" y="240" />
+        <di:waypoint x="820" y="240" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMN_Flow_AlasanBenar_di" bpmnElement="BPMN_Flow_AlasanBenar">
+        <di:waypoint x="920" y="240" />
+        <di:waypoint x="985" y="240" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMN_Flow_Benar_di" bpmnElement="BPMN_Flow_Benar">
+        <di:waypoint x="1035" y="240" />
+        <di:waypoint x="1100" y="240" />
+        <di:waypoint x="1100" y="254" />
+        <di:waypoint x="1120" y="254" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMN_Flow_Salah_di" bpmnElement="BPMN_Flow_Salah">
+        <di:waypoint x="1035" y="235" />
+        <di:waypoint x="1150" y="235" />
+        <di:waypoint x="1150" y="240" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMN_Flow_SelesaiAgen_di" bpmnElement="BPMN_Flow_SelesaiAgen">
+        <di:waypoint x="1250" y="240" />
+        <di:waypoint x="1320" y="240" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMN_Flow_BatasWaktu_di" bpmnElement="BPMN_Flow_BatasWaktu">
+        <di:waypoint x="720" y="240" />
+        <di:waypoint x="720" y="240" />
+        <di:waypoint x="1150" y="240" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMN_Flow_TungguUang_Split_di" bpmnElement="BPMN_Flow_TungguUang_Split">
+        <di:waypoint x="640" y="120" />
+        <di:waypoint x="685" y="120" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Component" xmi:id="MQTTClient" name="MQTT Client">
+    <ownedPort xmi:type="uml:Port" xmi:id="port1" name="Connection">
+      <ownedConnector xmi:type="uml:Connector" xmi:id="conn1">
+        <source>port1</source>
+        <target>brokerPort</target>
+      </ownedConnector>
+    </ownedPort>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="MQTTBroker" name="MQTT Broker">
+    <ownedPort xmi:type="uml:Port" xmi:id="brokerPort" name="ClientConnection">
+      <ownedConnector xmi:type="uml:Connector" xmi:id="conn1">
+        <source>brokerPort</source>
+        <target>port1</target>
+      </ownedConnector>
+    </ownedPort>
+    <ownedPort xmi:type="uml:Port" xmi:id="brokerPort2" name="PeerConnection">
+      <ownedConnector xmi:type="uml:Connector" xmi:id="conn2">
+        <source>brokerPort2</source>
+        <target>brokerPort2_other</target>
+      </ownedConnector>
+    </ownedPort>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="SiloHost" name="SiloHost">
+    <ownedPort xmi:type="uml:Port" xmi:id="validationPort" name="Validation">
+      <ownedConnector xmi:type="uml:Connector" xmi:id="conn3">
+        <source>validationPort</source>
+        <target>brokerPort</target>
+      </ownedConnector>
+    </ownedPort>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="MQTTBroker_Other" name="MQTT Broker">
+    <ownedPort xmi:type="uml:Port" xmi:id="brokerPort2_other" name="PeerConnection">
+      <ownedConnector xmi:type="uml:Connector" xmi:id="conn2">
+        <source>brokerPort2_other</source>
+        <target>brokerPort2</target>
+      </ownedConnector>
+    </ownedPort>
+  </packagedElement>
+</uml:Model>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="HyperonSystem">
+  <packagedElement xmi:type="uml:Component" xmi:id="comp_libhyperon" name="libhyperon.rlib" xmi:position="-300,100" xmi:size="200,150">
+    <packagedElement xmi:type="uml:Component" xmi:id="comp_common" name="hyperon-common">
+      <uml:Position xmi:position="-350,120" xmi:size="100,100"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="comp_atom" name="hyperon-atom">
+      <uml:Position xmi:position="-200,120" xmi:size="100,100"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="comp_lib" name="lib">
+      <uml:Position xmi:position="-50,120" xmi:size="100,100"/>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="comp_libhyperonc" name="libhyperonc" xmi:position="100,100" xmi:size="150,100">
+    <packagedElement xmi:type="uml:Component" xmi:id="comp_c" name="c">
+      <uml:Position xmi:position="100,110" xmi:size="100,80"/>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="comp_libhyperonpy" name="libhyperonpy" xmi:position="100,300" xmi:size="150,100">
+    <packagedElement xmi:type="uml:Component" xmi:id="comp_pybind11" name="pybind11">
+      <uml:Position xmi:position="100,310" xmi:size="100,80"/>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="comp_hyperon_py" name="hyperon" xmi:position="350,300" xmi:size="150,100">
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="comp_cmake" name="CMake" xmi:position="100,50" xmi:size="150,50">
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="dep1" name="Depends on" source="comp_libhyperonc" target="comp_libhyperon" xmi:position="100,150" xmi:size="200,50">
+    <uml:Position xmi:position="100,150" xmi:size="200,50"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="dep2" name="Calls C API" source="comp_libhyperonpy" target="comp_libhyperonc" xmi:position="100,250" xmi:size="200,50">
+    <uml:Position xmi:position="100,250" xmi:size="200,50"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="dep3" name="Uses as proxy" source="comp_hyperon_py" target="comp_libhyperonpy" xmi:position="350,250" xmi:size="200,50">
+    <uml:Position xmi:position="350,250" xmi:size="200,50"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="dep4" name="Builds" source="comp_cmake" target="comp_libhyperonc" xmi:position="100,70" xmi:size="200,50">
+    <uml:Position xmi:position="100,70" xmi:size="200,50"/>
+  </packagedElement>
+</uml:Model>

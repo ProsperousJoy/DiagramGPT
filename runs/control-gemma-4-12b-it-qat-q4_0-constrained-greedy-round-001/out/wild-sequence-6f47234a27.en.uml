@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Class" xmi:id="Doctor" name="Doctor">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="doc1" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="HealthOffice" name="HealthOffice">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="ho1" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="InfectedPerson" name="InfectedPerson">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="ip1" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ContactPerson" name="ContactPerson">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="cp1" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="seq1" name="IdentityVerificationSequence">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="msg1" name="reportDiagnosis">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" type="uml:Class" xmi:id="Doctor"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" type="uml:Class" xmi:id="HealthOffice"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="msg2" name="issueCredential">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" type="uml:Class" xmi:id="HealthOffice"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" type="uml:Class" xmi:id="InfectedPerson"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="msg3" name="informContact">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" type="uml:Class" xmi:id="InfectedPerson"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" type="uml:Class" xmi:id="ContactPerson"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="msg4" name="requestProof">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" type="uml:Class" xmi:id="ContactPerson"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" type="uml:Class" xmi:id="InfectedPerson"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="msg5" name="provideProof(publicKey)">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" type="uml:Class" xmi:id="InfectedPerson"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" type="uml:Class" xmi:id="ContactPerson"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Lifeline" xmi:id="l1" name="Doctor">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="pos" name="position">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="x" name="x" value="100"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="y" name="y" value="100"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="w" name="w" value="150"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="h" name="h" value="300"/>
+      </ownedAttribute>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Lifeline" xmi:id="l2" name="HealthOffice">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="pos2" name="position">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="x" name="x" value="300"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="y" name="y" value="100"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="w" name="w" value="150"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="h" name="h" value="300"/>
+      </ownedAttribute>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Lifeline" xmi:id="l3" name="InfectedPerson">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="pos3" name="position">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="x" name="x" value="500"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="y" name="y" value="100"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="w" name="w" value="150"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="h" name="h" value="300"/>
+      </ownedAttribute>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Lifeline" xmi:id="l4" name="ContactPerson">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="pos4" name="position">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="x" name="x" value="750"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="y" name="y" value="100"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="w" name="w" value="150"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="h" name="h" value="300"/>
+      </ownedAttribute>
+    </ownedAttribute>
+  </packagedElement>
+</uml:Model>

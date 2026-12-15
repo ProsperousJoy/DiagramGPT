@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="MQTT_System">
+  <packagedElement xmi:type="uml:Component" xmi:id="MQTT_Client" name="Klien MQTT">
+    <ownedInterface xmi:type="uml:Interface" xmi:id="MQTT_Client_Interface" name="MQTT_Client_Interface"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="SiloHost" name="SiloHost">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="validate" name="validateConnection"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="validateSubscription" name="validateSubscription"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="validatePublish" name="validatePublish"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="MQTT_Broker" name="Broker MQTT">
+    <ownedInterface xmi:type="uml:Interface" xmi:id="Broker_Interface" name="Broker_Interface"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="conn_client_broker" name="Terhubung">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source">
+      <reference xmi:id="MQTT_Client"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target">
+      <reference xmi:id="MQTT_Broker"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="validation_dep" name="Validasi">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="supplier" name="supplier">
+      <reference xmi:id="SiloHost"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="client" name="client">
+      <reference xmi:id="MQTT_Broker"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="broker_to_broker" name="Teruskan Pesan">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source">
+      <reference xmi:id="MQTT_Broker"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target">
+      <reference xmi:id="MQTT_Broker"/>
+    </ownedAttribute>
+  </packagedElement>
+</uml:Model>

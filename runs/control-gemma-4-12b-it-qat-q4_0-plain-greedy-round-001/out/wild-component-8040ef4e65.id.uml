@@ -1,0 +1,37 @@
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="Manajemen Log">
+  <packagedElement xmi:type="uml:Package" xmi:id="package_log" name="Manajemen Log">
+    <packagedElement xmi:type="uml:Component" xmi:id="comp_docker" name="docker image">
+      <ownedPort xmi:type="uml:Port" xmi:id="port_docker_out" name="log_output"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="comp_fluentd" name="fluentd">
+      <ownedPort xmi:type="uml:Port" xmi:id="port_fluentd_in" name="input"/>
+      <ownedPort xmi:type="uml:Port" xmi:id="port_fluentd_out" name="output"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="comp_influxdb" name="influxdb">
+      <ownedPort xmi:type="uml:Port" xmi:id="port_influxdb_in" name="storage"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="comp_grafana" name="Grafana">
+      <ownedPort xmi:type="uml:Port" xmi:id="port_grafana_in" name="query"/>
+      <ownedPort xmi:type="uml:Port" xmi:id="port_grafana_ui" name="ui_access"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="comp_admin" name="admin-panel">
+      <ownedPort xmi:type="uml:Port" xmi:id="port_admin_out" name="access"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Connector" xmi:id="conn1" name="teruskan">
+      <memberEnd xmi:type="uml:PortOperation" xmi:id="op1" supplier="port_docker_out"/>
+      <memberEnd xmi:type="uml:PortOperation" xmi:id="op2" target="port_fluentd_in"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Connector" xmi:id="conn2" name="simpan">
+      <memberEnd xmi:type="uml:PortOperation" xmi:id="op3" supplier="port_fluentd_out"/>
+      <memberEnd xmi:type="uml:PortOperation" xmi:id="op4" target="port_influxdb_in"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Connector" xmi:id="conn3" name="konfigurasi">
+      <memberEnd xmi:type="uml:PortOperation" xmi:id="op5" supplier="port_influxdb_in"/>
+      <memberEnd xmi:type="uml:PortOperation" xmi:id="op6" target="port_grafana_in"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Connector" xmi:id="conn4" name="akses">
+      <memberEnd xmi:type="uml:PortOperation" xmi:id="op7" supplier="port_admin_out"/>
+      <memberEnd xmi:type="uml:PortOperation" xmi:id="op8" target="port_grafana_ui"/>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

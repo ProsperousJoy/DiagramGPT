@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_1" targetNamespace="http://example.org/bpmn">
+  <bpmn:process id="Process_1" name="Recourse" isExecutable="false">
+    <bpmn:startEvent id="StartEvent_1" name="Insurant identified">
+      <bpmn:outgoing>Flow_1</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:task id="Task_GetInfo" name="Get information about possible subrogation">
+      <bpmn:incoming>Flow_1</bpmn:incoming>
+      <bpmn:outgoing>Flow_2</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="Task_CheckPossibility" name="Check if possibility is really there">
+      <bpmn:incoming>Flow_2</bpmn:incoming>
+      <bpmn:outgoing>Flow_3</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:exclusiveGateway id="Gateway_RecoursePossible" name="Recourse possible?">
+      <bpmn:incoming>Flow_3</bpmn:incoming>
+      <bpmn:outgoing>Flow_Possible</bpmn:outgoing>
+      <bpmn:outgoing>Flow_NotPossible</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:task id="Task_SendRequest" name="Send request for payment to insurant">
+      <bpmn:incoming>Flow_Possible</bpmn:incoming>
+      <bpmn:outgoing>Flow_4</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="Task_Reminder" name="Make a reminder">
+      <bpmn:incoming>Flow_4</bpmn:incoming>
+      <bpmn:outgoing>Flow_5</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="Task_CloseCase_NoRecourse" name="Close the case">
+      <bpmn:incoming>Flow_NotPossible</bpmn:incoming>
+      <bpmn:outgoing>Flow_End1</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="EndEvent_1" name="Case Closed">
+      <bpmn:incoming>Flow_End1</bpmn:incoming>
+      <bpmn:incoming>Flow_End2</bpmn:incoming>
+      <bpmn:incoming>Flow_End3</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:task id="Task_Booking" name="Make a booking">
+      <bpmn:incoming>Flow_5</bpmn:incoming>
+      <bpmn:outgoing>Flow_6</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="Task_CloseCase_Paid" name="Close the case">
+      <bpmn:incoming>Flow_6</bpmn:incoming>
+      <bpmn:outgoing>Flow_End2</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:intermediateCatchEvent id="Event_ReceiveMoney" name="Receive money">
+      <bpmn:incoming>Flow_5</bpmn:incoming>
+      <bpmn:outgoing>Flow_7</bpmn:outgoing>
+    </bpmn:intermediateCatchEvent>
+    <bpmn:task id="Task_CheckReasoning" name="Check the reasoning of disagreement">
+      <bpmn:incoming>Flow_8</bpmn:incoming>
+      <bpmn:outgoing>Flow_9</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:exclusiveGateway id="Gateway_Reasoning" name="Insurant right?">
+      <bpmn:incoming>Flow_9</bpmn:incoming>
+      <bpmn:outgoing>Flow_Right</bpmn:outgoing>
+      <bpmn:outgoing>Flow_Wrong</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:task id="Task_ForwardCollection" name="Forward the case to a collection agency">
+      <bpmn:incoming>Flow_Wrong</bpmn:incoming>
+      <bpmn:incoming>Flow_Deadline</bpmn:incoming>
+      <bpmn:outgoing>Flow_End3</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="Task_CloseCase_Right" name="Close the case">
+      <bpmn:incoming>Flow_Right</bpmn:incoming>
+      <bpmn:outgoing>Flow_End3</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:intermediateThrowEvent id="Event_Deadline" name="Deadline reached">
+      <bpmn:incoming>Flow_5</bpmn:incoming>
+      <bpmn:outgoing>Flow_Deadline</bpmn:outgoing>
+    </bpmn:intermediateThrowEvent>
+    <bpmn:sequenceFlow id="Flow_1" sourceRef="StartEvent_1" targetRef="Task_GetInfo" />
+    <bpmn:sequenceFlow id="Flow_2" sourceRef="Task_GetInfo" targetRef="Task_CheckPossibility" />
+    <bpmn:sequenceFlow id="Flow_3" sourceRef="Task_CheckPossibility" targetRef="Gateway_RecoursePossible" />
+    <bpmn:sequenceFlow id="Flow_Possible" name="Yes" sourceRef="Gateway_RecoursePossible" targetRef="Task_SendRequest" />
+    <bpmn:sequenceFlow id="Flow_NotPossible" name="No" sourceRef="Gateway_RecoursePossible" targetRef="Task_CloseCase_NoRecourse" />
+    <bpmn:sequenceFlow id="Flow_4" sourceRef="Task_SendRequest" targetRef="Task_Reminder" />
+    <bpmn:sequenceFlow id="Flow_5" sourceRef="Task_Reminder" targetRef="Event_ReceiveMoney" />
+    <bpmn:sequenceFlow id="Flow_5_alt" sourceRef="Task_Reminder" targetRef="Event_Deadline" />
+    <bpmn:sequenceFlow id="Flow_6" sourceRef="Task_Booking" targetRef="Task_CloseCase_Paid" />
+    <bpmn:sequenceFlow id="Flow_7" sourceRef="Event_ReceiveMoney" targetRef="Task_Booking" />
+    <bpmn:sequenceFlow id="Flow_8" sourceRef="Event_ReceiveMoney" targetRef="Task_CheckReasoning" />
+    <bpmn:sequenceFlow id="Flow_9" sourceRef="Task_CheckReasoning" targetRef="Gateway_Reasoning" />
+    <bpmn:sequenceFlow id="Flow_Right" name="Yes" sourceRef="Gateway_Reasoning" targetRef="Task_CloseCase_Right" />
+    <bpmn:sequenceFlow id="Flow_Wrong" name="No" sourceRef="Gateway_Reasoning" targetRef="Task_ForwardCollection" />
+    <bpmn:sequenceFlow id="Flow_End1" sourceRef="Task_CloseCase_NoRecourse" targetRef="EndEvent_1" />
+    <bpmn:sequenceFlow id="Flow_End2" sourceRef="Task_CloseCase_Paid" targetRef="EndEvent_1" />
+    <bpmn:sequenceFlow id="Flow_End3" sourceRef="Task_CloseCase_Right" targetRef="EndEvent_1" />
+    <bpmn:sequenceFlow id="Flow_End3_2" sourceRef="Task_ForwardCollection" targetRef="EndEvent_1" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diagram_1">
+    <bpmndi:BPMNPlane id="Plane_1" bpmnElement="Process_1">
+      <bpmndi:BPMNShape bpmnElement="StartEvent_1"DELETE="true"><dc:Bounds x="150" y="100" width="36" height="36"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="Task_GetInfo"DELETE="true"><dc:Bounds x="240" y="80" width="100" height="80"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="Task_CheckPossibility"DELETE="true"><dc:Bounds x="400" y="80" width="100" height="80"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="Gateway_RecoursePossible"DELETE="true"><dc:Bounds x="560" y="95" width="50" height="50"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="Task_SendRequest"DELETE="true"><dc:Bounds x="680" y="80" width="100" height="80"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="Task_Reminder"DELETE="true"><dc:Bounds x="840" y="80" width="100" height="80"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="Task_CloseCase_NoRecourse"DELETE="true"><dc:Bounds x="680" y="200" width="100" height="80"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="EndEvent_1"DELETE="true"><dc:Bounds x="150" y="210" width="36" height="36"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="Task_Booking"DELETE="true"><dc:Bounds x="1000" y="80" width="100" height="80"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="Task_CloseCase_Paid"DELETE="true"><dc:Bounds x="1200" y="80" width="100" height="80"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="Event_ReceiveMoney"DELETE="true"><dc:Bounds x="950" y="100" width="36" height="36"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="Task_CheckReasoning"DELETE="true"><dc:Bounds x="1100" y="100" width="100" height="80"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="Gateway_Reasoning"DELETE="true"><dc:Bounds x="1260" y="115" width="50" height="50"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="Task_ForwardCollection"DELETE="true"><dc:Bounds x="1400" y="200" width="100" height="80"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="Task_CloseCase_Right"DELETE="true"><dc:Bounds x="1400" y="80" width="100" height="80"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="Event_Deadline"DELETE="true"><dc:Bounds x="950" y="200" width="36" height="36"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge bpmnElement="Flow_1"><di:waypoint x="186" y="118" /><di:waypoint x="240" y="118" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="Flow_2"><di:waypoint x="340" y="120" /><di:waypoint x="400" y="120" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="Flow_3"><di:waypoint x="500" y="120" /><di:waypoint x="560" y="120" /><di:waypoint x="585" y="120" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="Flow_Possible"><di:waypoint x="610" y="120" /><di:waypoint x="630" y="120" /><di:waypoint x="630" y="120" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="Flow_NotPossible"><di:waypoint x="585" y="145" /><di:waypoint x="585" y="240" /><di:waypoint x="680" y="240" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="Flow_4"><di:waypoint x="780" y="120" /><di:waypoint x="840" y="120" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="Flow_5"><di:waypoint x="940" y="120" /><di:waypoint x="950" y="120" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="Flow_5_alt"><di:waypoint x="940" y="120" /><di:waypoint x="950" y="120" /><di:waypoint x="950" y="200" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="Flow_6"><di:waypoint x="1100" y="120" /><di:waypoint x="1200" y="120" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="Flow_7"><di:waypoint x="968" y="118" /><di:waypoint x="1000" y="118" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="Flow_8"><di:waypoint x="968" y="118" /><di:waypoint x="1100" y="118" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="Flow_9"><di:waypoint x="1200" y="140" /><di:waypoint x="1260" y="140" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="Flow_Right"><di:waypoint x="1285" y="140" /><di:waypoint x="1285" y="120" /><di:waypoint x="1400" y="120" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="Flow_Wrong"><di:waypoint x="1310" y="165" /><di:waypoint x="1310" y="240" /><di:waypoint x="1400" y="240" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="Flow_End1"><di:waypoint x="780" y="240" /><di:waypoint x="186" y="240" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="Flow_End2"><di:waypoint x="1300" y="120" /><di:waypoint x="150" y="120" /><di:waypoint x="150" y="210" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="Flow_End3"><di:waypoint x="1500" y="240" /><di:waypoint x="186" y="240" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="Flow_End3_2"><di:waypoint x="1450" y="240" /><di:waypoint x="186" y="240" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="Flow_Deadline"><di:waypoint x="968" y="218" /><di:waypoint x="1400" y="218" /><di:waypoint x="1400" y="240" /></bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Package" xmi:id="package_calendar" name="CalendarSystem">
+    <packagedElement xmi:type="uml:Actor" xmi:id="actor_user" name="Pengguna">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_user_name" name="name">
+        <attribute>Pengguna</attribute>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc_view_calendar" name="Mengakses Kalender">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_uc1_desc" name="description">
+        <attribute>Melihat acara yang ada di kalender</attribute>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc_create_event" name="Membuat Acara">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_uc2_desc" name="description">
+        <attribute>Membuat acara baru dengan judul, deskripsi, cap waktu, dan durasi</attribute>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc_delete_event" name="Menghapus Acara">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_uc4_desc" name="description">
+        <attribute>Menghapus acara dari kalender</attribute>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc1" name="Access">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" type="uml:Actor" value="actor_user"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" type="uml:UseCase" value="uc_view_calendar"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc2" name="Create">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" type="uml:Actor" value="actor_user"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" type="uml:UseCase" value="uc_create_event"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc3" name="Delete">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="source" type="uml:Actor" value="actor_user"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="target" type="uml:UseCase" value="uc_delete_event"/>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

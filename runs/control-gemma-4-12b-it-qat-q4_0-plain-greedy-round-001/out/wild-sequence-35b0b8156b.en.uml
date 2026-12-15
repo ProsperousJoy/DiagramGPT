@@ -1,0 +1,84 @@
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="OAuth2.1Protocol">
+  <packagedElement xmi:type="uml:Class" xmi:id="Client" name="Client">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="c1" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ResourceOwner" name="Resource Owner">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="ro1" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AuthorizationServer" name="Authorization Server">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="as1" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ResourceServer" name="Resource Server">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rs1" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="SequenceDiagram" name="OAuth 2.1 Protocol Flow">
+    <ownedChild xmi:type="uml:Lifeline" xmi:id="L1" name="Client">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="p1" name="baseClass">
+        <reference xmi:idref="Client"/>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Lifeline" xmi:id="L2" name="Resource Owner">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="p2" name="baseClass">
+        <reference xmi:idref="ResourceOwner"/>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Lifeline" xmi:id="L3" name="Authorization Server">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="p3" name="baseClass">
+        <reference xmi:idref="AuthorizationServer"/>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Lifeline" xmi:id="L4" name="Resource Server">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="p4" name="baseClass">
+        <reference xmi:idref="ResourceServer"/>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="m1" name="Request authorization">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="s1" name="source">
+        <reference xmi:idref="L1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="t1" name="target">
+        <reference xmi:idref="L2"/>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="m2" name="Grant authorization (Authorization Grant)">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="s2" name="source">
+        <reference xmi:idref="L2"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="t2" name="target">
+        <reference xmi:idref="L1"/>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="m3" name="Request access token (Auth Grant)">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="s3" name="source">
+        <reference xmi:idref="L1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="t3" name="target">
+        <reference xmi:idref="L3"/>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="m4" name="Issue access token">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="s4" name="source">
+        <reference xmi:idref="L3"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="t4" name="target">
+        <reference xmi:idref="L1"/>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="m5" name="Request protected resource (Access Token)">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="s5" name="source">
+        <reference xmi:idref="L1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="t5" name="target">
+        <reference xmi:idref="L4"/>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="m6" name="Serve requested information">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="s6" name="source">
+        <reference xmi:idref="L4"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="t6" name="target">
+        <reference xmi:idref="L1"/>
+      </ownedAttribute>
+    </ownedChild>
+  </ownedChild>
+</uml:Model>

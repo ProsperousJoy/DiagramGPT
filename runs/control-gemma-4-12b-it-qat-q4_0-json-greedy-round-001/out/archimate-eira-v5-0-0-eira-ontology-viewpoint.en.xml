@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<model xmlns="http://www.opengroup.org/xsd/archimate/3.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="id-model">
+  <name xml:lang="en">EIRA v5.0.0: EIRA Ontology viewpoint</name>
+  <elements>
+    <element identifier="e1" xsi:type="BusinessFunction">
+      <name xml:lang="en">Analysis of a target digital public solution</name>
+    </element>
+    <element identifier="e2" xsi:type="BusinessFunction">
+      <name xml:lang="en">Interoperability Dimension</name>
+    </element>
+    <element identifier="e3" xsi:type="Requirement">
+      <name xml:lang="en">EIRA Architecture Building Blocks</name>
+    </element>
+    <element identifier="e4" xsi:type="Representation">
+      <name xml:lang="en">EIRA View</name>
+    </element>
+    <element identifier="e5" xsi:type="Value">
+      <name xml:lang="en">EIF Interoperability Level</name>
+    </element>
+    <element identifier="e6" xsi:type="Representation">
+      <name xml:lang="en">EIRA Viewpoint</name>
+    </element>
+    <element identifier="e7" xsi:type="Capability">
+      <name xml:lang="en">Key Interoperability Enabler</name>
+    </element>
+    <element identifier="e8" xsi:type="Capability">
+      <name xml:lang="en">Architecture Building Block</name>
+    </element>
+    <element identifier="e9" xsi:type="Requirement">
+      <name xml:lang="en">Detail - level Architecture Requirement</name>
+    </element>
+    <element identifier="e10" xsi:type="Requirement">
+      <name xml:lang="en">Interoperability Requirement</name>
+    </element>
+    <element identifier="e11" xsi:type="Grouping">
+      <name xml:lang="en">Interoperability Aspects</name>
+    </element>
+    <element identifier="e12" xsi:type="Principle">
+      <name xml:lang="en">Architecture Principle</name>
+    </element>
+    <element identifier="e13" xsi:type="Principle">
+      <name xml:lang="en">EIF Principle</name>
+    </element>
+    <element identifier="e14" xsi:type="Principle">
+      <name xml:lang="en">European Library of Architecture Principle</name>
+    </element>
+    <element identifier="e15" xsi:type="BusinessProcess">
+      <name xml:lang="en">Solution design of a target digital public service / Documentation of an existing digital public service</name>
+    </element>
+    <element identifier="e16" xsi:type="ApplicationComponent">
+      <name xml:lang="en">EIRA Solution Building Block</name>
+    </element>
+    <element identifier="e17" xsi:type="ApplicationInterface">
+      <name xml:lang="en">Interoperability Specification</name>
+    </element>
+    <element identifier="e18" xsi:type="ApplicationComponent">
+      <name xml:lang="en">Solution Building Block</name>
+    </element>
+    <element identifier="e19" xsi:type="ApplicationComponent">
+      <name xml:lang="en">Digital Solution</name>
+    </element>
+    <element identifier="e20" xsi:type="ApplicationComponent">
+      <name xml:lang="en">Interoperable Digital Solution</name>
+    </element>
+    <element identifier="e21" xsi:type="ApplicationInterface">
+      <name xml:lang="en">Solution Specification</name>
+    </element>
+    <element identifier="e22" xsi:type="Artifact">
+      <name xml:lang="en">EIRA Library of Interoperability Specifications</name>
+    </element>
+  </elements>
+  <relationships>
+    <relationship identifier="r0_r1" source="e1" target="e2" xsi:type="Aggregation"/>
+    <relationship identifier="r1_r2" source="e2" target="e3" xsi:type="Association" isDirected="true"/>
+    <relationship identifier="r2_r3" source="e3" target="e4" xsi:type="Composition"/>
+    <relationship identifier="r3_r4" source="e4" target="e5" xsi:type="Association" isDirected="true"/>
+    <relationship identifier="r4_r5" source="e4" target="e6" xsi:type="Aggregation"/>
+    <relationship identifier="r5_r6" source="e3" target="e7" xsi:type="Specialization"/>
+    <relationship identifier="r6_r7" source="e3" target="e8" xsi:type="Specialization"/>
+    <relationship identifier="r7_r8" source="e8" target="e9" xsi:type="Association" isDirected="true"/>
+    <relationship identifier="r8_r9" source="e9" target="e10" xsi:type="Specialization"/>
+    <relationship identifier="r9_r10" source="e10" target="e11" xsi:type="Aggregation"/>
+    <relationship identifier="r10_r11" source="e12" target="e1" xsi:type="Influence"/>
+    <relationship identifier="r11_r12" source="e12" target="e13" xsi:type="Specialization"/>
+    <relationship identifier="r12_r13" source="e12" target="e14" xsi:type="Aggregation"/>
+    <relationship identifier="r13_r14" source="e12" target="e15" xsi:type="Influence"/>
+    <relationship identifier="r14_r15" source="e15" target="e16" xsi:type="Composition"/>
+    <relationship identifier="r15_r16" source="e16" target="e17" xsi:type="Realization"/>
+    <relationship identifier="r16_r17" source="e16" target="e18" xsi:type="Specialization"/>
+    <relationship identifier="r17_r18" source="e18" target="e19" xsi:type="Composition"/>
+    <relationship identifier="r18_r19" source="e19" target="e20" xsi:type="Realization"/>
+    <relationship identifier="r19_r20" source="e18" target="e21" xsi:type="Realization"/>
+    <relationship identifier="r20_r21" source="e21" target="e17" xsi:type="Specialization"/>
+    <relationship identifier="r21_r22" source="e21" target="e22" xsi:type="Aggregation"/>
+  </relationships>
+  <views>
+    <diagrams>
+      <view identifier="id-view" xsi:type="Diagram">
+        <name xml:lang="en">EIRA v5.0.0: EIRA Ontology viewpoint</name>
+        <node identifier="n-e1" x="270" y="80" w="140" h="60" elementRef="e1" xsi:type="Element"/>
+        <node identifier="n-e2" x="460" y="80" w="140" h="60" elementRef="e2" xsi:type="Element"/>
+        <node identifier="n-e3" x="650" y="80" w="140" h="60" elementRef="e3" xsi:type="Element"/>
+        <node identifier="n-e4" x="840" y="80" w="140" h="60" elementRef="e4" xsi:type="Element"/>
+        <node identifier="n-e5" x="1030" y="80" w="140" h="60" elementRef="e5" xsi:type="Element"/>
+        <node identifier="n-e6" x="1030" y="190" w="140" h="60" elementRef="e6" xsi:type="Element"/>
+        <node identifier="n-e7" x="840" y="190" w="140" h="60" elementRef="e7" xsi:type="Element"/>
+        <node identifier="n-e8" x="840" y="300" w="140" h="60" elementRef="e8" xsi:type="Element"/>
+        <node identifier="n-e9" x="1030" y="300" w="140" h="60" elementRef="e9" xsi:type="Element"/>
+        <node identifier="n-e10" x="1220" y="80" w="140" h="60" elementRef="e10" xsi:type="Element"/>
+        <node identifier="n-e11" x="1410" y="80" w="140" h="60" elementRef="e11" xsi:type="Element"/>
+        <node identifier="n-e12" x="80" y="80" w="140" h="60" elementRef="e12" xsi:type="Element"/>
+        <node identifier="n-e13" x="270" y="190" w="140" h="60" elementRef="e13" xsi:type="Element"/>
+        <node identifier="n-e14" x="270" y="300" w="140" h="60" elementRef="e14" xsi:type="Element"/>
+        <node identifier="n-e15" x="270" y="410" w="140" h="60" elementRef="e15" xsi:type="Element"/>
+        <node identifier="n-e16" x="460" y="190" w="140" h="60" elementRef="e16" xsi:type="Element"/>
+        <node identifier="n-e17" x="1030" y="410" w="140" h="60" elementRef="e17" xsi:type="Element"/>
+        <node identifier="n-e18" x="650" y="190" w="140" h="60" elementRef="e18" xsi:type="Element"/>
+        <node identifier="n-e19" x="840" y="410" w="140" h="60" elementRef="e19" xsi:type="Element"/>
+        <node identifier="n-e20" x="1030" y="520" w="140" h="60" elementRef="e20" xsi:type="Element"/>
+        <node identifier="n-e21" x="840" y="520" w="140" h="60" elementRef="e21" xsi:type="Element"/>
+        <node identifier="n-e22" x="1030" y="630" w="140" h="60" elementRef="e22" xsi:type="Element"/>
+        <connection identifier="c-r0_r1" relationshipRef="r0_r1" xsi:type="Relationship" source="n-e1" target="n-e2"/>
+        <connection identifier="c-r1_r2" relationshipRef="r1_r2" xsi:type="Relationship" source="n-e2" target="n-e3"/>
+        <connection identifier="c-r2_r3" relationshipRef="r2_r3" xsi:type="Relationship" source="n-e3" target="n-e4"/>
+        <connection identifier="c-r3_r4" relationshipRef="r3_r4" xsi:type="Relationship" source="n-e4" target="n-e5"/>
+        <connection identifier="c-r4_r5" relationshipRef="r4_r5" xsi:type="Relationship" source="n-e4" target="n-e6"/>
+        <connection identifier="c-r5_r6" relationshipRef="r5_r6" xsi:type="Relationship" source="n-e3" target="n-e7"/>
+        <connection identifier="c-r6_r7" relationshipRef="r6_r7" xsi:type="Relationship" source="n-e3" target="n-e8"/>
+        <connection identifier="c-r7_r8" relationshipRef="r7_r8" xsi:type="Relationship" source="n-e8" target="n-e9"/>
+        <connection identifier="c-r8_r9" relationshipRef="r8_r9" xsi:type="Relationship" source="n-e9" target="n-e10"/>
+        <connection identifier="c-r9_r10" relationshipRef="r9_r10" xsi:type="Relationship" source="n-e10" target="n-e11"/>
+        <connection identifier="c-r10_r11" relationshipRef="r10_r11" xsi:type="Relationship" source="n-e12" target="n-e1"/>
+        <connection identifier="c-r11_r12" relationshipRef="r11_r12" xsi:type="Relationship" source="n-e12" target="n-e13"/>
+        <connection identifier="c-r12_r13" relationshipRef="r12_r13" xsi:type="Relationship" source="n-e12" target="n-e14"/>
+        <connection identifier="c-r13_r14" relationshipRef="r13_r14" xsi:type="Relationship" source="n-e12" target="n-e15"/>
+        <connection identifier="c-r14_r15" relationshipRef="r14_r15" xsi:type="Relationship" source="n-e15" target="n-e16"/>
+        <connection identifier="c-r15_r16" relationshipRef="r15_r16" xsi:type="Relationship" source="n-e16" target="n-e17"/>
+        <connection identifier="c-r16_r17" relationshipRef="r16_r17" xsi:type="Relationship" source="n-e16" target="n-e18"/>
+        <connection identifier="c-r17_r18" relationshipRef="r17_r18" xsi:type="Relationship" source="n-e18" target="n-e19"/>
+        <connection identifier="c-r18_r19" relationshipRef="r18_r19" xsi:type="Relationship" source="n-e19" target="n-e20"/>
+        <connection identifier="c-r19_r20" relationshipRef="r19_r20" xsi:type="Relationship" source="n-e18" target="n-e21"/>
+        <connection identifier="c-r20_r21" relationshipRef="r20_r21" xsi:type="Relationship" source="n-e21" target="n-e17"/>
+        <connection identifier="c-r21_r22" relationshipRef="r21_r22" xsi:type="Relationship" source="n-e21" target="n-e22"/>
+      </view>
+    </diagrams>
+  </views>
+</model>

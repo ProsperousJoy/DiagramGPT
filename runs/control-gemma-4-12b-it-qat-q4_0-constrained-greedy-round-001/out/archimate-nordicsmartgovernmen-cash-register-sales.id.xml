@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model xmlns="http://www.opengroup.org/xsd/archimate/3.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="id-model">
+  <name xml:lang="en">Cash Register Transaction Architecture</name>
+  <elements>
+    <element identifier="e-cash-reg" xsi:type="Equipment">
+      <name xml:lang="en">Mesin Kasir</name>
+    </element>
+    <element identifier="e-saf-t" xsi:type="Requirement">
+      <name xml:lang="en">SAF-T Cash register</name>
+    </element>
+    <element identifier="e-xbrl" xsi:type="Requirement">
+      <name xml:lang="en">XBRL</name>
+    </element>
+    <element identifier="e-journal" xsi:type="DataObject">
+      <name xml:lang="en">Jurnal Transaksi Register Kas</name>
+    </element>
+    <element identifier="e-erp" xsi:type="ApplicationComponent">
+      <name xml:lang="en">Sistem ERP</name>
+    </element>
+    <element identifier="e-central-comp" xsi:type="ApplicationComponent">
+      <name xml:lang="en">Komponen Aplikasi Pusat</name>
+    </element>
+    <element identifier="e-cash-sales-report" xsi:type="ApplicationService">
+      <name xml:lang="en">cash sales report</name>
+    </element>
+    <element identifier="e-track-trans" xsi:type="ApplicationFunction">
+      <name xml:lang="en">Melacak, Menyimpan, &amp; Mengagregasi Jurnal</name>
+    </element>
+  </elements>
+  <relationships>
+    <relationship identifier="r1" source="e-saf-t" target="e-journal" xsi:type="Realization"/>
+    <relationship identifier="r2" source="e-xbrl" target="e-journal" xsi:type="Realization"/>
+    <relationship identifier="r3" source="e-cash-reg" target="e-journal" xsi:type="Access"/>
+    <relationship identifier="r4" source="e-erp" target="e-track-trans" xsi:type="Composition"/>
+    <relationship identifier="r5" source="e-track-trans" target="e-journal" xsi:type="Access"/>
+    <relationship identifier="r6" source="e-track-trans" target="e-cash-sales-report" xsi:type="Serving"/>
+    <relationship identifier="r7" source="e-central-comp" target="e-cash-reg" xsi:type="Association"/>
+    <relationship identifier="r8" source="e-central-comp" target="e-cash-sales-report" xsi:type="Serving"/>
+    <relationship identifier="r9" source="e-erp" target="e-central-comp" xsi:type="Association"/>
+  </relationships>
+  <views>
+    <diagrams>
+      <view identifier="v1" xsi:type="Diagram">
+        <name xml:lang="en">Cash Register Transaction View</name>
+        <node identifier="n1" elementRef="e-saf-t" xsi:type="Element" x="100" y="100" w="150" h="50"/>
+        <node identifier="n2" elementRef="e-xbrl" xsi:type="Element" x="100" y="180" w="150" h="50"/>
+        <node identifier="n3" elementRef="e-journal" xsi:type="Element" x="350" y="130" w="150" h="50"/>
+        <node identifier="n4" elementRef="e-cash-reg" xsi:type="Element" x="100" y="300" w="150" h="50"/>
+        <node identifier="n5" elementRef="e-erp" xsi:type="Element" x="600" y="100" w="150" h="80"/>
+        <node identifier="n6" elementRef="e-track-trans" xsi:type="Element" x="600" y="250" w="150" h="80"/>
+        <node identifier="n7" elementRef="e-cash-sales-report" xsi:type="Element" x="850" y="250" w="150" h="80"/>
+        <node identifier="n8" elementRef="e-central-comp" xsi:type="Element" x="450" y="300" w="150" h="80"/>
+        
+        <connection identifier="c1" relationshipRef="r1" xsi:type="Relationship" source="n1" target="n3"/>
+        <connection identifier="c2" relationshipRef="r2" xsi:type="Relationship" source="n2" target="n3"/>
+        <connection identifier="c3" relationshipRef="r3" xsi:type="Relationship" source="n4" target="n3"/>
+        <connection identifier="c4" relationshipRef="r4" xsi:type="Relationship" source="n5" target="n6"/>
+        <connection identifier="c5" relationshipRef="r5" xsi:type="Relationship" source="n6" target="n3"/>
+        <connection identifier="c6" relationshipRef="r6" xsi:type="Relationship" source="n6" target="n7"/>
+        <connection identifier="c7" relationshipRef="r7" xsi:type="Relationship" source="n8" target="n4"/>
+        <connection identifier="c8" relationshipRef="r8" xsi:type="Relationship" source="n8" target="n7"/>
+        <connection identifier="c9" relationshipRef="r9" xsi:type="Relationship" source="n5" target="n8"/>
+      </view>
+    </diagrams>
+  </views>
+</model>

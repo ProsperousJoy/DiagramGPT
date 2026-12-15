@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" name="trueagi-io/hyperon-experimental: doc/structure.plantuml" xmi:version="20131001" xmi:id="model">
+  <packagedElement xmi:type="uml:Component" xmi:id="e1" name="libhyperon.rlib">
+    <nestedClassifier xmi:type="uml:Component" xmi:id="e2" name="hyperon-common"/>
+    <nestedClassifier xmi:type="uml:Component" xmi:id="e3" name="hyperon-atom"/>
+    <nestedClassifier xmi:type="uml:Component" xmi:id="e4" name="lib"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="e5" name="libhyperonc"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="e6" name="libhyperonpy"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="e7" name="hyperon"/>
+  <packagedElement xmi:type="uml:Artifact" xmi:id="e8" name="Cargo"/>
+  <packagedElement xmi:type="uml:Artifact" xmi:id="e9" name="cbindgen"/>
+  <packagedElement xmi:type="uml:Artifact" xmi:id="e10" name="CMake"/>
+  <packagedElement xmi:type="uml:Artifact" xmi:id="e11" name="pybind11"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r0_r1" client="e1" supplier="e2" name="contains"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r1_r2" client="e1" supplier="e3" name="contains"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r2_r3" client="e1" supplier="e4" name="contains"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r3_r4" client="e5" supplier="e1" name="depends on"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r4_r5" client="e6" supplier="e5" name="depends on"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r5_r6" client="e7" supplier="e6" name="uses as proxy"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r6_r7" client="e8" supplier="e1" name="builds"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r7_r8" client="e8" supplier="e5" name="builds"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r8_r9" client="e9" supplier="e5" name="generates headers for"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r9_r10" client="e10" supplier="e5" name="builds"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r10_r11" client="e11" supplier="e6" name="used by"/>
+</uml:Model>

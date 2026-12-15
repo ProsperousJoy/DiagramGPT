@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="Haskell Debug Adapter Deployment">
+  <packagedElement xmi:type="uml:DeploymentDiagram" xmi:id="deploymentDiagram" name="Haskell Debug Adapter Deployment">
+    <ownedElement xmi:type="uml:Node" xmi:id="node_haskell_debugger" name="Haskell Debugger">
+      <ownedElement xmi:type="uml:Artifact" xmi:id="art_haskell_debug_adapter" name="haskell-debug-adapter">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="prop_haskell_debug_adapter_1" name="Description">Pustaka utama</ownedAttribute>
+      </ownedElement>
+      <ownedElement xmi:type="uml:Artifact" xmi:id="art_haskell_dap" name="haskell-dap">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="prop_haskell_dap_1" name="Description">Implementasi Haskell untuk data antarmuka DAP</ownedAttribute>
+      </ownedElement>
+      <ownedElement xmi:type="uml:Artifact" xmi:id="art_ghci_dap" name="ghci-dap">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="prop_ghci_dap_1" name="Description">GHCi yang memiliki antarmuka DAP</ownedAttribute>
+      </ownedElement>
+    </ownedElement>
+    <ownedElement xmi:type="uml:Node" xmi:id="node_debug_adapter_clients" name="Klien debug adapter">
+      <ownedElement xmi:type="uml:Artifact" xmi:id="art_phoityne_vscode" name="phoityne-vscode">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="prop_phoityne_vscode_1" name="Description">Ekstensi untuk VSCode</ownedAttribute>
+      </ownedElement>
+      <ownedElement xmi:type="uml:Artifact" xmi:id="art_hdx4vim" name="hdx4vim">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="prop_hdx4vim_1" name="Description">Konfigurasi untuk vimspector (Vim)</ownedAttribute>
+      </ownedElement>
+      <ownedElement xmi:type="uml:Artifact" xmi:id="art_hdx4emacs" name="hdx4emacs">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="prop_hdx4emacs_1" name="Description">Konfigurasi untuk dap-mode (Emacs)</ownedAttribute>
+      </ownedElement>
+      <ownedElement xmi:type="uml:Artifact" xmi:id="art_hdx4vs" name="hdx4vs">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="prop_hdx4vs_1" name="Description">Ekstensi untuk Visual Studio</ownedAttribute>
+      </ownedElement>
+    </ownedElement>
+    <ownedElement xmi:type="uml:Dependency" xmi:id="dep_clients_to_debugger">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="prop_dep_clients_to_debugger_1" name="source">node_debug_adapter_clients</ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="prop_dep_clients_to_debugger_2" name="target">node_haskell_debugger</ownedAttribute>
+    </ownedElement>
+  </packagedElement>
+</uml:Model>

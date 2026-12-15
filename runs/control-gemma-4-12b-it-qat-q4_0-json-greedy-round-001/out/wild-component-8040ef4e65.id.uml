@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" name="jamro/oversort: docs/diagrams/container_admin_logging.puml" xmi:version="20131001" xmi:id="model">
+  <packagedElement xmi:type="uml:Component" xmi:id="e1" name="Docker Image"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="e2" name="fluentd"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="e3" name="influxdb"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="e4" name="Grafana"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="e5" name="admin-panel"/>
+  <packagedElement xmi:type="uml:InformationFlow" xmi:id="r0_r1" informationSource="e1" informationTarget="e2" name="diteruskan ke"/>
+  <packagedElement xmi:type="uml:InformationFlow" xmi:id="r1_r2" informationSource="e2" informationTarget="e3" name="disimpan di"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r2_r3" client="e4" supplier="e3" name="menampilkan log dari"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r3_r4" client="e5" supplier="e4" name="diakses melalui"/>
+</uml:Model>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Activity" xmi:id="activity_import_po" name="Purchase Order Import" xmi:position="-100,-100" xmi:size="800,1000">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr1" name="Actor: Customer System"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr2" name="Prerequisite: Customer configured"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attr3" name="Postcondition: Order lines in system &amp; services notified"/>
+    
+    <ownedAttribute xmi:type="uml:InitialNode" xmi:id="start_node" name="Start">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="pos1" name="position">-100,-400"/>
+    </ownedAttribute>
+    
+    <ownedAttribute xmi:type="uml:Action" xmi:id="action_receive_po" name="Pesan dengan PO diterima">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="pos2" name="position">-100,-300"/>
+    </ownedAttribute>
+    
+    <ownedAttribute xmi:type="uml:Action" xmi:id="action_validate_data" name="Data divalidasi">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="pos3" name="position">-100,-200"/>
+    </ownedAttribute>
+    
+    <ownedAttribute xmi:type="uml:DecisionNode" xmi:id="decision_customer_exists" name="Customer ada?">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="pos4" name="position" value="-100,-100"/>
+    </ownedAttribute>
+    
+    <ownedAttribute xmi:type="uml:Action" xmi:id="action_fail_no_customer" name="Impor gagal">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="pos5" name="position" value="-300,-100"/>
+    </ownedAttribute>
+    
+    <ownedAttribute xmi:type="uml:Action" xmi:id="action_validate_collaboration" name="Pihak kolaborasi dapat diproses">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="pos6" name="position" value="100,-100"/>
+    </ownedAttribute>
+    
+    <ownedAttribute xmi:type="uml:Action" xmi:id="action_create_parties" name="Buat pihak (Supplier/Factory) di sistem lain">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="pos7" name="position" value="100,0"/>
+    </ownedAttribute>
+    
+    <ownedAttribute xmi:type="uml:Action" xmi:id="action_validate_attributes" name="Semua atribut wajib ada">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="pos8" name="position" value="100,100"/>
+    </ownedAttribute>
+    
+    <ownedAttribute xmi:type="uml:DecisionNode" xmi:id="decision_po_exists" name="PO sudah ada?">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="pos9" name="position" value="100,200"/>
+    </ownedAttribute>
+    
+    <ownedAttribute xmi:type="uml:Action" xmi:id="action_create_new_po" name="Buat PO beserta Lines di dalam sistem">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="pos10" name="position" value="300,200"/>
+    </ownedAttribute>
+    
+    <ownedAttribute xmi:type="uml:Action" xmi:id="action_create_address" name="Buat alamat">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="pos11" name="position" value="300,300"/>
+    </ownedAttribute>
+    
+    <ownedAttribute xmi:type="uml:Action" xmi:id="action_create_user" name="Buat pengguna (microservice lain)">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="pos12" name="position" value="300,400"/>
+    </ownedAttribute>
+    
+    <ownedAttribute xmi:type="uml:Action" xmi:id="action_event_placed" name="Munculkan event Order placed">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="pos13" name="position" value="300,500"/>
+    </ownedAttribute>
+    
+    <ownedAttribute xmi:type="uml:Action" xmi:id="action_update_po" name="Perbarui PO dan Lines yang ada, buat lines baru">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="pos14" name="position" value="500,200"/>
+    </ownedAttribute>
+    
+    <ownedAttribute xmi:type="uml:Action" xmi:id="action_calc_diff" name="Hitung selisih atribut">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="pos15" name="position" value="500,300"/>
+    </ownedAttribute>
+    
+    <ownedAttribute xmi:type="uml:Action" xmi:id="action_event_updated" name="Munculkan event Order updated">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="pos16" name="position" value="500,400"/>
+    </ownedAttribute>
+    
+    <ownedAttribute xmi:type="uml:Action" xmi:id="action_log_import" name="Impor PO harus dicatat (termasuk kesalahan)">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="pos17" name="position" value="400,600"/>
+    </ownedAttribute>
+    
+    <ownedAttribute xmi:type="uml:FinalState" xmi:id="final_node" name="End">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="pos18" name="position" value="400,700"/>
+    </ownedAttribute>
+    
+    <ownedAttribute xmi:type="uml:ControlFlow" xmi:id="flow1" source="start_node" target="action_receive_po"/>
+    <ownedAttribute xmi:type="uml:ControlFlow" xmi:id="flow2" source="action_receive_po" target="action_validate_data"/>
+    <ownedAttribute xmi:type="uml:ControlFlow" xmi:id="flow3" source="action_validate_data" target="decision_customer_exists"/>
+    <ownedAttribute xmi:type="uml:ControlFlow" xmi:id="flow4" source="decision_customer_exists" target="action_fail_no_customer"/>
+    <ownedAttribute xmi:type="uml:ControlFlow" xmi:id="flow5" source="decision_customer_exists" target="action_validate_collaboration"/>
+    <ownedAttribute xmi:type="uml:ControlFlow" xmi:id="flow6" source="action_validate_collaboration" target="action_create_parties"/>
+    <ownedAttribute xmi:type="uml:ControlFlow" xmi:id="flow7" source="action_create_parties" target="action_validate_attributes"/>
+    <ownedAttribute xmi:type="uml:ControlFlow" xmi:id="flow8" source="action_validate_attributes" target="decision_po_exists"/>
+    <ownedAttribute xmi:type="uml:ControlFlow" xmi:id="flow9" source="decision_po_exists" target="action_create_new_po"/>
+    <ownedAttribute xmi:type="uml:ControlFlow" xmi:id="flow10" source="decision_po_exists" target="action_update_po"/>
+    <ownedAttribute xmi:type="uml:ControlFlow" xmi:id="flow11" source="action_create_new_po" target="action_create_address"/>
+    <ownedAttribute xmi:type="uml:ControlFlow" xmi:id="flow12" source="action_create_address" target="action_create_user"/>
+    <ownedAttribute xmi:type="uml:ControlFlow" xmi:id="flow13" source="action_create_user" target="action_event_placed"/>
+    <ownedAttribute xmi:type="uml:ControlFlow" xmi:id="flow14" source="action_update_po" target="action_calc_diff"/>
+    <ownedAttribute xmi:type="uml:ControlFlow" xmi:id="flow15" source="action_calc_diff" target="action_event_updated"/>
+    <ownedAttribute xmi:type="uml:ControlFlow" xmi:id="flow16" source="action_event_placed" target="action_log_import"/>
+    <ownedAttribute xmi:type="uml:ControlFlow" xmi:id="flow17" source="action_event_updated" target="action_log_import"/>
+    <ownedAttribute xmi:type="uml:ControlFlow" xmi:id="flow18" source="action_log_import" target="final_node"/>
+    <ownedAttribute xmi:type="uml:ControlFlow" xmi:id="flow19" source="action_fail_no_customer" target="final_node"/>
+  </ownedAttribute>
+</ownedAttribute>
+</ownedAttribute>
+</packagedElement>
+</uml:Model>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="SelfSovereignIdentity">
+  <packagedElement xmi:type="uml:Class" xmi:id="Doctor" name="Dokter">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="doc_id" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="DinasKesehatan" name="Dinas Kesehatan">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dk_id" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="OrangSakit" name="Orang Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="os_id" name="id"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="kunciPublik" name="kunciPublik"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="OrangLain" name="Orang Lain">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="ol_id" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="Sequence_SSI" name="Proses Verifikasi Identitas">
+    <ownedChild xmi:type="uml:Lifeline" xmi:id="L1" name="Dokter">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="p1" name="pos">
+        <uml:Position x="100" y="100"/>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Lifeline" xmi:id="L2" name="Dinas Kesehatan">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="p2" name="pos">
+        <uml:Position x="300" y="100"/>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Lifeline" xmi:id="L3" name="Orang Sakit">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="p3" name="pos">
+        <uml:Position x="500" y="100"/>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Lifeline" xmi:id="L4" name="Orang Lain">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="p4" name="pos">
+        <uml:Position x="700" y="100"/>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="m1" name="Melaporkan orang sakit">
+      <uml:SourceActor>L1</uml:SourceActor>
+      <uml:TargetActor>L2</uml:TargetActor>
+      <uml:Position x="150" y="150"/>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="m2" name="Menerbitkan kredensial">
+      <uml:SourceActor>L2</uml:SourceActor>
+      <uml:TargetActor>L3</uml:TargetActor>
+      <uml:Position x="350" y="150"/>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="m3" name="Memberi tahu orang lain">
+      <uml:SourceActor>L3</uml:SourceActor>
+      <uml:TargetActor>L4</uml:TargetActor>
+      <uml:Position x="550" y="150"/>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="m4" name="Meminta bukti">
+      <uml:SourceActor>L4</uml:SourceActor>
+      <uml:TargetActor>L3</uml:TargetActor>
+      <uml:Position x="650" y="200"/>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="m5" name="Memberikan bukti (Kunci Publik)">
+      <uml:SourceActor>L3</uml:SourceActor>
+      <uml:TargetActor>L4</uml:TargetActor>
+      <uml:Position x="650" y="250"/>
+    </ownedChild>
+  </packagedElement>
+</uml:Model>

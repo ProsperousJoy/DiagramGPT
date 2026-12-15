@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="OAuth2.1_Protocol">
+  <packagedElement xmi:type="uml:Class" xmi:id="Client" name="Client">
+    <uml:uml_Position xmi:id="Client_pos" x:offset="100" y:offset="100"/>
+    <uml:uml_Size xmi:id="Client_size" x:width="150" y:height="80"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ResourceOwner" name="Resource Owner">
+    <uml:uml_Position xmi:id="ResourceOwner_pos" x:offset="400" y:offset="100"/>
+    <uml:uml_Size xmi:id="ResourceOwner_size" x:width="150" y:height="80"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AuthorizationServer" name="Authorization Server">
+    <uml:uml_Position xmi:id="AuthorizationServer_pos" x:offset="700" y:offset="100"/>
+    <uml:uml_Size xmi:id="AuthorizationServer_size" x:width="150" y:height="80"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ResourceServer" name="Resource Server">
+    <uml:uml_Position xmi:id="ResourceServer_pos" x:offset="1000" y:offset="100"/>
+    <uml:uml_Size xmi:id="ResourceServer_size" x:width="150" y:height="80"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="OAuthSequence" name="OAuth 2.1 Protocol Flow">
+    <uml:uml_Position xmi:id="OAuthSequence_pos" x:offset="50" y:offset="250"/>
+    <uml:uml_Size xmi:id="OAuthSequence_size" x:width="1100" y:height="600"/>
+    <packagedElement xmi:type="uml:Lifeline" xmi:id="L_Client" name="Client">
+      <uml:uml_Position xmi:id="L_Client_pos" x:offset="150" y:offset="300"/>
+      <uml:uml_Size xmi:id="L_Client_size" x:width="10" y:height="400"/>
+      <uml:uml_Reference xmi:id="Ref_Client" type="uml:Association" source="L_Client" target="Client"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Lifeline" xmi:id="L_Owner" name="Resource Owner">
+      <uml:uml_Position xmi:id="L_Owner_pos" x:offset="450" y:offset="300"/>
+      <uml:uml_Size xmi:id="L_Owner_size" x:width="10" y:height="400"/>
+      <uml:uml_Reference xmi:id="Ref_Owner" type="uml:Association" source="L_Owner" target="ResourceOwner"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Lifeline" xmi:id="L_AuthServer" name="Authorization Server">
+      <uml:uml_Position xmi:id="L_AuthServer_pos" x:offset="750" y:offset="300"/>
+      <uml:uml_Size xmi:id="L_AuthServer_size" x:width="10" y:height="400"/>
+      <uml:uml_Reference xmi:id="Ref_AuthServer" type="uml:Association" source="L_AuthServer" target="AuthorizationServer"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Lifeline" xmi:id="L_ResServer" name="Resource Server">
+      <uml:uml_Position xmi:id="L_ResServer_pos" x:offset="1050" y:offset="300"/>
+      <uml:uml_Size xmi:id="L_ResServer_size" x:width="10" y:height="400"/>
+      <uml:uml_Reference xmi:id="Ref_ResServer" type="uml:Association" source="L_ResServer" target="ResourceServer"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Message" xmi:id="M1" name="Request Authorization">
+      <uml:uml_Position xmi:id="M1_pos" x:offset="150" y:offset="350"/>
+      <uml:uml_Size xmi:id="M1_size" x:width="300" y:height="20"/>
+      <uml:uml_Reference xmi:id="M1_src" type="uml:Association" source="L_Client" target="L_Owner"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Message" xmi:id="M2" name="Provide Authorization &amp; Grant">
+      <uml:uml_Position xmi:id="M2_pos" x:offset="450" y:offset="380"/>
+      <uml:uml_Size xmi:id="M2_size" x:width="300" y:height="20"/>
+      <uml:uml_Reference xmi:id="M2_src" type="uml:Association" source="L_Owner" target="L_Client"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Message" xmi:id="M3" name="Request Access Token (Auth + Grant)">
+      <uml:uml_Position xmi:id="M3_pos" x:offset="150" y:offset="430"/>
+      <uml:uml_Size xmi:id="M3_size" x:width="600" y:height="20"/>
+      <uml:uml_Reference xmi:id="M3_src" type="uml:Association" source="L_Client" target="L_AuthServer"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Message" xmi:id="M4" name="Validate &amp; Issue Access Token">
+      <uml:uml_Position xmi:id="M4_pos" x:offset="750" y:offset="460"/>
+      <uml:uml_Size xmi:id="M4_size" x:width="600" y:height="20"/>
+      <uml:uml_Reference xmi:id="M4_src" type="uml:Association" source="L_AuthServer" target="L_Client"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Message" xmi:id="M5" name="Request Protected Resource (Auth + Token)">
+      <uml:uml_Position xmi:id="M5_pos" x:offset="150" y:offset="510"/>
+      <uml:uml_Size xmi:id="M5_size" x:width="900" y:height="20"/>
+      <uml:uml_Reference xmi:id="M5_src" type="uml:Association" source="L_Client" target="L_ResServer"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Message" xmi:id="M6" name="Validate Token &amp; Present Info">
+      <uml:uml_Position xmi:id="M6_pos" x:offset="1050" y:offset="540"/>
+      <uml:uml_Size xmi:id="M6_size" x:width="900" y:height="20"/>
+      <uml:uml_Reference xmi:id="M6_src" type="uml:Association" source="L_ResServer" target="L_Client"/>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

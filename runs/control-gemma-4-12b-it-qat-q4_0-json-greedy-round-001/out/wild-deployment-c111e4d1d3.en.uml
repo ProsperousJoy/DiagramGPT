@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" name="Prizephitah/DiscountCode: docs/Tech.puml" xmi:version="20131001" xmi:id="model">
+  <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="e1" name="Web Server Environment"/>
+  <packagedElement xmi:type="uml:ExecutionEnvironment" xmi:id="e2" name="Apache">
+    <nestedClassifier xmi:type="uml:Artifact" xmi:id="e3" name="PHP Application">
+      <deployment xmi:type="uml:Deployment" xmi:id="r0_r1" client="e3" supplier="e2" deployedArtifact="e2"/>
+    </nestedClassifier>
+  </packagedElement>
+  <packagedElement xmi:type="uml:ExecutionEnvironment" xmi:id="e4" name="Database Server">
+    <nestedClassifier xmi:type="uml:Artifact" xmi:id="e5" name="PostgreSQL"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:ExecutionEnvironment" xmi:id="e6" name="Cache Server">
+    <nestedClassifier xmi:type="uml:Artifact" xmi:id="e7" name="Redis"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:ExecutionEnvironment" xmi:id="e8" name="Mail Service">
+    <nestedClassifier xmi:type="uml:Artifact" xmi:id="e9" name="Transactional Mail Service"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:CommunicationPath" xmi:id="r1_r2" memberEnd="r1_r2_src r1_r2_tgt">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r1_r2_src" type="e3" association="r1_r2"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r1_r2_tgt" type="e5" association="r1_r2"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:CommunicationPath" xmi:id="r2_r3" memberEnd="r2_r3_src r2_r3_tgt">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r2_r3_src" type="e3" association="r2_r3"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r2_r3_tgt" type="e7" association="r2_r3"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:CommunicationPath" xmi:id="r3_r4" memberEnd="r3_r4_src r3_r4_tgt">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r3_r4_src" type="e3" association="r3_r4"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r3_r4_tgt" type="e9" association="r3_r4"/>
+  </packagedElement>
+</uml:Model>

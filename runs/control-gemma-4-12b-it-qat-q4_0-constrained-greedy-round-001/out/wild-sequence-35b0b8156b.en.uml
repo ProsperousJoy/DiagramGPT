@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Class" xmi:id="Client" name="Client">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="c1" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ResourceOwner" name="ResourceOwner">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="ro1" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AuthorizationServer" name="AuthorizationServer">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="as1" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ResourceServer" name="ResourceServer">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rs1" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="SequenceDiagram" name="OAuth 2.1 Protocol Flow">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d1" name="diagram">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="p1" name="type" value="SequenceDiagram"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d2" name="title" value="Abstract OAuth 2.1 Protocol Flow"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d3" name="description" value="Abstract OAuth 2.1 protocol flow"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d4" name="client" value="Client"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d5" name="resourceOwner" value="ResourceOwner"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d6" name="authServer" value="AuthorizationServer"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d7" name="resourceServer" value="ResourceServer"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d8" name="requestAuth" value="request authorization"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d9" name="grantAuth" value="grant authorization"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d10" name="receiveGrant" value="receive authorization grant"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d11" name="requestToken" value="request access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d12" name="issueToken" value="issue access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d13" name="requestResource" value="request protected resource"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d14" name="serveResource" value="serve requested information"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d15" name="validateToken" value="validate access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d16" name="validateGrant" value="validate authorization grant"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d17" name="authenticateClient" value="authenticate client"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d18" name="authenticateClient2" value="authenticate by presenting access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d19" name="presentGrant" value="present authorization grant"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d20" name="presentToken" value="present access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d21" name="authGrant" value="authorization grant"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d22" name="accessToken" value="access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d23" name="protectedResource" value="protected resource"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d24" name="requestedInfo" value="requested information"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d25" name="valid" value="valid"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d26" name="invalid" value="invalid"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d27" name="success" value="successful authorization"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d28" name="validGrant" value="valid authorization grant"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d29" name="validToken" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d30" name="validResource" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d31" name="validResource2" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d32" name="validResource3" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d33" name="validResource4" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d34" name="validResource5" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d35" name="validResource6" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d36" name="validResource7" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d37" name="validResource8" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d38" name="validResource9" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d39" name="validResource10" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d40" name="validResource11" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d41" name="validResource12" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d42" name="validResource13" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d43" name="validResource14" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d44" name="validResource15" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d45" name="validResource16" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d46" name="validResource17" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d47" name="validResource18" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d48" name="validResource19" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d49" name="validResource20" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d50" name="validResource21" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d51" name="validResource22" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d52" name="validResource23" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d53" name="validResource24" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d54" name="validResource25" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d55" name="validResource26" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d56" name="validResource27" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d57" name="validResource28" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d58" name="validResource29" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d59" name="validResource30" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d60" name="validResource31" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d61" name="validResource32" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d62" name="validResource33" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d63" name="validResource34" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d64" name="validResource35" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d65" name="validResource36" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d66" name="validResource37" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d67" name="validResource38" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d68" name="validResource39" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d69" name="validResource40" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d70" name="validResource41" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d71" name="validResource42" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d72" name="validResource43" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d73" name="validResource44" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d74" name="validResource45" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d75" name="validResource46" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d76" name="validResource47" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d77" name="validResource48" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d78" name="validResource49" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d79" name="validResource50" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d80" name="validResource51" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d81" name="validResource52" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d82" name="validResource53" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d83" name="validResource54" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d84" name="validResource55" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d85" name="validResource56" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d86" name="validResource57" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d87" name="validResource58" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d88" name="validResource59" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d89" name="validResource60" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d90" name="validResource61" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d91" name="validResource62" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d92" name="validResource63" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d93" name="validResource64" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d94" name="validResource65" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d95" name="validResource66" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d96" name="validResource67" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d97" name="validResource68" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d98" name="validResource69" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d99" name="validResource70" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d100" name="validResource71" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d101" name="validResource72" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d102" name="validResource73" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d103" name="validResource74" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d104" name="validResource75" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d105" name="validResource76" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d106" name="validResource77" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d107" name="validResource78" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d108" name="validResource79" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d109" name="validResource80" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d110" name="validResource81" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d111" name="validResource82" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d112" name="validResource83" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d113" name="validResource84" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d114" name="validResource85" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d115" name="validResource86" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d116" name="validResource87" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d117" name="validResource88" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d118" name="validResource89" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d119" name="validResource90" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d120" name="validResource91" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d121" name="validResource92" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d122" name="validResource93" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d123" name="validResource94" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d124" name="validResource95" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d125" name="validResource96" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d126" name="validResource97" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d127" name="validResource98" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d128" name="validResource99" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d129" name="validResource100" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d130" name="validResource101" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d131" name="validResource102" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d132" name="validResource103" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d133" name="validResource104" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d134" name="validResource105" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d135" name="validResource106" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d136" name="validResource107" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d137" name="validResource108" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d138" name="validResource109" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d139" name="validResource110" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d140" name="validResource111" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d141" name="validResource112" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d142" name="validResource113" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d143" name="validResource114" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d144" name="validResource115" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d145" name="validResource116" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d146" name="validResource117" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d147" name="validResource118" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d148" name="validResource119" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d149" name="validResource120" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d150" name="validResource121" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d151" name="validResource122" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d152" name="validResource123" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d153" name="validResource124" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d154" name="validResource125" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d155" name="validResource126" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d156" name="validResource127" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d157" name="validResource128" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d158" name="validResource129" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d159" name="validResource130" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d160" name="validResource131" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d161" name="validResource132" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d162" name="validResource133" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d163" name="validResource134" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d164" name="validResource135" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d165" name="validResource136" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d166" name="validResource137" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d167" name="validResource138" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d168" name="validResource139" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d169" name="validResource140" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d170" name="validResource141" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d171" name="validResource142" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d172" name="validResource143" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d173" name="validResource144" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d174" name="validResource145" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d175" name="validResource146" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d176" name="validResource147" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d177" name="validResource148" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d178" name="validResource149" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d179" name="validResource150" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d180" name="validResource151" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d181" name="validResource152" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d182" name="validResource153" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d183" name="validResource154" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d184" name="validResource155" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d185" name="validResource156" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d186" name="validResource157" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d187" name="validResource158" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d188" name="validResource159" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d189" name="validResource160" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d190" name="validResource161" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d191" name="validResource162" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d192" name="validResource163" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d193" name="validResource164" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d194" name="validResource165" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d195" name="validResource166" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d196" name="validResource167" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d197" name="validResource168" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d198" name="validResource169" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d199" name="validResource170" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d200" name="validResource171" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d201" name="validResource172" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d202" name="validResource173" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d203" name="validResource174" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d204" name="validResource175" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d205" name="validResource176" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d206" name="validResource177" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d207" name="validResource178" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d208" name="validResource179" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d209" name="validResource180" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d210" name="validResource181" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d211" name="validResource182" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d212" name="validResource183" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="d213" name="validResource184" value="valid access token"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:

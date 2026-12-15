@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Class" xmi:id="DeviceManager" name="Device Manager">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dm_id" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="GCP_IoT_Core" name="GCP IoT Core">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="gcp_id" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ForgeRock_Platform" name="ForgeRock Platform">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="fr_id" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="User" name="User">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="u_id" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="seq_id" name="Relationship Management">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="seq_name" name="name">
+      <attribute xmi:id="seq_name_val" name="value">Relationship Management</attribute>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="lifeline_admin" name="Administrator">
+      <attribute xmi:id="lifeline_admin_val" name="value">Administrator</attribute>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="lifeline_dm" name="Device Manager">
+      <attribute xmi:id="lifeline_dm_val" name="value">Device Manager</attribute>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="lifeline_gcp" name="GCP IoT Core">
+      <attribute xmi:id="lifeline_gcp_val" name="value">GCP IoT Core</attribute>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="lifeline_fr" name="ForgeRock Platform">
+      <attribute xmi:id="lifeline_fr_val" name="value">ForgeRock Platform</attribute>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="lifeline_user" name="User">
+      <attribute xmi:id="lifeline_user_val" name="value">User</attribute>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="msg1" name="createDevice">
+      <attribute xmi:id="msg1_source" name="source">Administrator</attribute>
+      <attribute xmi:id="msg1_target" name="target">Device Manager</attribute>
+      <attribute xmi:id="msg1_val" name="value">create device</attribute>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="msg2" name="registerDevice">
+      <attribute xmi:id="msg2_source" name="source">Device Manager</attribute>
+      <attribute xmi:id="msg2_target" name="target">GCP IoT Core</attribute>
+      <attribute xmi:id="msg2_val" name="value">register device</attribute>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="msg3" name="syncIdentity">
+      <attribute xmi:id="msg3_source" name="source">GCP IoT Core</attribute>
+      <attribute xmi:id="msg3_target" name="target">ForgeRock Platform</attribute>
+      <attribute xmi:id="msg3_val" name="value">sync identity</attribute>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="msg4" name="manageRelationship">
+      <attribute xmi:id="msg4_source" name="source">Administrator</attribute>
+      <attribute xmi:id="msg4_target" name="target">ForgeRock Platform</attribute>
+      <attribute xmi:id="msg4_val" name="value">manage relationships / change config</attribute>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="msg5" name="syncConfig">
+      <attribute xmi:id="msg5_source" name="source">ForgeRock Platform</attribute>
+      <attribute xmi:id="msg5_target" name="target">GCP IoT Core</attribute>
+      <attribute xmi:id="msg5_val" name="value">sync configuration</attribute>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="msg6" name="requestAccess">
+      <attribute xmi:id="msg6_source" name="source">User</attribute>
+      <attribute xmi:id="msg6_target" name="target">ForgeRock Platform</attribute>
+      <attribute xmi:id="msg6_val" name="value">request access to device</attribute>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="msg7" name="authorizeAccess">
+      <attribute xmi:id="msg7_source" name="source">ForgeRock Platform</attribute>
+      <attribute xmi:id="msg7_target" name="target">User</attribute>
+      <attribute xmi:id="msg7_val" name="value">authorize access</attribute>
+    </ownedAttribute>
+  </packagedElement>
+</uml:Model>

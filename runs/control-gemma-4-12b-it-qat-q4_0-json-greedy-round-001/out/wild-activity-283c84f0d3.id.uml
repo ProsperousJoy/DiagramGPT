@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" name="karbonfw/purchaseorderdoc: diagrams/importPO_UseCase.puml" xmi:version="20131001" xmi:id="model">
+  <packagedElement xmi:type="uml:InitialNode" xmi:id="e1" name="Start"/>
+  <packagedElement xmi:type="uml:Activity" xmi:id="e2" name="Terima Pesan dengan PO">
+    <edge xmi:type="uml:ControlFlow" xmi:id="r1_r2" source="e2" target="e3"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="e3" name="Validasi Data">
+    <edge xmi:type="uml:ControlFlow" xmi:id="r2_r3" source="e3" target="e4"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:DecisionNode" xmi:id="e4" name="Customer Ada?"/>
+  <packagedElement xmi:type="uml:Activity" xmi:id="e5" name="Impor Gagal">
+    <edge xmi:type="uml:ControlFlow" xmi:id="r17_r18" source="e5" target="e17"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="e6" name="Validasi Pihak Kolaborasi &amp; Atribut">
+    <edge xmi:type="uml:ControlFlow" xmi:id="r5_r6" source="e6" target="e7"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="e7" name="Buat Pihak (Supplier/Factory)">
+    <edge xmi:type="uml:ControlFlow" xmi:id="r6_r7" source="e7" target="e8"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:DecisionNode" xmi:id="e8" name="PO Sudah Ada?"/>
+  <packagedElement xmi:type="uml:Activity" xmi:id="e9" name="Buat PO &amp; Lines">
+    <edge xmi:type="uml:ControlFlow" xmi:id="r8_r9" source="e9" target="e10"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="e10" name="Buat Alamat">
+    <edge xmi:type="uml:ControlFlow" xmi:id="r9_r10" source="e10" target="e11"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="e11" name="Buat Pengguna">
+    <edge xmi:type="uml:ControlFlow" xmi:id="r10_r11" source="e11" target="e12"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="e12" name="Munculkan Event Order Placed">
+    <edge xmi:type="uml:ControlFlow" xmi:id="r14_r15" source="e12" target="e16"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="e13" name="Perbarui PO &amp; Lines">
+    <edge xmi:type="uml:ControlFlow" xmi:id="r12_r13" source="e13" target="e14"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="e14" name="Hitung Selisih Atribut">
+    <edge xmi:type="uml:ControlFlow" xmi:id="r13_r14" source="e14" target="e15"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="e15" name="Munculkan Event Order Updated">
+    <edge xmi:type="uml:ControlFlow" xmi:id="r15_r16" source="e15" target="e16"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="e16" name="Catat Impor PO">
+    <edge xmi:type="uml:ControlFlow" xmi:id="r16_r17" source="e16" target="e17"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:ActivityFinalNode" xmi:id="e17" name="End"/>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r0_r1" source="e1" target="e2"/>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r3_r4" source="e4" target="e5" name="Tidak"/>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r4_r5" source="e4" target="e6" name="Ya"/>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r7_r8" source="e8" target="e9" name="Belum Ada"/>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r11_r12" source="e8" target="e13" name="Sudah Ada"/>
+</uml:Model>

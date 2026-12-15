@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="Arsitektur Kode Diskon">
+  <packagedElement xmi:type="uml:DeploymentDiagram" xmi:id="deploymentDiagram" name="Deployment Diagram">
+    <packagedElement xmi:type="uml:Node" xmi:id="webServer" name="Web Server (Apache)">
+      <packagedElement xmi:type="uml:Artifact" xmi:id="phpApp" name="PHP Application">
+        <property xmi:type="uml:Property" xmi:id="phpLang" name="Language">
+          <property xmi:type="uml:StringLiteral" xmi:id="phpVal" value="PHP"/>
+        </property>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Node" xmi:id="dbServer" name="Database Server">
+      <packagedElement xmi:type="uml:Artifact" xmi:id="postgresDb" name="PostgreSQL">
+        <property xmi:type="uml:Property" xmi:id="dbType" name="Type">
+          <property xmi:type="uml:StringLiteral" xmi:id="pgVal" value="PostgreSQL"/>
+        </property>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Artifact" xmi:id="redisCache" name="Redis">
+        <property xmi:type="uml:Property" xmi:id="cacheType" name="Type">
+          <property xmi:type="uml:StringLiteral" xmi:id="redisVal" value="Redis"/>
+        </property>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Node" xmi:id="mailService" name="External Mail Service">
+      <packagedElement xmi:type="uml:Artifact" xmi:id="mailGateway" name="Transactional Email Service"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="ds1" name="Network Connection">
+      <property xmi:type="uml:StringLiteral" xmi:id="ds1_val" value="TCP/IP"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:CommunicationPath" xmi:id="cp1" name="Connection">
+      <property xmi:type="uml:StringLiteral" xmi:id="cp1_val" value="SQL/Query"/>
+      <property xmi:type="uml:StringLiteral" xmi:id="cp1_target" value="Database"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:CommunicationPath" xmi:id="cp2" name="Connection">
+      <property xmi:type="uml:StringLiteral" xmi:id="cp2_val" value="Redis Protocol"/>
+      <property xmi:type="uml:StringLiteral" xmi:id="cp2_target" value="Cache"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:CommunicationPath" xmi:id="cp3" name="Connection">
+      <property xmi:type="uml:StringLiteral" xmi:id="cp3_val" value="SMTP/API"/>
+      <property xmi:type="uml:StringLiteral" xmi:id="cp3_target" value="Email"/>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

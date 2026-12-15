@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_1" targetNamespace="http://example.org/bpmn">
+  <bpmn:collaboration id="Collaboration_1">
+    <bpmn:participant id="Participant_MSPN" name="MSPN">
+      <bpmn:processRef>Process_MSPN</bpmn:processRef>
+    </bpmn:participant>
+    <bpmn:participant id="Participant_MSPO" name="MSPO">
+      <bpmn:processRef>Process_MSPO</bpmn:processRef>
+    </bpmn:participant>
+    <bpmn:messageFlow id="Flow_Msg1" sourceRef="Activity_SendDismissal" targetRef="Activity_ReceiveDismissal"/>
+  </bpmn:collaboration>
+  <bpmn:process id="Process_MSPN" isExecutable="false">
+    <bpmn:startEvent id="Start_MSPN" name="Start">
+      <bpmn:outgoingFlow id="Flow_1" targetRef="Activity_SendDismissal"/>
+    </bpmn:startEvent>
+    <bpmn:task id="Activity_SendDismissal" name="Sends a dismissal">
+      <bpmn:incomingFlow ref="Flow_1"/>
+      <bpmn:outgoingFlow id="Flow_2" targetRef="End_MSPN"/>
+    </bpmn:task>
+    <bpmn:endEvent id="End_MSPN" name="End">
+      <bpmn:incomingFlow ref="Flow_2"/>
+    </bpmn:endEvent>
+  </bpmn:process>
+  <bpmn:process id="Process_MSPO" isExecutable="false">
+    <bpmn:receiveTask id="Activity_ReceiveDismissal" name="Receive dismissal">
+      <bpmn:incomingFlow ref="Flow_3"/>
+    </bpmn:receiveTask>
+    <bpmn:task id="Activity_Review" name="Reviews the dismissal">
+      <bpmn:incomingFlow ref="Flow_4"/>
+      <bpmn:outgoingFlow id="Flow_5" targetRef="Gateway_Decision"/>
+    </bpmn:task>
+    <bpmn:exclusiveGateway id="Gateway_Decision" name="Decision">
+      <bpmn:incomingFlow ref="Flow_5"/>
+      <bpmn:outgoingFlow id="Flow_Reject" targetRef="Activity_Reject"/>
+      <bpmn:outgoingFlow id="Flow_Confirm" targetRef="Activity_Confirm"/>
+    </bpmn:exclusiveGateway>
+    <bpmn:task id="Activity_Reject" name="Rejects the dismissal of the MSPN">
+      <bpmn:incomingFlow ref="Flow_Reject"/>
+      <bpmn:outgoingFlow id="Flow_EndReject" targetRef="End_Reject"/>
+    </bpmn:task>
+    <bpmn:task id="Activity_Confirm" name="Confirms the dismissal of the MSPN">
+      <bpmn:incomingFlow ref="Flow_Confirm"/>
+      <bpmn:outgoingFlow id="Flow_EndConfirm" targetRef="End_Confirm"/>
+    </bpmn:task>
+    <bpmn:endEvent id="End_Reject" name="End">
+      <bpmn:incomingFlow ref="Flow_EndReject"/>
+    </bpmn:endEvent>
+    <bpmn:endEvent id="End_Confirm" name="End">
+      <bpmn:incomingFlow ref="Flow_EndConfirm"/>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_3" sourceRef="Activity_ReceiveDismissal" targetRef="Activity_Review"/>
+    <bpmn:sequenceFlow id="Flow_4" sourceRef="Activity_ReceiveDismissal" targetRef="Activity_Review"/>
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diagram_1">
+    <bpmndi:BPMNPlane id="Plane_1" bpmnElement="Collaboration_1">
+      <bpmndi:BPMNShape id="Participant_MSPN_di" bpmnElement="Participant_MSPN" isHorizontal="true">
+        <dc:Bounds x="160" y="80" width="600" height="200"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_SendDismissal_di" bpmnElement="Activity_SendDismissal">
+        <dc:Bounds x="230" y="140" width="100" height="80"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Start_MSPN_di" bpmnElement="Start_MSPN">
+        <dc:Bounds x="180" y="153" width="30" height="34"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="End_MSPN_di" bpmnElement="End_MSPN">
+        <dc:Bounds x="450" y="153" width="30" height="34"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Flow_1_di" bpmnElement="Flow_1">
+        <di:waypoint x="210" y="172"/>
+        <di:waypoint x="230" y="172"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_2_di" bpmnElement="Flow_2">
+        <di:waypoint x="330" y="180"/>
+        <di:waypoint x="450" y="180"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="Participant_MSPO_di" bpmnElement="Participant_MSPO" isHorizontal="true">
+        <dc:Bounds x="160" y="340" width="600" height="200"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_ReceiveDismissal_di" bpmnElement="Activity_ReceiveDismissal">
+        <dc:Bounds x="230" y="390" width="100" height="80"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_Review_di" bpmnElement="Activity_Review">
+        <dc:Bounds x="400" y="390" width="100" height="80"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Decision_di" bpmnElement="Gateway_Decision" isMarkerVisible="true">
+        <dc:Bounds x="580" y="405" width="50" height="50"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_Reject_di" bpmnElement="Activity_Reject">
+        <dc:Bounds x="730" y="390" width="100" height="80"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_Confirm_di" bpmnElement="Activity_Confirm">
+        <dc:Bounds x="730" y="500" width="100" height="80"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="End_Reject_di" bpmnElement="End_Reject">
+        <dc:Bounds x="900" y="420" width="30" height="30"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="End_Confirm_di" bpmnElement="End_Confirm">
+        <dc:Bounds x="900" y="530" width="30" height="30"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Flow_3_di" bpmnElement="Flow_3">
+        <di:waypoint x="330" y="430"/>
+        <di:waypoint x="400" y="430"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_4_di" bpmnElement="Flow_4">
+        <di:waypoint x="330" y="430"/>
+        <di:waypoint x="400" y="430"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_5_di" bpmnElement="Flow_5">
+        <di:waypoint x="500" y="430"/>
+        <di:waypoint x="580" y="430"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Reject_di" bpmnElement="Flow_Reject">
+        <di:waypoint x="630" y="430"/>
+        <di:waypoint x="730" y="430"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Confirm_di" bpmnElement="Flow_Confirm">
+        <di:waypoint x="605" y="455"/>
+        <di:waypoint x="605" y="540"/>
+        <di:waypoint x="730" y="540"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_EndReject_di" bpmnElement="Flow_EndReject">
+        <di:waypoint x="830" y="430"/>
+        <di:waypoint x="900" y="430"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_EndConfirm_di" bpmnElement="Flow_EndConfirm">
+        <di:waypoint x="830" y="540"/>
+        <di:waypoint x="900" y="540"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Msg1_di" bpmnElement="Flow_Msg1">
+        <di:waypoint x="280" y="140"/>
+        <di:waypoint x="280" y="390"/>
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="KalenderSystem">
+  <packagedElement xmi:type="uml:Package" xmi:id="package_kalender" name="KalenderSystem">
+    <packagedElement xmi:type="uml:Actor" xmi:id="actor_pengguna" name="Pengguna">
+      <position x="100" y="200"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc1" name="Mengakses Kalender">
+      <position x="400" y="100"/>
+      <position x="200" y="100"/>
+      <position x="200" y="200"/>
+      <position x="400" y="200"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc2" name="Membuat Acara">
+      <position x="400" y="250"/>
+      <position x="200" y="250"/>
+      <position x="200" y="350"/>
+      <position x="400" y="350"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="uc4" name="Menghapus Acara">
+      <position x="400" y="400"/>
+      <position x="200" y="400"/>
+      <position x="200" y="500"/>
+      <position x="400" y="500"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc1" name="Access">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc1_source" name="source">
+        <reference xmi:id="actor_pengguna"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc1_target">
+        <reference xmi:id="uc1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc2" name="Create">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc2_source">
+        <reference xmi:id="actor_pengguna"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc2_target">
+        <reference xmi:id="uc2"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc3" name="Delete">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc3_source">
+        <reference xmi:id="actor_pengguna"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc3_target">
+        <reference xmi:id="uc4"/>
+      </ownedAttribute>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

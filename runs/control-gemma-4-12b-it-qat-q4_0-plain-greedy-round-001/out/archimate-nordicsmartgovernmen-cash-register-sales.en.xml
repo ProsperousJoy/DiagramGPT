@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model xmlns="http://www.opengroup.org/xsd/archimate/3.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="id-model">
+  <name xml:lang="en">Cash Register Transaction Architecture</name>
+  <elements>
+    <element identifier="e-cash-register" xsi:type="Equipment">
+      <name xml:lang="en">Cash Register</name>
+    </element>
+    <element identifier="e-journal" xsi:type="DataObject">
+      <name xml:lang="en">Journal</name>
+    </element>
+    <element identifier="e-saf-t" xsi:type="Requirement">
+      <name xml:lang="en">SAF-T Cash register</name>
+    </element>
+    <element identifier="e-xbrl" xsi:type="Requirement">
+      <name xml:lang="en">XBRL</name>
+    </element>
+    <element identifier="e-erp" xsi:type="ApplicationComponent">
+      <name xml:lang="en">ERP-system</name>
+    </element>
+    <element identifier="e-cash-sales-report" xsi:type="ApplicationService">
+      <name xml:lang="en">cash sales report</name>
+    </element>
+    <element identifier="e-register-mgmt" xsi:type="ApplicationComponent">
+      <name xml:lang="en">Central Application Component</name>
+    </element>
+    <element identifier="e-digital-signature" xsi:type="DataObject">
+      <name xml:lang="en">Digital Signature Key</name>
+    </element>
+  </elements>
+  <relationships>
+    <relationship identifier="r1" source="e-saf-t" target="e-journal" xsi:type="Association"/>
+    <relationship identifier="r2" source="e-xbrl" target="e-journal" xsi:type="Association"/>
+    <relationship identifier="r3" source="e-cash-register" target="e-journal" xsi:type="Access"/>
+    <relationship identifier="r4" source="e-digital-signature" target="e-journal" xsi:type="Access"/>
+    <relationship identifier="r5" source="e-erp" target="e-journal" xsi:type="Access"/>
+    <relationship identifier="r6" source="e-erp" target="e-cash-sales-report" xsi:type="Serving"/>
+    <relationship identifier="r7" source="e-register-mgmt" target="e-erp" xsi:type="Association"/>
+    <relationship identifier="r8" source="e-register-mgmt" target="e-cash-sales-report" xsi:type="Serving"/>
+  </relationships>
+  <views>
+    <diagrams>
+      <view identifier="v1" xsi:type="Diagram">
+        <name xml:lang="en">Cash Register Transaction View</name>
+        <node identifier="n1" elementRef="e-cash-register" xsi:type="Element" x="100" y="200" w="150" h="80"/>
+        <node identifier="n2" elementRef="e-journal" xsi:type="Element" x="400" y="200" w="120" h="80"/>
+        <node identifier="n3" elementRef="e-saf-t" xsi:type="Element" x="150" y="50" w="150" h="60"/>
+        <node identifier="n4" elementRef="e-xbrl" xsi:type="Element" x="400" y="50" w="150" h="60"/>
+        <node identifier="n5" elementRef="e-erp" xsi:type="Element" x="700" y="200" w="150" h="80"/>
+        <node identifier="n6" elementRef="e-cash-sales-report" xsi:type="Element" x="950" y="200" w="180" h="80"/>
+        <node identifier="n7" elementRef="e-register-mgmt" xsi:type="Element" x="550" y="400" w="180" h="80"/>
+        <node identifier="n8" elementRef="e-digital-signature" xsi:type="Element" x="100" y="350" w="150" h="60"/>
+        <connection identifier="c1" relationshipRef="r1" xsi:type="Relationship" source="n3" target="n2"/>
+        <connection identifier="c2" relationshipRef="r2" xsi:type="Relationship" source="n4" target="n2"/>
+        <connection identifier="c3" relationshipRef="r3" xsi:type="Relationship" source="n1" target="n2"/>
+        <connection identifier="c4" relationshipRef="r4" xsi:type="Relationship" source="n8" target="n2"/>
+        <connection identifier="c5" relationshipRef="r5" xsi:type="Relationship" source="n5" target="n2"/>
+        <connection identifier="c6" relationshipRef="r6" xsi:type="Relationship" source="n5" target="n6"/>
+        <connection identifier="c7" relationshipRef="r7" xsi:type="Relationship" source="n7" target="n5"/>
+        <connection identifier="c8" relationshipRef="r8" xsi:type="Relationship" source="n7" target="n6"/>
+      </view>
+    </diagrams>
+  </views>
+</model>

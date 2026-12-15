@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="ArsitekturBerlapis">
+  <packagedElement xmi:type="uml:Activity" xmi:id="Activity_1" name="Proses Pengambilan Data Aplikasi" xmi:position="-100,-100" xmi:size="600,400">
+    <ownedNode xmi:type="uml:InitialNode" xmi:id="Initial_1" name="Mulai" xmi:position="50,200" xmi:size="40,40"/>
+    <ownedNode xmi:type="uml:Action" xmi:id="Action_1" name="Muat View (Daftar Item)" xmi:position="150,180" xmi:size="120,40"/>
+    <ownedNode xmi:type="uml:Action" xmi:id="Action_2" name="Panggil Metode Presentation" xmi:position="300,180" xmi:size="120,40"/>
+    <ownedNode xmi:type="uml:Action" xmi:id="Action_3" name="Ambil Data Orang (PersonRepository)" xmi:position="450,180" xmi:size="120,40"/>
+    <ownedNode xmi:type="uml:Action" xmi:id="Action_4" name="Interaksi dengan Service" xmi:position="600,180" xmi:size="120,40"/>
+    <ownedNode xmi:type="uml:Action" xmi:id="Action_5" name="Ambil Data dari Array Hardcoded" xmi:position="750,180" xmi:size="120,40"/>
+    <ownedNode xmi:type="uml:Action" xmi:id="Action_6" name="Isi Browser dengan Data" xmi:position="900,180" xmi:size="120,40"/>
+    <ownedNode xmi:type="uml:FinalNode" xmi:id="Final_1" name="Selesai" xmi:position="1050,200" xmi:size="40,40"/>
+    <ownedNode xmi:type="uml:ControlFlow" xmi:id="Flow_1" name="Flow_1">
+      <source>Initial_1</source>
+      <target>Action_1</target>
+    </ownedNode>
+    <ownedNode xmi:type="uml:ControlFlow" xmi:id="Flow_2" name="Flow_2">
+      <source>Action_1</source>
+      <target>Action_2</target>
+    </ownedNode>
+    <ownedNode xmi:type="uml:ControlFlow" xmi:id="Flow_3" name="Flow_3">
+      <source>Action_2</source>
+      <target>Action_3</target>
+    </ownedNode>
+    <ownedNode xmi:type="uml:ControlFlow" xmi:id="Flow_4" name="Flow_4">
+      <source>Action_3</source>
+      <target>Action_4</target>
+    </ownedNode>
+    <ownedNode xmi:type="uml:ControlFlow" xmi:id="Flow_5" name="Flow_5">
+      <source>Action_4</source>
+      <target>Action_5</target>
+    </ownedNode>
+    <ownedNode xmi:type="uml:ControlFlow" xmi:id="Flow_6" name="Flow_6">
+      <source>Action_5</source>
+      <target>Action_6</target>
+    </ownedNode>
+    <ownedNode xmi:type="uml:ControlFlow" xmi:id="Flow_7" name="Flow_7">
+      <source>Action_6</source>
+      <target>Final_1</target>
+    </ownedNode>
+  </packagedElement>
+</uml:Model>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="Hyperon_System">
+  <packagedElement xmi:type="uml:Package" xmi:id="package_root" name="Hyperon_System">
+    <packagedElement xmi:type="uml:Component" xmi:id="comp_libhyperon" name="libhyperon.rlib">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_libhyperon_lang" name="Language">
+        <attribute>Rust</attribute>
+      </ownedAttribute>
+      <ownedPort xmi:id="port_libhyperon_api" name="Core API">
+        <portType xmi:id="pt_libhyperon_api" name="Core API"/>
+      </ownedPort>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="comp_hyperon_common" name="hyperon-common">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_common_content" name="Content">
+        <attribute>Utilities, Collections, Reference Implementations</attribute>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="comp_hyperon_atom" name="hyperon-atom">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_atom_content" name="Content">
+        <attribute>Core API for Third-party Modules</attribute>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="comp_lib" name="lib">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_lib_content" name="Content">
+        <attribute>MeTTa atomspace implementation, Interpreter</attribute>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="comp_libhyperonc" name="libhyperonc">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_libhyperonc_type" name="Type">
+        <attribute>C API Export Library</attribute>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="comp_libhyperonpy" name="libhyperonpy">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_libhyperonpy_tech" name="Technology">
+        <attribute>pybind11</attribute>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="comp_hyperon_py" name="hyperon">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr_hyperon_py_role" name="Role">
+        <attribute>Python Library (Proxy)</attribute>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="dep_common_libhyperon" name="Dependency">
+      <ownedAttribute xmi:id="source" type="uml:String" value="comp_hyperon_common"/>
+      <ownedAttribute xmi:id="target" type="uml:String" value="comp_libhyperon"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="dep_atom_libhyperon" name="Dependency">
+      <ownedAttribute xmi:id="source" type="uml:String" value="comp_hyperon_atom"/>
+      <ownedAttribute xmi:id="target" type="uml:String" value="comp_libhyperon"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="dep_lib_libhyperon" name="Dependency">
+      <ownedAttribute xmi:id="source" type="uml:String" value="comp_lib"/>
+      <ownedAttribute xmi:id="target" type="uml:String" value="comp_libhyperon"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="dep_libhyperonc_libhyperon" name="Dependency">
+      <ownedAttribute xmi:id="source" type="uml:String" value="comp_libhyperonc"/>
+      <ownedAttribute xmi:id="target" type="uml:String" value="comp_libhyperon"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="dep_libhyperonpy_libhyperonc" name="Dependency">
+      <ownedAttribute xmi:id="source" type="uml:String" value="comp_libhyperonpy"/>
+      <ownedAttribute xmi:id="target" type="uml:String" value="comp_libhyperonc"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="dep_hyperon_libhyperonpy" name="Dependency">
+      <ownedAttribute xmi:id="source" type="uml:String" value="comp_hyperon_py"/>
+      <ownedAttribute xmi:id="target" type="uml:String" value="comp_libhyperonpy"/>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

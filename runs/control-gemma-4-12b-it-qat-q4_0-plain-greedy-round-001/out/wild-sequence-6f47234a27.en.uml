@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="SelfSovereignIdentity">
+  <packagedElement xmi:type="uml:Class" xmi:id="Doctor" name="Doctor">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="doc1" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="HealthOffice" name="HealthOffice">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="ho1" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="InfectedPerson" name="InfectedPerson">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="ip1" name="id"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="OtherPerson" name="OtherPerson">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="op1" name="id"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="SequenceDiagram" name="IdentityVerificationSequence">
+    <ownedChild xmi:type="uml:Lifeline" xmi:id="L1" name="Doctor">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="p1" name="position">
+        <attribute xmi:type="uml:String" xmi:id="v1" name="x">100</attribute>
+        <attribute xmi:type="uml:String" xmi:id="v2" name="y">100</attribute>
+        <attribute xmi:type="uml:String" xmi:id="v3" name="width">150</attribute>
+        <attribute xmi:type="uml:String" xmi:id="v4" name="height">500</attribute>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Lifeline" xmi:id="L2" name="HealthOffice">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="p2" name="position">
+        <attribute xmi:type="uml:String" xmi:id="v5" name="x">300</attribute>
+        <attribute xmi:type="uml:String" xmi:id="v6" name="y">100</attribute>
+        <attribute xmi:type="uml:String" xmi:id="v7" name="width">150</attribute>
+        <attribute xmi:type="uml:String" xmi:id="v8" name="height">500</attribute>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Lifeline" xmi:id="L3" name="InfectedPerson">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="p3" name="position">
+        <attribute xmi:type="uml:String" xmi:id="v9" name="x">500</attribute>
+        <attribute xmi:type="uml:String" xmi:id="v10" name="y">100</attribute>
+        <attribute xmi:type="uml:String" xmi:id="v11" name="width">150</attribute>
+        <attribute xmi:type="uml:String" xmi:id="v12" name="height">500</attribute>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Lifeline" xmi:id="L4" name="OtherPerson">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="p4" name="position">
+        <attribute xmi:type="uml:String" xmi:id="v13" name="x">750</attribute>
+        <attribute xmi:type="uml:String" xmi:id="v14" name="y">100</attribute>
+        <attribute xmi:type="uml:String" xmi:id="v15" name="width">150</attribute>
+        <attribute xmi:type="uml:String" xmi:id="v16" name="height">500</attribute>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="M1" name="reportPerson()">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="m1_source" name="source">
+        <attribute xmi:type="uml:String" xmi:id="m1_s" name="id">L1</attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="m1_target" name="target">
+        <attribute xmi:type="uml:String" xmi:id="m1_t" name="id">L2</attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="m1_pos" name="position">
+        <attribute xmi:type="uml:String" xmi:id="m1_x" name="x">200</attribute>
+        <attribute xmi:type="uml:String" xmi:id="m1_y" name="y">150</attribute>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="M2" name="issueCredential()">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="m2_source" name="source">
+        <attribute xmi:type="uml:String" xmi:id="m2_s" name="id">L2</attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="m2_target" name="target">
+        <attribute xmi:type="uml:String" xmi:id="m2_t" name="id">L3</attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="m2_pos" name="position">
+        <attribute xmi:type="uml:String" xmi:id="m2_x" name="x">400</attribute>
+        <attribute xmi:type="uml:String" xmi:id="m2_y" name="y">200</attribute>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="M3" name="informStatus()">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="m3_source" name="source">
+        <attribute xmi:type="uml:String" xmi:id="m3_s" name="id">L3</attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="m3_target" name="target">
+        <attribute xmi:type="uml:String" xmi:id="m3_t" name="id">L4</attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="m3_pos" name="position">
+        <attribute xmi:type="uml:String" xmi:id="m3_x" name="x">625</attribute>
+        <attribute xmi:type="uml:String" xmi:id="m3_y" name="y">250</attribute>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="M4" name="requestProof()">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="m4_source" name="source">
+        <attribute xmi:type="uml:String" xmi:id="m4_s" name="id">L4</attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="m4_target" name="target">
+        <attribute xmi:type="uml:String" xmi:id="m4_t" name="id">L3</attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="m4_pos" name="position">
+        <attribute xmi:type="uml:String" xmi:id="m4_x" name="x">625</attribute>
+        <attribute xmi:type="uml:String" xmi:id="m4_y" name="y">300</attribute>
+      </ownedAttribute>
+    </ownedChild>
+    <ownedChild xmi:type="uml:Message" xmi:id="M5" name="provideProof(publicKey)">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="m5_source" name="source">
+        <attribute xmi:type="uml:String" xmi:id="m5_s" name="id">L3</attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="m5_target" name="target">
+        <attribute xmi:type="uml:String" xmi:id="m5_t" name="id">L4</attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="m5_pos" name="position">
+        <attribute xmi:type="uml:String" xmi:id="m5_x" name="x">625</attribute>
+        <attribute xmi:type="uml:String" xmi:id="m5_y" name="y">350</attribute>
+      </ownedAttribute>
+    </ownedChild>
+  </packagedElement>
+</uml:Model>

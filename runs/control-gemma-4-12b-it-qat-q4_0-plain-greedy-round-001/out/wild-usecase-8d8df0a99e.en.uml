@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="RideHailingSystem">
+  <packagedElement xmi:type="uml:Package" xmi:id="package" name="RideHailingSystem">
+    <packagedElement xmi:type="uml:Actor" xmi:id="rider" name="Rider">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="rider_pos" name="position">
+        <uml:Position xmi:id="rider_pos_pos" x:type="Integer" value="100"/>
+        <uml:Position xmi:id="rider_pos_pos_y" x:type="Integer" value="100"/>
+        <uml:Position xmi:id="rider_pos_pos_w" x:type="Integer" value="100"/>
+        <uml:Position xmi:id="rider_pos_pos_h" x:type="Integer" value="100"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="driver" name="Driver">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="driver_pos" name="position">
+        <uml:Position xmi:id="driver_pos_pos" x:type="Integer" value="600"/>
+        <uml:Position xmi:id="driver_pos_pos_y" x:type="Integer" value="100"/>
+        <uml:Position xmi:id="driver_pos_pos_w" x:type="Integer" value="100"/>
+        <uml:Position xmi:id="driver_pos_pos_h" x:type="Integer" value="100"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="placeOrder" name="Place order for a ride">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="placeOrder_pos">
+        <uml:Position xmi:id="placeOrder_pos_pos" x:type="Integer" value="250"/>
+        <uml:Position xmi:id="placeOrder_pos_pos_y" x:type="Integer" value="200"/>
+        <uml:Position xmi:id="placeOrder_pos_pos_w" x:type="Integer" value="150"/>
+        <uml:Position xmi:id="placeOrder_pos_pos_h" x:type="Integer" value="80"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="editPrice" name="Edit order price">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="editPrice_pos">
+        <uml:Position xmi:id="editPrice_pos_pos" x:type="Integer" value="250"/>
+        <uml:Position xmi:id="editPrice_pos_pos_y" x:type="Integer" value="350"/>
+        <uml:Position xmi:id="editPrice_pos_pos_w" x:type="Integer" value="150"/>
+        <uml:Position xmi:id="editPrice_pos_pos_h" x:type="Integer" value="80"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="acceptOrder" name="Accept order">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="acceptOrder_pos">
+        <uml:Position xmi:id="acceptOrder_pos_pos" x:type="Integer" value="500"/>
+        <uml:Position xmi:id="acceptOrder_pos_pos_y" x:type="Integer" value="200"/>
+        <uml:Position xmi:id="acceptOrder_pos_pos_w" x:type="Integer" value="150"/>
+        <uml:Position xmi:id="acceptOrder_pos_pos_h" x:type="Integer" value="80"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="completeOrder" name="Complete order">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="completeOrder_pos">
+        <uml:Position xmi:id="completeOrder_pos_pos" x:type="Integer" value="500"/>
+        <uml:Position xmi:id="completeOrder_pos_pos_y" x:type="Integer" value="350"/>
+        <uml:Position xmi:id="completeOrder_pos_pos_w" x:type="Integer" value="150"/>
+        <uml:Position xmi:id="completeOrder_pos_pos_h" x:type="Integer" value="80"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="cancelOrder" name="Cancel order">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="cancelOrder_pos">
+        <uml:Position xmi:id="cancelOrder_pos_pos" x:type="Integer" value="375"/>
+        <uml:Position xmi:id="cancelOrder_pos_pos_y" x:type="Integer" value="500"/>
+        <uml:Position xmi:id="cancelOrder_pos_pos_w" x:type="Integer" value="150"/>
+        <uml:Position xmi:id="cancelOrder_pos_pos_h" x:type="Integer" value="80"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc1" name="Rider places order">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc1_source" name="client">
+        <uml:Position xmi:id="assoc1_source_pos" x:type="Integer" value="100"/>
+        <uml:Position xmi:id="assoc1_source_pos_y" x:type="Integer" value="100"/>
+        <uml:Position xmi:id="assoc1_source_pos_w" x:type="Integer" value="100"/>
+        <uml:Position xmi:id="assoc1_source_pos_h" x:type="Integer" value="100"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc1_target" name="supplier">
+        <uml:Position xmi:id="assoc1_target_pos" x:type="Integer" value="250"/>
+        <uml:Position xmi:id="assoc1_target_pos_y" x:type="Integer" value="200"/>
+        <uml:Position xmi:id="assoc1_target_pos_w" x:type="Integer" value="150"/>
+        <uml:Position xmi:id="assoc1_target_pos_h" x:type="Integer" value="80"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc2" name="Rider edits price">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc2_source" name="client">
+        <uml:Position xmi:id="assoc2_source_pos" x:type="Integer" value="100"/>
+        <uml:Position xmi:id="assoc2_source_pos_y" x:type="Integer" value="100"/>
+        <uml:Position xmi:id="assoc2_source_pos_w" x:type="Integer" value="100"/>
+        <uml:Position xmi:id="assoc2_source_pos_h" x:type="Integer" value="100"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc2_target" name="supplier">
+        <uml:Position xmi:id="assoc2_target_pos" x:type="Integer" value="250"/>
+        <uml:Position xmi:id="assoc2_target_pos_y" x:type="Integer" value="350"/>
+        <uml:Position xmi:id="assoc2_target_pos_w" x:type="Integer" value="150"/>
+        <uml:Position xmi:id="assoc2_target_pos_h" x:type="Integer" value="80"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc3" name="Driver accepts order">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc3_source" name="client">
+        <uml:Position xmi:id="assoc3_source_pos" x:type="Integer" value="600"/>
+        <uml:Position xmi:id="assoc3_source_pos_y" x:type="Integer" value="100"/>
+        <uml:Position xmi:id="assoc3_source_pos_w" x:type="Integer" value="100"/>
+        <uml:Position xmi:id="assoc3_source_pos_h" x:type="Integer" value="100"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc3_target" name="supplier">
+        <uml:Position xmi:id="assoc3_target_pos" x:type="Integer" value="500"/>
+        <uml:Position xmi:id="assoc3_target_pos_y" x:type="Integer" value="200"/>
+        <uml:Position xmi:id="assoc3_target_pos_w" x:type="Integer" value="150"/>
+        <uml:Position xmi:id="assoc3_target_pos_h" x:type="Integer" value="80"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc4" name="Driver completes order">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc4_source" name="client">
+        <uml:Position xmi:id="assoc4_source_pos" x:type="Integer" value="600"/>
+        <uml:Position xmi:id="assoc4_source_pos_y" x:type="Integer" value="100"/>
+        <uml:Position xmi:id="assoc4_source_pos_w" x:type="Integer" value="100"/>
+        <uml:Position xmi:id="assoc4_source_pos_h" x:type="Integer" value="100"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc4_target" name="supplier">
+        <uml:Position xmi:id="assoc4_target_pos" x:type="Integer" value="500"/>
+        <uml:Position xmi:id="assoc4_target_pos_y" x:type="Integer" value="350"/>
+        <uml:Position xmi:id="assoc4_target_pos_w" x:type="Integer" value="150"/>
+        <uml:Position xmi:id="assoc4_target_pos_h" x:type="Integer" value="80"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="assoc5" name="Cancel order">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc5_source" name="client">
+        <uml:Position xmi:id="assoc5_source_pos" x:type="Integer" value="100"/>
+        <uml:Position xmi:id="assoc5_source_pos_y" x:type="Integer" value="100"/>
+        <uml:Position xmi:id="assoc5_source_pos_w" x:type="Integer" value="100"/>
+        <uml:Position xmi:id="assoc5_source_pos_h" x:type="Integer" value="100"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc5_target" name="supplier">
+        <uml:Position xmi:id="assoc5_target_pos" x:type="Integer" value="375"/>
+        <uml:Position xmi:id="assoc5_target_pos_y" x:type="Integer" value="500"/>
+        <uml:Position xmi:id="assoc5_target_pos_w" x:type="Integer" value="150"/>
+        <uml:Position xmi:id="assoc5_target_pos_h" x:type="Integer" value="80"/>
+      </ownedAttribute>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

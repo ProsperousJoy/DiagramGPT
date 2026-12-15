@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Class" xmi:id="Client" name="Client">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="c1" name="authorizationGrant"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="c2" name="accessToken"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ResourceOwner" name="ResourceOwner"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="AuthorizationServer" name="AuthorizationServer"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="ResourceServer" name="ResourceServer"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProtectedResource" name="ProtectedResource"/>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="SequenceDiagram" name="OAuth 2.1 Protocol Flow">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="lifeline1" name="Client">
+      <referred xmi:id="Client"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="lifeline2" name="ResourceOwner">
+      <referred xmi:id="ResourceOwner"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="lifeline3" name="AuthorizationServer">
+      <referred xmi:id="AuthorizationServer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="lifeline4" name="ResourceServer">
+      <referred xmi:id="ResourceServer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="lifeline5" name="ProtectedResource">
+      <referred xmi:id="ProtectedResource"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Message" xmi:id="m1" name="Meminta otorisasi">
+      <messageSort>synchCall</messageSort>
+      <source>lifeline1</source>
+      <target>lifeline2</target>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Message" xmi:id="m2" name="Memberikan otorisasi &amp; Authorization Grant">
+      <messageSort>synchCall</messageSort>
+      <source>lifeline2</source>
+      <target>lifeline1</target>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Message" xmi:id="m3" name="Meminta access token (Autentikasi &amp; Authorization Grant)">
+      <messageSort>synchCall</messageSort>
+      <source>lifeline1</source>
+      <target>lifeline3</target>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Message" xmi:id="m4" name="Validasi &amp; Terbitkan access token">
+      <messageSort>synchCall</messageSort>
+      <source>lifeline3</source>
+      <target>lifeline1</target>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Message" xmi:id="m5" name="Meminta protected resource (Autentikasi &amp; Access Token)">
+      <messageSort>synchCall</messageSort>
+      <source>lifeline1</source>
+      <target>lifeline4</target>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Message" xmi:id="m6" name="Validasi access token &amp; Sajikan informasi">
+      <messageSort>synchCall</messageSort>
+      <source>lifeline4</source>
+      <target>lifeline5</target>
+    </ownedAttribute>
+  </packagedElement>
+</uml:Model>

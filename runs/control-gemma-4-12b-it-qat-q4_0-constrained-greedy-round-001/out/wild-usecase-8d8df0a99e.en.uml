@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:UseCaseDiagram" xmi:id="useCaseDiagram" name="RideHailingUseCaseDiagram">
+    <ownedElement xmi:type="uml:Actor" xmi:id="rider" name="Rider">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="rider_pos" name="position">
+        <attribute>
+          <value>
+            <expr>100,200</expr>
+          </value>
+        </attribute>
+      </ownedAttribute>
+    </ownedElement>
+    <ownedElement xmi:type="uml:Actor" xmi:id="driver" name="Driver">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="driver_pos" name="position">
+        <attribute>
+          <value>
+            <expr>800,200</expr>
+          </value>
+        </attribute>
+      </ownedAttribute>
+    </ownedElement>
+    <ownedElement xmi:type="uml:UseCase" xmi:id="placeOrder" name="Place order for a ride">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="placeOrder_pos" name="position">
+        <attribute>
+          <value>
+            <expr>300,100</expr>
+          </value>
+        </attribute>
+      </ownedAttribute>
+    </ownedElement>
+    <ownedElement xmi:type="uml:UseCase" xmi:id="editPrice" name="Edit order price">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="editPrice_pos" name="position">
+        <attribute>
+          <value>
+            <expr>300,250</expr>
+          </value>
+        </attribute>
+      </ownedAttribute>
+    </ownedElement>
+    <ownedElement xmi:type="uml:UseCase" xmi:id="acceptOrder" name="Accept order">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="acceptOrder_pos" name="position">
+        <attribute>
+          <value>
+            <expr>600,100</expr>
+          </value>
+        </attribute>
+      </ownedAttribute>
+    </ownedElement>
+    <ownedElement xmi:type="uml:UseCase" xmi:id="completeOrder" name="Complete order">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="completeOrder_pos" name="position">
+        <attribute>
+          <value>
+            <expr>600,250</expr>
+          </value>
+        </attribute>
+      </ownedAttribute>
+    </ownedElement>
+    <ownedElement xmi:type="uml:UseCase" xmi:id="cancelOrder" name="Cancel order">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="cancelOrder_pos" name="position">
+        <attribute>
+          <value>
+            <expr>450,180</expr>
+          </value>
+        </attribute>
+      </ownedAttribute>
+    </ownedElement>
+    <ownedElement xmi:type="uml:Association" xmi:id="assoc1" name="Association1">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc1_source" name="source">
+        <attribute>
+          <value>
+            <expr>rider</expr>
+          </value>
+        </attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc1_target" name="target">
+        <attribute>
+          <value>
+            <expr>placeOrder</expr>
+          </value>
+        </attribute>
+      </ownedAttribute>
+    </ownedElement>
+    <ownedElement xmi:type="uml:Association" xmi:id="assoc2" name="Association2">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc2_source" name="source">
+        <attribute>
+          <value>
+            <expr>rider</expr>
+          </value>
+        </attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc2_target" name="target">
+        <attribute>
+          <value>
+            <expr>editPrice</expr>
+          </value>
+        </attribute>
+      </ownedAttribute>
+    </ownedElement>
+    <ownedElement xmi:type="uml:Association" xmi:id="assoc3" name="Association3">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc3_source" name="source">
+        <attribute>
+          <value>
+            <expr>driver</expr>
+          </value>
+        </attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc3_target" name="target">
+        <attribute>
+          <value>
+            <expr>acceptOrder</expr>
+          </value>
+        </attribute>
+      </ownedAttribute>
+    </ownedElement>
+    <ownedElement xmi:type="uml:Association" xmi:id="assoc4" name="Association4">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc4_source" name="source">
+        <attribute>
+          <value>
+            <expr>driver</expr>
+          </value>
+        </attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc4_target" name="target">
+        <attribute>
+          <value>
+            <expr>completeOrder</expr>
+          </value>
+        </attribute>
+      </ownedAttribute>
+    </ownedElement>
+    <ownedElement xmi:type="uml:Association" xmi:id="assoc5" name="Association5">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc5_source" name="source">
+        <attribute>
+          <value>
+            <expr>rider</expr>
+          </value>
+        </attribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="assoc5_target" name="target">
+        <attribute>
+          <value>
+            <expr>cancelOrder</expr>
+          </value>
+        </attribute>
+      </ownedAttribute>
+    </ownedElement>
+  </packagedElement>
+</uml:Model>
