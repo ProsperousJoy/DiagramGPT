@@ -1,0 +1,49 @@
+task_id,lang,language,source,split,exists,failed,fail_reason,valid,cutoff,element_f1,relation_f1,nesting_f1,layout_match,syntax,match,n_out_elements,n_ref_elements,seconds,llm_calls,finish_reason
+mangler-2023-v-k09,en,bpmn,bpmn/mangler-2023,test,True,False,,1,0,0.25641025641025644,0.046511627906976744,0.0,0.0,1.0,0.1514609421586166,19,20,1956.36,1,stop
+mangler-2023-v-k09,id,bpmn,bpmn/mangler-2023,test,True,False,"does not parse: Namespace prefix xsi for type on timeExpression is not defined, line 31, column 61 (mangler-2023-v-k09.id.bpmn, line 31)",0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,,,1783.18,1,stop
+camunda-bpmn-for-research-02-recourse-en,en,bpmn,bpmn/camunda-bpmn-for-research,test,True,False,"does not parse: attributes construct error, line 92, column 51 (camunda-bpmn-for-research-02-recourse-en.en.bpmn, line 92)",0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,,,1339.0,1,stop
+camunda-bpmn-for-research-02-recourse-en,id,bpmn,bpmn/camunda-bpmn-for-research,test,True,False,,0,0,0.2941176470588235,0.0,0.0,0.01904761904761905,0.6610644257703081,0.14705882352941174,13,21,1198.98,1,stop
+pmo-53,en,bpmn,bpmn/pmo,test,True,False,,0,0,0.7000000000000001,0.0,,0.32142857142857145,0.8290273556231003,0.35000000000000003,12,8,583.01,1,stop
+pmo-53,id,bpmn,bpmn/pmo,test,True,False,,0,0,0.5714285714285714,0.0,,0.2857142857142857,0.7292929292929293,0.2857142857142857,13,8,603.45,1,stop
+golden-musicmatic,en,uml,uml/golden-uml-modelset,test,True,False,,1,0,0.8571428571428572,0.0,0.75,,0.4444444444444444,0.4285714285714286,20,22,795.23,1,stop
+golden-musicmatic,id,uml,uml/golden-uml-modelset,test,True,False,,1,0,0.8444444444444444,0.0,0.7407407407407408,,0.35714285714285715,0.4222222222222222,23,22,597.63,1,stop
+golden-teamsportsscoutingsystem,en,uml,uml/golden-uml-modelset,test,True,False,,1,0,0.42424242424242425,0.0,0.2051282051282051,,0.4090909090909091,0.21212121212121213,27,39,910.35,1,stop
+golden-teamsportsscoutingsystem,id,uml,uml/golden-uml-modelset,test,True,False,,1,0,0.35294117647058826,0.0,0.05,,0.42857142857142855,0.17647058823529413,29,39,1290.11,1,stop
+golden-treatmentplans,en,uml,uml/golden-uml-modelset,test,True,False,,1,0,0.5,0.0,0.2,,0.5,0.25,16,16,442.53,1,stop
+golden-treatmentplans,id,uml,uml/golden-uml-modelset,test,True,False,,1,0,0.4375,0.0,0.0,,0.5,0.21875,16,16,647.35,1,stop
+wild-usecase-61685b4075,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.7692307692307692,0.0,0.0,,0.8333333333333334,0.3846153846153846,7,6,469.62,1,stop
+wild-usecase-61685b4075,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.7692307692307692,0.0,0.0,,0.8333333333333334,0.3846153846153846,7,6,312.95,1,stop
+wild-usecase-8d8df0a99e,en,uml,uml/uml-in-the-wild,test,True,False,"does not parse: Namespace prefix x for type on Position is not defined, line 6, column 74 (wild-usecase-8d8df0a99e.en.uml, line 6)",0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,,,959.79,1,stop
+wild-usecase-8d8df0a99e,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.7142857142857143,0.0,,,0.8064516129032258,0.35714285714285715,7,7,342.31,1,stop
+wild-usecase-932a51f8cd,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.9090909090909091,0.0,0.0,,0.8181818181818182,0.45454545454545453,6,5,461.51,1,stop
+wild-usecase-932a51f8cd,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.20000000000000004,0.0,0.0,,0.8235294117647058,0.10000000000000002,5,5,307.86,1,stop
+wild-sequence-35b0b8156b,en,uml,uml/uml-in-the-wild,test,True,False,"does not parse: Opening and ending tag mismatch: packagedElement line 14 and ownedChild, line 83, column 16 (wild-sequence-35b0b8156b.en.uml, line 83)",0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,,,487.49,1,stop
+wild-sequence-35b0b8156b,id,uml,uml/uml-in-the-wild,test,True,False,"does not parse: Namespace prefix x for offset on uml_Position is not defined, line 4, column 72 (wild-sequence-35b0b8156b.id.uml, line 4)",0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,,,649.38,1,stop
+wild-sequence-f0f61cd9c6,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.8000000000000002,0.0,,,,0.4000000000000001,5,5,710.57,1,stop
+wild-sequence-f0f61cd9c6,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.888888888888889,0.0,,,,0.4444444444444445,4,5,515.08,1,stop
+wild-sequence-6f47234a27,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.75,0.0,,,,0.375,4,4,714.54,1,stop
+wild-sequence-6f47234a27,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.75,0.0,,,,0.375,4,4,324.47,1,stop
+wild-activity-d0e123e0e8,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.5714285714285714,0.0,,,0.75,0.2857142857142857,7,7,260.2,1,stop
+wild-activity-d0e123e0e8,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.18181818181818182,0.0,0.0,,1.0,0.09090909090909091,4,7,296.0,1,stop
+wild-activity-283c84f0d3,en,uml,uml/uml-in-the-wild,test,True,False,"does not parse: AttValue: ' expected, line 408, column 28 (wild-activity-283c84f0d3.en.uml, line 408)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,2673.48,1,length
+wild-activity-283c84f0d3,id,uml,uml/uml-in-the-wild,test,True,False,"does not parse: Namespace prefix x for id on ownedNode is not defined, line 43, column 131 (wild-activity-283c84f0d3.id.uml, line 43)",0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,,,697.46,1,stop
+wild-activity-580debb936,en,uml,uml/uml-in-the-wild,test,True,False,"does not parse: Specification mandates value for attribute x, line 262, column 46 (wild-activity-580debb936.en.uml, line 262)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,1942.65,1,length
+wild-activity-580debb936,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.2857142857142857,0.0,,,0.17647058823529413,0.14285714285714285,1,6,228.08,1,stop
+wild-component-c4af211fd7,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,0.0,,0.5,0.0,7,9,302.38,1,stop
+wild-component-c4af211fd7,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,0.0,,0.3333333333333333,0.0,5,9,232.47,1,stop
+wild-component-8040ef4e65,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.6153846153846154,0.0,0.0,,,0.3076923076923077,5,8,192.7,1,stop
+wild-component-8040ef4e65,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.5714285714285715,0.0,0.0,,,0.28571428571428575,6,8,172.3,1,stop
+wild-component-8bb3565e84,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.47058823529411764,0.0,0.0,,0.0,0.23529411764705882,10,7,290.32,1,stop
+wild-component-8bb3565e84,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.5333333333333333,0.0,0.0,,0.0,0.26666666666666666,8,7,324.52,1,stop
+wild-deployment-c111e4d1d3,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,0.0,,0.5,0.0,7,6,403.1,1,stop
+wild-deployment-c111e4d1d3,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,0.0,,0.5,0.0,7,6,332.18,1,stop
+wild-deployment-343d581771,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.09090909090909091,0.0,0.0,,,0.045454545454545456,2,20,309.17,1,stop
+wild-deployment-343d581771,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.15384615384615383,0.0,0.0,,0.0,0.07692307692307691,6,20,413.48,1,stop
+wild-deployment-dca08c8493,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.1,0.0,0.0,,,0.05,13,7,520.15,1,stop
+wild-deployment-dca08c8493,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.125,0.0,0.0,,0.0,0.0625,9,7,382.21,1,stop
+archimate-nordicsmartgovernmen-cash-register-sales,en,archimate,archimate/ea-modelset,test,True,False,,1,0,0.2,0.0,0.0,0.015151515151515152,0.9375,0.1,8,12,561.76,1,stop
+archimate-nordicsmartgovernmen-cash-register-sales,id,archimate,archimate/ea-modelset,test,True,False,,1,0,0.3,0.0,0.0,0.0,0.8333333333333333,0.15,8,12,549.06,1,stop
+archimate-eira-v5-0-0-eira-ontology-viewpoint,en,archimate,archimate/ea-modelset,test,True,False,,0,0,0.5,0.04761904761904762,0.0,0.004329004329004329,0.7931432973805855,0.27380952380952384,22,22,1136.58,1,stop
+archimate-eira-v5-0-0-eira-ontology-viewpoint,id,archimate,archimate/ea-modelset,test,True,False,,1,0,0.36363636363636365,0.09523809523809525,0.0,0.012987012987012988,0.75,0.22943722943722944,22,22,1142.7,1,stop
+archimate-bian-metamodel-bian-metamodel-layer,en,archimate,archimate/ea-modelset,test,True,False,,1,0,0.25641025641025644,0.0,0.0,0.017543859649122806,0.8333333333333333,0.12820512820512822,20,19,980.99,1,stop
+archimate-bian-metamodel-bian-metamodel-layer,id,archimate,archimate/ea-modelset,test,True,False,,1,0,0.27777777777777773,0.0,0.0,0.023391812865497075,0.925,0.13888888888888887,17,19,872.88,1,stop

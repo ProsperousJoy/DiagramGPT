@@ -7,7 +7,10 @@ Each output is compared with the real reference diagram's XML. Runs are compared
 
 | # | run | person | model | approach | n | failed | valid | cutoff | element_f1 | relation_f1 | nesting_f1 | layout_match | syntax | match | sec |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | control-qwen2.5-coder-3b-instruct-q4_k_m-json-greedy-round-001 | control | qwen2.5-coder-3b-instruct-q4_k_m | control: JSON + auto-layout | 48 | 0 | 0.875 | 0.125 | 0.185 | 0.002 | 0.000 | 0.014 | 0.870 | 0.094 | 166.0 |
-| 2 | control-qwen2.5-coder-3b-instruct-q4_k_m-constrained-greedy-round-001 | control | qwen2.5-coder-3b-instruct-q4_k_m | control: GBNF-constrained XML | 48 | 0 | 0.542 | 0.229 | 0.183 | 0.000 | 0.029 | 0.007 | 0.405 | 0.092 | 336.5 |
-| 3 | control-qwen2.5-coder-3b-instruct-q4_k_m-plain-greedy-round-001 | control | qwen2.5-coder-3b-instruct-q4_k_m | control: plain prompt | 48 | 0 | 0.479 | 0.271 | 0.173 | 0.009 | 0.040 | 0.011 | 0.300 | 0.091 | 319.6 |
+| 1 | control-gemma-4-12b-it-qat-q4_0-json-greedy-round-001 | control | gemma-4-12b-it-qat-q4_0 | control: JSON + auto-layout | 48 | 0 | 1.000 | 0.000 | 0.440 | 0.167 | 0.045 | 0.025 | 0.984 | 0.304 | 374.2 |
+| 2 | control-gemma-4-12b-it-qat-q4_0-plain-greedy-round-001 | control | gemma-4-12b-it-qat-q4_0 | control: plain prompt | 48 | 0 | 0.750 | 0.042 | 0.362 | 0.004 | 0.050 | 0.039 | 0.470 | 0.183 | 700.4 |
+| 3 | control-gemma-4-12b-it-qat-q4_0-constrained-greedy-round-001 | control | gemma-4-12b-it-qat-q4_0 | control: GBNF-constrained XML | 48 | 0 | 0.562 | 0.188 | 0.255 | 0.023 | 0.036 | 0.028 | 0.432 | 0.139 | 957.5 |
+| 4 | control-qwen2.5-coder-3b-instruct-q4_k_m-json-greedy-round-001 | control | qwen2.5-coder-3b-instruct-q4_k_m | control: JSON + auto-layout | 48 | 0 | 0.875 | 0.125 | 0.185 | 0.002 | 0.000 | 0.014 | 0.870 | 0.094 | 166.0 |
+| 5 | control-qwen2.5-coder-3b-instruct-q4_k_m-constrained-greedy-round-001 | control | qwen2.5-coder-3b-instruct-q4_k_m | control: GBNF-constrained XML | 48 | 0 | 0.542 | 0.229 | 0.183 | 0.000 | 0.029 | 0.007 | 0.405 | 0.092 | 336.5 |
+| 6 | control-qwen2.5-coder-3b-instruct-q4_k_m-plain-greedy-round-001 | control | qwen2.5-coder-3b-instruct-q4_k_m | control: plain prompt | 48 | 0 | 0.479 | 0.271 | 0.173 | 0.009 | 0.040 | 0.011 | 0.300 | 0.091 | 319.6 |
 

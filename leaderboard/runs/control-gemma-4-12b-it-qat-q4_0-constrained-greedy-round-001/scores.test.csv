@@ -1,0 +1,49 @@
+task_id,lang,language,source,split,exists,failed,fail_reason,valid,cutoff,element_f1,relation_f1,nesting_f1,layout_match,syntax,match,n_out_elements,n_ref_elements,seconds,llm_calls,finish_reason
+mangler-2023-v-k09,en,bpmn,bpmn/mangler-2023,test,True,False,,0,0,0.2285714285714286,0.049999999999999996,,0.0,0.8868650070835863,0.1392857142857143,15,20,984.07,1,stop
+mangler-2023-v-k09,id,bpmn,bpmn/mangler-2023,test,True,False,"does not parse: Namespace prefix xsi for type on timeDuration is not defined, line 29, column 50 (mangler-2023-v-k09.id.bpmn, line 29)",0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,,,1042.27,1,stop
+camunda-bpmn-for-research-02-recourse-en,en,bpmn,bpmn/camunda-bpmn-for-research,test,True,False,,0,0,0.5405405405405405,0.27027027027027023,0.0,0.06666666666666667,0.9029411764705882,0.4054054054054054,16,21,1334.58,1,stop
+camunda-bpmn-for-research-02-recourse-en,id,bpmn,bpmn/camunda-bpmn-for-research,test,True,False,,0,0,0.3888888888888889,0.0,0.0,0.02857142857142857,0.9721407624633431,0.19444444444444445,15,21,1395.91,1,stop
+pmo-53,en,bpmn,bpmn/pmo,test,True,False,,0,0,0.5,0.2857142857142857,,0.07142857142857142,0.9308428527323248,0.39285714285714285,8,8,524.76,1,stop
+pmo-53,id,bpmn,bpmn/pmo,test,True,False,,0,0,0.7999999999999999,0.375,,0.5357142857142857,0.8710918710918711,0.5874999999999999,7,8,506.27,1,stop
+golden-musicmatic,en,uml,uml/golden-uml-modelset,test,True,False,,1,0,0.8444444444444444,0.0,0.7692307692307692,,0.4444444444444444,0.4222222222222222,23,22,1152.35,1,stop
+golden-musicmatic,id,uml,uml/golden-uml-modelset,test,True,False,,1,0,0.8695652173913043,0.0,0.6428571428571429,,0.4444444444444444,0.43478260869565216,24,22,475.01,1,stop
+golden-teamsportsscoutingsystem,en,uml,uml/golden-uml-modelset,test,True,False,"does not parse: Attribute xmi:id redefined, line 31, column 89 (golden-teamsportsscoutingsystem.en.uml, line 31)",0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,,,751.48,1,stop
+golden-teamsportsscoutingsystem,id,uml,uml/golden-uml-modelset,test,True,False,"does not parse: Attribute xmi:id redefined, line 68, column 89 (golden-teamsportsscoutingsystem.id.uml, line 68)",0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,,,564.07,1,stop
+golden-treatmentplans,en,uml,uml/golden-uml-modelset,test,True,False,,1,0,0.4375,0.0,0.0,,0.5,0.21875,16,16,1460.99,1,stop
+golden-treatmentplans,id,uml,uml/golden-uml-modelset,test,True,False,,1,0,0.4375,0.0,0.0,,0.5,0.21875,16,16,614.2,1,stop
+wild-usecase-61685b4075,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.7692307692307692,0.0,0.0,,0.8333333333333334,0.3846153846153846,7,6,344.99,1,stop
+wild-usecase-61685b4075,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.923076923076923,0.0,0.0,,0.8333333333333334,0.4615384615384615,7,6,291.89,1,stop
+wild-usecase-8d8df0a99e,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,1.0,0.0,,,0.8275862068965517,0.5,7,7,522.08,1,stop
+wild-usecase-8d8df0a99e,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.7142857142857143,0.0,,,0.8275862068965517,0.35714285714285715,7,7,499.68,1,stop
+wild-usecase-932a51f8cd,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.6,0.0,0.0,,0.8235294117647058,0.3,5,5,428.29,1,stop
+wild-usecase-932a51f8cd,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.20000000000000004,0.0,0.0,,0.8235294117647058,0.10000000000000002,5,5,341.32,1,stop
+wild-sequence-35b0b8156b,en,uml,uml/uml-in-the-wild,test,True,False,"does not parse: Failed to parse QName 'xmi:', line 231, column 49 (wild-sequence-35b0b8156b.en.uml, line 231)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,2950.39,1,length
+wild-sequence-35b0b8156b,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,,,,0.0,0,4,374.52,1,stop
+wild-sequence-f0f61cd9c6,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,,,,0.0,0,5,478.6,1,stop
+wild-sequence-f0f61cd9c6,id,uml,uml/uml-in-the-wild,test,True,False,"does not parse: Attribute xmi:id redefined, line 16, column 106 (wild-sequence-f0f61cd9c6.id.uml, line 16)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,2455.39,1,length
+wild-sequence-6f47234a27,en,uml,uml/uml-in-the-wild,test,True,False,"does not parse: Attribute xmi:id redefined, line 17, column 95 (wild-sequence-6f47234a27.en.uml, line 17)",0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,,,386.56,1,stop
+wild-sequence-6f47234a27,id,uml,uml/uml-in-the-wild,test,True,False,"does not parse: Couldn't find end of Start Tag ownedAttribute line 236, line 236, column 20 (wild-sequence-6f47234a27.id.uml, line 236)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,1802.34,1,length
+wild-activity-d0e123e0e8,en,uml,uml/uml-in-the-wild,test,True,False,"does not parse: Namespace prefix x for id on ownedAttribute is not defined, line 18, column 85 (wild-activity-d0e123e0e8.en.uml, line 18)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,1836.98,1,length
+wild-activity-d0e123e0e8,id,uml,uml/uml-in-the-wild,test,True,False,"does not parse: Specification mandates value for attribute xmi, line 248, column 24 (wild-activity-d0e123e0e8.id.uml, line 248)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,1903.46,1,length
+wild-activity-283c84f0d3,en,uml,uml/uml-in-the-wild,test,True,False,"does not parse: AttValue: ' expected, line 445, column 72 (wild-activity-283c84f0d3.en.uml, line 445)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,3212.97,1,length
+wild-activity-283c84f0d3,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,0.0,,1.0,0.0,3,15,916.19,1,stop
+wild-activity-580debb936,en,uml,uml/uml-in-the-wild,test,True,False,"does not parse: Namespace prefix x for id on ownedAttribute is not defined, line 29, column 74 (wild-activity-580debb936.en.uml, line 29)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,3083.99,1,length
+wild-activity-580debb936,id,uml,uml/uml-in-the-wild,test,True,False,"does not parse: Premature end of data in tag packagedElement line 3, line 294, column 82 (wild-activity-580debb936.id.uml, line 294)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,3006.44,1,length
+wild-component-c4af211fd7,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,,,,0.0,4,9,151.76,1,stop
+wild-component-c4af211fd7,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,,,,0.0,4,9,147.63,1,stop
+wild-component-8040ef4e65,en,uml,uml/uml-in-the-wild,test,True,False,"does not parse: Attribute xmi:id redefined, line 20, column 143 (wild-component-8040ef4e65.en.uml, line 20)",0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,,,301.53,1,stop
+wild-component-8040ef4e65,id,uml,uml/uml-in-the-wild,test,True,False,"does not parse: attributes construct error, line 21, column 11273 (wild-component-8040ef4e65.id.uml, line 21)",0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,,,1689.35,1,length
+wild-component-8bb3565e84,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.47058823529411764,0.0,0.0,,0.0,0.23529411764705882,10,7,264.15,1,stop
+wild-component-8bb3565e84,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.5,0.0,0.0,,0.0,0.25,9,7,258.05,1,stop
+wild-deployment-c111e4d1d3,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,0.0,,0.5,0.0,7,6,377.6,1,stop
+wild-deployment-c111e4d1d3,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,0.0,,0.5,0.0,6,6,247.04,1,stop
+wild-deployment-343d581771,en,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,0.0,,,0.0,2,20,259.79,1,stop
+wild-deployment-343d581771,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.12121212121212123,0.0,0.0,,0.0,0.060606060606060615,13,20,380.51,1,stop
+wild-deployment-dca08c8493,en,uml,uml/uml-in-the-wild,test,True,False,"does not parse: Attribute xmi:id redefined, line 57, column 89 (wild-deployment-dca08c8493.en.uml, line 57)",0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,,,365.69,1,stop
+wild-deployment-dca08c8493,id,uml,uml/uml-in-the-wild,test,True,False,,1,0,0.0,0.0,0.0,,0.0,0.0,8,7,227.34,1,stop
+archimate-nordicsmartgovernmen-cash-register-sales,en,archimate,archimate/ea-modelset,test,True,False,,1,0,0.2,0.0,0.0,0.0,1.0,0.1,8,12,564.16,1,stop
+archimate-nordicsmartgovernmen-cash-register-sales,id,archimate,archimate/ea-modelset,test,True,False,,1,0,0.3,0.0,0.0,0.0,0.8333333333333333,0.15,8,12,503.89,1,stop
+archimate-eira-v5-0-0-eira-ontology-viewpoint,en,archimate,archimate/ea-modelset,test,True,False,,0,0,0.5,0.04761904761904762,0.0,0.004329004329004329,0.7931432973805855,0.27380952380952384,22,22,1146.4,1,stop
+archimate-eira-v5-0-0-eira-ontology-viewpoint,id,archimate,archimate/ea-modelset,test,True,False,,1,0,0.36363636363636365,0.09523809523809525,0.0,0.012987012987012988,0.75,0.22943722943722944,22,22,1144.56,1,stop
+archimate-bian-metamodel-bian-metamodel-layer,en,archimate,archimate/ea-modelset,test,True,False,,1,0,0.25641025641025644,0.0,0.0,0.011695906432748537,0.8541666666666667,0.12820512820512822,20,19,1240.87,1,stop
+archimate-bian-metamodel-bian-metamodel-layer,id,archimate,archimate/ea-modelset,test,True,False,,1,0,0.27777777777777773,0.0,0.0,0.005847953216374269,0.9210526315789473,0.13888888888888887,17,19,1045.7,1,stop

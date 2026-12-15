@@ -1,0 +1,186 @@
+{
+  "overall": {
+    "valid": 0.75,
+    "cutoff": 0.0417,
+    "element_f1": 0.3622,
+    "relation_f1": 0.0039,
+    "nesting_f1": 0.0499,
+    "layout_match": 0.0389,
+    "syntax": 0.4701,
+    "match": 0.1831,
+    "n": 48,
+    "failed": 0,
+    "seconds": 700.4077
+  },
+  "by_lang": {
+    "en": {
+      "valid": 0.7083,
+      "cutoff": 0.0833,
+      "element_f1": 0.3655,
+      "relation_f1": 0.0039,
+      "nesting_f1": 0.0578,
+      "layout_match": 0.0358,
+      "syntax": 0.4815,
+      "match": 0.1847,
+      "n": 24,
+      "failed": 0,
+      "seconds": 808.4783
+    },
+    "id": {
+      "valid": 0.7917,
+      "cutoff": 0.0,
+      "element_f1": 0.359,
+      "relation_f1": 0.004,
+      "nesting_f1": 0.0416,
+      "layout_match": 0.0426,
+      "syntax": 0.4599,
+      "match": 0.1815,
+      "n": 24,
+      "failed": 0,
+      "seconds": 592.3371
+    }
+  },
+  "by_language": {
+    "archimate": {
+      "valid": 0.8333,
+      "cutoff": 0.0,
+      "element_f1": 0.3163,
+      "relation_f1": 0.0238,
+      "nesting_f1": 0.0,
+      "layout_match": 0.0122,
+      "syntax": 0.8454,
+      "match": 0.1701,
+      "n": 6,
+      "failed": 0,
+      "seconds": 873.995
+    },
+    "bpmn": {
+      "valid": 0.1667,
+      "cutoff": 0.0,
+      "element_f1": 0.3037,
+      "relation_f1": 0.0078,
+      "nesting_f1": 0.0,
+      "layout_match": 0.1044,
+      "syntax": 0.5366,
+      "match": 0.1557,
+      "n": 6,
+      "failed": 0,
+      "seconds": 1243.9967
+    },
+    "uml": {
+      "valid": 0.8333,
+      "cutoff": 0.0556,
+      "element_f1": 0.3796,
+      "relation_f1": 0.0,
+      "nesting_f1": 0.0671,
+      "layout_match": 0.0,
+      "syntax": 0.3755,
+      "match": 0.1898,
+      "n": 36,
+      "failed": 0,
+      "seconds": 580.8783
+    }
+  },
+  "by_source": {
+    "archimate/ea-modelset": {
+      "valid": 0.8333,
+      "cutoff": 0.0,
+      "element_f1": 0.3163,
+      "relation_f1": 0.0238,
+      "nesting_f1": 0.0,
+      "layout_match": 0.0122,
+      "syntax": 0.8454,
+      "match": 0.1701,
+      "n": 6,
+      "failed": 0,
+      "seconds": 873.995
+    },
+    "bpmn/camunda-bpmn-for-research": {
+      "valid": 0.0,
+      "cutoff": 0.0,
+      "element_f1": 0.1471,
+      "relation_f1": 0.0,
+      "nesting_f1": 0.0,
+      "layout_match": 0.0095,
+      "syntax": 0.3305,
+      "match": 0.0735,
+      "n": 2,
+      "failed": 0,
+      "seconds": 1268.99
+    },
+    "bpmn/mangler-2023": {
+      "valid": 0.5,
+      "cutoff": 0.0,
+      "element_f1": 0.1282,
+      "relation_f1": 0.0233,
+      "nesting_f1": 0.0,
+      "layout_match": 0.0,
+      "syntax": 0.5,
+      "match": 0.0757,
+      "n": 2,
+      "failed": 0,
+      "seconds": 1869.77
+    },
+    "bpmn/pmo": {
+      "valid": 0.0,
+      "cutoff": 0.0,
+      "element_f1": 0.6357,
+      "relation_f1": 0.0,
+      "nesting_f1": null,
+      "layout_match": 0.3036,
+      "syntax": 0.7792,
+      "match": 0.3179,
+      "n": 2,
+      "failed": 0,
+      "seconds": 593.23
+    },
+    "uml/golden-uml-modelset": {
+      "valid": 1.0,
+      "cutoff": 0.0,
+      "element_f1": 0.5694,
+      "relation_f1": 0.0,
+      "nesting_f1": 0.3243,
+      "layout_match": null,
+      "syntax": 0.4399,
+      "match": 0.2847,
+      "n": 6,
+      "failed": 0,
+      "seconds": 780.5333
+    },
+    "uml/uml-in-the-wild": {
+      "valid": 0.8,
+      "cutoff": 0.0667,
+      "element_f1": 0.3417,
+      "relation_f1": 0.0,
+      "nesting_f1": 0.0,
+      "layout_match": 0.0,
+      "syntax": 0.3579,
+      "match": 0.1708,
+      "n": 30,
+      "failed": 0,
+      "seconds": 540.9473
+    }
+  },
+  "run": {
+    "run_id": "control-gemma-4-12b-it-qat-q4_0-plain-greedy-round-001",
+    "person": "control",
+    "profile": "cpu",
+    "model": "gemma-4-12b-it-qat-q4_0",
+    "runtime": "llama.cpp b13056 (CPU, 4 threads, GitHub ubuntu-latest)",
+    "approach": "control: plain prompt",
+    "layout": "model-layout",
+    "temperature": 0.0,
+    "seed": 0,
+    "max_new_tokens": 8192,
+    "context": 16384,
+    "langs": [
+      "en",
+      "id"
+    ],
+    "peak_mem_gb": 12.11,
+    "round": "round-001"
+  },
+  "split": "test",
+  "branch": "main",
+  "scored_at": "2026-12-15 20:56 UTC"
+}
