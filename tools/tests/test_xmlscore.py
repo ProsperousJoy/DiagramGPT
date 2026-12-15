@@ -262,6 +262,21 @@ def test_json_builder_plantuml_round_trip():
         assert row["match"] == 1.0 and row["nesting_f1"] in (None, 1.0), (name, row)
 
 
+def test_uml_picture_text_for_every_kind():
+    """The leaderboard's PlantUML text for a graph names every compared element (PlantUML itself is not needed)."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    import uml_picture
+    from xmlscore import plantuml
+    from xmlscore.score import compact
+    for name, kind, *_ in PLANTUML_FIXTURES:
+        g = plantuml.read(PLANTUML / name, kind)
+        text = uml_picture.to_plantuml(compact(g), kind)
+        assert text.startswith("@startdot" if kind == "activity" else "@startuml"), name
+        for n in g.nodes.values():
+            if n["label"] and n["type"] != "ActivityPartition":
+                assert uml_picture._q(n["label"]) in text, (name, n["label"])
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

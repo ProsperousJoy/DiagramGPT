@@ -47,7 +47,8 @@ def write(runs_dir, out):
     out = Path(out)
     site = out.parent
     tasks = load_tasks()
-    data, used, refs = {}, set(), {}
+    import uml_picture
+    data, used, refs, pictures = {}, set(), {}, []
     for split in ("test", "dev"):
         runs = []
         for d in sorted(Path(runs_dir).glob("*")):
@@ -67,11 +68,23 @@ def write(runs_dir, out):
                 det = {}
                 for k, v in json.loads(df.read_text()).items():
                     sl = _slim(v)
+                    tid0 = k.split("|", 1)[0]
+                    if not sl["ref"] and tasks.get(tid0, {}).get("references"):
+                        sl["ref"] = tasks[tid0]["references"][0]  # output did not parse: still show the answer key
                     if sl["ref"]:
                         rk = _refkey(sl["ref"])
                         refs.setdefault(rk, (k.split("|")[0], sl["ref"]))
                         sl["rk"] = rk
                     det[k] = sl
+                    tid, lang = k.split("|", 1)
+                    kind = (tasks.get(tid, {}).get("category") or "").removeprefix("uml-")
+                    if sl.get("og") and sl["ref"] and sl["ref"].get("plantuml") and kind:
+                        text = uml_picture.to_plantuml(sl["og"], kind)
+                        if text:
+                            f = site / "runs" / d.name / "pic" / f"{tid}.{lang}.puml"
+                            f.parent.mkdir(parents=True, exist_ok=True)
+                            f.write_text(text, encoding="utf-8")
+                            pictures.append(f)
                 p = site / "runs" / d.name / f"details.{split}.json"
                 p.parent.mkdir(parents=True, exist_ok=True)
                 p.write_text(json.dumps(det, ensure_ascii=False, separators=(",", ":")))
@@ -92,6 +105,13 @@ def write(runs_dir, out):
         except Exception as e:  # noqa: BLE001
             graph = {"error": str(e)[:200]}
         (site / "refs" / f"{rk}.json").write_text(json.dumps(graph, ensure_ascii=False, separators=(",", ":")))
+        if ref.get("plantuml"):  # the answer key's own PlantUML file, unchanged, for PlantUML to draw
+            f = site / "refs" / f"{rk}.puml"
+            f.write_text((ROOT / ref["plantuml"]).read_text(encoding="utf-8", errors="replace"), encoding="utf-8")
+            pictures.append(f)
+    drawn = uml_picture.render(pictures)
+    print(f"leaderboard pictures: {len(drawn)} of {len(pictures)} drawn"
+          + ("" if uml_picture.available() else " (PlantUML is not installed)"))
     meta = {t: {k: tasks[t].get(k) for k in ("title", "language", "category", "source", "licence", "split", "references")}
             for t in used if t in tasks}
     counts = {}
@@ -104,7 +124,7 @@ def write(runs_dir, out):
         v = json.loads(vf.read_text())
         val = {"self": [v["self"]["perfect"], v["self"]["references"]],
                "rho": v["expert"]["spearman"]["match"]["spearman"], "n": v["expert"]["spearman"]["match"]["n"]}
-    payload = json.dumps({"runs": data, "tasks": meta, "sources": counts, "validation": val, "metrics": METRICS,
+    payload = json.dumps({"runs": data, "tasks": meta, "sources": counts, "validation": val, "metrics": METRICS, "pictures": bool(drawn),
                           "repo": REPO}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(PAGE.replace("__DATA__", payload)
@@ -117,6 +137,7 @@ PAGE = r"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1013);--panel:light-dark(#f6f7f9,#16191e);--ink:light-dark(#14171c,#e8eaee);--muted:light-dark(#5b6370,#9aa3af);--line:light-dark(#e3e6ea,#262b33);--accent:light-dark(#2557d6,#7aa2ff);--ok:light-dark(#1a7f37,#4ac26b);--miss:light-dark(#c4222b,#ff6b6b);--extra:light-dark(#a35200,#f0a04b);--mid:light-dark(#8a6d00,#e3c35a)}
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
 ::selection{background:color-mix(in srgb,var(--accent) 28%,transparent)}
@@ -156,6 +177,10 @@ td.wrap{white-space:normal;min-width:220px}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:14px 0 22px}
 .facts div{background:var(--bg);padding:10px 12px}.facts b{display:block;font-size:20px;font-variant-numeric:tabular-nums;letter-spacing:-.01em}.facts span{font-size:12.5px;color:var(--muted)}
 .cmp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.pic{display:flex;align-items:center;justify-content:center;height:clamp(260px,62vh,680px);padding:12px;background:#fff;border-radius:0 0 12px 12px;overflow:hidden}
+.pic a{display:block;width:100%;height:100%}
+.pic img{display:block;width:100%;height:100%;object-fit:contain;cursor:zoom-in}
+.pic .empty{color:#5b6370;background:none}
 @media(max-width:860px){.cmp{grid-template-columns:minmax(0,1fr)}}
 .pane{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg)}
 .pane .hd{display:flex;justify-content:space-between;gap:8px;padding:9px 12px;border-bottom:1px solid var(--line);background:var(--panel);font-size:13.5px}
@@ -333,9 +358,13 @@ async function promptPage(split,dir,key){
   <p class="lead">${esc(langOf(t))} · prompt <b>${esc(lang)}</b> · source ${esc(t.source||"")} (${esc(t.licence||"")})${refFile?` · <a href="${esc(D.repo+refFile)}">answer key file</a>`:""} · <a href="runs/${encodeURIComponent(dir)}/out/${encodeURIComponent(tid+"."+lang+(EXT[t.language]||".xml"))}">output file</a></p>`;
   if(row)h+=`<div class="facts">${D.metrics.map((m,j)=>`<div><b class="${cls(m,row[3+j])}">${f(row[3+j])}</b><span>${NAME[m]}</span></div>`).join("")}</div>`;
   if(det.pe)h+=`<div class="empty b">The output does not parse as XML: ${esc(det.pe)}</div>`;
-  h+=`<div class="legend"><span><svg width="26" height="14"><rect x="1" y="1" width="24" height="12" rx="3" fill="none" stroke="currentColor"/></svg>Paired</span><span><svg width="26" height="14"><rect x="1" y="1" width="24" height="12" rx="3" fill="none" stroke="var(--miss)" stroke-width="2" stroke-dasharray="6 3"/></svg>Missed (in the key, not in the output) ×</span><span><svg width="26" height="14"><rect x="1" y="1" width="24" height="12" rx="3" fill="none" stroke="var(--extra)" stroke-width="2" stroke-dasharray="2 3"/></svg>Added (in the output, not in the key) +</span><span>Hover an element to find its pair · scroll to zoom · drag to pan · double-click resets</span></div>
+  const pics=D.pictures&&det.ref&&det.ref.plantuml;
+  if(pics)h+=`<div class="bar"><div class="seg" id="view"><button data-v="pic" class="on">PlantUML pictures</button><button data-v="map">Element map (paired / missed / added)</button></div></div>
+  <div class="cmp" id="picwrap"><div class="pane"><div class="hd"><b>Answer key</b><span class="sub">the original file, drawn by PlantUML · <a href="refs/${esc(det.rk)}.puml">text</a></span></div><div class="pic">${picImg(`refs/${det.rk}.png`)}</div></div>
+  <div class="pane"><div class="hd"><b>Model output</b><span class="sub">the output's UML model written as PlantUML by our converter${t.category==="uml-activity"?" (activity: Graphviz)":""} · <a href="runs/${encodeURIComponent(dir)}/pic/${encodeURIComponent(tid+"."+lang)}.puml">text</a></span></div><div class="pic">${out&&Object.keys(out.nodes||{}).length?picImg(`runs/${encodeURIComponent(dir)}/pic/${encodeURIComponent(tid+"."+lang)}.png`):`<div class="empty">${det.pe?"Nothing to draw: the output does not parse.":"Nothing to draw: no compared elements in the output."}</div>`}</div></div></div>`;
+  h+=`<div id="mapwrap"${pics?" hidden":""}><div class="legend"><span><svg width="26" height="14"><rect x="1" y="1" width="24" height="12" rx="3" fill="none" stroke="currentColor"/></svg>Paired</span><span><svg width="26" height="14"><rect x="1" y="1" width="24" height="12" rx="3" fill="none" stroke="var(--miss)" stroke-width="2" stroke-dasharray="6 3"/></svg>Missed (in the key, not in the output) ×</span><span><svg width="26" height="14"><rect x="1" y="1" width="24" height="12" rx="3" fill="none" stroke="var(--extra)" stroke-width="2" stroke-dasharray="2 3"/></svg>Added (in the output, not in the key) +</span><span>Hover an element to find its pair · scroll to zoom · drag to pan · double-click resets</span></div>
   <div class="cmp"><div class="pane"><div class="hd"><b>Answer key</b><span class="sub" id="kinfo"></span></div><div id="kpane"></div></div><div class="pane"><div class="hd"><b>Model output</b><span class="sub" id="oinfo"></span></div><div id="opane"></div></div></div>
-  <div class="cols"><div><h3>Missed elements (${(R.missed_elements||[]).length})</h3>${items(R.missed_elements,x=>`<code>${esc(x[0])}</code> ${esc(x[1])}`)}</div>
+  </div><div class="cols"><div><h3>Missed elements (${(R.missed_elements||[]).length})</h3>${items(R.missed_elements,x=>`<code>${esc(x[0])}</code> ${esc(x[1])}`)}</div>
   <div><h3>Added elements (${(R.extra_elements||[]).length})</h3>${items(R.extra_elements,x=>`<code>${esc(x[0])}</code> ${esc(x[1])}`)}</div>
   <div><h3>Missed relations (${(R.missed_relations||[]).length})</h3>${items(R.missed_relations,x=>`<code>${esc(x[0])}</code> ${esc(x[1])} → ${esc(x[2])}`)}</div>
   <div><h3>Added relations (${(R.extra_relations||[]).length})</h3>${items(R.extra_relations,x=>`<code>${esc(x[0])}</code> ${esc(x[1])} → ${esc(x[2])}`)}</div></div>
@@ -347,6 +376,8 @@ async function promptPage(split,dir,key){
   h+=`<details><summary>All ${(R.paired||[]).length} paired elements</summary>${items(R.paired,x=>`<code>${esc(x[0])}</code> ${esc(x[1])} → ${esc(x[2])}`)}</details>`;
   app.innerHTML=h;
   const kp=document.getElementById("kpane"),op=document.getElementById("opane");
+  const vw=document.getElementById("view");
+  if(vw)vw.onclick=e=>{const b=e.target.closest("button");if(!b)return;vw.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));document.getElementById("picwrap").hidden=b.dataset.v!=="pic";const m=document.getElementById("mapwrap");m.hidden=b.dataset.v!=="map";if(!m.hidden)window.dispatchEvent(new Event("resize"))};
   const outPaired=new Set(Object.values(nm)),outEdges=new Set(Object.values(em));
   if(ref&&!ref.error){const d=drawSVG(ref,"ref",new Set(Object.keys(nm)),new Set(Object.keys(em)));kp.innerHTML=d.svg;document.getElementById("kinfo").textContent=`${Object.keys(ref.nodes).length} elements · ${ref.edges.length} relations${d.positioned?"":" · laid out by rank (no positions in the file)"}`}else kp.innerHTML=`<div class="empty">Answer key not available.</div>`;
   if(out){const d=drawSVG(out,"out",outPaired,outEdges);op.innerHTML=d.svg;document.getElementById("oinfo").textContent=`${Object.keys(out.nodes).length} elements · ${out.edges.length} relations${d.positioned?"":" · laid out by rank (no positions in the file)"}`}else op.innerHTML=`<div class="empty">${det.pe?"Nothing to draw: the output does not parse.":"No output graph recorded."}</div>`;
@@ -359,6 +390,7 @@ async function promptPage(split,dir,key){
   kp.querySelectorAll("g.nd").forEach(n=>{n.onpointerenter=()=>{n.classList.add("hl");hl("opane",nm[n.dataset.id],true)};n.onpointerleave=()=>{n.classList.remove("hl");hl("opane",nm[n.dataset.id],false)}});
   op.querySelectorAll("g.nd").forEach(n=>{n.onpointerenter=()=>{n.classList.add("hl");hl("kpane",back[n.dataset.id],true)};n.onpointerleave=()=>{n.classList.remove("hl");hl("kpane",back[n.dataset.id],false)}});
 }
+function picImg(src){return `<a href="${src}" target="_blank" rel="noopener"><img src="${src}" alt="diagram drawn by PlantUML" loading="lazy" onerror="this.closest('.pic').innerHTML='<div class=empty>Picture not available.</div>'"></a>`}
 function items(xs,fmt){xs=xs||[];return xs.length?`<ul class="items">${xs.slice(0,200).map(x=>`<li>${fmt(x)}</li>`).join("")}</ul>`:`<p class="note">None.</p>`}
 
 function about(){
