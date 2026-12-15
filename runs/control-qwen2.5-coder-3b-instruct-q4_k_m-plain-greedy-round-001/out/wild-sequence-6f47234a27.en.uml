@@ -1,0 +1,480 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="SelfSovereignIdentity">
+  <packagedElement xmi:type="uml:Class" xmi:id="Doctor" name="Doctor">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="diagnose" name="diagnose" type="uml:Enumeration">
+      <ownedLiteral xmi:id="diagnose_positive" name="positive"/>
+      <ownedLiteral xmi:id="diagnose_negative" name="negative"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="HealthOffice" name="HealthOffice">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="issueCredential" name="issueCredential" type="uml:Enumeration">
+      <ownedLiteral xmi:id="issueCredential_success" name="success"/>
+      <ownedLiteral xmi:id="issueCredential_failure" name="failure"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Person" name="Person">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Proof" name="Proof">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="User" name="User">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="contactedPerson" name="contactedPerson" type="uml:Class">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+        <ownedLiteral xmi:id="publicKey_available" name="available"/>
+        <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+      </ownedAttribute>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="System" name="System">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="diagnose" name="diagnose" type="uml:Enumeration">
+      <ownedLiteral xmi:id="diagnose_positive" name="positive"/>
+      <ownedLiteral xmi:id="diagnose_negative" name="negative"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="issueCredential" name="issueCredential" type="uml:Enumeration">
+      <ownedLiteral xmi:id="issueCredential_success" name="success"/>
+      <ownedLiteral xmi:id="issueCredential_failure" name="failure"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofRequest" name="ProofRequest">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofResponse" name="ProofResponse">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerification" name="ProofVerification">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResult" name="ProofVerificationResult">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationRequest" name="ProofVerificationRequest">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResponse" name="ProofVerificationResponse">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResult" name="ProofVerificationResult">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationRequest" name="ProofVerificationRequest">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResponse" name="ProofVerificationResponse">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResult" name="ProofVerificationResult">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationRequest" name="ProofVerificationRequest">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResponse" name="ProofVerificationResponse">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResult" name="ProofVerificationResult">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationRequest" name="ProofVerificationRequest">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResponse" name="ProofVerificationResponse">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResult" name="ProofVerificationResult">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationRequest" name="ProofVerificationRequest">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResponse" name="ProofVerificationResponse">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResult" name="ProofVerificationResult">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationRequest" name="ProofVerificationRequest">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResponse" name="ProofVerificationResponse">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResult" name="ProofVerificationResult">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationRequest" name="ProofVerificationRequest">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResponse" name="ProofVerificationResponse">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResult" name="ProofVerificationResult">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationRequest" name="ProofVerificationRequest">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResponse" name="ProofVerificationResponse">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResult" name="ProofVerificationResult">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationRequest" name="ProofVerificationRequest">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResponse" name="ProofVerificationResponse">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResult" name="ProofVerificationResult">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationRequest" name="ProofVerificationRequest">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResponse" name="ProofVerificationResponse">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResult" name="ProofVerificationResult">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationRequest" name="ProofVerificationRequest">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResponse" name="ProofVerificationResponse">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResult" name="ProofVerificationResult">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationRequest" name="ProofVerificationRequest">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResponse" name="ProofVerificationResponse">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResult" name="ProofVerificationResult">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationRequest" name="ProofVerificationRequest">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResponse" name="ProofVerificationResponse">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResult" name="ProofVerificationResult">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationRequest" name="ProofVerificationRequest">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResponse" name="ProofVerificationResponse">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResult" name="ProofVerificationResult">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationRequest" name="ProofVerificationRequest">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResponse" name="ProofVerificationResponse">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResult" name="ProofVerificationResult">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationRequest" name="ProofVerificationRequest">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResponse" name="ProofVerificationResponse">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResult" name="ProofVerificationResult">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationRequest" name="ProofVerificationRequest">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResponse" name="ProofVerificationResponse">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResult" name="ProofVerificationResult">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationRequest" name="ProofVerificationRequest">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResponse" name="ProofVerificationResponse">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResult" name="ProofVerificationResult">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationRequest" name="ProofVerificationRequest">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResponse" name="ProofVerificationResponse">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResult" name="ProofVerificationResult">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationRequest" name="ProofVerificationRequest">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResponse" name="ProofVerificationResponse">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResult" name="ProofVerificationResult">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationRequest" name="ProofVerificationRequest">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResponse" name="ProofVerificationResponse">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResult" name="ProofVerificationResult">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationRequest" name="ProofVerificationRequest">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResponse" name="ProofVerificationResponse">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResult" name="ProofVerificationResult">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationRequest" name="ProofVerificationRequest">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofVerificationResponse" name="ProofVerificationResponse">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="publicKey" type="uml:Enumeration">
+      <ownedLiteral xmi:id="publicKey_available" name="available"/>
+      <ownedLiteral xmi:id="publicKey_not_available" name="not_available"/>
+    </ownedAttribute>
+  </pack

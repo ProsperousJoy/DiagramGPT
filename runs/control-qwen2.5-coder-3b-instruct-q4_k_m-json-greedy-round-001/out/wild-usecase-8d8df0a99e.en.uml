@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" name="evgeniy-khist/postgresql-event-sourcing: img/plantuml/domain-1.puml" xmi:version="20131001" xmi:id="model">
+  <packagedElement xmi:type="uml:UseCase" xmi:id="UC1" name="Rider Places Order">
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="UC6" name="Rider Places Order"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="UC2" name="Rider Edits Order Price">
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="UC7" name="Rider Edits Order Price"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="UC3" name="Driver Accepts Order">
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="UC8" name="Driver Accepts Order"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="UC4" name="Driver Completes Order">
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="UC9" name="Driver Completes Order"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="UC5" name="Order Canceled">
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="UC10" name="Order Canceled"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r0_R1" client="UC1" supplier="UC6"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r1_R2" client="UC2" supplier="UC7"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r2_R3" client="UC3" supplier="UC8"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r3_R4" client="UC4" supplier="UC9"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r4_R5" client="UC5" supplier="UC10"/>
+</uml:Model>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="...">
+  <packagedElement xmi:type="uml:Class" xmi:id="Persyaratan" name="Persyaratan">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Core061Kalender" name="Core061Kalender">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="TampilanKalender" name="TampilanKalender">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="Acara" name="Acara">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="Judul" name="Judul"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="Deskripsi" name="Deskripsi"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="CapWaktu" name="CapWaktu"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="Durasi" name="Durasi"/>
+        </ownedAttribute>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="UrutanCapWaktu" name="UrutanCapWaktu"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="MembuatAcara" name="MembuatAcara"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="MengubahAcara" name="MengubahAcara"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="MenghapusAcara" name="MenghapusAcara"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="MenampilkanSemuaAcara" name="MenampilkanSemuaAcara"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="US1" name="US1">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SebagaiPengguna" name="SebagaiPengguna"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SayaIngin" name="SayaIngin"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="MengaksesKalenderSaya" name="MengaksesKalenderSaya"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SayaDapat" name="SayaDapat"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="MelihatAcaraSaya" name="MelihatAcaraSaya"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="US2" name="US2">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SebagaiPengguna" name="SebagaiPengguna"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SayaIngin" name="SayaIngin"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="MembuatAcara" name="MembuatAcara"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SayaDapat" name="SayaDapat"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="MembuatAcara" name="MembuatAcara"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="US4" name="US4">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SebagaiPengguna" name="SebagaiPengguna"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SayaIngin" name="SayaIngin"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="MenghapusAcara" name="MenghapusAcara"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SayaDapat" name="SayaDapat"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="MenghapusAcara" name="MenghapusAcara"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Kalender" name="Kalender">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="TampilanKalender" name="TampilanKalender"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Acara" name="Acara"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="UrutanCapWaktu" name="UrutanCapWaktu"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="MembuatAcara" name="MembuatAcara"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="MengubahAcara" name="MengubahAcara"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="MenghapusAcara" name="MenghapusAcara"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="MenampilkanSemuaAcara" name="MenampilkanSemuaAcara"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Pengguna" name="Pengguna">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SebagaiPengguna" name="SebagaiPengguna"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Acara" name="Acara">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Judul" name="Judul"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Deskripsi" name="Deskripsi"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="CapWaktu" name="CapWaktu"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Durasi" name="Durasi"/>
+  </packagedElement>
+</uml:Model>

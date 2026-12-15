@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" name="andor0/octopod: docs/diagrams/src/sample_deployment.puml" xmi:version="20131001" xmi:id="model">
+  <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="e1" name="Deployment Specification"/>
+  <packagedElement xmi:type="uml:Node" xmi:id="e2" name="Server">
+    <deployment xmi:type="uml:Deployment" xmi:id="r0_r1" client="e2" supplier="e7" deployedArtifact="e7"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Node" xmi:id="e3" name="Nginx">
+    <deployment xmi:type="uml:Deployment" xmi:id="r1_r2" client="e3" supplier="e7" deployedArtifact="e7"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Node" xmi:id="e4" name="Postgres">
+    <deployment xmi:type="uml:Deployment" xmi:id="r2_r3" client="e4" supplier="e7" deployedArtifact="e7"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Node" xmi:id="e5" name="Redis">
+    <deployment xmi:type="uml:Deployment" xmi:id="r3_r4" client="e5" supplier="e7" deployedArtifact="e7"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Node" xmi:id="e6" name="Octopod">
+    <deployment xmi:type="uml:Deployment" xmi:id="r4_r5" client="e6" supplier="e7" deployedArtifact="e7"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Node" xmi:id="e7" name="Staging Environment">
+    <nestedNode xmi:type="uml:Node" xmi:id="e8" name="Tombol 1">
+      <deployment xmi:type="uml:Deployment" xmi:id="r5_r6" client="e8" supplier="e7" deployedArtifact="e7"/>
+    </nestedNode>
+    <nestedNode xmi:type="uml:Node" xmi:id="e9" name="Tombol 2">
+      <deployment xmi:type="uml:Deployment" xmi:id="r6_r7" client="e9" supplier="e7" deployedArtifact="e7"/>
+    </nestedNode>
+  </packagedElement>
+</uml:Model>

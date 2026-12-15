@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Class" xmi:id="Musicmatic" name="Musicmatic">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Musicmatic.name" name="name" type="uml:String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Musicmatic.description" name="description" type="uml:String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Artist" name="Artist">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Artist.name" name="name" type="uml:String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Artist.birthDate" name="birthDate" type="uml:Date"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Artist.wikipediaUrl" name="wikipediaUrl" type="uml:String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Song" name="Song">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Song.title" name="title" type="uml:String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Song.year" name="year" type="uml:Integer"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Song.duration" name="duration" type="uml:Integer"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Song.genre" name="genre" type="uml:String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Song.artist" name="artist" type="uml:Artist"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="User" name="User">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="User.id" name="id" type="uml:Integer"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="User.name" name="name" type="uml:String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="User.address" name="address" type="uml:String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="BusinessUser" name="BusinessUser" stereotype="BusinessUser">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="BusinessUser.vat" name="vat" type="uml:Integer"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Album" name="Album">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Album.title" name="title" type="uml:String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Album.artist" name="artist" type="uml:Artist"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Album.tracks" name="tracks" type="uml:Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Purchase" name="Purchase">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Purchase.song" name="song" type="uml:Song"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Purchase.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Purchase.price" name="price" type="uml:Integer"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Recommendation" name="Recommendation">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Recommendation.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Recommendation.album" name="album" type="uml:Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="UserHistory" name="UserHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="UserHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="UserHistory.album" name="album" type="uml:Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="UserSubscription" name="UserSubscription">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="UserSubscription.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="UserSubscription.subscriptionType" name="subscriptionType" type="uml:String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SongHistory" name="SongHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongHistory.song" name="song" type="uml:Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SongRecommendation" name="SongRecommendation">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendation.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendation.song" name="song" type="uml:Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AlbumRecommendation" name="AlbumRecommendation">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumRecommendation.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumRecommendation.album" name="album" type="uml:Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SongHistoryRecommendation" name="SongHistoryRecommendation">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongHistoryRecommendation.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongHistoryRecommendation.song" name="song" type="uml:Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AlbumHistoryRecommendation" name="AlbumHistoryRecommendation">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendation.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendation.album" name="album" type="uml:Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SongRecommendationHistory" name="SongRecommendationHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistory.song" name="song" type="uml:Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AlbumRecommendationHistory" name="AlbumRecommendationHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumRecommendationHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumRecommendationHistory.album" name="album" type="uml:Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SongHistoryRecommendationHistory" name="SongHistoryRecommendationHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongHistoryRecommendationHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongHistoryRecommendationHistory.song" name="song" type="uml:Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AlbumHistoryRecommendationHistory" name="AlbumHistoryRecommendationHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistory.album" name="album" type="uml:Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SongRecommendationHistoryHistory" name="SongRecommendationHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistory.song" name="song" type="uml:Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AlbumHistoryRecommendationHistoryHistory" name="AlbumHistoryRecommendationHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistory.album" name="album" type="uml:Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SongRecommendationHistoryHistoryHistory" name="SongRecommendationHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistory.song" name="song" type="uml:Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistory" name="AlbumHistoryRecommendationHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistory.album" name="album" type="uml:Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistory" name="SongRecommendationHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistory.song" name="song" type="uml:Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistory" name="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistory.album" name="album" type="uml:Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistory.song" name="song" type="uml:Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistory.album" name="album" type="uml:Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.song" name="song" type="uml:Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistory.album" name="album" type="uml:Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.song" name="song" type="uml:Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.album" name="album" type="uml:Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.song" name="song" type="uml:Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.album" name="album" type="uml:Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.song" name="song" type="uml:Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.album" name="album" type="uml:Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.song" name="song" type="uml:Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.album" name="album" type="uml:Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.song" name="song" type="uml:Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.album" name="album" type="uml:Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.song" name="song" type="uml:Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.album" name="album" type="uml:Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.song" name="song" type="uml:Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.album" name="album" type="uml:Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.song" name="song" type="uml:Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.album" name="album" type="uml:Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.song" name="song" type="uml:Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.album" name="album" type="uml:Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.song" name="song" type="uml:Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.album" name="album" type="uml:Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.song" name="song" type="uml:Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.album" name="album" type="uml:Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.song" name="song" type="uml:Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.album" name="album" type="uml:Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.song" name="song" type="uml:Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.album" name="album" type="uml:Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.song" name="song" type="uml:Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.album" name="album" type="uml:Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.song" name="song" type="uml:Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AlbumHistoryRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.album" name="album" type="uml:Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory" name="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory.user" name="user" type="uml:User"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SongRecommendationHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistoryHistory

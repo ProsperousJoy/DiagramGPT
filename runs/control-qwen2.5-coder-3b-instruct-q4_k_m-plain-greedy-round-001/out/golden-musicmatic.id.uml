@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="...">
+  <packagedElement xmi:type="uml:Class" xmi:id="Musicmatic" name="Musicmatic">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Musicmatic_lagu" name="lagu" type="Lagu"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Musicmatic_artis" name="artis" type="Artis"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Musicmatic_pengguna" name="pengguna" type="Pengguna"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Lagu" name="Lagu">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Lagu_judul" name="judul" type="String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Lagu_tahun" name="tahun" type="Integer"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Lagu_durasi" name="durasi" type="Integer"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Lagu_genre" name="genre" type="String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Artis" name="Artis">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Artis_tanggalLahir" name="tanggalLahir" type="Date"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Artis_nama" name="nama" type="String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Artis_url" name="url" type="String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Pengguna" name="Pengguna">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Pengguna_id" name="id" type="Integer"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Pengguna_nama" name="nama" type="String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Pengguna_alamat" name="alamat" type="String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Pengguna_vat" name="vat" type="Integer"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Album" name="Album">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Album_id" name="id" type="Integer"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Album_tahun" name="tahun" type="Integer"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Album_artis" name="artis" type="Artis"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Album_hit" name="hit" type="Lagu"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PenggunaReguler" name="PenggunaReguler">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="PenggunaReguler_album" name="album" type="Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PenggunaBisnis" name="PenggunaBisnis">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="PenggunaBisnis_lagu" name="lagu" type="Lagu"/>
+  </packagedElement>
+</uml:Model>

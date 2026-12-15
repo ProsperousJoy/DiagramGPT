@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="...">
+  <packagedElement xmi:type="uml:Class" xmi:id="Client" name="Client">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="RequestAuthorization" name="RequestAuthorization" type="uml:ActionExecutionSpecification"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="ReceiveAuthorizationGrant" name="ReceiveAuthorizationGrant" type="uml:ActionExecutionSpecification"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="RequestAccessToken" name="RequestAccessToken" type="uml:ActionExecutionSpecification"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="ReceiveAccessToken" name="ReceiveAccessToken" type="uml:ActionExecutionSpecification"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="RequestProtectedResource" name="RequestProtectedResource" type="uml:ActionExecutionSpecification"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="ReceiveProtectedResource" name="ReceiveProtectedResource" type="uml:ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ResourceOwner" name="ResourceOwner">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="GrantAuthorization" name="GrantAuthorization" type="uml:ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AuthorizationServer" name="AuthorizationServer">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AuthenticateClient" name="AuthenticateClient" type="uml:ActionExecutionSpecification"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="ValidateAuthorizationGrant" name="ValidateAuthorizationGrant" type="uml:ActionExecutionSpecification"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="IssueAccessToken" name="IssueAccessToken" type="uml:ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ResourceServer" name="ResourceServer">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="AuthenticateClient" name="AuthenticateClient" type="uml:ActionExecutionSpecification"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="ValidateAccessToken" name="ValidateAccessToken" type="uml:ActionExecutionSpecification"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="ProvideProtectedResource" name="ProvideProtectedResource" type="uml:ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AuthorizationGrant" name="AuthorizationGrant">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Type" name="Type" type="uml:Enumeration"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessToken" name="AccessToken">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Value" name="Value" type="uml:ValueSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProtectedResource" name="ProtectedResource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Data" name="Data" type="uml:ValueSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ActionExecutionSpecification" name="ActionExecutionSpecification">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Name" name="Name" type="uml:ValueSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SequenceNode" name="SequenceNode">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Name" name="Name" type="uml:ValueSpecification"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Next" name="Next" type="uml:SequenceNode"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Activity" name="Activity">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Name" name="Name" type="uml:ValueSpecification"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Start" name="Start" type="uml:SequenceNode"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="End" name="End" type="uml:SequenceNode"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="State" name="State">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Name" name="Name" type="uml:ValueSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Transition" name="Transition">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Source" name="Source" type="uml:State"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Target" name="Target" type="uml:State"/>
+  </uml:Model>

@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" name="TeamSportsScoutingSystem" xmi:version="20131001" xmi:id="model">
+  <packagedElement xmi:type="uml:Package" xmi:id="TeamSportsScoutingSystem" name="Team Sports Scouting System">
+    <packagedElement xmi:type="uml:Actor" xmi:id="HeadCoach" name="Head Coach"/>
+    <packagedElement xmi:type="uml:Actor" xmi:id="Director" name="Director"/>
+    <packagedElement xmi:type="uml:Actor" xmi:id="Scout" name="Scout"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="PlayerProfile" name="PlayerProfile"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="ScoutingAssignment" name="ScoutingAssignment"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="ScoutingReport" name="ScoutingReport"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="ShortList" name="ShortList"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="Player" name="Player"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="r0_HeadCoachScouts" memberEnd="r0_HeadCoachScouts_src r0_HeadCoachScouts_tgt" name="Head Coach -&gt; Scouts">
+      <ownedEnd xmi:type="uml:Property" xmi:id="r0_HeadCoachScouts_src" type="HeadCoach" association="r0_HeadCoachScouts"/>
+      <ownedEnd xmi:type="uml:Property" xmi:id="r0_HeadCoachScouts_tgt" type="Scout" association="r0_HeadCoachScouts"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="r1_DirectorScouts" memberEnd="r1_DirectorScouts_src r1_DirectorScouts_tgt" name="Director -&gt; Scouts">
+      <ownedEnd xmi:type="uml:Property" xmi:id="r1_DirectorScouts_src" type="Director" association="r1_DirectorScouts"/>
+      <ownedEnd xmi:type="uml:Property" xmi:id="r1_DirectorScouts_tgt" type="Scout" association="r1_DirectorScouts"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="r2_ScoutPlayerProfiles" memberEnd="r2_ScoutPlayerProfiles_src r2_ScoutPlayerProfiles_tgt" name="Scout -&gt; PlayerProfiles">
+      <ownedEnd xmi:type="uml:Property" xmi:id="r2_ScoutPlayerProfiles_src" type="Scout" association="r2_ScoutPlayerProfiles"/>
+      <ownedEnd xmi:type="uml:Property" xmi:id="r2_ScoutPlayerProfiles_tgt" type="PlayerProfile" association="r2_ScoutPlayerProfiles"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="r3_ScoutScoutingAssignments" memberEnd="r3_ScoutScoutingAssignments_src r3_ScoutScoutingAssignments_tgt" name="Scout -&gt; ScoutingAssignments">
+      <ownedEnd xmi:type="uml:Property" xmi:id="r3_ScoutScoutingAssignments_src" type="Scout" association="r3_ScoutScoutingAssignments"/>
+      <ownedEnd xmi:type="uml:Property" xmi:id="r3_ScoutScoutingAssignments_tgt" type="ScoutingAssignment" association="r3_ScoutScoutingAssignments"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="r4_ScoutingAssignmentScoutingReports" memberEnd="r4_ScoutingAssignmentScoutingReports_src r4_ScoutingAssignmentScoutingReports_tgt" name="ScoutingAssignment -&gt; ScoutingReports">
+      <ownedEnd xmi:type="uml:Property" xmi:id="r4_ScoutingAssignmentScoutingReports_src" type="ScoutingAssignment" association="r4_ScoutingAssignmentScoutingReports"/>
+      <ownedEnd xmi:type="uml:Property" xmi:id="r4_ScoutingAssignmentScoutingReports_tgt" type="ScoutingReport" association="r4_ScoutingAssignmentScoutingReports"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="r5_ScoutShortList" memberEnd="r5_ScoutShortList_src r5_ScoutShortList_tgt" name="Scout -&gt; ShortList">
+      <ownedEnd xmi:type="uml:Property" xmi:id="r5_ScoutShortList_src" type="Scout" association="r5_ScoutShortList"/>
+      <ownedEnd xmi:type="uml:Property" xmi:id="r5_ScoutShortList_tgt" type="ShortList" association="r5_ScoutShortList"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="r6_ScoutingReportPlayer" memberEnd="r6_ScoutingReportPlayer_src r6_ScoutingReportPlayer_tgt" name="ScoutingReport -&gt; Player">
+      <ownedEnd xmi:type="uml:Property" xmi:id="r6_ScoutingReportPlayer_src" type="ScoutingReport" association="r6_ScoutingReportPlayer"/>
+      <ownedEnd xmi:type="uml:Property" xmi:id="r6_ScoutingReportPlayer_tgt" type="Player" association="r6_ScoutingReportPlayer"/>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

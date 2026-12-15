@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" name="jamro/oversort: docs/diagrams/container_admin_logging.puml" xmi:version="20131001" xmi:id="model">
+  <packagedElement xmi:type="uml:Component" xmi:id="e1" name="Log Management">
+    <nestedClassifier xmi:type="uml:Component" xmi:id="e2" name="fluentd"/>
+    <nestedClassifier xmi:type="uml:Component" xmi:id="e3" name="influxdb"/>
+    <nestedClassifier xmi:type="uml:Component" xmi:id="e4" name="Grafana"/>
+    <nestedClassifier xmi:type="uml:Component" xmi:id="e5" name="admin-panel"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r0_r1" memberEnd="r0_r1_src r0_r1_tgt" name="logs">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r0_r1_src" type="e1" association="r0_r1"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r0_r1_tgt" type="e2" association="r0_r1"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r1_r2" memberEnd="r1_r2_src r1_r2_tgt" name="logs">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r1_r2_src" type="e1" association="r1_r2"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r1_r2_tgt" type="e3" association="r1_r2"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r2_r3" memberEnd="r2_r3_src r2_r3_tgt" name="dashboard">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r2_r3_src" type="e4" association="r2_r3"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r2_r3_tgt" type="e1" association="r2_r3"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r3_r4" memberEnd="r3_r4_src r3_r4_tgt" name="admin">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r3_r4_src" type="e4" association="r3_r4"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r3_r4_tgt" type="e5" association="r3_r4"/>
+  </packagedElement>
+</uml:Model>

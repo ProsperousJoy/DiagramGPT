@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="...">
+  <packagedElement xmi:type="uml:UseCase" xmi:id="UseCase_1" name="Ride-Hailing System">
+    <packagedElement xmi:type="uml:Actor" xmi:id="Actor_1" name="Rider">
+      <packagedElement xmi:type="uml:UseCase" xmi:id="UseCase_2" name="Place Order">
+        <packagedElement xmi:type="uml:Operation" xmi:id="Operation_1" name="placeOrder"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:UseCase" xmi:id="UseCase_3" name="Edit Order Price">
+        <packagedElement xmi:type="uml:Operation" xmi:id="Operation_2" name="editOrderPrice"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="Actor_2" name="Driver">
+      <packagedElement xmi:type="uml:UseCase" xmi:id="UseCase_4" name="Accept Order">
+        <packagedElement xmi:type="uml:Operation" xmi:id="Operation_3" name="acceptOrder"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:UseCase" xmi:id="UseCase_5" name="Complete Order">
+        <packagedElement xmi:type="uml:Operation" xmi:id="Operation_4" name="completeOrder"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="UseCase_6" name="Cancel Order">
+      <packagedElement xmi:type="uml:Operation" xmi:id="Operation_5" name="cancelOrder"/>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_1" targetNamespace="http://example.org/bpmn">
+  <bpmn:process id="Process_1">
+    <bpmn:laneSet>
+      <bpmn:lane id="Lane_1" name="Insurer">
+        <bpmn:flowNodeRef>ReceiveInformation</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>CheckPossibility</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>SendPayment</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>MakeReminder</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>CloseCase</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>ReceiveMoney</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>MakeBooking</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>CloseCase_1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>CheckReasoning</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>CloseCase_2</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>ForwardToCollectionAgency</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>ForwardToCollectionAgency_1</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_2" name="Collection Agency">
+        <bpmn:flowNodeRef>ForwardCase</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="StartEvent_1">
+      <bpmn:outgoing>ReceiveInformation</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:task id="ReceiveInformation">
+      <bpmn:incoming>StartEvent_1</bpmn:incoming>
+      <bpmn:outgoing>CheckPossibility</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:exclusiveGateway id="CheckPossibility">
+      <bpmn:incoming>ReceiveInformation</bpmn:incoming>
+      <bpmn:outgoing>True</bpmn:outgoing>
+      <bpmn:outgoing>False</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:task id="True">
+      <bpmn:incoming>CheckPossibility</bpmn:incoming>
+      <bpmn:outgoing>SendPayment</bpmn:outgoing>
+      <bpmn:outgoing>MakeReminder</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="False">
+      <bpmn:incoming>CheckPossibility</bpmn:incoming>
+      <bpmn:outgoing>CloseCase</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="SendPayment">
+      <bpmn:incoming>True</bpmn:incoming>
+      <bpmn:outgoing>MakeReminder</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="MakeReminder">
+      <bpmn:incoming>True</bpmn:incoming>
+      <bpmn:outgoing>CloseCase</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="CloseCase">
+      <bpmn:incoming>True</bpmn:incoming>
+      <bpmn:incoming>False</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:task id="ReceiveMoney">
+      <bpmn:incoming>CloseCase</bpmn:incoming>
+      <bpmn:outgoing>MakeBooking</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="MakeBooking">
+      <bpmn:incoming>ReceiveMoney</bpmn:incoming>
+      <bpmn:outgoing>CloseCase_1</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="CloseCase_1">
+      <bpmn:incoming>MakeBooking</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:task id="CheckReasoning">
+      <bpmn:incoming>CloseCase_2</bpmn:incoming>
+      <bpmn:outgoing>CloseCase_2</bpmn:outgoing>
+      <bpmn:outgoing>ForwardToCollectionAgency</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="CloseCase_2">
+      <bpmn:incoming>CheckReasoning</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:task id="ForwardToCollectionAgency">
+      <bpmn:incoming>ForwardToCollectionAgency</bpmn:incoming>
+      <bpmn:outgoing>ForwardToCollectionAgency_1</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="ForwardToCollectionAgency_1">
+      <bpmn:incoming>ForwardToCollectionAgency</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:task id="ForwardCase">
+      <bpmn:incoming>ForwardToCollectionAgency_1</bpmn:incoming>
+      <bpmn:outgoing>ForwardCase</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="ForwardCase">
+      <bpmn:incoming>ForwardCase</bpmn:incoming>
+    </bpmn:endEvent>
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diagram_1">
+    <bpmndi:BPMNPlane id="Plane_1" bpmnElement="Process_1">
+      <bpmndi:BPMNShape bpmnElement="StartEvent_1" dc:bounds="100 100 100 100">
+        <bpmndi:BPMNLabel dc:bounds="105 105 100 100"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="ReceiveInformation" dc:bounds="200 100 200 200">
+        <bpmndi:BPMNLabel dc:bounds="205 105 200 200"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="CheckPossibility" dc:bounds="300 100 300 300">
+        <bpmndi:BPMNLabel dc:bounds="305 105 300 300"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="True" dc:bounds="400 100 400 400">
+        <bpmndi:BPMNLabel dc:bounds="405 105 400 400"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="False" dc:bounds="500 100 500 500">
+        <bpmndi:BPMNLabel dc:bounds="505 105 500 500"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="SendPayment" dc:bounds="600 100 600 600">
+        <bpmndi:BPMNLabel dc:bounds="605 105 600 600"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="MakeReminder" dc:bounds="700 100 700 700">
+        <bpmndi:BPMNLabel dc:bounds="705 105 700 700"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="CloseCase" dc:bounds="800 100 800 800">
+        <bpmndi:BPMNLabel dc:bounds="805 105 800 800"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="ReceiveMoney" dc:bounds="900 100 900 900">
+        <bpmndi:BPMNLabel dc:bounds="905 105 900 900"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="MakeBooking" dc:bounds="1000 100 1000 1000">
+        <bpmndi:BPMNLabel dc:bounds="1005 105 1000 1000"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="CloseCase_1" dc:bounds="1100 100 1100 1100">
+        <bpmndi:BPMNLabel dc:bounds="1105 105 1100 1100"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="CheckReasoning" dc:bounds="1200 100 1200 1200">
+        <bpmndi:BPMNLabel dc:bounds="1205 105 1200 1200"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="CloseCase_2" dc:bounds="1300 100 1300 1300">
+        <bpmndi:BPMNLabel dc:bounds="1305 105 1300 1300"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="ForwardToCollectionAgency" dc:bounds="1400 100 1400 1400">
+        <bpmndi:BPMNLabel dc:bounds="1405 105 1400 1400"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="ForwardToCollectionAgency_1" dc:bounds="1500 100 1500 1500">
+        <bpmndi:BPMNLabel dc:bounds="1505 105 1500 1500"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="ForwardCase" dc:bounds="1600 100 1600 1600">
+        <bpmndi:BPMNLabel dc:bounds="1605 105 1600 1600"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="CloseCase" dc:bounds="1700 100 1700 1700">
+        <bpmndi:BPMNLabel dc:bounds="1705 105 1700 1700"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge bpmnElement="ReceiveInformation" di:waypoint="200 100" di:waypoint="200 200"/>
+      <bpmndi:BPMNEdge bpmnElement="CheckPossibility" di:waypoint="300 100" di:waypoint="300 300"/>
+      <bpmndi:BPMNEdge bpmnElement="True" di:waypoint="400 100" di:waypoint="400 400"/>
+      <bpmndi:BPMNEdge bpmnElement="False" di:waypoint="500 100" di:waypoint="500 500"/>
+      <bpmndi:BPMNEdge bpmnElement="SendPayment" di:waypoint="600 100" di:waypoint="600 600"/>
+      <bpmndi:BPMNEdge bpmnElement="MakeReminder" di:waypoint="700 100" di:waypoint="700 700"/>
+      <bpmndi:BPMNEdge bpmnElement="CloseCase" di:waypoint="800 100" di:waypoint="800 800"/>
+      <bpmndi:BPMNEdge bpmnElement="ReceiveMoney" di:waypoint="900 100" di:waypoint="900 900"/>
+      <bpmndi:BPMNEdge bpmnElement="MakeBooking" di:waypoint="1000 100" di:waypoint="1000 1000"/>
+      <bpmndi:BPMNEdge bpmnElement="CloseCase_1" di:waypoint="1100 100" di:waypoint="1100 1100"/>
+      <bpmndi:BPMNEdge bpmnElement="CheckReasoning" di:waypoint="1200 100" di:waypoint="1200 1200"/>
+      <bpmndi:BPMNEdge bpmnElement="CloseCase_2" di:waypoint="1300 100" di:waypoint="1300 1300"/>
+      <bpmndi:BPMNEdge bpmnElement="ForwardToCollectionAgency" di:waypoint="1400 100" di:waypoint="1400 1400"/>
+      <bpmndi:BPMNEdge bpmnElement="ForwardToCollectionAgency_1" di:waypoint="1500 100" di:waypoint="1500 1500"/>
+      <bpmndi:BPMNEdge bpmnElement="ForwardCase" di:waypoint="1600 100" di:waypoint="1600 1600"/>
+      <bpmndi:BPMNEdge bpmnElement="CloseCase" di:waypoint="1700 100" di:waypoint="1700 1700"/>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

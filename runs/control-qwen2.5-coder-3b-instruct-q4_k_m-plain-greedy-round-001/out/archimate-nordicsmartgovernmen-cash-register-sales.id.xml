@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model xmlns="http://www.opengroup.org/xsd/archimate/3.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="id-model">
+  <name xml:lang="en">Cash Register Transaction Journal View</name>
+  <elements>
+    <element identifier="id-cashRegister" xsi:type="ApplicationComponent">
+      <name xml:lang="en">Cash Register</name>
+      <description xml:lang="en">A cash register that generates SAF-T Cash register or XBRL transactions.</description>
+    </element>
+    <element identifier="id-erp" xsi:type="ApplicationComponent">
+      <name xml:lang="en">ERP System</name>
+      <description xml:lang="en">An enterprise resource planning system that tracks cash register transactions.</description>
+    </element>
+    <element identifier="id-cashSalesReport" xsi:type="ApplicationService">
+      <name xml:lang="en">Cash Sales Report Service</name>
+      <description xml:lang="en">A service that provides cash sales reports.</description>
+    </element>
+  </elements>
+  <relationships>
+    <relationship identifier="id-cashRegister-erp" source="id-cashRegister" target="id-erp" xsi:type="Serving">
+      <description xml:lang="en">The cash register serves the ERP system to track transactions.</description>
+    </relationship>
+    <relationship identifier="id-erp-cashSalesReport" source="id-erp" target="id-cashSalesReport" xsi:type="Serving">
+      <description xml:lang="en">The ERP system serves the cash sales report service to provide reports.</description>
+    </relationship>
+  </relationships>
+  <views>
+    <diagrams>
+      <view identifier="id-view" xsi:type="Diagram">
+        <name xml:lang="en">Cash Register Transaction Journal View</name>
+        <node identifier="id-n-cashRegister" elementRef="id-cashRegister" xsi:type="Element" x="100" y="100" w="200" h="100">
+          <description xml:lang="en">Cash Register</description>
+        </node>
+        <node identifier="id-n-erp" elementRef="id-erp" xsi:type="Element" x="300" y="100" w="200" h="100">
+          <description xml:lang="en">ERP System</description>
+        </node>
+        <node identifier="id-n-cashSalesReport" elementRef="id-cashSalesReport" xsi:type="Element" x="500" y="100" w="200" h="100">
+          <description xml:lang="en">Cash Sales Report Service</description>
+        </node>
+        <connection identifier="id-c-c" relationshipRef="id-cashRegister-erp" xsi:type="Relationship" source="id-n-cashRegister" target="id-n-erp"/>
+        <connection identifier="id-e-c" relationshipRef="id-erp-cashSalesReport" xsi:type="Relationship" source="id-n-erp" target="id-n-cashSalesReport"/>
+      </view>
+    </diagrams>
+  </views>
+</model>

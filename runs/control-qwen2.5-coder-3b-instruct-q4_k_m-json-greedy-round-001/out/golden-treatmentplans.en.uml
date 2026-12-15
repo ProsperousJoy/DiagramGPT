@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" name="TreatmentPlans" xmi:version="20131001" xmi:id="model">
+  <packagedElement xmi:type="uml:Class" xmi:id="Hospital" name="Hospital"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="Doctor" name="Doctor"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="Patient" name="Patient"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="Examination" name="Examination"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="TreatmentPlan" name="TreatmentPlan"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="Permission" name="Permission"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="r0_hospitalHasDoctor" memberEnd="r0_hospitalHasDoctor_src r0_hospitalHasDoctor_tgt" name="hospitalHasDoctor">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r0_hospitalHasDoctor_src" type="Hospital" association="r0_hospitalHasDoctor"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r0_hospitalHasDoctor_tgt" type="Doctor" association="r0_hospitalHasDoctor"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r1_doctorHasPatient" memberEnd="r1_doctorHasPatient_src r1_doctorHasPatient_tgt" name="doctorHasPatient">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r1_doctorHasPatient_src" type="Doctor" association="r1_doctorHasPatient"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r1_doctorHasPatient_tgt" type="Patient" association="r1_doctorHasPatient"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r2_hospitalHasExamination" memberEnd="r2_hospitalHasExamination_src r2_hospitalHasExamination_tgt" name="hospitalHasExamination">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r2_hospitalHasExamination_src" type="Hospital" association="r2_hospitalHasExamination"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r2_hospitalHasExamination_tgt" type="Examination" association="r2_hospitalHasExamination"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r3_hospitalHasTreatmentPlan" memberEnd="r3_hospitalHasTreatmentPlan_src r3_hospitalHasTreatmentPlan_tgt" name="hospitalHasTreatmentPlan">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r3_hospitalHasTreatmentPlan_src" type="Hospital" association="r3_hospitalHasTreatmentPlan"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r3_hospitalHasTreatmentPlan_tgt" type="TreatmentPlan" association="r3_hospitalHasTreatmentPlan"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r4_hospitalHasPermission" memberEnd="r4_hospitalHasPermission_src r4_hospitalHasPermission_tgt" name="hospitalHasPermission">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r4_hospitalHasPermission_src" type="Hospital" association="r4_hospitalHasPermission"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r4_hospitalHasPermission_tgt" type="Permission" association="r4_hospitalHasPermission"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r5_doctorHasPermission" memberEnd="r5_doctorHasPermission_src r5_doctorHasPermission_tgt" name="doctorHasPermission">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r5_doctorHasPermission_src" type="Doctor" association="r5_doctorHasPermission"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r5_doctorHasPermission_tgt" type="Permission" association="r5_doctorHasPermission"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="r6_patientHasPermission" memberEnd="r6_patientHasPermission_src r6_patientHasPermission_tgt" name="patientHasPermission">
+    <ownedEnd xmi:type="uml:Property" xmi:id="r6_patientHasPermission_src" type="Patient" association="r6_patientHasPermission"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="r6_patientHasPermission_tgt" type="Permission" association="r6_patientHasPermission"/>
+  </packagedElement>
+</uml:Model>

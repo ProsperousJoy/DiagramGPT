@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_1" targetNamespace="http://example.org/bpmn">
+  <bpmn:process id="Process_1" isExecutable="false">
+    <bpmn:startEvent id="e1" name="Start"/>
+    <bpmn:userTask id="e2" name="MSPN Sends Dismissal"/>
+    <bpmn:userTask id="e3" name="MSPO Reviews Dismissal"/>
+    <bpmn:exclusiveGateway id="e4" name="Decision"/>
+    <bpmn:userTask id="e5" name="MSPO Rejects Dismissal"/>
+    <bpmn:userTask id="e6" name="MSPO Confirms Dismissal"/>
+    <bpmn:endEvent id="e7" name="End"/>
+    <bpmn:sequenceFlow id="r0_r1" sourceRef="e1" targetRef="e2"/>
+    <bpmn:sequenceFlow id="r1_r2" sourceRef="e2" targetRef="e3"/>
+    <bpmn:sequenceFlow id="r2_r3" sourceRef="e3" targetRef="e4"/>
+    <bpmn:sequenceFlow id="r3_r4" sourceRef="e4" targetRef="e5"/>
+    <bpmn:sequenceFlow id="r4_r5" sourceRef="e4" targetRef="e6"/>
+    <bpmn:sequenceFlow id="r5_r6" sourceRef="e5" targetRef="e7"/>
+    <bpmn:sequenceFlow id="r6_r7" sourceRef="e6" targetRef="e7"/>
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diagram_1">
+    <bpmndi:BPMNPlane id="Plane_1" bpmnElement="Process_1">
+      <bpmndi:BPMNShape id="e1_di" bpmnElement="e1">
+        <dc:Bounds x="80" y="80" width="36" height="36"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e2_di" bpmnElement="e2">
+        <dc:Bounds x="270" y="80" width="120" height="70"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e3_di" bpmnElement="e3">
+        <dc:Bounds x="460" y="80" width="120" height="70"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e4_di" bpmnElement="e4">
+        <dc:Bounds x="650" y="80" width="50" height="50"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e5_di" bpmnElement="e5">
+        <dc:Bounds x="840" y="80" width="120" height="70"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e6_di" bpmnElement="e6">
+        <dc:Bounds x="840" y="190" width="120" height="70"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e7_di" bpmnElement="e7">
+        <dc:Bounds x="1030" y="80" width="36" height="36"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="r0_r1_di" bpmnElement="r0_r1">
+        <di:waypoint x="98" y="98"/>
+        <di:waypoint x="330" y="115"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="r1_r2_di" bpmnElement="r1_r2">
+        <di:waypoint x="330" y="115"/>
+        <di:waypoint x="520" y="115"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="r2_r3_di" bpmnElement="r2_r3">
+        <di:waypoint x="520" y="115"/>
+        <di:waypoint x="675" y="105"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="r3_r4_di" bpmnElement="r3_r4">
+        <di:waypoint x="675" y="105"/>
+        <di:waypoint x="900" y="115"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="r4_r5_di" bpmnElement="r4_r5">
+        <di:waypoint x="675" y="105"/>
+        <di:waypoint x="900" y="225"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="r5_r6_di" bpmnElement="r5_r6">
+        <di:waypoint x="900" y="115"/>
+        <di:waypoint x="1048" y="98"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="r6_r7_di" bpmnElement="r6_r7">
+        <di:waypoint x="900" y="225"/>
+        <di:waypoint x="1048" y="98"/>
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_1" targetNamespace="http://example.org/bpmn">
+  <bpmn:process id="Process_1">
+    <bpmn:laneSet>
+      <bpmn:lane id="Lane_1">
+        <bpmn:flowNodeRef>StartEvent_1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>MSPOReviewTask_1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>MSPORejectTask_1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>MSPOConfirmTask_1</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="StartEvent_1">
+      <bpmn:messageFlow id="MessageFlow_1" sourceRef="MSPNSendTask_1" targetRef="MSPOReviewTask_1"/>
+    </bpmn:startEvent>
+    <bpmn:task id="MSPNSendTask_1">
+      <bpmn:incoming>MessageFlow_1</bpmn:incoming>
+    </bpmn:task>
+    <bpmn:task id="MSPOReviewTask_1">
+      <bpmn:incoming>MSPNSendTask_1</bpmn:incoming>
+    </bpmn:task>
+    <bpmn:exclusiveGateway id="ExclusiveGateway_1">
+      <bpmn:incoming>MSPOReviewTask_1</bpmn:incoming>
+      <bpmn:outgoing>MSPORejectTask_1</bpmn:outgoing>
+      <bpmn:outgoing>MSPOConfirmTask_1</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:task id="MSPORejectTask_1">
+      <bpmn:incoming>ExclusiveGateway_1</bpmn:incoming>
+    </bpmn:task>
+    <bpmn:task id="MSPOConfirmTask_1">
+      <bpmn:incoming>ExclusiveGateway_1</bpmn:incoming>
+    </bpmn:task>
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diagram_1"><bpmndi:BPMNPlane id="Plane_1" bpmnElement="Process_1">
+    <bpmndi:BPMNShape bpmnElement="StartEvent_1"><dc:Bounds x="100" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="MSPNSendTask_1"><dc:Bounds x="300" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="MSPOReviewTask_1"><dc:Bounds x="500" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="ExclusiveGateway_1"><dc:Bounds x="700" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="MSPORejectTask_1"><dc:Bounds x="900" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="MSPOConfirmTask_1"><dc:Bounds x="1100" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNEdge bpmnElement="MessageFlow_1"><di:waypoint x="200" y="150"/><di:waypoint x="400" y="150"/></bpmndi:BPMNEdge>
+  </bpmndi:BPMNPlane></bpmndi:BPMNDiagram>
+</bpmn:definitions>

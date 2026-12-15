@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" name="evgeniy-khist/postgresql-event-sourcing: img/plantuml/domain-1.puml" xmi:version="20131001" xmi:id="model">
+  <packagedElement xmi:type="uml:UseCase" xmi:id="e1" name="Ride-Hailing Domain">
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="e2" name="Penumpang">
+      <ownedUseCase xmi:type="uml:UseCase" xmi:id="e4" name="Penyediaan Pesanan"/>
+      <ownedUseCase xmi:type="uml:UseCase" xmi:id="e5" name="Ubah Harga Pesanan"/>
+      <ownedUseCase xmi:type="uml:UseCase" xmi:id="e8" name="Batal Pesanan"/>
+      <include xmi:type="uml:Include" xmi:id="r0_r1" addition="e4"/>
+      <include xmi:type="uml:Include" xmi:id="r1_r2" addition="e5"/>
+      <include xmi:type="uml:Include" xmi:id="r4_r5" addition="e8"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="e3" name="Pengemudi">
+      <ownedUseCase xmi:type="uml:UseCase" xmi:id="e6" name="Penerimaan Pesanan"/>
+      <ownedUseCase xmi:type="uml:UseCase" xmi:id="e7" name="Selesaikan Pesanan"/>
+      <include xmi:type="uml:Include" xmi:id="r2_r3" addition="e6"/>
+      <include xmi:type="uml:Include" xmi:id="r3_r4" addition="e7"/>
+    </ownedUseCase>
+  </packagedElement>
+</uml:Model>

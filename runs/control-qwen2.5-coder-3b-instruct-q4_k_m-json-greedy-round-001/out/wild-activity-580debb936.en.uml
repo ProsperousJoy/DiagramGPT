@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" name="OliverMensahDev/Layered-Architecture: Application/uml.plantuml" xmi:version="20131001" xmi:id="model">
+  <packagedElement xmi:type="uml:Activity" xmi:id="e1" name="Layered-Architecture">
+    <ownedBehavior xmi:type="uml:Activity" xmi:id="e2" name="View">
+      <ownedBehavior xmi:type="uml:Activity" xmi:id="e7" name="User Interface"/>
+      <edge xmi:type="uml:ControlFlow" xmi:id="r4_r5" source="e2" target="e8"/>
+    </ownedBehavior>
+    <ownedBehavior xmi:type="uml:Activity" xmi:id="e3" name="Presentation">
+      <ownedBehavior xmi:type="uml:Activity" xmi:id="e8" name="Data Retrieval"/>
+      <ownedBehavior xmi:type="uml:Activity" xmi:id="e9" name="Data Population"/>
+      <edge xmi:type="uml:ControlFlow" xmi:id="r5_r6" source="e3" target="e9"/>
+    </ownedBehavior>
+    <ownedBehavior xmi:type="uml:Activity" xmi:id="e4" name="Repository">
+      <ownedBehavior xmi:type="uml:Activity" xmi:id="e10" name="Data Storage"/>
+      <edge xmi:type="uml:ControlFlow" xmi:id="r6_r7" source="e4" target="e10"/>
+    </ownedBehavior>
+    <ownedBehavior xmi:type="uml:Activity" xmi:id="e5" name="Service">
+      <ownedBehavior xmi:type="uml:Activity" xmi:id="e6" name="Data Source">
+        <ownedBehavior xmi:type="uml:Activity" xmi:id="e13" name="Data Rendering"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="r9_r10" source="e6" target="e13"/>
+      </ownedBehavior>
+      <ownedBehavior xmi:type="uml:Activity" xmi:id="e11" name="Data Retrieval"/>
+      <ownedBehavior xmi:type="uml:Activity" xmi:id="e12" name="Data Processing"/>
+      <edge xmi:type="uml:ControlFlow" xmi:id="r7_r8" source="e5" target="e11"/>
+      <edge xmi:type="uml:ControlFlow" xmi:id="r8_r9" source="e5" target="e12"/>
+    </ownedBehavior>
+    <edge xmi:type="uml:ControlFlow" xmi:id="r0_r1" source="e1" target="e2"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="r1_r2" source="e1" target="e3"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="r2_r3" source="e1" target="e4"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="r3_r4" source="e1" target="e5"/>
+  </packagedElement>
+</uml:Model>

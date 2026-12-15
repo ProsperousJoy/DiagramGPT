@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_1" targetNamespace="http://example.org/bpmn">
+  <bpmn:process id="Process_1">
+    <bpmn:laneSet>
+      <bpmn:lane id="Lane_1">
+        <bpmn:flowNodeRef>StartEvent_1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>MSPN_Send_Halt</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>MSPO_Review_Halt</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>MSPO_Decision_Halt</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>MSPO_Accept_Halt</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>MSPO_Reject_Halt</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="StartEvent_1" name="Start">
+      <bpmn:outgoing>MSPN_Send_Halt</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:userTask id="MSPN_Send_Halt" name="MSPN Send Halt">
+      <bpmn:incoming>StartEvent_1</bpmn:incoming>
+      <bpmn:outgoing>MSPO_Review_Halt</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:userTask id="MSPO_Review_Halt" name="MSPO Review Halt">
+      <bpmn:incoming>MSPN_Send_Halt</bpmn:incoming>
+      <bpmn:outgoing>MSPO_Decision_Halt</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:exclusiveGateway id="MSPO_Decision_Halt" name="MSPO Decision Halt">
+      <bpmn:incoming>MSPO_Review_Halt</bpmn:incoming>
+      <bpmn:outgoing>MSPO_Accept_Halt</bpmn:outgoing>
+      <bpmn:outgoing>MSPO_Reject_Halt</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:userTask id="MSPO_Accept_Halt" name="MSPO Accept Halt">
+      <bpmn:incoming>MSPO_Decision_Halt</bpmn:incoming>
+      <bpmn:outgoing>EndEvent_1</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:userTask id="MSPO_Reject_Halt" name="MSPO Reject Halt">
+      <bpmn:incoming>MSPO_Decision_Halt</bpmn:incoming>
+      <bpmn:outgoing>EndEvent_1</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:endEvent id="EndEvent_1" name="End">
+      <bpmn:incoming>MSPO_Accept_Halt</bpmn:incoming>
+      <bpmn:incoming>MSPO_Reject_Halt</bpmn:incoming>
+    </bpmn:endEvent>
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diagram_1"><bpmndi:BPMNPlane id="Plane_1" bpmnElement="Process_1">
+    <bpmndi:BPMNShape bpmnElement="StartEvent_1"><dc:Bounds x="100" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="MSPN_Send_Halt"><dc:Bounds x="300" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="MSPO_Review_Halt"><dc:Bounds x="500" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="MSPO_Decision_Halt"><dc:Bounds x="700" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="MSPO_Accept_Halt"><dc:Bounds x="900" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="MSPO_Reject_Halt"><dc:Bounds x="1100" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="EndEvent_1"><dc:Bounds x="1300" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNEdge bpmnElement="MSPN_Send_Halt->MSPO_Review_Halt"><di:waypoint x="350" y="100"/><di:waypoint x="500" y="100"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="MSPO_Review_Halt->MSPO_Decision_Halt"><di:waypoint x="550" y="100"/><di:waypoint x="700" y="100"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="MSPO_Decision_Halt->MSPO_Accept_Halt"><di:waypoint x="750" y="100"/><di:waypoint x="900" y="100"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="MSPO_Decision_Halt->MSPO_Reject_Halt"><di:waypoint x="750" y="100"/><di:waypoint x="1100" y="100"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="MSPO_Accept_Halt->EndEvent_1"><di:waypoint x="950" y="100"/><di:waypoint x="1300" y="100"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="MSPO_Reject_Halt->EndEvent_1"><di:waypoint x="1150" y="100"/><di:waypoint x="1300" y="100"/></bpmndi:BPMNEdge>
+  </bpmndi:BPMNPlane></bpmndi:BPMNDiagram>
+</bpmn:definitions>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_1" targetNamespace="http://example.org/bpmn">
+  <bpmn:process id="Process_1">
+    <bpmn:laneSet>
+      <bpmn:lane id="Lane_1">
+        <bpmn:flowNodeRef>StartEvent_1</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_2">
+        <bpmn:flowNodeRef>CheckCase_1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>SendPayment_1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Reminder_1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>CloseCase_1</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_3">
+        <bpmn:flowNodeRef>ReceivePayment_1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>RecordPayment_1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>CloseCase_2</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_4">
+        <bpmn:flowNodeRef>CheckReason_1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>CloseCase_3</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>ContinueToCollection_1</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_5">
+        <bpmn:flowNodeRef>CheckTime_1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>ContinueToCollection_2</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="StartEvent_1">
+      <bpmn:outgoing>SequenceFlow_1</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:task id="CheckCase_1">
+      <bpmn:incoming>SequenceFlow_1</bpmn:incoming>
+      <bpmn:outgoing>SequenceFlow_2</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="SendPayment_1">
+      <bpmn:incoming>SequenceFlow_2</bpmn:incoming>
+      <bpmn:outgoing>SequenceFlow_3</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="Reminder_1">
+      <bpmn:incoming>SequenceFlow_3</bpmn:incoming>
+      <bpmn:outgoing>SequenceFlow_4</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="CloseCase_1">
+      <bpmn:incoming>SequenceFlow_4</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:task id="ReceivePayment_1">
+      <bpmn:incoming>SequenceFlow_5</bpmn:incoming>
+      <bpmn:outgoing>SequenceFlow_6</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="RecordPayment_1">
+      <bpmn:incoming>SequenceFlow_6</bpmn:incoming>
+      <bpmn:outgoing>SequenceFlow_7</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="CloseCase_2">
+      <bpmn:incoming>SequenceFlow_7</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:task id="CheckReason_1">
+      <bpmn:incoming>SequenceFlow_8</bpmn:incoming>
+      <bpmn:outgoing>SequenceFlow_9</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="CloseCase_3">
+      <bpmn:incoming>SequenceFlow_9</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:task id="ContinueToCollection_1">
+      <bpmn:incoming>SequenceFlow_10</bpmn:incoming>
+      <bpmn:outgoing>SequenceFlow_11</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="CloseCase_4">
+      <bpmn:incoming>SequenceFlow_11</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:task id="CheckTime_1">
+      <bpmn:incoming>SequenceFlow_12</bpmn:incoming>
+      <bpmn:outgoing>SequenceFlow_13</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="CloseCase_5">
+      <bpmn:incoming>SequenceFlow_13</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="SequenceFlow_1" sourceRef="StartEvent_1" targetRef="CheckCase_1"/>
+    <bpmn:sequenceFlow id="SequenceFlow_2" sourceRef="CheckCase_1" targetRef="SendPayment_1"/>
+    <bpmn:sequenceFlow id="SequenceFlow_3" sourceRef="SendPayment_1" targetRef="Reminder_1"/>
+    <bpmn:sequenceFlow id="SequenceFlow_4" sourceRef="Reminder_1" targetRef="CloseCase_1"/>
+    <bpmn:sequenceFlow id="SequenceFlow_5" sourceRef="StartEvent_1" targetRef="ReceivePayment_1"/>
+    <bpmn:sequenceFlow id="SequenceFlow_6" sourceRef="ReceivePayment_1" targetRef="RecordPayment_1"/>
+    <bpmn:sequenceFlow id="SequenceFlow_7" sourceRef="RecordPayment_1" targetRef="CloseCase_2"/>
+    <bpmn:sequenceFlow id="SequenceFlow_8" sourceRef="CheckCase_1" targetRef="CheckReason_1"/>
+    <bpmn:sequenceFlow id="SequenceFlow_9" sourceRef="CheckReason_1" targetRef="CloseCase_3"/>
+    <bpmn:sequenceFlow id="SequenceFlow_10" sourceRef="CheckCase_1" targetRef="ContinueToCollection_1"/>
+    <bpmn:sequenceFlow id="SequenceFlow_11" sourceRef="ContinueToCollection_1" targetRef="CloseCase_4"/>
+    <bpmn:sequenceFlow id="SequenceFlow_12" sourceRef="CheckCase_1" targetRef="CheckTime_1"/>
+    <bpmn:sequenceFlow id="SequenceFlow_13" sourceRef="CheckTime_1" targetRef="CloseCase_5"/>
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diagram_1"><bpmndi:BPMNPlane id="Plane_1" bpmnElement="Process_1">
+    <bpmndi:BPMNShape bpmnElement="StartEvent_1"><dc:Bounds x="100" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="CheckCase_1"><dc:Bounds x="300" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="SendPayment_1"><dc:Bounds x="500" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="Reminder_1"><dc:Bounds x="700" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="CloseCase_1"><dc:Bounds x="900" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="ReceivePayment_1"><dc:Bounds x="100" y="300" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="RecordPayment_1"><dc:Bounds x="300" y="300" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="CloseCase_2"><dc:Bounds x="500" y="300" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="CheckReason_1"><dc:Bounds x="700" y="300" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="CloseCase_3"><dc:Bounds x="900" y="300" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="ContinueToCollection_1"><dc:Bounds x="100" y="500" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="CloseCase_4"><dc:Bounds x="300" y="500" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="CheckTime_1"><dc:Bounds x="700" y="500" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="CloseCase_5"><dc:Bounds x="900" y="500" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNEdge bpmnElement="SequenceFlow_1"><di:waypoint x="200" y="150"/><di:waypoint x="300" y="150"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="SequenceFlow_2"><di:waypoint x="300" y="150"/><di:waypoint x="500" y="150"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="SequenceFlow_3"><di:waypoint x="500" y="150"/><di:waypoint x="700" y="150"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="SequenceFlow_4"><di:waypoint x="700" y="150"/><di:waypoint x="900" y="150"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="SequenceFlow_5"><di:waypoint x="100" y="250"/><di:waypoint x="300" y="250"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="SequenceFlow_6"><di:waypoint x="300" y="250"/><di:waypoint x="500" y="250"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="SequenceFlow_7"><di:waypoint x="500" y="250"/><di:waypoint x="900" y="250"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="SequenceFlow_8"><di:waypoint x="300" y="350"/><di:waypoint x="700" y="350"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="SequenceFlow_9"><di:waypoint x="700" y="350"/><di:waypoint x="900" y="350"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="SequenceFlow_10"><di:waypoint x="300" y="450"/><di:waypoint x="700" y="450"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="SequenceFlow_11"><di:waypoint x="700" y="450"/><di:waypoint x="900" y="450"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="SequenceFlow_12"><di:waypoint x="700" y="550"/><di:waypoint x="900" y="550"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="SequenceFlow_13"><di:waypoint x="900" y="550"/><di:waypoint x="900" y="550"/></bpmndi:BPMNEdge>
+  </bpmndi:BPMNPlane></bpmndi:BPMNDiagram>
+</bpmn:definitions>

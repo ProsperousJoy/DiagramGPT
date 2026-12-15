@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="...">
+  <packagedElement xmi:type="uml:Class" xmi:id="Application" name="Application">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="View" name="View" type="uml:Class" xmi:reference="#View"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Presentation" name="Presentation" type="uml:Class" xmi:reference="#Presentation"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Repository" name="Repository" type="uml:Class" xmi:reference="#Repository"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Service" name="Service" type="uml:Class" xmi:reference="#Service"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="View" name="View">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Items" name="Items" type="uml:Class" xmi:reference="#Items"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Presentation" name="Presentation">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Logic" name="Logic" type="uml:Class" xmi:reference="#Logic"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Repository" name="PersonRepository">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Data" name="Data" type="uml:Class" xmi:reference="#Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Service" name="Service">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Data" name="Data" type="uml:Class" xmi:reference="#Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Items" name="Items"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="Logic" name="Logic"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data"/>
+</uml:Model>

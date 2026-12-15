@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" name="leighshepperson/myblog: uml/dc1775cd274cabde5881553e43f4a981.uml" xmi:version="20131001" xmi:id="model">
+  <packagedElement xmi:type="uml:Activity" xmi:id="e1" name="Fetch, Decode, Execute Cycle">
+    <ownedBehavior xmi:type="uml:Activity" xmi:id="e2" name="Fetch">
+      <node xmi:type="uml:ActivityParameterNode" xmi:id="e6" name="Instruction Pointer"/>
+      <node xmi:type="uml:ActivityParameterNode" xmi:id="e7" name="Instruction Set"/>
+      <edge xmi:type="uml:ControlFlow" xmi:id="r1_r2" source="e2" target="e3"/>
+      <edge xmi:type="uml:ControlFlow" xmi:id="r5_r6" source="e2" target="e6"/>
+      <edge xmi:type="uml:ControlFlow" xmi:id="r6_r7" source="e6" target="e7"/>
+      <edge xmi:type="uml:ControlFlow" xmi:id="r7_r8" source="e7" target="e8"/>
+    </ownedBehavior>
+    <ownedBehavior xmi:type="uml:Activity" xmi:id="e3" name="Decode">
+      <node xmi:type="uml:ActivityParameterNode" xmi:id="e8" name="Instruction"/>
+      <edge xmi:type="uml:ControlFlow" xmi:id="r2_r3" source="e3" target="e4"/>
+      <edge xmi:type="uml:ControlFlow" xmi:id="r8_r9" source="e8" target="e9"/>
+    </ownedBehavior>
+    <ownedBehavior xmi:type="uml:Activity" xmi:id="e4" name="Execute">
+      <node xmi:type="uml:ActivityParameterNode" xmi:id="e9" name="Action"/>
+      <node xmi:type="uml:ActivityParameterNode" xmi:id="e10" name="Incremented Instruction Pointer"/>
+      <edge xmi:type="uml:ControlFlow" xmi:id="r3_r4" source="e4" target="e5"/>
+      <edge xmi:type="uml:ControlFlow" xmi:id="r9_r10" source="e9" target="e10"/>
+      <edge xmi:type="uml:ControlFlow" xmi:id="r10_r11" source="e10" target="e2"/>
+    </ownedBehavior>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="e5" name="Halt"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="r0_r1" source="e1" target="e2"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="r4_r5" source="e5" target="e1"/>
+  </packagedElement>
+</uml:Model>

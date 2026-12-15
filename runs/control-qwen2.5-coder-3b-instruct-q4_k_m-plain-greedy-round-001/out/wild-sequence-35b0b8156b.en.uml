@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="...">
+  <packagedElement xmi:type="uml:Class" xmi:id="Client" name="Client">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="requestAuthorization" name="requestAuthorization" type="AcceptEventAction"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="receiveAuthorizationGrant" name="receiveAuthorizationGrant" type="AcceptEventAction"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="requestAccessToken" name="requestAccessToken" type="AcceptEventAction"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="receiveAccessToken" name="receiveAccessToken" type="AcceptEventAction"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="requestProtectedResource" name="requestProtectedResource" type="AcceptEventAction"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="receiveProtectedResource" name="receiveProtectedResource" type="AcceptEventAction"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ResourceOwner" name="ResourceOwner">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="grantAuthorization" name="grantAuthorization" type="AcceptEventAction"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AuthorizationServer" name="AuthorizationServer">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authenticateClient" name="authenticateClient" type="AcceptEventAction"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="validateAuthorizationGrant" name="validateAuthorizationGrant" type="AcceptEventAction"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="issueAccessToken" name="issueAccessToken" type="AcceptEventAction"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ResourceServer" name="ResourceServer">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authenticateClient" name="authenticateClient" type="AcceptEventAction"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="validateAccessToken" name="validateAccessToken" type="AcceptEventAction"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="serveProtectedResource" name="serveProtectedResource" type="AcceptEventAction"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AuthorizationGrant" name="AuthorizationGrant">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="type" name="type" type="Enumeration"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessToken" name="AccessToken">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProtectedResource" name="ProtectedResource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProtocolFlow" name="ProtocolFlow">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="client" name="client" type="Client"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="resourceOwner" name="resourceOwner" type="ResourceOwner"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizationServer" name="authorizationServer" type="AuthorizationServer"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="resourceServer" name="resourceServer" type="ResourceServer"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizationGrant" name="authorizationGrant" type="AuthorizationGrant"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="accessToken" name="accessToken" type="AccessToken"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="protectedResource" name="protectedResource" type="ProtectedResource"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:SequenceDiagram" xmi:id="SequenceDiagram" name="SequenceDiagram">
+    <packagedElement xmi:type="uml:Message" xmi:id="clientRequestAuthorization" name="clientRequestAuthorization" source="client" target="resourceOwner" messageSort="asynchCall"/>
+    <packagedElement xmi:type="uml:Message" xmi:id="resourceOwnerGrantAuthorization" name="resourceOwnerGrantAuthorization" source="resourceOwner" target="client" messageSort="asynchCall"/>
+    <packagedElement xmi:type="uml:Message" xmi:id="clientReceiveAuthorizationGrant" name="clientReceiveAuthorizationGrant" source="client" target="client" messageSort="reply"/>
+    <packagedElement xmi:type="uml:Message" xmi:id="clientRequestAccessToken" name="clientRequestAccessToken" source="client" target="authorizationServer" messageSort="asynchCall"/>
+    <packagedElement xmi:type="uml:Message" xmi:id="authorizationServerAuthenticateClient" name="authorizationServerAuthenticateClient" source="authorizationServer" target="client" messageSort="asynchCall"/>
+    <packagedElement xmi:type="uml:Message" xmi:id="authorizationServerValidateAuthorizationGrant" name="authorizationServerValidateAuthorizationGrant" source="authorizationServer" target="client" messageSort="asynchCall"/>
+    <packagedElement xmi:type="uml:Message" xmi:id="authorizationServerIssueAccessToken" name="authorizationServerIssueAccessToken" source="authorizationServer" target="client" messageSort="asynchCall"/>
+    <packagedElement xmi:type="uml:Message" xmi:id="clientReceiveAccessToken" name="clientReceiveAccessToken" source="client" target="client" messageSort="reply"/>
+    <packagedElement xmi:type="uml:Message" xmi:id="clientRequestProtectedResource" name="clientRequestProtectedResource" source="client" target="resourceServer" messageSort="asynchCall"/>
+    <packagedElement xmi:type="uml:Message" xmi:id="resourceServerAuthenticateClient" name="resourceServerAuthenticateClient" source="resourceServer" target="client" messageSort="asynchCall"/>
+    <packagedElement xmi:type="uml:Message" xmi:id="resourceServerValidateAccessToken" name="resourceServerValidateAccessToken" source="resourceServer" target="client" messageSort="asynchCall"/>
+    <packagedElement xmi:type="uml:Message" xmi:id="resourceServerServeProtectedResource" name="resourceServerServeProtectedResource" source="resourceServer" target="client" messageSort="asynchCall"/>
+    <packagedElement xmi:type="uml:Message" xmi:id="clientReceiveProtectedResource" name="clientReceiveProtectedResource" source="client" target="client" messageSort="reply"/>
+  </packagedElement>
+</uml:Model>

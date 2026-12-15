@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Deployment" xmi:id="deployment" name="Deployment">
+    <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploymentSpecification" name="Deployment Specification">
+      <packagedElement xmi:type="uml:DeploymentNode" xmi:id="deploymentNode1" name="Web Server">
+        <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploymentSpecification1" name="Web Server Specification">
+          <packagedElement xmi:type="uml:DeploymentNode" xmi:id="deploymentNode2" name="Database Server">
+            <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploymentSpecification2" name="Database Server Specification">
+              <packagedElement xmi:type="uml:DeploymentNode" xmi:id="deploymentNode3" name="Message Queue Server">
+                <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploymentSpecification3" name="Message Queue Server Specification">
+                  <packagedElement xmi:type="uml:DeploymentNode" xmi:id="deploymentNode4" name="Email Server">
+                    <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploymentSpecification4" name="Email Server Specification">
+                      <packagedElement xmi:type="uml:DeploymentNode" xmi:id="deploymentNode5" name="Redis Server">
+                        <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploymentSpecification5" name="Redis Server Specification">
+                          <packagedElement xmi:type="uml:DeploymentNode" xmi:id="deploymentNode6" name="PHP Server">
+                            <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploymentSpecification6" name="PHP Server Specification">
+                              <packagedElement xmi:type="uml:DeploymentNode" xmi:id="deploymentNode7" name="Application Server">
+                                <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploymentSpecification7" name="Application Server Specification">
+                                  <packagedElement xmi:type="uml:DeploymentNode" xmi:id="deploymentNode8" name="Load Balancer">
+                                    <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploymentSpecification8" name="Load Balancer Specification">
+                                      <packagedElement xmi:type="uml:DeploymentNode" xmi:id="deploymentNode9" name="Monitoring Server">
+                                        <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploymentSpecification9" name="Monitoring Server Specification">
+                                          <packagedElement xmi:type="uml:DeploymentNode" xmi:id="deploymentNode10" name="Backup Server">
+                                            <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploymentSpecification10" name="Backup Server Specification">
+                                              <packagedElement xmi:type="uml:DeploymentNode" xmi:id="deploymentNode11" name="Security Server">
+                                                <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploymentSpecification11" name="Security Server Specification">
+                                                  <packagedElement xmi:type="uml:DeploymentNode" xmi:id="deploymentNode12" name="Network Server">
+                                                    <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploymentSpecification12" name="Network Server Specification">
+                                                      <packagedElement xmi:type="uml:DeploymentNode" xmi:id="deploymentNode13" name="Firewall Server">
+                                                        <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploymentSpecification13" name="Firewall Server Specification">
+                                                          <packagedElement xmi:type="uml:DeploymentNode" xmi:id="deploymentNode14" name="VPN Server">
+                                                            <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploymentSpecification14" name="VPN Server Specification">
+                                                              <packagedElement xmi:type="uml:DeploymentNode" xmi:id="deploymentNode15" name="DNS Server">
+                                                                <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploymentSpecification15" name="DNS Server Specification">
+                                                                  <packagedElement xmi:type="uml:DeploymentNode" xmi:id="deploymentNode16" name="Router">
+                                                                    <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploymentSpecification16" name="Router Specification">
+                                                                      <packagedElement xmi:type="uml:DeploymentNode" xmi:id="deploymentNode17" name="Switch">
+                                                                        <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploymentSpecification17" name="Switch Specification">
+                                                                          <packagedElement xmi:type="uml:DeploymentNode" xmi:id="deploymentNode18" name="Hub">
+                                                                            <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploymentSpecification18" name="Hub Specification">
+                                                                              <packagedElement xmi:type="uml:DeploymentNode" xmi:id="deploymentNode19" name="Gateway">
+                                                                                <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploymentSpecification19" name="Gateway Specification">
+                                                                                  <packagedElement xmi:type="uml:DeploymentNode" xmi:id="deploymentNode20" name="Proxy Server">
+                                                                                    <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploymentSpecification20" name="Proxy Server Specification">
+                      </packagedElement>
+                    </packagedElement>
+                  </packagedElement>
+                </packagedElement>
+              </packagedElement>
+            </packagedElement>
+          </packagedElement>
+        </packagedElement>
+      </packagedElement>
+    </packagedElement>
+  </packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</packagedElement>
+</uml:Model>

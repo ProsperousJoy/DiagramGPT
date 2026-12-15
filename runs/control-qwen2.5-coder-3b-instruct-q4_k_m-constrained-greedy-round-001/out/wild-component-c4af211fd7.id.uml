@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Class" xmi:id="Client" name="Client">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Client_connectedToBroker" name="connectedToBroker" type="Broker"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Client_subscriptions" name="subscriptions" type="Subscription"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Client_publishes" name="publishes" type="Publish"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Broker" name="Broker">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Broker_connectedClients" name="connectedClients" type="Client"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Broker_subscriptions" name="subscriptions" type="Subscription"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Broker_publishes" name="publishes" type="Publish"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SiloHost" name="SiloHost">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SiloHost_validatesConnections" name="validatesConnections" type="Client"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SiloHost_validatesSubscriptions" name="validatesSubscriptions" type="Subscription"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SiloHost_validatesPublishes" name="validatesPublishes" type="Publish"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Subscription" name="Subscription"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="Publish" name="Publish"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="Client_connectedToBroker" name="connectedToBroker" end1="Client" end2="Broker"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="Client_subscriptions" name="subscriptions" end1="Client" end2="Subscription"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="Client_publishes" name="publishes" end1="Client" end2="Publish"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="Broker_connectedClients" name="connectedClients" end1="Broker" end2="Client"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="Broker_subscriptions" name="subscriptions" end1="Broker" end2="Subscription"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="Broker_publishes" name="publishes" end1="Broker" end2="Publish"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="SiloHost_validatesConnections" name="validatesConnections" end1="SiloHost" end2="Client"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="SiloHost_validatesSubscriptions" name="validatesSubscriptions" end1="SiloHost" end2="Subscription"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="SiloHost_validatesPublishes" name="validatesPublishes" end1="SiloHost" end2="Publish"/>
+</uml:Model>

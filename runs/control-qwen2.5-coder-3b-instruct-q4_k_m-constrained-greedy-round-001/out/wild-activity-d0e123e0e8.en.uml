@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Activity" xmi:id="Activity_1" name="Fetch, Decode, Execute Cycle">
+    <ownedBehavior xmi:type="uml:Activity" xmi:id="Fetch_1" name="Fetch">
+      <input xmi:type="uml:Pin" xmi:id="Input_1" name="Instruction Set" type="uml:OpaqueAction" isControl="true"/>
+      <output xmi:type="uml:Pin" xmi:id="Output_1" name="Instruction" type="uml:OpaqueAction"/>
+      <region xmi:id="Region_1" name="Fetch">
+        <activity finalNode="FetchFinalNode_1" name="Fetch">
+          <input xmi:type="uml:Pin" xmi:id="Input_2" name="Instruction Set" type="uml:OpaqueAction" isControl="true"/>
+          <output xmi:type="uml:Pin" xmi:id="Output_2" name="Instruction" type="uml:OpaqueAction"/>
+          <transition xmi:id="Transition_1" name="Fetch Instruction" source="Input_2" target="Output_2"/>
+        </activity>
+        <transition xmi:id="Transition_2" name="End Fetch" source="Output_2" target="FetchFinalNode_1"/>
+      </region>
+      <transition xmi:id="Transition_3" name="Start Fetch" source="Input_1" target="Region_1"/>
+    </ownedBehavior>
+    <ownedBehavior xmi:type="uml:Activity" xmi:id="Decode_1" name="Decode">
+      <input xmi:type="uml:Pin" xmi:id="Input_3" name="Instruction" type="uml:OpaqueAction"/>
+      <output xmi:type="uml:Pin" xmi:id="Output_3" name="Decoded Instruction" type="uml:OpaqueAction"/>
+      <region xmi:id="Region_2" name="Decode">
+        <activity finalNode="DecodeFinalNode_1" name="Decode">
+          <input xmi:type="uml:Pin" xmi:id="Input_4" name="Instruction" type="uml:OpaqueAction"/>
+          <output xmi:type="uml:Pin" xmi:id="Output_4" name="Decoded Instruction" type="uml:OpaqueAction"/>
+          <transition xmi:id="Transition_4" name="Decode Instruction" source="Input_4" target="Output_4"/>
+        </activity>
+        <transition xmi:id="Transition_5" name="End Decode" source="Output_4" target="DecodeFinalNode_1"/>
+      </region>
+      <transition xmi:id="Transition_6" name="Start Decode" source="Output_1" target="Region_2"/>
+    </ownedBehavior>
+    <ownedBehavior xmi:type="uml:Activity" xmi:id="Execute_1" name="Execute">
+      <input xmi:type="uml:Pin" xmi:id="Input_5" name="Decoded Instruction" type="uml:OpaqueAction"/>
+      <output xmi:type="uml:Pin" xmi:id="Output_5" name="Result" type="uml:OpaqueAction"/>
+      <region xmi:id="Region_3" name="Execute">
+        <activity finalNode="ExecuteFinalNode_1" name="Execute">
+          <input xmi:type="uml:Pin" xmi:id="Input_6" name="Decoded Instruction" type="uml:OpaqueAction"/>
+          <output xmi:type="uml:Pin" xmi:id="Output_6" name="Result" type="uml:OpaqueAction"/>
+          <transition xmi:id="Transition_7" name="Execute Instruction" source="Input_6" target="Output_6"/>
+        </activity>
+        <transition xmi:id="Transition_8" name="End Execute" source="Output_6" target="ExecuteFinalNode_1"/>
+      </region>
+      <transition xmi:id="Transition_9" name="Start Execute" source="Output_3" target="Region_3"/>
+    </ownedBehavior>
+    <ownedBehavior xmi:type="uml:Activity" xmi:id="IncrementIP_1" name="Increment IP">
+      <input xmi:type="uml:Pin" xmi:id="Input_7" name="Instruction Pointer" type="uml:OpaqueAction"/>
+      <output xmi:type="uml:Pin" xmi:id="Output_7" name="New Instruction Pointer" type="uml:OpaqueAction"/>
+      <region xmi:id="Region_4" name="Increment IP">
+        <activity finalNode="IncrementIPFinalNode_1" name="Increment IP">
+          <input xmi:type="uml:Pin" xmi:id="Input_8" name="Instruction Pointer" type="uml:OpaqueAction"/>
+          <output xmi:type="uml:Pin" xmi:id="Output_8" name="New Instruction Pointer" type="uml:OpaqueAction"/>
+          <transition xmi:id="Transition_10" name="Increment IP" source="Input_8" target="Output_8"/>
+        </activity>
+        <transition xmi:id="Transition_11" name="End Increment IP" source="Output_8" target="IncrementIPFinalNode_1"/>
+      </region>
+      <transition xmi:id="Transition_12" name="Start Increment IP" source="Output_7" target="Region_4"/>
+    </ownedBehavior>
+    <ownedBehavior xmi:type="uml:Activity" xmi:id="Halt_1" name="Halt">
+      <input xmi:type="uml:Pin" xmi:id="Input_9" name="Result" type="uml:OpaqueAction"/>
+      <output xmi:type="uml:Pin" xmi:id="Output_9" name="Halt" type="uml:OpaqueAction"/>
+      <region xmi:id="Region_5" name="Halt">
+        <activity finalNode="HaltFinalNode_1" name="Halt">
+          <input xmi:type="uml:Pin" xmi:id="Input_10" name="Result" type="uml:OpaqueAction"/>
+          <output xmi:type="uml:Pin" xmi:id="Output_10" name="Halt" type="uml:OpaqueAction"/>
+          <transition xmi:id="Transition_13" name="Halt" source="Input_10" target="Output_10"/>
+        </activity>
+        <transition xmi:id="Transition_14" name="End Halt" source="Output_10" target="HaltFinalNode_1"/>
+      </region>
+      <transition xmi:id="Transition_15" name="Start Halt" source="Output_9" target="Region_5"/>
+    </ownedBehavior>
+    <transition xmi:id="Transition_16" name="Fetch Instruction" source="Fetch_1" target="Decode_1"/>
+    <transition xmi:id="Transition_17" name="Decode Instruction" source="Decode_1" target="Execute_1"/>
+    <transition xmi:id="Transition_18" name="Execute Instruction" source="Execute_1" target="IncrementIP_1"/>
+    <transition xmi:id="Transition_19" name="Increment IP" source="IncrementIP_1" target="Fetch_1"/>
+    <transition xmi:id="Transition_20" name="Halt" source="Execute_1" target="Halt_1"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:FinalNode" xmi:id="FetchFinalNode_1" name="Fetch Final Node"/>
+  <packagedElement xmi:type="uml:FinalNode" xmi:id="DecodeFinalNode_1" name="Decode Final Node"/>
+  <packagedElement xmi:type="uml:FinalNode" xmi:id="ExecuteFinalNode_1" name="Execute Final Node"/>
+  <packagedElement xmi:type="uml:FinalNode" xmi:id="IncrementIPFinalNode_1" name="Increment IP Final Node"/>
+  <packagedElement xmi:type="uml:FinalNode" xmi:id="HaltFinalNode_1" name="Halt Final Node"/>
+</uml:Model>

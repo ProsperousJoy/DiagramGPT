@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Class" xmi:id="TeamSportsScoutingSystem" name="Team Sports Scouting System">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="headCoach" name="Head Coach" type="Employee"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="director" name="Director" type="Employee"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="scouts" name="Scouts" type="Employee[]"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Employee" name="Employee">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="name" name="Name" type="String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="role" name="Role" type="String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PlayerProfile" name="Player Profile">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="targetPosition" name="Target Position" type="String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="attributes" name="Attributes" type="Attribute[]"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Attribute" name="Attribute">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="name" name="Name" type="String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="Value" type="String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ScoutingAssignment" name="Scouting Assignment">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="playerProfile" name="Player Profile" type="PlayerProfile"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="scout" name="Scout" type="Employee"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="scoutingReport" name="Scouting Report" type="ScoutingReport"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ScoutingReport" name="Scouting Report">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pros" name="Pros" type="String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="cons" name="Cons" type="String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="recommendation" name="Recommendation" type="String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ShortList" name="Short List">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="players" name="Players" type="Player[]"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Offer" name="Offer">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="player" name="Player" type="Player"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="director" name="Director" type="Employee"/>
+  </packagedElement>
+</uml:Model>

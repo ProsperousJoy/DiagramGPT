@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" name="ForgeRock/iot-edge: examples/proof-of-concept/gcp-iot/docs/device-management.puml" xmi:version="20131001" xmi:id="model">
+  <packagedElement xmi:type="uml:Activity" xmi:id="e1" name="Administrator membuat perangkat di GCP IoT Core">
+    <edge xmi:type="uml:ControlFlow" xmi:id="r0_r1" source="e1" target="e2"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="e2" name="Identitas perangkat otomatis disinkronkan ke ForgeRock Platform">
+    <edge xmi:type="uml:ControlFlow" xmi:id="r1_r2" source="e2" target="e3"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="e3" name="Administrator mengelola relasi antara pengguna dan perangkat di ForgeRock Platform">
+    <edge xmi:type="uml:ControlFlow" xmi:id="r2_r3" source="e3" target="e4"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="e4" name="Administrator mengubah konfigurasi perangkat">
+    <edge xmi:type="uml:ControlFlow" xmi:id="r3_r4" source="e4" target="e5"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="e5" name="Perubahan konfigurasi perangkat otomatis disinkronkan antara ForgeRock dan GCP">
+    <edge xmi:type="uml:ControlFlow" xmi:id="r4_r5" source="e5" target="e6"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="e6" name="Pengguna meminta akses ke suatu perangkat">
+    <edge xmi:type="uml:ControlFlow" xmi:id="r5_r6" source="e6" target="e7"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="e7" name="Akses diotorisasi oleh ForgeRock Platform berdasarkan relasi yang ada antara pengguna dan perangkat"/>
+</uml:Model>

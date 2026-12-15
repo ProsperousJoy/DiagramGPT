@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="Musicmatic Database Model">
+  <packagedElement xmi:type="uml:Class" xmi:id="Song" name="Song">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="title" name="Title" type="uml:String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="year" name="Year" type="uml:Integer"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="length" name="Length" type="uml:Integer"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="genre" name="Genre" type="uml:String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Artist" name="Artist">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="name" name="Name" type="uml:String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dob" name="Date of Birth" type="uml:Date"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="website" name="Website" type="uml:String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="User" name="User">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="id" name="ID" type="uml:Integer"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="name" name="Name" type="uml:String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="address" name="Address" type="uml:String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="BusinessUser" xmi:extends="User">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="vatNumber" name="VAT Number" type="uml:String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="RegularUser" xmi:extends="User"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="Album" name="Album">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="trackNumber" name="Track Number" type="uml:Integer"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Single" xmi:extends="Album"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="Hit" xmi:extends="Album"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="artistSong" name="ArtistSong" aggregation="composite">
+    <end xmi:type="uml:AssociationEnd" xmi:id="artistSongEnd1" name="Artist" type="Artist" multiplicity="1..1"/>
+    <end xmi:type="uml:AssociationEnd" xmi:id="artistSongEnd2" name="Song" type="Song" multiplicity="1..1"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="userAlbum" name="UserAlbum" aggregation="composite">
+    <end xmi:type="uml:AssociationEnd" xmi:id="userAlbumEnd1" name="User" type="User" multiplicity="1..1"/>
+    <end xmi:type="uml:AssociationEnd" xmi:id="userAlbumEnd2" name="Album" type="Album" multiplicity="1..1"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="businessUserAlbum" name="BusinessUserAlbum" aggregation="composite">
+    <end xmi:type="uml:AssociationEnd" xmi:id="businessUserAlbumEnd1" name="BusinessUser" type="BusinessUser" multiplicity="1..1"/>
+    <end xmi:type="uml:AssociationEnd" xmi:id="businessUserAlbumEnd2" name="Album" type="Album" multiplicity="1..1"/>
+  </packagedElement>
+</uml:Model>

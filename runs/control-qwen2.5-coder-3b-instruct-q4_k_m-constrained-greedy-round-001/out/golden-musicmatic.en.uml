@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Class" xmi:id="Artist" name="Artist">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="name" name="name" type="uml:String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dateOfBirth" name="dateOfBirth" type="uml:Date"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="website" name="website" type="uml:String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Song" name="Song">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="title" name="title" type="uml:String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="year" name="year" type="uml:Integer"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="length" name="length" type="uml:Integer"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="genre" name="genre" type="uml:String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="artist" name="artist" type="Artist"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="User" name="User">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="id" name="id" type="uml:Integer"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="name" name="name" type="uml:String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="address" name="address" type="uml:String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="BusinessUser" name="BusinessUser" stereotype="BusinessUser">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="vatNumber" name="vatNumber" type="uml:String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="songs" name="songs" type="Song"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="RegularUser" name="RegularUser" stereotype="RegularUser">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="albums" name="albums" type="Album"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Album" name="Album">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="hits" name="hits" type="Hit"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Hit" name="Hit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="trackNumber" name="trackNumber" type="uml:Integer"/>
+  </packagedElement>
+</uml:Model>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="...">
+  <packagedElement xmi:type="uml:Component" xmi:id="Component_1" name="libhyperon">
+    <packagedElement xmi:type="uml:Class" xmi:id="Class_1" name="libhyperon.rlib">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="Property_1" name="API" type="uml:Class"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="Class_2" name="libhyperon-common">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="Property_2" name="Utility" type="uml:Class"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="Class_3" name="libhyperon-atom">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="Property_3" name="CoreAPI" type="uml:Class"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="Class_4" name="libhyperonc">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="Property_4" name="CAPI" type="uml:Class"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="Class_5" name="libhyperonpy">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="Property_5" name="NativePython" type="uml:Class"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="Class_6" name="hyperon">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="Property_6" name="PythonAPI" type="uml:Class"/>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="Component_2" name="libhyperon-common">
+    <packagedElement xmi:type="uml:Class" xmi:id="Class_7" name="Utility">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="Property_7" name="Collection" type="uml:Class"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="Property_8" name="Reference" type="uml:Class"/>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="Component_3" name="libhyperon-atom">
+    <packagedElement xmi:type="uml:Class" xmi:id="Class_9" name="CoreAPI">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="Property_9" name="API" type="uml:Class"/>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="Component_4" name="libhyperonc">
+    <packagedElement xmi:type="uml:Class" xmi:id="Class_10" name="CAPI">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="Property_10" name="RustC" type="uml:Class"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="Property_11" name="libhyperon" type="uml:Class"/>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="Component_5" name="libhyperonpy">
+    <packagedElement xmi:type="uml:Class" xmi:id="Class_11" name="NativePython">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="Property_12" name="pybind11" type="uml:Class"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="Property_13" name="libhyperon" type="uml:Class"/>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="Component_6" name="hyperon">
+    <packagedElement xmi:type="uml:Class" xmi:id="Class_12" name="PythonAPI">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="Property_14" name="libhyperonpy" type="uml:Class"/>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_1" source="Component_1" target="Component_2"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_2" source="Component_1" target="Component_3"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_3" source="Component_1" target="Component_4"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_4" source="Component_1" target="Component_5"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_5" source="Component_1" target="Component_6"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_6" source="Component_2" target="Component_3"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_7" source="Component_2" target="Component_4"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_8" source="Component_2" target="Component_5"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_9" source="Component_2" target="Component_6"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_10" source="Component_3" target="Component_4"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_11" source="Component_3" target="Component_5"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_12" source="Component_3" target="Component_6"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_13" source="Component_4" target="Component_5"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_14" source="Component_4" target="Component_6"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_15" source="Component_5" target="Component_6"/>
+</uml:Model>

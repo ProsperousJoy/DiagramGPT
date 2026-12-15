@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_1" targetNamespace="http://example.org/bpmn">
+  <bpmn:process id="Process_1">
+    <bpmn:laneSet>
+      <bpmn:lane id="Lane_1" name="Pemesanan">
+        <bpmn:flowNodeRef>ReadOrder</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>CheckStock</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>OrderProduct</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>CheckOrder</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>ReceiveProduct</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>RegisterProduct</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>CheckReady</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>AssignCourier</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>PackageProduct</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>SendProduct</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_2" name="Stok">
+        <bpmn:flowNodeRef>ReadOrder</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>CheckStock</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>OrderProduct</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>ReceiveProduct</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>RegisterProduct</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_3" name="Pengiriman">
+        <bpmn:flowNodeRef>CheckReady</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>AssignCourier</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>PackageProduct</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>SendProduct</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="StartEvent_1">
+      <bpmn:outgoing>ReadOrder</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:task id="ReadOrder" name="Baca Pesanan">
+      <bpmn:incoming>StartEvent_1</bpmn:incoming>
+      <bpmn:outgoing>CheckStock</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="CheckStock" name="Periksa Stok">
+      <bpmn:incoming>ReadOrder</bpmn:incoming>
+      <bpmn:outgoing>OrderProduct</bpmn:outgoing>
+      <bpmn:outgoing>OrderProduct</bpmn:outgoing>
+      <bpmn:outgoing>ReceiveProduct</bpmn:outgoing>
+      <bpmn:outgoing>RegisterProduct</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="OrderProduct" name="Pesan Produk">
+      <bpmn:incoming>CheckStock</bpmn:incoming>
+      <bpmn:outgoing>ReceiveProduct</bpmn:outgoing>
+      <bpmn:outgoing>ReceiveProduct</bpmn:outgoing>
+      <bpmn:outgoing>RegisterProduct</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="ReceiveProduct" name="Terima Produk">
+      <bpmn:incoming>OrderProduct</bpmn:incoming>
+      <bpmn:outgoing>RegisterProduct</bpmn:outgoing>
+      <bpmn:outgoing>RegisterProduct</bpmn:outgoing>
+      <bpmn:outgoing>RegisterProduct</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="RegisterProduct" name="Daftarkan Produk">
+      <bpmn:incoming>ReceiveProduct</bpmn:incoming>
+      <bpmn:outgoing>CheckReady</bpmn:outgoing>
+      <bpmn:outgoing>CheckReady</bpmn:outgoing>
+      <bpmn:outgoing>CheckReady</bpmn:outgoing>
+      <bpmn:outgoing>CheckReady</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="CheckReady" name="Periksa Siap untuk Dikirim">
+      <bpmn:incoming>RegisterProduct</bpmn:incoming>
+      <bpmn:outgoing>AssignCourier</bpmn:outgoing>
+      <bpmn:outgoing>AssignCourier</bpmn:outgoing>
+      <bpmn:outgoing>AssignCourier</bpmn:outgoing>
+      <bpmn:outgoing>AssignCourier</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="AssignCourier" name="Asgin Kurir">
+      <bpmn:incoming>CheckReady</bpmn:incoming>
+      <bpmn:outgoing>PackageProduct</bpmn:outgoing>
+      <bpmn:outgoing>PackageProduct</bpmn:outgoing>
+      <bpmn:outgoing>PackageProduct</bpmn:outgoing>
+      <bpmn:outgoing>PackageProduct</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="PackageProduct" name="Kemas Produk">
+      <bpmn:incoming>AssignCourier</bpmn:incoming>
+      <bpmn:outgoing>SendProduct</bpmn:outgoing>
+      <bpmn:outgoing>SendProduct</bpmn:outgoing>
+      <bpmn:outgoing>SendProduct</bpmn:outgoing>
+      <bpmn:outgoing>SendProduct</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="SendProduct" name="Kirim Produk">
+      <bpmn:incoming>PackageProduct</bpmn:incoming>
+    </bpmn:task>
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diagram_1"><bpmndi:BPMNPlane id="Plane_1" bpmnElement="Process_1">
+    <bpmndi:BPMNShape bpmnElement="StartEvent_1"><dc:Bounds x="100" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="ReadOrder"><dc:Bounds x="300" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="CheckStock"><dc:Bounds x="500" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="OrderProduct"><dc:Bounds x="700" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="ReceiveProduct"><dc:Bounds x="900" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="RegisterProduct"><dc:Bounds x="1100" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="CheckReady"><dc:Bounds x="1300" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="AssignCourier"><dc:Bounds x="1500" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="PackageProduct"><dc:Bounds x="1700" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape bpmnElement="SendProduct"><dc:Bounds x="1900" y="100" width="100" height="100"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNEdge bpmnElement="ReadOrder->CheckStock"><di:waypoint x="400" y="150"/><di:waypoint x="500" y="150"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="CheckStock->OrderProduct"><di:waypoint x="600" y="150"/><di:waypoint x="700" y="150"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="CheckStock->OrderProduct"><di:waypoint x="600" y="150"/><di:waypoint x="700" y="150"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="CheckStock->ReceiveProduct"><di:waypoint x="600" y="150"/><di:waypoint x="900" y="150"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="CheckStock->RegisterProduct"><di:waypoint x="600" y="150"/><di:waypoint x="1100" y="150"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="OrderProduct->ReceiveProduct"><di:waypoint x="800" y="150"/><di:waypoint x="900" y="150"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="OrderProduct->ReceiveProduct"><di:waypoint x="800" y="150"/><di:waypoint x="900" y="150"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="OrderProduct->RegisterProduct"><di:waypoint x="800" y="150"/><di:waypoint x="1100" y="150"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="ReceiveProduct->RegisterProduct"><di:waypoint x="1000" y="150"/><di:waypoint x="1100" y="150"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="RegisterProduct->CheckReady"><di:waypoint x="1200" y="150"/><di:waypoint x="1300" y="150"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="RegisterProduct->CheckReady"><di:waypoint x="1200" y="150"/><di:waypoint x="1300" y="150"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="RegisterProduct->AssignCourier"><di:waypoint x="1200" y="150"/><di:waypoint x="1500" y="150"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="RegisterProduct->AssignCourier"><di:waypoint x="1200" y="150"/><di:waypoint x="1500" y="150"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="RegisterProduct->PackageProduct"><di:waypoint x="1200" y="150"/><di:waypoint x="1700" y="150"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="RegisterProduct->PackageProduct"><di:waypoint x="1200" y="150"/><di:waypoint x="1700" y="150"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="RegisterProduct->SendProduct"><di:waypoint x="1200" y="150"/><di:waypoint x="1900" y="150"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="RegisterProduct->SendProduct"><di:waypoint x="1200" y="150"/><di:waypoint x="1900" y="150"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="CheckReady->AssignCourier"><di:waypoint x="1400" y="150"/><di:waypoint x="1500" y="150"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="CheckReady->AssignCourier"><di:waypoint x="1400" y="150"/><di:waypoint x="1500" y="150"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="AssignCourier->PackageProduct"><di:waypoint x="1600" y="150"/><di:waypoint x="1700" y="150"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="AssignCourier->PackageProduct"><di:waypoint x="1600" y="150"/><di:waypoint x="1700" y="150"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="PackageProduct->SendProduct"><di:waypoint x="1800" y="150"/><di:waypoint x="1900" y="150"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge bpmnElement="PackageProduct->SendProduct"><di:waypoint x="1800" y="150"/><di:waypoint x="1900" y="150"/></bpmndi:BPMNEdge>
+  </bpmndi:BPMNPlane></bpmndi:BPMNDiagram>
+</bpmn:definitions>

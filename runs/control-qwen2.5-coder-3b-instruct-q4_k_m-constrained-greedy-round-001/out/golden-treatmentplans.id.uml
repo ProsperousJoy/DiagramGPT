@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Class" xmi:id="Class_1" name="Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_1" name="izinPemeriksaan" type="uml:Enumeration">
+      <ownedLiteral xmi:id="Literal_1" name="tesKardiologi"/>
+      <ownedLiteral xmi:id="Literal_2" name="ekografi"/>
+      <ownedLiteral xmi:id="Literal_3" name="radiologi"/>
+      <ownedLiteral xmi:id="Literal_4" name="pemindaian"/>
+      <ownedLiteral xmi:id="Literal_5" name="pemindaianNMR"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_2" name="rencanaPerawatan" type="uml:Class">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="Property_3" name="jenisPemeriksaan" type="uml:Enumeration">
+        <ownedLiteral xmi:id="Literal_6" name="tesKardiologi"/>
+        <ownedLiteral xmi:id="Literal_7" name="ekografi"/>
+        <ownedLiteral xmi:id="Literal_8" name="radiologi"/>
+        <ownedLiteral xmi:id="Literal_9" name="pemindaian"/>
+        <ownedLiteral xmi:id="Literal_10" name="pemindaianNMR"/>
+      </ownedAttribute>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Class_2" name="Pasien">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_4" name="diagnosis" type="uml:Class">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="Property_5" name="jenisPemeriksaan" type="uml:Enumeration">
+        <ownedLiteral xmi:id="Literal_11" name="tesKardiologi"/>
+        <ownedLiteral xmi:id="Literal_12" name="ekografi"/>
+        <ownedLiteral xmi:id="Literal_13" name="radiologi"/>
+        <ownedLiteral xmi:id="Literal_14" name="pemindaian"/>
+        <ownedLiteral xmi:id="Literal_15" name="pemindaianNMR"/>
+      </ownedAttribute>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Class_3" name="Dokter">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_6" name="afiliasiRumahSakit" type="uml:Class">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="Property_7" name="namaRumahSakit" type="uml:Class">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="Property_8" name="izinPemeriksaan" type="uml:Enumeration">
+          <ownedLiteral xmi:id="Literal_16" name="tesKardiologi"/>
+          <ownedLiteral xmi:id="Literal_17" name="ekografi"/>
+          <ownedLiteral xmi:id="Literal_18" name="radiologi"/>
+          <ownedLiteral xmi:id="Literal_19" name="pemindaian"/>
+          <ownedLiteral xmi:id="Literal_20" name="pemindaianNMR"/>
+        </ownedAttribute>
+      </ownedAttribute>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Class_4" name="Pemeriksaan">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_9" name="jenisPemeriksaan" type="uml:Enumeration">
+      <ownedLiteral xmi:id="Literal_21" name="tesKardiologi"/>
+      <ownedLiteral xmi:id="Literal_22" name="ekografi"/>
+      <ownedLiteral xmi:id="Literal_23" name="radiologi"/>
+      <ownedLiteral xmi:id="Literal_24" name="pemindaian"/>
+      <ownedLiteral xmi:id="Literal_25" name="pemindaianNMR"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Class_5" name="RekamMedis">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_10" name="diagnosis" type="uml:Class">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="Property_11" name="jenisPemeriksaan" type="uml:Enumeration">
+        <ownedLiteral xmi:id="Literal_26" name="tesKardiologi"/>
+        <ownedLiteral xmi:id="Literal_27" name="ekografi"/>
+        <ownedLiteral xmi:id="Literal_28" name="radiologi"/>
+        <ownedLiteral xmi:id="Literal_29" name="pemindaian"/>
+        <ownedLiteral xmi:id="Literal_30" name="pemindaianNMR"/>
+      </ownedAttribute>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_12" name="rencanaPerawatan" type="uml:Class">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="Property_13" name="jenisPemeriksaan" type="uml:Enumeration">
+        <ownedLiteral xmi:id="Literal_31" name="tesKardiologi"/>
+        <ownedLiteral xmi:id="Literal_32" name="ekografi"/>
+        <ownedLiteral xmi:id="Literal_33" name="radiologi"/>
+        <ownedLiteral xmi:id="Literal_34" name="pemindaian"/>
+        <ownedLiteral xmi:id="Literal_35" name="pemindaianNMR"/>
+      </ownedAttribute>
+    </ownedAttribute>
+  </packagedElement>
+</uml:Model>

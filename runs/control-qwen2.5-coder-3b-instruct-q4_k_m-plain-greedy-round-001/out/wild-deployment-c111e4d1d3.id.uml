@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="...">
+  <packagedElement xmi:type="uml:Class" xmi:id="..." name="...">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="..." name="...">
+    </ownedAttribute>
+  </packagedElement>
+  ... each element is written inside its owner under the UML property that owns it (packagedElement, ownedAttribute,
+  ownedOperation, region, subvertex, transition, node, edge, lifeline, message, fragment, include, extend,
+  generalization ...), with references as attributes holding xmi:ids (general, source, target, client, supplier,
+  memberEnd, type, covered, sendEvent, receiveEvent, addition, extendedCase).
+</uml:Model>

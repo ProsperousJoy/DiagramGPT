@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:UseCase" xmi:id="US1" name="US1 - Sebagai Pengguna, saya ingin mengakses kalender saya, sehingga saya dapat melihat acara saya.">
+    <ownedElement xmi:type="uml:Actor" xmi:id="Actor1" name="Pengguna"/>
+    <ownedElement xmi:type="uml:Operation" xmi:id="Operation1" name="Mengakses Kalender"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="US2" name="US2 - Sebagai Pengguna, saya ingin membuat acara, sehingga saya dapat membuat acara.">
+    <ownedElement xmi:type="uml:Actor" xmi:id="Actor2" name="Pengguna"/>
+    <ownedElement xmi:type="uml:Operation" xmi:id="Operation2" name="Membuat Acara"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="US4" name="US4 - Sebagai Pengguna, saya ingin menghapus acara, sehingga saya dapat menghapus acara.">
+    <ownedElement xmi:type="uml:Actor" xmi:id="Actor3" name="Pengguna"/>
+    <ownedElement xmi:type="uml:Operation" xmi:id="Operation3" name="Menghapus Acara"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="Package1" name="Core06.1 - Kalender">
+    <ownedElement xmi:type="uml:UseCase" xmi:id="US1" name="US1 - Sebagai Pengguna, saya ingin mengakses kalender saya, sehingga saya dapat melihat acara saya.">
+      <ownedElement xmi:type="uml:Actor" xmi:id="Actor1" name="Pengguna"/>
+      <ownedElement xmi:type="uml:Operation" xmi:id="Operation1" name="Mengakses Kalender"/>
+    </ownedElement>
+    <ownedElement xmi:type="uml:UseCase" xmi:id="US2" name="US2 - Sebagai Pengguna, saya ingin membuat acara, sehingga saya dapat membuat acara.">
+      <ownedElement xmi:type="uml:Actor" xmi:id="Actor2" name="Pengguna"/>
+      <ownedElement xmi:type="uml:Operation" xmi:id="Operation2" name="Membuat Acara"/>
+    </ownedElement>
+    <ownedElement xmi:type="uml:UseCase" xmi:id="US4" name="US4 - Sebagai Pengguna, saya ingin menghapus acara, sehingga saya dapat menghapus acara.">
+      <ownedElement xmi:type="uml:Actor" xmi:id="Actor3" name="Pengguna"/>
+      <ownedElement xmi:type="uml:Operation" xmi:id="Operation3" name="Menghapus Acara"/>
+    </ownedElement>
+  </packagedElement>
+</uml:Model>

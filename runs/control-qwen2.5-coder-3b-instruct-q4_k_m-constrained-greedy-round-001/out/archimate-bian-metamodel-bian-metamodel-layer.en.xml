@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model xmlns="http://www.opengroup.org/xsd/archimate/3.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="id-model">
+  <name xml:lang="en">Banking Strategy and Information System Strategy</name>
+  <elements>
+    <element identifier="id-Bank" xsi:type="BusinessActor"><name xml:lang="en">Bank</name></element>
+    <element identifier="id-BankingStrategy" xsi:type="BusinessProcess"><name xml:lang="en">Banking Strategy</name></element>
+    <element identifier="id-BankingBusinessCapabilityModel" xsi:type="BusinessProcess"><name xml:lang="en">BIAN's Business Capability Model</name></element>
+    <element identifier="id-OrganizationSpecificBankingBusinessCapabilityModel" xsi:type="BusinessProcess"><name xml:lang="en">Organization specific Banking Business Capability model</name></element>
+    <element identifier="id-InformationSystemStrategy" xsi:type="BusinessProcess"><name xml:lang="en">Information System Strategy</name></element>
+    <element identifier="id-MutualExclusiveCollectivelyExhaustiveServiceDomains" xsi:type="BusinessProcess"><name xml:lang="en">Mutual Exclusive Collectively Exhaustive (MECE) Service Domains</name></element>
+    <element identifier="id-BusinessScenario" xsi:type="BusinessProcess"><name xml:lang="en">Business Scenario</name></element>
+    <element identifier="id-ServiceOperation" xsi:type="BusinessProcess"><name xml:lang="en">Service Operation</name></element>
+    <element identifier="id-ControlRecord" xsi:type="BusinessProcess"><name xml:lang="en">Control Record</name></element>
+    <element identifier="id-AssetType" xsi:type="BusinessProcess"><name xml:lang="en">Asset Type</name></element>
+    <element identifier="id-BusinessObject" xsi:type="BusinessProcess"><name xml:lang="en">Business Object</name></element>
+    <element identifier="id-BusinessInformationLayer" xsi:type="BusinessProcess"><name xml:lang="en">Business Information Layer</name></element>
+    <element identifier="id-BusinessObjectLayer" xsi:type="BusinessProcess"><name xml:lang="en">Business Object Layer</name></element>
+    <element identifier="id-EnterpriseWideInformationModel" xsi:type="BusinessProcess"><name xml:lang="en">Enterprise Wide Information Model</name></element>
+    <element identifier="id-BusinessScenarioLayer" xsi:type="BusinessProcess"><name xml:lang="en">Business Scenario Layer</name></element>
+    <element identifier="id-BankingBusinessCapabilityLayer" xsi:type="BusinessProcess"><name xml:lang="en">Banking Business Capability Layer</name></element>
+    <element identifier="id-ServiceDomainLayer" xsi:type="BusinessProcess"><name xml:lang="en">Service Domain Layer</name></element>
+  </elements>
+  <relationships>
+    <relationship identifier="id-BankHasBankingStrategy" source="id-Bank" target="id-BankingStrategy" xsi:type="Serving"/>
+    <relationship identifier="id-BankingStrategySupportsBankingGoals" source="id-BankingStrategy" target="id-BankingGoals" xsi:type="Serving"/>
+    <relationship identifier="id-BankingBusinessCapabilityModelSupportsBankingStrategy" source="id-BankingBusinessCapabilityModel" target="id-BankingStrategy" xsi:type="Serving"/>
+    <relationship identifier="id-OrganizationSpecificBankingBusinessCapabilityModelSupportsBankingStrategy" source="id-OrganizationSpecificBankingBusinessCapabilityModel" target="id-BankingStrategy" xsi:type="Serving"/>
+    <relationship identifier="id-InformationSystemStrategySupportsBankingStrategy" source="id-InformationSystemStrategy" target="id-BankingStrategy" xsi:type="Serving"/>
+    <relationship identifier="id-MutualExclusiveCollectivelyExhaustiveServiceDomainsSupportsBankingStrategy" source="id-MutualExclusiveCollectivelyExhaustiveServiceDomains" target="id-BankingStrategy" xsi:type="Serving"/>
+    <relationship identifier="id-BusinessScenarioSupportsBankingStrategy" source="id-BusinessScenario" target="id-BankingStrategy" xsi:type="Serving"/>
+    <relationship identifier="id-ServiceOperationSupportsBankingStrategy" source="id-ServiceOperation" target="id-BankingStrategy" xsi:type="Serving"/>
+    <relationship identifier="id-ControlRecordSupportsBankingStrategy" source="id-ControlRecord" target="id-BankingStrategy" xsi:type="Serving"/>
+    <relationship identifier="id-AssetTypeSupportsBankingStrategy" source="id-AssetType" target="id-BankingStrategy" xsi:type="Serving"/>
+    <relationship identifier="id-BusinessObjectSupportsBankingStrategy" source="id-BusinessObject" target="id-BankingStrategy" xsi:type="Serving"/>
+    <relationship identifier="id-BusinessInformationLayerSupportsBankingStrategy" source="id-BusinessInformationLayer" target="id-BankingStrategy" xsi:type="Serving"/>
+    <relationship identifier="id-BusinessObjectLayerSupportsBankingStrategy" source="id-BusinessObjectLayer" target="id-BankingStrategy" xsi:type="Serving"/>
+    <relationship identifier="id-EnterpriseWideInformationModelSupportsBankingStrategy" source="id-EnterpriseWideInformationModel" target="id-BankingStrategy" xsi:type="Serving"/>
+    <relationship identifier="id-BusinessScenarioLayerSupportsBankingStrategy" source="id-BusinessScenarioLayer" target="id-BankingStrategy" xsi:type="Serving"/>
+    <relationship identifier="id-BankingBusinessCapabilityLayerSupportsBankingStrategy" source="id-BankingBusinessCapabilityLayer" target="id-BankingStrategy" xsi:type="Serving"/>
+    <relationship identifier="id-ServiceDomainLayerSupportsBankingStrategy" source="id-ServiceDomainLayer" target="id-BankingStrategy" xsi:type="Serving"/>
+  </relationships>
+  <views>
+    <diagrams>
+      <view identifier="id-view" xsi:type="Diagram">
+        <name xml:lang="en">Banking Strategy and Information System Strategy</name>
+        <node identifier="id-n-Bank" elementRef="id-Bank" xsi:type="Element" x="100" y="100" w="200" h="100">Bank</node>
+        <node identifier="id-n-BankingStrategy" elementRef="id-BankingStrategy" xsi:type="Element" x="300" y="100" w="200" h="100">Banking Strategy</node>
+        <node identifier="id-n-BankingBusinessCapabilityModel" elementRef="id-BankingBusinessCapabilityModel" xsi:type="Element" x="500" y="100" w="200" h="100">BIAN's Business Capability Model</node>
+        <node identifier="id-n-OrganizationSpecificBankingBusinessCapabilityModel" elementRef="id-OrganizationSpecificBankingBusinessCapabilityModel" xsi:type="Element" x="700" y="100" w="200" h="100">Organization specific Banking Business Capability model</node>
+        <node identifier="id-n-InformationSystemStrategy" elementRef="id-InformationSystemStrategy" xsi:type="Element" x="900" y="100" w="200" h="100">Information System Strategy</node>
+        <node identifier="id-n-MutualExclusiveCollectivelyExhaustiveServiceDomains" elementRef="id-MutualExclusiveCollectivelyExhaustiveServiceDomains" xsi:type="Element" x="1100" y="100" w="200" h="100">Mutual Exclusive Collectively Exhaustive (MECE) Service Domains</node>
+        <node identifier="id-n-BusinessScenario" elementRef="id-BusinessScenario" xsi:type="Element" x="1300" y="100" w="200" h="100">Business Scenario</node>
+        <node identifier="id-n-ServiceOperation" elementRef="id-ServiceOperation" xsi:type="Element" x="1500" y="100" w="200" h="100">Service Operation</node>
+        <node identifier="id-n-ControlRecord" elementRef="id-ControlRecord" xsi:type="Element" x="1700" y="100" w="200" h="100">Control Record</node>
+        <node identifier="id-n-AssetType" elementRef="id-AssetType" xsi:type="Element" x="1900" y="100" w="200" h="100">Asset Type</node>
+        <node identifier="id-n-BusinessObject" elementRef="id-BusinessObject" xsi:type="Element" x="2100" y="100" w="200" h="100">Business Object</node>
+        <node identifier="id-n-BusinessInformationLayer" elementRef="id-BusinessInformationLayer" xsi:type="Element" x="2300" y="100" w="200" h="100">Business Information Layer</node>
+        <node identifier="id-n-BusinessObjectLayer" elementRef="id-BusinessObjectLayer" xsi:type="Element" x="2500" y="100" w="200" h="100">Business Object Layer</node>
+        <node identifier="id-n-EnterpriseWideInformationModel" elementRef="id-EnterpriseWideInformationModel" xsi:type="Element" x="2700" y="100" w="200" h="100">Enterprise Wide Information Model</node>
+        <node identifier="id-n-BusinessScenarioLayer" elementRef="id-BusinessScenarioLayer" xsi:type="Element" x="2900" y="100" w="200" h="100">Business Scenario Layer</node>
+        <node identifier="id-n-BankingBusinessCapabilityLayer" elementRef="id-BankingBusinessCapabilityLayer" xsi:type="Element" x="3100" y="100" w="200" h="100">Banking Business Capability Layer</node>
+        <node identifier="id-n-ServiceDomainLayer" elementRef="id-ServiceDomainLayer" xsi:type="Element" x="3300" y="100" w="200" h="100">Service Domain Layer</node>
+        <connection identifier="id-c-BankHasBankingStrategy" relationshipRef="id-BankHasBankingStrategy" xsi:type="Relationship" source="id-n-Bank" target="id-n-BankingStrategy"/>
+        <connection identifier="id-c-BankingStrategySupportsBankingGoals" relationshipRef="id-BankingStrategySupportsBankingGoals" xsi:type="Relationship" source="id-n-BankingStrategy" target="id-n-BankingGoals"/>
+        <connection identifier="id-c-BankingBusinessCapabilityModelSupportsBankingStrategy" relationshipRef="id-BankingBusinessCapabilityModelSupportsBankingStrategy" xsi:type="Relationship" source="id-n-BankingBusinessCapabilityModel" target="id-n-BankingStrategy"/>
+        <connection identifier="id-c-OrganizationSpecificBankingBusinessCapabilityModelSupportsBankingStrategy" relationshipRef="id-OrganizationSpecificBankingBusinessCapabilityModelSupportsBankingStrategy" xsi:type="Relationship" source="id-n-OrganizationSpecificBankingBusinessCapabilityModel" target="id-n-BankingStrategy"/>
+        <connection identifier="id-c-InformationSystemStrategySupportsBankingStrategy" relationshipRef="id-InformationSystemStrategySupportsBankingStrategy" xsi:type="Relationship" source="id-n-InformationSystemStrategy" target="id-n-BankingStrategy"/>
+        <connection identifier="id-c-MutualExclusiveCollectivelyExhaustiveServiceDomainsSupportsBankingStrategy" relationshipRef="id-MutualExclusiveCollectivelyExhaustiveServiceDomainsSupportsBankingStrategy" xsi:type="Relationship" source="id-n-MutualExclusiveCollectivelyExhaustiveServiceDomains" target="id-n-BankingStrategy"/>
+        <connection identifier="id-c-BusinessScenarioSupportsBankingStrategy" relationshipRef="id-BusinessScenarioSupportsBankingStrategy" xsi:type="Relationship" source="id-n-BusinessScenario" target="id-n-BankingStrategy"/>
+        <connection identifier="id-c-ServiceOperationSupportsBankingStrategy" relationshipRef="id-ServiceOperationSupportsBankingStrategy" xsi:type="Relationship" source="id-n-ServiceOperation" target="id-n-BankingStrategy"/>
+        <connection identifier="id-c-ControlRecordSupportsBankingStrategy" relationshipRef="id-ControlRecordSupportsBankingStrategy" xsi:type="Relationship" source="id-n-ControlRecord" target="id-n-BankingStrategy"/>
+        <connection identifier="id-c-AssetTypeSupportsBankingStrategy" relationshipRef="id-AssetTypeSupportsBankingStrategy" xsi:type="Relationship" source="id-n-AssetType" target="id-n-BankingStrategy"/>
+        <connection identifier="id-c-BusinessObjectSupportsBankingStrategy" relationshipRef="id-BusinessObjectSupportsBankingStrategy" xsi:type="Relationship" source="id-n-BusinessObject" target="id-n-BankingStrategy"/>
+        <connection identifier="id-c-BusinessInformationLayerSupportsBankingStrategy" relationshipRef="id-BusinessInformationLayerSupportsBankingStrategy" xsi:type="Relationship" source="id-n-BusinessInformationLayer" target="id-n-BankingStrategy"/>
+        <connection identifier="id-c-BusinessObjectLayerSupportsBankingStrategy" relationshipRef="id-BusinessObjectLayerSupportsBankingStrategy" xsi:type="Relationship" source="id-n-BusinessObjectLayer" target="id-n-BankingStrategy"/>
+        <connection identifier="id-c-EnterpriseWideInformationModelSupportsBankingStrategy" relationshipRef="id-EnterpriseWideInformationModelSupportsBankingStrategy" xsi:type="Relationship" source="id-n-EnterpriseWideInformationModel" target="id-n-BankingStrategy"/>
+        <connection identifier="id-c-BusinessScenarioLayerSupportsBankingStrategy" relationshipRef="id-BusinessScenarioLayerSupportsBankingStrategy" xsi:type="Relationship" source="id-n-BusinessScenarioLayer" target="id-n-BankingStrategy"/>
+        <connection identifier="id-c-BankingBusinessCapabilityLayerSupportsBankingStrategy" relationshipRef="id-BankingBusinessCapabilityLayerSupportsBankingStrategy" xsi:type="Relationship" source="id-n-BankingBusinessCapabilityLayer" target="id-n-BankingStrategy"/>
+        <connection identifier="id-c-ServiceDomainLayerSupportsBankingStrategy" relationshipRef="id-ServiceDomainLayerSupportsBankingStrategy" xsi:type="Relationship" source="id-n-ServiceDomainLayer" target="id-n-BankingStrategy"/>
+      </view>
+    </diagrams>
+  </views>
+</model>

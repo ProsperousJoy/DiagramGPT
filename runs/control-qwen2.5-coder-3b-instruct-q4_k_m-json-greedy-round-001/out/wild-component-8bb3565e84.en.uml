@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" name="trueagi-io/hyperon-experimental: doc/structure.plantuml" xmi:version="20131001" xmi:id="model">
+  <packagedElement xmi:type="uml:Component" xmi:id="e1" name="libhyperon.rlib"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="e2" name="hyperon-common"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="e3" name="hyperon-atom"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="e4" name="lib"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="e5" name="libhyperonc"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="e6" name="c"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="e7" name="libhyperonpy"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="e8" name="python"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="e9" name="hyperon"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r0_r1" client="e1" supplier="e2"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r1_r2" client="e1" supplier="e3"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r2_r3" client="e1" supplier="e4"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r3_r4" client="e5" supplier="e1"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r4_r5" client="e6" supplier="e5"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r5_r6" client="e7" supplier="e6"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r6_r7" client="e8" supplier="e7"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="r7_r8" client="e9" supplier="e8"/>
+</uml:Model>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="TeamSportsScoutingSystem">
+  <packagedElement xmi:type="uml:Class" xmi:id="HeadCoach" name="HeadCoach">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="IdentifyDesignatedPlayerProfiles" name="IdentifyDesignatedPlayerProfiles" type="uml:ActionExecutionSpecification"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="EvaluateScoutingAssignments" name="EvaluateScoutingAssignments" type="uml:ActionExecutionSpecification"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SubmitScoutingReports" name="SubmitScoutingReports" type="uml:ActionExecutionSpecification"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="DecideUponPlayersToMoveToShortList" name="DecideUponPlayersToMoveToShortList" type="uml:ActionExecutionSpecification"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="MakeOfficialOffers" name="MakeOfficialOffers" type="uml:ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Director" name="Director">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="MakeOfficialOffers" name="MakeOfficialOffers" type="uml:ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Scout" name="Scout">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="NotePlayersOnLongList" name="NotePlayersOnLongList" type="uml:ActionExecutionSpecification"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="EvaluateScoutingAssignments" name="EvaluateScoutingAssignments" type="uml:ActionExecutionSpecification"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="SubmitScoutingReports" name="SubmitScoutingReports" type="uml:ActionExecutionSpecification"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="DecideUponPlayersToMoveToShortList" name="DecideUponPlayersToMoveToShortList" type="uml:ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PlayerProfile" name="PlayerProfile">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="DesignatedTargetPosition" name="DesignatedTargetPosition" type="uml:Property"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="PlayerAttributes" name="PlayerAttributes" type="uml:Property"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ScoutingReport" name="ScoutingReport">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="ProsCons" name="ProsCons" type="uml:Property"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Recommendation" name="Recommendation" type="uml:Property"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ShortList" name="ShortList">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Players" name="Players" type="uml:Property"/>
+  </packagedElement>
+</uml:Model>

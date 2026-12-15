@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Deployment" xmi:id="deployment" name="Discount Code Architecture">
+    <packagedElement xmi:type="uml:Node" xmi:id="apache" name="Apache" position="100,100" size="100,100">
+      <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="apacheDeployment" name="Apache Deployment" position="100,100" size="100,100">
+        <packagedElement xmi:type="uml:DeploymentTarget" xmi:id="apacheTarget" name="Apache Target" position="100,100" size="100,100">
+          <packagedElement xmi:type="uml:DeploymentArtifact" xmi:id="apacheArtifact" name="Apache Artifact" position="100,100" size="100,100">
+            <packagedElement xmi:type="uml:DeploymentNode" xmi:id="php" name="PHP" position="200,100" size="100,100">
+              <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="phpDeployment" name="PHP Deployment" position="200,100" size="100,100">
+                <packagedElement xmi:type="uml:DeploymentTarget" xmi:id="phpTarget" name="PHP Target" position="200,100" size="100,100">
+                  <packagedElement xmi:type="uml:DeploymentArtifact" xmi:id="phpArtifact" name="PHP Artifact" position="200,100" size="100,100">
+                    <packagedElement xmi:type="uml:DeploymentNode" xmi:id="postgresql" name="PostgreSQL" position="300,100" size="100,100">
+                      <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="postgresqlDeployment" name="PostgreSQL Deployment" position="300,100" size="100,100">
+                        <packagedElement xmi:type="uml:DeploymentTarget" xmi:id="postgresqlTarget" name="PostgreSQL Target" position="300,100" size="100,100">
+                          <packagedElement xmi:type="uml:DeploymentArtifact" xmi:id="postgresqlArtifact" name="PostgreSQL Artifact" position="300,100" size="100,100">
+                            <packagedElement xmi:type="uml:DeploymentNode" xmi:id="redis" name="Redis" position="400,100" size="100,100">
+                              <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="redisDeployment" name="Redis Deployment" position="400,100" size="100,100">
+                                <packagedElement xmi:type="uml:DeploymentTarget" xmi:id="redisTarget" name="Redis Target" position="400,100" size="100,100">
+                                  <packagedElement xmi:type="uml:DeploymentArtifact" xmi:id="redisArtifact" name="Redis Artifact" position="400,100" size="100,100">
+                                    <packagedElement xmi:type="uml:DeploymentNode" xmi:id="mailService" name="Mail Service" position="500,100" size="100,100">
+                                      <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="mailServiceDeployment" name="Mail Service Deployment" position="500,100" size="100,100">
+                                        <packagedElement xmi:type="uml:DeploymentTarget" xmi:id="mailServiceTarget" name="Mail Service Target" position="500,100" size="100,100">
+                                          <packagedElement xmi:type="uml:DeploymentArtifact" xmi:id="mailServiceArtifact" name="Mail Service Artifact" position="500,100" size="100,100">
+                                          </packagedElement>
+                                        </packagedElement>
+                                      </packagedElement>
+                                    </packagedElement>
+                                  </packagedElement>
+                                </packagedElement>
+                              </packagedElement>
+                            </packagedElement>
+                          </packagedElement>
+                        </packagedElement>
+                      </packagedElement>
+                    </packagedElement>
+                  </packagedElement>
+                </packagedElement>
+              </packagedElement>
+            </packagedElement>
+          </packagedElement>
+        </packagedElement>
+      </packagedElement>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

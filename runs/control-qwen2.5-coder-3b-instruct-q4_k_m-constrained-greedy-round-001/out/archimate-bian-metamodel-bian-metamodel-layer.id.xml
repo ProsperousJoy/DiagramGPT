@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model xmlns="http://www.opengroup.org/xsd/archimate/3.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="id-model">
+  <name xml:lang="en">Bank Strategy and Information Model</name>
+  <elements>
+    <element identifier="id-Bank" xsi:type="BusinessActor"><name xml:lang="en">Bank</name></element>
+    <element identifier="id-StrategiPerbankan" xsi:type="BusinessFunction"><name xml:lang="en">Strategi Perbankan</name></element>
+    <element identifier="id-StrategiSistemInformasi" xsi:type="BusinessFunction"><name xml:lang="en">Strategi Sistem Informasi</name></element>
+    <element identifier="id-ModelKapabilitasBIAN" xsi:type="BusinessFunction"><name xml:lang="en">Model Kapabilitas Bisnis BIAN</name></element>
+    <element identifier="id-ModelKapabilitasPerbankan" xsi:type="BusinessFunction"><name xml:lang="en">Model Kapabilitas Bisnis Perbankan</name></element>
+    <element identifier="id-ServiceDomain" xsi:type="BusinessFunction"><name xml:lang="en">Service Domain</name></element>
+    <element identifier="id-BusinessScenario" xsi:type="BusinessFunction"><name xml:lang="en">Business Scenario</name></element>
+    <element identifier="id-BusinessService" xsi:type="BusinessFunction"><name xml:lang="en">Business Service</name></element>
+    <element identifier="id-BusinessObject" xsi:type="BusinessObject"><name xml:lang="en">Business Object</name></element>
+    <element identifier="id-AssetType" xsi:type="BusinessObject"><name xml:lang="en">Asset Type</name></element>
+    <element identifier="id-ControlRecord" xsi:type="BusinessObject"><name xml:lang="en">Control Record</name></element>
+    <element identifier="id-BusinessInformationLayer" xsi:type="BusinessObject"><name xml:lang="en">Business Information Layer</name></element>
+    <element identifier="id-BusinessObjectLayer" xsi:type="BusinessObject"><name xml:lang="en">Business Object Layer</name></element>
+    <element identifier="id-BusinessScenarioLayer" xsi:type="BusinessObject"><name xml:lang="en">Business Scenario Layer</name></element>
+    <element identifier="id-BusinessCapabilityLayer" xsi:type="BusinessObject"><name xml:lang="en">Business Capability Layer</name></element>
+    <element identifier="id-ServiceDomainLayer" xsi:type="BusinessObject"><name xml:lang="en">Service Domain Layer</name></element>
+    <element identifier="id-PerilakuLayer" xsi:type="BusinessObject"><name xml:lang="en">Perilaku Layer</name></element>
+  </elements>
+  <relationships>
+    <relationship identifier="id-StrategiPerbankanBank" source="id-Bank" target="id-StrategiPerbankan" xsi:type="Serving"/>
+    <relationship identifier="id-StrategiSistemInformasiStrategiPerbankan" source="id-StrategiPerbankan" target="id-StrategiSistemInformasi" xsi:type="Serving"/>
+    <relationship identifier="id-ModelKapabilitasBIANModelKapabilitasPerbankan" source="id-ModelKapabilitasBIAN" target="id-ModelKapabilitasPerbankan" xsi:type="Serving"/>
+    <relationship identifier="id-ServiceDomainModelKapabilitasPerbankan" source="id-ModelKapabilitasPerbankan" target="id-ServiceDomain" xsi:type="Serving"/>
+    <relationship identifier="id-BusinessScenarioServiceDomain" source="id-ServiceDomain" target="id-BusinessScenario" xsi:type="Serving"/>
+    <relationship identifier="id-BusinessServiceBusinessScenario" source="id-BusinessScenario" target="id-BusinessService" xsi:type="Serving"/>
+    <relationship identifier="id-BusinessObjectAssetType" source="id-AssetType" target="id-BusinessObject" xsi:type="Serving"/>
+    <relationship identifier="id-ControlRecordAssetType" source="id-AssetType" target="id-ControlRecord" xsi:type="Serving"/>
+    <relationship identifier="id-BusinessInformationLayerBusinessObjectLayer" source="id-BusinessObjectLayer" target="id-BusinessInformationLayer" xsi:type="Serving"/>
+    <relationship identifier="id-BusinessScenarioLayerBusinessCapabilityLayer" source="id-BusinessCapabilityLayer" target="id-BusinessScenarioLayer" xsi:type="Serving"/>
+    <relationship identifier="id-ServiceDomainLayerPerilakuLayer" source="id-PerilakuLayer" target="id-ServiceDomainLayer" xsi:type="Serving"/>
+  </relationships>
+  <views>
+    <diagrams>
+      <view identifier="id-view" xsi:type="Diagram">
+        <name xml:lang="en">Bank Strategy and Information Model</name>
+        <node identifier="id-n-Bank" elementRef="id-Bank" xsi:type="Element" x="100" y="100" w="200" h="100">
+          <node identifier="id-n-StrategiPerbankan" elementRef="id-StrategiPerbankan" xsi:type="Element" x="300" y="100" w="200" h="100">
+            <node identifier="id-n-StrategiSistemInformasi" elementRef="id-StrategiSistemInformasi" xsi:type="Element" x="500" y="100" w="200" h="100">
+              <node identifier="id-n-ModelKapabilitasBIAN" elementRef="id-ModelKapabilitasBIAN" xsi:type="Element" x="700" y="100" w="200" h="100">
+                <node identifier="id-n-ModelKapabilitasPerbankan" elementRef="id-ModelKapabilitasPerbankan" xsi:type="Element" x="900" y="100" w="200" h="100">
+                  <node identifier="id-n-ServiceDomain" elementRef="id-ServiceDomain" xsi:type="Element" x="1100" y="100" w="200" h="100">
+                    <node identifier="id-n-BusinessScenario" elementRef="id-BusinessScenario" xsi:type="Element" x="1300" y="100" w="200" h="100">
+                      <node identifier="id-n-BusinessService" elementRef="id-BusinessService" xsi:type="Element" x="1500" y="100" w="200" h="100">
+                        <node identifier="id-n-BusinessObject" elementRef="id-BusinessObject" xsi:type="Element" x="1700" y="100" w="200" h="100">
+                          <node identifier="id-n-AssetType" elementRef="id-AssetType" xsi:type="Element" x="1900" y="100" w="200" h="100">
+                            <node identifier="id-n-ControlRecord" elementRef="id-ControlRecord" xsi:type="Element" x="2100" y="100" w="200" h="100">
+                              <node identifier="id-n-BusinessInformationLayer" elementRef="id-BusinessInformationLayer" xsi:type="Element" x="2300" y="100" w="200" h="100">
+                                <node identifier="id-n-BusinessObjectLayer" elementRef="id-BusinessObjectLayer" xsi:type="Element" x="2500" y="100" w="200" h="100">
+                                  <node identifier="id-n-BusinessScenarioLayer" elementRef="id-BusinessScenarioLayer" xsi:type="Element" x="2700" y="100" w="200" h="100">
+                                    <node identifier="id-n-BusinessCapabilityLayer" elementRef="id-BusinessCapabilityLayer" xsi:type="Element" x="2900" y="100" w="200" h="100">
+                                      <node identifier="id-n-ServiceDomainLayer" elementRef="id-ServiceDomainLayer" xsi:type="Element" x="3100" y="100" w="200" h="100">
+                                        <node identifier="id-n-PerilakuLayer" elementRef="id-PerilakuLayer" xsi:type="Element" x="3300" y="100" w="200" h="100">
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </view>
+  </diagrams>
+</views>
+</model>

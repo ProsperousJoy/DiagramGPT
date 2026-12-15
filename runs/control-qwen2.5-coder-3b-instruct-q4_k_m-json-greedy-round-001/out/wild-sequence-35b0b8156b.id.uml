@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" name="andifalk/cloud-security-workshop: introduction/images/abstract_oauth2_flow.puml" xmi:version="20131001" xmi:id="model">
+  <packagedElement xmi:type="uml:SequenceNode" xmi:id="e1" name="Client"/>
+  <packagedElement xmi:type="uml:SequenceNode" xmi:id="e2" name="Resource Owner"/>
+  <packagedElement xmi:type="uml:SequenceNode" xmi:id="e3" name="Authorization Server"/>
+  <packagedElement xmi:type="uml:SequenceNode" xmi:id="e4" name="Resource Server"/>
+  <packagedElement xmi:type="uml:SequenceNode" xmi:id="e5" name="Client"/>
+  <packagedElement xmi:type="uml:SequenceNode" xmi:id="e6" name="Resource Server"/>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r0_r1" source="e1" target="e2" name="Request authorization from Resource Owner"/>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r1_r2" source="e2" target="e3" name="Resource Owner grants authorization to Client"/>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r2_r3" source="e3" target="e1" name="Client requests access token"/>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r3_r4" source="e3" target="e4" name="Authorization Server validates client and grant"/>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r4_r5" source="e4" target="e3" name="Authorization Server issues access token"/>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r5_r6" source="e1" target="e5" name="Client requests protected resource"/>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r6_r7" source="e5" target="e6" name="Resource Server validates access token"/>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r7_r8" source="e6" target="e5" name="Resource Server provides protected resource"/>
+</uml:Model>

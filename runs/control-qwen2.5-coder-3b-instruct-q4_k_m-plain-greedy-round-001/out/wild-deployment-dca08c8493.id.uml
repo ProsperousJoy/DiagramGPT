@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="...">
+  <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploymentSpecification" name="Haskell Debug Adapter Deployment">
+    <packagedElement xmi:type="uml:Node" xmi:id="haskellDebuggerNode" name="Haskell Debugger">
+      <packagedElement xmi:type="uml:Component" xmi:id="haskellDebuggerComponent" name="haskell-debug-adapter">
+        <packagedElement xmi:type="uml:InterfaceRealization" xmi:id="haskellDebuggerInterfaceRealization" realization="haskell-debug-adapter" interface="haskell-dap"/>
+        <packagedElement xmi:type="uml:InterfaceRealization" xmi:id="ghciDapInterfaceRealization" realization="ghci-dap" interface="ghci-dap"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="haskellDapComponent" name="haskell-dap">
+        <packagedElement xmi:type="uml:InterfaceRealization" xmi:id="haskellDapInterfaceRealization" realization="haskell-dap" interface="haskell-dap"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="ghciDapComponent" name="ghci-dap">
+        <packagedElement xmi:type="uml:InterfaceRealization" xmi:id="ghciDapInterfaceRealization" realization="ghci-dap" interface="ghci-dap"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Node" xmi:id="klienDebugAdapterNode" name="Klien Debug Adapter">
+      <packagedElement xmi:type="uml:Component" xmi:id="phoityneVscodeComponent" name="phoityne-vscode">
+        <packagedElement xmi:type="uml:InterfaceRealization" xmi:id="phoityneVscodeInterfaceRealization" realization="phoityne-vscode" interface="hdx4vsc"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="hdx4vimComponent" name="hdx4vim">
+        <packagedElement xmi:type="uml:InterfaceRealization" xmi:id="hdx4vimInterfaceRealization" realization="hdx4vim" interface="vimspector"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="hdx4emacsComponent" name="hdx4emacs">
+        <packagedElement xmi:type="uml:InterfaceRealization" xmi:id="hdx4emacsInterfaceRealization" realization="hdx4emacs" interface="dap-mode"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="hdx4vsComponent" name="hdx4vs">
+        <packagedElement xmi:type="uml:InterfaceRealization" xmi:id="hdx4vsInterfaceRealization" realization="hdx4vs" interface="Visual Studio"/>
+      </packagedElement>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="Discount Code Architecture">
+  <packagedElement xmi:type="uml:Deployment" xmi:id="deployment" name="Discount Code Deployment">
+    <packagedElement xmi:type="uml:Node" xmi:id="apache" name="Apache Web Server">
+      <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="apacheDeployment" name="Apache Deployment">
+        <packagedElement xmi:type="uml:DeploymentTarget" xmi:id="apacheTarget" name="Apache Server" deployment="apacheDeployment"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Node" xmi:id="php" name="PHP Application">
+      <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="phpDeployment" name="PHP Deployment">
+        <packagedElement xmi:type="uml:DeploymentTarget" xmi:id="phpTarget" name="PHP Application Server" deployment="phpDeployment"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Node" xmi:id="postgresql" name="PostgreSQL Database">
+      <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="postgresqlDeployment" name="PostgreSQL Deployment">
+        <packagedElement xmi:type="uml:DeploymentTarget" xmi:id="postgresqlTarget" name="PostgreSQL Database Server" deployment="postgresqlDeployment"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Node" xmi:id="redis" name="Redis Cache">
+      <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="redisDeployment" name="Redis Deployment">
+        <packagedElement xmi:type="uml:DeploymentTarget" xmi:id="redisTarget" name="Redis Cache Server" deployment="redisDeployment"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Node" xmi:id="mailService" name="Transactional Mail Service">
+      <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="mailServiceDeployment" name="Mail Service Deployment">
+        <packagedElement xmi:type="uml:DeploymentTarget" xmi:id="mailServiceTarget" name="Mail Service Server" deployment="mailServiceDeployment"/>
+      </packagedElement>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

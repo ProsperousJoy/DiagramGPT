@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Class" xmi:id="Class_1" name="OAuth2_1">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_1" name="Client" type="uml:Class" xmi:idref="Class_2"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_2" name="ResourceOwner" type="uml:Class" xmi:idref="Class_3"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_3" name="AuthorizationGrant" type="uml:Class" xmi:idref="Class_4"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_4" name="AuthorizationServer" type="uml:Class" xmi:idref="Class_5"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_5" name="ResourceServer" type="uml:Class" xmi:idref="Class_6"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Class_2" name="Client"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="Class_3" name="ResourceOwner"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="Class_4" name="AuthorizationGrant"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="Class_5" name="AuthorizationServer"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="Class_6" name="ResourceServer"/>
+  <packagedElement xmi:type="uml:Activity" xmi:id="Activity_1" name="OAuth2_1">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_6" name="Step1" type="uml:ActivityNode" xmi:idref="ActivityNode_1"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_7" name="Step2" type="uml:ActivityNode" xmi:idref="ActivityNode_2"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_8" name="Step3" type="uml:ActivityNode" xmi:idref="ActivityNode_3"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_9" name="Step4" type="uml:ActivityNode" xmi:idref="ActivityNode_4"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_10" name="Step5" type="uml:ActivityNode" xmi:idref="ActivityNode_5"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_11" name="Step6" type="uml:ActivityNode" xmi:idref="ActivityNode_6"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:ActivityNode" xmi:id="ActivityNode_1" name="Step1">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_12" name="ClientRequestAuthorization" type="uml:Action" xmi:idref="Action_1"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_13" name="ResourceOwnerGrantAuthorization" type="uml:Action" xmi:idref="Action_2"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:ActivityNode" xmi:id="ActivityNode_2" name="Step2">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_14" name="AuthorizationGrantReceived" type="uml:Action" xmi:idref="Action_3"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:ActivityNode" xmi:id="ActivityNode_3" name="Step3">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_15" name="ClientRequestAccessToken" type="uml:Action" xmi:idref="Action_4"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_16" name="AuthorizationServerValidateGrant" type="uml:Action" xmi:idref="Action_5"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_17" name="AccessTokenIssued" type="uml:Action" xmi:idref="Action_6"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:ActivityNode" xmi:id="ActivityNode_4" name="Step4">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_18" name="ClientRequestProtectedResource" type="uml:Action" xmi:idref="Action_7"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_19" name="ResourceServerValidateToken" type="uml:Action" xmi:idref="Action_8"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_20" name="ResourceServerProvideData" type="uml:Action" xmi:idref="Action_9"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:ActivityNode" xmi:id="ActivityNode_5" name="Step5">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_21" name="AccessTokenExpired" type="uml:Action" xmi:idref="Action_10"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_22" name="ResourceServerProvideDataAgain" type="uml:Action" xmi:idref="Action_11"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:ActivityNode" xmi:id="ActivityNode_6" name="Step6">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_23" name="ResourceServerProvideDataFinal" type="uml:Action" xmi:idref="Action_12"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Action" xmi:id="Action_1" name="ClientRequestAuthorization">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_24" name="Client" type="uml:Class" xmi:idref="Class_2"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_25" name="ResourceOwner" type="uml:Class" xmi:idref="Class_3"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Action" xmi:id="Action_2" name="ResourceOwnerGrantAuthorization">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_26" name="ResourceOwner" type="uml:Class" xmi:idref="Class_3"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_27" name="Client" type="uml:Class" xmi:idref="Class_2"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Action" xmi:id="Action_3" name="AuthorizationGrantReceived">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_28" name="AuthorizationGrant" type="uml:Class" xmi:idref="Class_4"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Action" xmi:id="Action_4" name="ClientRequestAccessToken">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_29" name="Client" type="uml:Class" xmi:idref="Class_2"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_30" name="AuthorizationGrant" type="uml:Class" xmi:idref="Class_4"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Action" xmi:id="Action_5" name="AuthorizationServerValidateGrant">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_31" name="AuthorizationGrant" type="uml:Class" xmi:idref="Class_4"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_32" name="Client" type="uml:Class" xmi:idref="Class_2"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Action" xmi:id="Action_6" name="AccessTokenIssued">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_33" name="AccessToken" type="uml:Class" xmi:idref="Class_5"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Action" xmi:id="Action_7" name="ClientRequestProtectedResource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_34" name="Client" type="uml:Class" xmi:idref="Class_2"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_35" name="ResourceServer" type="uml:Class" xmi:idref="Class_6"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Action" xmi:id="Action_8" name="ResourceServerValidateToken">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_36" name="AccessToken" type="uml:Class" xmi:idref="Class_5"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_37" name="ResourceServer" type="uml:Class" xmi:idref="Class_6"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Action" xmi:id="Action_9" name="ResourceServerProvideData">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_38" name="ResourceServer" type="uml:Class" xmi:idref="Class_6"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_39" name="ProtectedResource" type="uml:Class" xmi:idref="Class_7"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Action" xmi:id="Action_10" name="AccessTokenExpired">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_40" name="AccessToken" type="uml:Class" xmi:idref="Class_5"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Action" xmi:id="Action_11" name="ResourceServerProvideDataAgain">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_41" name="ResourceServer" type="uml:Class" xmi:idref="Class_6"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_42" name="ProtectedResource" type="uml:Class" xmi:idref="Class_7"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Action" xmi:id="Action_12" name="ResourceServerProvideDataFinal">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_43" name="ResourceServer" type="uml:Class" xmi:idref="Class_6"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Property_44" name="ProtectedResource" type="uml:Class" xmi:idref="Class_7"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Class_7" name="ProtectedResource"/>
+</uml:Model>

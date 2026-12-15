@@ -1,0 +1,19 @@
+{
+  "run_id": "control-qwen2.5-coder-3b-instruct-q4_k_m-constrained-greedy-round-001",
+  "person": "control",
+  "profile": "cpu",
+  "model": "qwen2.5-coder-3b-instruct-q4_k_m",
+  "runtime": "llama.cpp b13056 (CPU, 4 threads, GitHub ubuntu-latest)",
+  "approach": "control: GBNF-constrained XML",
+  "layout": "model-layout",
+  "temperature": 0.0,
+  "seed": 0,
+  "max_new_tokens": 8192,
+  "context": 16384,
+  "langs": [
+    "en",
+    "id"
+  ],
+  "peak_mem_gb": 3.32,
+  "round": "round-001"
+}

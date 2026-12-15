@@ -1,0 +1,468 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="...">
+  <packagedElement xmi:type="uml:Class" xmi:id="SelfSovereignIdentity" name="Self Sovereign Identity">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="description" name="Description">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="description_default" value="Agar orang dapat membuktikan apakah orang yang pernah melakukan kontak dengannya dan dilaporkan sakit benar-benar sakit, diperlukan sebuah sistem identitas."/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Diagnosis" name="Diagnosis">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="disease" name="Disease">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="disease_default" value="Corona"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="HealthDepartment" name="Health Department">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="report" name="Report">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="report_default" value="Laporkan orang tersebut ke dinas kesehatan."/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Credential" name="Credential">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="Public Key">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="publicKey_default" value="Kunci publik dari orang yang sakit"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Contact" name="Contact">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="person" name="Person">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="person_default" value="Orang yang pernah melakukan kontak"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Sick" name="Sick">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="status" name="Status">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="status_default" value="Sakit"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Proof" name="Proof">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="publicKey" name="Public Key">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="publicKey_default" value="Kunci publik dari orang yang sakit"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Request" name="Request">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="person" name="Person">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="person_default" value="Orang yang memberi tahu orang lain"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Verify" name="Verify">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="proof" name="Proof">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="proof_default" value="Bukti yang berisi kunci publik dari orang yang sakit"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Anonymity" name="Anonymity">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="status" name="Status">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="status_default" value="Anonim"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ReadExtentAction" name="ReadExtentAction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="object" name="Object">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="object_default" value="Orang yang pernah melakukan kontak"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ReadSelfAction" name="ReadSelfAction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="object" name="Object">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="object_default" value="Orang yang sakit"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ReadStructuralFeatureAction" name="ReadStructuralFeatureAction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="object" name="Object">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="object_default" value="Orang yang pernah melakukan kontak"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SendSignalAction" name="SendSignalAction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="signal" name="Signal">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="signal_default" value="Sakit"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ReceiveSignalAction" name="ReceiveSignalAction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="signal" name="Signal">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="signal_default" value="Sakit"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="CreateObjectAction" name="CreateObjectAction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="object" name="Object">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="object_default" value="Credential"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="DestroyObjectAction" name="DestroyObjectAction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="object" name="Object">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="object_default" value="Credential"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Interaction" name="Interaction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="participant" name="Participant">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="participant_default" value="Orang yang pernah melakukan kontak"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="RequestInteraction" name="Request Interaction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="request" name="Request">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="request_default" value="Request"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="VerifyInteraction" name="Verify Interaction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="verify" name="Verify">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="verify_default" value="Verify"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AnonymityInteraction" name="Anonymity Interaction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="anonymity" name="Anonymity">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="anonymity_default" value="Anonymity"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="DiagnosisInteraction" name="Diagnosis Interaction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="diagnosis" name="Diagnosis">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="diagnosis_default" value="Diagnosis"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="HealthDepartmentInteraction" name="Health Department Interaction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="healthDepartment" name="Health Department">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="healthDepartment_default" value="Health Department"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="CredentialInteraction" name="Credential Interaction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="credential" name="Credential">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="credential_default" value="Credential"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ContactInteraction" name="Contact Interaction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="contact" name="Contact">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="contact_default" value="Contact"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SickInteraction" name="Sick Interaction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="sick" name="Sick">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="sick_default" value="Sick"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ProofInteraction" name="Proof Interaction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="proof" name="Proof">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="proof_default" value="Proof"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AnonymityState" name="Anonymity State">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="status" name="Status">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="status_default" value="Anonim"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SickState" name="Sick State">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="status" name="Status">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="status_default" value="Sakit"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="CredentialState" name="Credential State">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="status" name="Status">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="status_default" value="Credential"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ContactState" name="Contact State">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="status" name="Status">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="status_default" value="Contact"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="DiagnosisState" name="Diagnosis State">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="status" name="Status">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="status_default" value="Diagnosis"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="HealthDepartmentState" name="Health Department State">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="status" name="Status">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="status_default" value="Health Department"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="RequestState" name="Request State">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="status" name="Status">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="status_default" value="Request"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="VerifyState" name="Verify State">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="status" name="Status">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="status_default" value="Verify"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AnonymityTransition" name="Anonymity Transition">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="from" name="From">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="from_default" value="Anonymity State"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="to" name="To">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="to_default" value="Anonymity State"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SickTransition" name="Sick Transition">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="from" name="From">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="from_default" value="Sick State"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="to" name="To">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="to_default" value="Sick State"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="CredentialTransition" name="Credential Transition">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="from" name="From">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="from_default" value="Credential State"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="to" name="To">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="to_default" value="Credential State"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ContactTransition" name="Contact Transition">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="from" name="From">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="from_default" value="Contact State"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="to" name="To">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="to_default" value="Contact State"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="DiagnosisTransition" name="Diagnosis Transition">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="from" name="From">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="from_default" value="Diagnosis State"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="to" name="To">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="to_default" value="Diagnosis State"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="HealthDepartmentTransition" name="Health Department Transition">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="from" name="From">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="from_default" value="Health Department State"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="to" name="To">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="to_default" value="Health Department State"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="RequestTransition" name="Request Transition">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="from" name="From">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="from_default" value="Request State"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="to" name="To">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="to_default" value="Request State"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="VerifyTransition" name="Verify Transition">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="from" name="From">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="from_default" value="Verify State"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="to" name="To">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="to_default" value="Verify State"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AnonymityStateMachine" name="Anonymity State Machine">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="initial" name="Initial">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="initial_default" value="Anonymity State"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="final" name="Final">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="final_default" value="Anonymity State"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="transition" name="Transition">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="transition_default" value="Anonymity Transition"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SickStateMachine" name="Sick State Machine">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="initial" name="Initial">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="initial_default" value="Sick State"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="final" name="Final">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="final_default" value="Sick State"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="transition" name="Transition">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="transition_default" value="Sick Transition"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="CredentialStateMachine" name="Credential State Machine">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="initial" name="Initial">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="initial_default" value="Credential State"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="final" name="Final">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="final_default" value="Credential State"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="transition" name="Transition">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="transition_default" value="Credential Transition"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ContactStateMachine" name="Contact State Machine">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="initial" name="Initial">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="initial_default" value="Contact State"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="final" name="Final">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="final_default" value="Contact State"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="transition" name="Transition">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="transition_default" value="Contact Transition"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="DiagnosisStateMachine" name="Diagnosis State Machine">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="initial" name="Initial">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="initial_default" value="Diagnosis State"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="final" name="Final">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="final_default" value="Diagnosis State"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="transition" name="Transition">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="transition_default" value="Diagnosis Transition"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="HealthDepartmentStateMachine" name="Health Department State Machine">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="initial" name="Initial">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="initial_default" value="Health Department State"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="final" name="Final">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="final_default" value="Health Department State"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="transition" name="Transition">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="transition_default" value="Health Department Transition"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="RequestStateMachine" name="Request State Machine">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="initial" name="Initial">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="initial_default" value="Request State"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="final" name="Final">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="final_default" value="Request State"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="transition" name="Transition">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="transition_default" value="Request Transition"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="VerifyStateMachine" name="Verify State Machine">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="initial" name="Initial">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="initial_default" value="Verify State"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="final" name="Final">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="final_default" value="Verify State"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="transition" name="Transition">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="transition_default" value="Verify Transition"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AnonymityInteractionSequence" name="Anonymity Interaction Sequence">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="interaction" name="Interaction">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="interaction_default" value="Anonymity Interaction"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="stateMachine" name="StateMachine">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="stateMachine_default" value="Anonymity State Machine"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SickInteractionSequence" name="Sick Interaction Sequence">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="interaction" name="Interaction">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="interaction_default" value="Sick Interaction"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="stateMachine" name="StateMachine">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="stateMachine_default" value="Sick State Machine"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="CredentialInteractionSequence" name="Credential Interaction Sequence">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="interaction" name="Interaction">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="interaction_default" value="Credential Interaction"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="stateMachine" name="StateMachine">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="stateMachine_default" value="Credential State Machine"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ContactInteractionSequence" name="Contact Interaction Sequence">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="interaction" name="Interaction">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="interaction_default" value="Contact Interaction"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="stateMachine" name="StateMachine">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="stateMachine_default" value="Contact State Machine"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="DiagnosisInteractionSequence" name="Diagnosis Interaction Sequence">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="interaction" name="Interaction">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="interaction_default" value="Diagnosis Interaction"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="stateMachine" name="StateMachine">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="stateMachine_default" value="Diagnosis State Machine"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="HealthDepartmentInteractionSequence" name="Health Department Interaction Sequence">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="interaction" name="Interaction">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="interaction_default" value="Health Department Interaction"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="stateMachine" name="StateMachine">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="stateMachine_default" value="Health Department State Machine"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="RequestInteractionSequence" name="Request Interaction Sequence">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="interaction" name="Interaction">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="interaction_default" value="Request Interaction"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="stateMachine" name="StateMachine">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="stateMachine_default" value="Request State Machine"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="VerifyInteractionSequence" name="Verify Interaction Sequence">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="interaction" name="Interaction">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="interaction_default" value="Verify Interaction"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="stateMachine" name="StateMachine">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="stateMachine_default" value="Verify State Machine"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AnonymityInteractionSequenceDiagram" name="Anonymity Interaction Sequence Diagram">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="sequence" name="Sequence">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="sequence_default" value="Anonymity Interaction Sequence"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="stateMachine" name="StateMachine">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="stateMachine_default" value="Anonymity State Machine"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SickInteractionSequenceDiagram" name="Sick Interaction Sequence Diagram">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="sequence" name="Sequence">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="sequence_default" value="Sick Interaction Sequence"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="stateMachine" name="StateMachine">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="stateMachine_default" value="Sick State Machine"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="CredentialInteractionSequenceDiagram" name="Credential Interaction Sequence Diagram">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="sequence" name="Sequence">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="sequence_default" value="Credential Interaction Sequence"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="stateMachine" name="StateMachine">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="stateMachine_default" value="Credential State Machine"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ContactInteractionSequenceDiagram" name="Contact Interaction Sequence Diagram">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="sequence" name="Sequence">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="sequence_default" value="Contact Interaction Sequence"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="stateMachine" name="StateMachine">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="stateMachine_default" value="Contact State Machine"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="DiagnosisInteractionSequenceDiagram" name="Diagnosis Interaction Sequence Diagram">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="sequence" name="Sequence">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="sequence_default" value="Diagnosis Interaction Sequence"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="stateMachine" name="StateMachine">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="stateMachine_default" value="Diagnosis State Machine"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="HealthDepartmentInteractionSequenceDiagram" name="Health Department Interaction Sequence Diagram">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="sequence" name="Sequence">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="sequence_default" value="Health Department Interaction Sequence"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="stateMachine" name="StateMachine">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="stateMachine_default" value="Health Department State Machine"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="RequestInteractionSequenceDiagram" name="Request Interaction Sequence Diagram">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="sequence" name="Sequence">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="sequence_default" value="Request Interaction Sequence"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="stateMachine" name="StateMachine">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="stateMachine_default" value="Request State Machine"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="VerifyInteractionSequenceDiagram" name="Verify Interaction Sequence Diagram">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="sequence" name="Sequence">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="sequence_default" value="Verify Interaction Sequence"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="stateMachine" name="StateMachine">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="stateMachine_default" value="Verify State Machine"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AnonymityInteractionSequenceDiagram" name="Anonymity Interaction Sequence Diagram">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="sequence" name="Sequence">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="sequence_default" value="Anonymity Interaction Sequence"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="stateMachine" name="StateMachine">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="stateMachine_default" value="Anonymity State Machine"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SickInteractionSequenceDiagram" name="Sick Interaction Sequence Diagram">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="sequence" name="Sequence">
+      <defaultValue xmi:type

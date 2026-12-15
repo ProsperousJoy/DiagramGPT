@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:UseCase" xmi:id="US1" name="US1 - As a User, I want to access my calendar, so I can view my events.">
+    <ownedElement xmi:type="uml:Actor" xmi:id="User" name="User"/>
+    <ownedElement xmi:type="uml:Operation" xmi:id="ViewCalendar" name="View Calendar"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="US2" name="US2 - As a User, I want to create an event, so I can create an event.">
+    <ownedElement xmi:type="uml:Actor" xmi:id="User" name="User"/>
+    <ownedElement xmi:type="uml:Operation" xmi:id="CreateEvent" name="Create Event"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="US4" name="US4 - As a User, I want to delete an event, so I can delete an event.">
+    <ownedElement xmi:type="uml:Actor" xmi:id="User" name="User"/>
+    <ownedElement xmi:type="uml:Operation" xmi:id="DeleteEvent" name="Delete Event"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="CalendarApp" name="Calendar App">
+    <packagedElement xmi:type="uml:UseCase" xmi:id="Core061" name="Core06.1 - Calendar">
+      <ownedElement xmi:type="uml:Actor" xmi:id="Application" name="Application"/>
+      <ownedElement xmi:type="uml:Operation" xmi:id="DisplayCalendar" name="Display Calendar"/>
+      <ownedElement xmi:type="uml:Operation" xmi:id="CreateEvent" name="Create Event"/>
+      <ownedElement xmi:type="uml:Operation" xmi:id="DeleteEvent" name="Delete Event"/>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

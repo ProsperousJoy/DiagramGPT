@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" name="ForgeRock/iot-edge: examples/proof-of-concept/gcp-iot/docs/device-management.puml" xmi:version="20131001" xmi:id="model">
+  <packagedElement xmi:type="uml:Actor" xmi:id="e1" name="Administrator"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="e2" name="User"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="e3" name="ForgeRock Platform"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="e4" name="GCP IoT Core"/>
+  <packagedElement xmi:type="uml:Activity" xmi:id="e5" name="Create Device">
+    <edge xmi:type="uml:ControlFlow" xmi:id="r1_r2" source="e5" target="e6"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="e6" name="Synchronize Device Identity">
+    <edge xmi:type="uml:ControlFlow" xmi:id="r2_r3" source="e6" target="e7"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="e7" name="Manage Relationships">
+    <edge xmi:type="uml:ControlFlow" xmi:id="r3_r4" source="e7" target="e8"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="e8" name="Request Access">
+    <edge xmi:type="uml:ControlFlow" xmi:id="r4_r5" source="e8" target="e9"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="e9" name="Authorize Access">
+    <edge xmi:type="uml:ControlFlow" xmi:id="r5_r6" source="e9" target="e3"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="r6_r7" source="e9" target="e4"/>
+  </packagedElement>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r0_r1" source="e1" target="e5"/>
+</uml:Model>

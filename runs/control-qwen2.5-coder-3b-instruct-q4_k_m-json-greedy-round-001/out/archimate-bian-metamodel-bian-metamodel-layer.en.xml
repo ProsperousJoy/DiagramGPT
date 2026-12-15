@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<model xmlns="http://www.opengroup.org/xsd/archimate/3.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="id-model">
+  <name xml:lang="en">BIAN Metamodel: BIAN Metamodel_Layer</name>
+  <elements>
+    <element identifier="e1" xsi:type="ApplicationProcess">
+      <name xml:lang="en">Banking Strategy</name>
+    </element>
+    <element identifier="e2" xsi:type="ApplicationProcess">
+      <name xml:lang="en">Organization Specific Banking Business Capability Model</name>
+    </element>
+    <element identifier="e3" xsi:type="ApplicationProcess">
+      <name xml:lang="en">Information System Strategy</name>
+    </element>
+    <element identifier="e4" xsi:type="ApplicationProcess">
+      <name xml:lang="en">Service Domain</name>
+    </element>
+    <element identifier="e5" xsi:type="ApplicationProcess">
+      <name xml:lang="en">Business Scenario</name>
+    </element>
+    <element identifier="e6" xsi:type="ApplicationProcess">
+      <name xml:lang="en">Control Record</name>
+    </element>
+    <element identifier="e7" xsi:type="ApplicationProcess">
+      <name xml:lang="en">Asset Type</name>
+    </element>
+    <element identifier="e8" xsi:type="ApplicationProcess">
+      <name xml:lang="en">Behavior Qualifier</name>
+    </element>
+    <element identifier="e9" xsi:type="ApplicationProcess">
+      <name xml:lang="en">Business Object Layer</name>
+    </element>
+    <element identifier="e10" xsi:type="ApplicationProcess">
+      <name xml:lang="en">Business Information Layer</name>
+    </element>
+    <element identifier="e11" xsi:type="ApplicationProcess">
+      <name xml:lang="en">Behavior Layer</name>
+    </element>
+  </elements>
+  <relationships>
+    <relationship identifier="r0_r1" source="e1" target="e2" xsi:type="Composition"/>
+    <relationship identifier="r1_r2" source="e2" target="e3" xsi:type="Composition"/>
+    <relationship identifier="r2_r3" source="e3" target="e4" xsi:type="Composition"/>
+    <relationship identifier="r3_r4" source="e4" target="e5" xsi:type="Composition"/>
+    <relationship identifier="r4_r5" source="e4" target="e6" xsi:type="Composition"/>
+    <relationship identifier="r5_r6" source="e4" target="e7" xsi:type="Composition"/>
+    <relationship identifier="r6_r7" source="e4" target="e8" xsi:type="Composition"/>
+    <relationship identifier="r7_r8" source="e4" target="e9" xsi:type="Composition"/>
+    <relationship identifier="r8_r9" source="e4" target="e10" xsi:type="Composition"/>
+    <relationship identifier="r9_r10" source="e4" target="e11" xsi:type="Composition"/>
+  </relationships>
+  <views>
+    <diagrams>
+      <view identifier="id-view" xsi:type="Diagram">
+        <name xml:lang="en">BIAN Metamodel: BIAN Metamodel_Layer</name>
+        <node identifier="n-e1" x="80" y="80" w="140" h="60" elementRef="e1" xsi:type="Element"/>
+        <node identifier="n-e2" x="270" y="80" w="140" h="60" elementRef="e2" xsi:type="Element"/>
+        <node identifier="n-e3" x="460" y="80" w="140" h="60" elementRef="e3" xsi:type="Element"/>
+        <node identifier="n-e4" x="650" y="80" w="140" h="60" elementRef="e4" xsi:type="Element"/>
+        <node identifier="n-e5" x="840" y="80" w="140" h="60" elementRef="e5" xsi:type="Element"/>
+        <node identifier="n-e6" x="840" y="190" w="140" h="60" elementRef="e6" xsi:type="Element"/>
+        <node identifier="n-e7" x="840" y="300" w="140" h="60" elementRef="e7" xsi:type="Element"/>
+        <node identifier="n-e8" x="840" y="410" w="140" h="60" elementRef="e8" xsi:type="Element"/>
+        <node identifier="n-e9" x="840" y="520" w="140" h="60" elementRef="e9" xsi:type="Element"/>
+        <node identifier="n-e10" x="840" y="630" w="140" h="60" elementRef="e10" xsi:type="Element"/>
+        <node identifier="n-e11" x="840" y="740" w="140" h="60" elementRef="e11" xsi:type="Element"/>
+        <connection identifier="c-r0_r1" relationshipRef="r0_r1" xsi:type="Relationship" source="n-e1" target="n-e2"/>
+        <connection identifier="c-r1_r2" relationshipRef="r1_r2" xsi:type="Relationship" source="n-e2" target="n-e3"/>
+        <connection identifier="c-r2_r3" relationshipRef="r2_r3" xsi:type="Relationship" source="n-e3" target="n-e4"/>
+        <connection identifier="c-r3_r4" relationshipRef="r3_r4" xsi:type="Relationship" source="n-e4" target="n-e5"/>
+        <connection identifier="c-r4_r5" relationshipRef="r4_r5" xsi:type="Relationship" source="n-e4" target="n-e6"/>
+        <connection identifier="c-r5_r6" relationshipRef="r5_r6" xsi:type="Relationship" source="n-e4" target="n-e7"/>
+        <connection identifier="c-r6_r7" relationshipRef="r6_r7" xsi:type="Relationship" source="n-e4" target="n-e8"/>
+        <connection identifier="c-r7_r8" relationshipRef="r7_r8" xsi:type="Relationship" source="n-e4" target="n-e9"/>
+        <connection identifier="c-r8_r9" relationshipRef="r8_r9" xsi:type="Relationship" source="n-e4" target="n-e10"/>
+        <connection identifier="c-r9_r10" relationshipRef="r9_r10" xsi:type="Relationship" source="n-e4" target="n-e11"/>
+      </view>
+    </diagrams>
+  </views>
+</model>

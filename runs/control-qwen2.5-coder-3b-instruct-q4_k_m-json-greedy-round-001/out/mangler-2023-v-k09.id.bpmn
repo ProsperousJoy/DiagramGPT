@@ -1,0 +1,221 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_1" targetNamespace="http://example.org/bpmn">
+  <bpmn:process id="Process_1" isExecutable="false">
+    <bpmn:ioSpecification id="IO_1">
+      <bpmn:dataInput id="e16" name="Pesanan"/>
+      <bpmn:dataOutput id="e17" name="Produk"/>
+      <bpmn:dataOutput id="e18" name="Kurir"/>
+      <bpmn:dataOutput id="e19" name="Produk"/>
+      <bpmn:dataOutput id="e20" name="Produk"/>
+      <bpmn:dataOutput id="e21" name="Pesanan"/>
+      <bpmn:inputSet id="inputSet_1">
+        <bpmn:dataInputRefs>e16</bpmn:dataInputRefs>
+      </bpmn:inputSet>
+      <bpmn:outputSet id="outputSet_1">
+        <bpmn:dataOutputRefs>e17</bpmn:dataOutputRefs>
+        <bpmn:dataOutputRefs>e18</bpmn:dataOutputRefs>
+        <bpmn:dataOutputRefs>e19</bpmn:dataOutputRefs>
+        <bpmn:dataOutputRefs>e20</bpmn:dataOutputRefs>
+        <bpmn:dataOutputRefs>e21</bpmn:dataOutputRefs>
+      </bpmn:outputSet>
+    </bpmn:ioSpecification>
+    <bpmn:subProcess id="e1" name="Manajemen penyimpanan">
+      <bpmn:startEvent id="e2" name="Start"/>
+      <bpmn:task id="e3" name="Baca pesanan">
+        <bpmn:property id="Property_e3" name="__targetRef_placeholder"/>
+        <bpmn:dataInputAssociation id="r13_r14">
+          <bpmn:sourceRef>e16</bpmn:sourceRef>
+          <bpmn:targetRef>Property_e3</bpmn:targetRef>
+        </bpmn:dataInputAssociation>
+      </bpmn:task>
+      <bpmn:exclusiveGateway id="e4" name="Pengecekan stok"/>
+      <bpmn:task id="e5" name="Ambil produk dari gudang">
+        <bpmn:dataOutputAssociation id="r14_r15">
+          <bpmn:targetRef>e9</bpmn:targetRef>
+        </bpmn:dataOutputAssociation>
+      </bpmn:task>
+      <bpmn:task id="e6" name="Pesan ulang produk"/>
+      <bpmn:task id="e7" name="Periksa kedatangan produk"/>
+      <bpmn:task id="e8" name="Tagih denda keterlambatan"/>
+      <bpmn:task id="e9" name="Dafarkan produk"/>
+      <bpmn:exclusiveGateway id="e10" name="Pengecekan siap untuk dikirim"/>
+      <bpmn:task id="e11" name="Kurir diminta">
+        <bpmn:dataOutputAssociation id="r15_r16">
+          <bpmn:targetRef>e12</bpmn:targetRef>
+        </bpmn:dataOutputAssociation>
+      </bpmn:task>
+      <bpmn:task id="e12" name="Kemas produk">
+        <bpmn:dataOutputAssociation id="r16_r17">
+          <bpmn:targetRef>e13</bpmn:targetRef>
+        </bpmn:dataOutputAssociation>
+      </bpmn:task>
+      <bpmn:task id="e13" name="Kirim produk">
+        <bpmn:dataOutputAssociation id="r17_r18">
+          <bpmn:targetRef>e14</bpmn:targetRef>
+        </bpmn:dataOutputAssociation>
+      </bpmn:task>
+      <bpmn:task id="e14" name="Pilih produk berikutnya">
+        <bpmn:dataOutputAssociation id="r18_r19">
+          <bpmn:targetRef>e16</bpmn:targetRef>
+        </bpmn:dataOutputAssociation>
+      </bpmn:task>
+      <bpmn:endEvent id="e15" name="End"/>
+      <bpmn:sequenceFlow id="r0_r1" sourceRef="e2" targetRef="e3"/>
+      <bpmn:sequenceFlow id="r1_r2" sourceRef="e3" targetRef="e4"/>
+      <bpmn:sequenceFlow id="r2_r3" sourceRef="e4" targetRef="e5"/>
+      <bpmn:sequenceFlow id="r3_r4" sourceRef="e4" targetRef="e6"/>
+      <bpmn:sequenceFlow id="r4_r5" sourceRef="e6" targetRef="e7"/>
+      <bpmn:sequenceFlow id="r5_r6" sourceRef="e7" targetRef="e8"/>
+      <bpmn:sequenceFlow id="r6_r7" sourceRef="e8" targetRef="e9"/>
+      <bpmn:sequenceFlow id="r7_r8" sourceRef="e9" targetRef="e10"/>
+      <bpmn:sequenceFlow id="r8_r9" sourceRef="e10" targetRef="e11"/>
+      <bpmn:sequenceFlow id="r9_r10" sourceRef="e10" targetRef="e12"/>
+      <bpmn:sequenceFlow id="r10_r11" sourceRef="e10" targetRef="e13"/>
+      <bpmn:sequenceFlow id="r11_r12" sourceRef="e10" targetRef="e14"/>
+      <bpmn:sequenceFlow id="r12_r13" sourceRef="e14" targetRef="e3"/>
+    </bpmn:subProcess>
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diagram_1">
+    <bpmndi:BPMNPlane id="Plane_1" bpmnElement="Process_1">
+      <bpmndi:BPMNShape id="e1_di" bpmnElement="e1">
+        <dc:Bounds x="90" y="50" width="2150" height="1460"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e2_di" bpmnElement="e2">
+        <dc:Bounds x="120" y="80" width="36" height="36"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e3_di" bpmnElement="e3">
+        <dc:Bounds x="2030" y="500" width="180" height="130"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e4_di" bpmnElement="e4">
+        <dc:Bounds x="140" y="270" width="880" height="560"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e5_di" bpmnElement="e5">
+        <dc:Bounds x="170" y="670" width="180" height="130"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e6_di" bpmnElement="e6">
+        <dc:Bounds x="750" y="300" width="240" height="190"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e7_di" bpmnElement="e7">
+        <dc:Bounds x="780" y="330" width="180" height="130"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e8_di" bpmnElement="e8">
+        <dc:Bounds x="810" y="360" width="120" height="70"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e9_di" bpmnElement="e9">
+        <dc:Bounds x="880" y="80" width="120" height="70"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e10_di" bpmnElement="e10">
+        <dc:Bounds x="140" y="810" width="240" height="530"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e11_di" bpmnElement="e11">
+        <dc:Bounds x="170" y="840" width="180" height="130"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e12_di" bpmnElement="e12">
+        <dc:Bounds x="170" y="1010" width="180" height="130"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e13_di" bpmnElement="e13">
+        <dc:Bounds x="170" y="1180" width="180" height="130"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e14_di" bpmnElement="e14">
+        <dc:Bounds x="130" y="1350" width="180" height="130"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e15_di" bpmnElement="e15">
+        <dc:Bounds x="120" y="190" width="36" height="36"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e16_di" bpmnElement="e16">
+        <dc:Bounds x="2060" y="530" width="120" height="70"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e17_di" bpmnElement="e17">
+        <dc:Bounds x="200" y="700" width="120" height="70"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e18_di" bpmnElement="e18">
+        <dc:Bounds x="200" y="870" width="120" height="70"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e19_di" bpmnElement="e19">
+        <dc:Bounds x="200" y="1040" width="120" height="70"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e20_di" bpmnElement="e20">
+        <dc:Bounds x="200" y="1210" width="120" height="70"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e21_di" bpmnElement="e21">
+        <dc:Bounds x="160" y="1380" width="120" height="70"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="r0_r1_di" bpmnElement="r0_r1">
+        <di:waypoint x="138" y="98"/>
+        <di:waypoint x="2120" y="565"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="r1_r2_di" bpmnElement="r1_r2">
+        <di:waypoint x="2120" y="565"/>
+        <di:waypoint x="580" y="550"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="r2_r3_di" bpmnElement="r2_r3">
+        <di:waypoint x="580" y="550"/>
+        <di:waypoint x="260" y="735"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="r3_r4_di" bpmnElement="r3_r4">
+        <di:waypoint x="580" y="550"/>
+        <di:waypoint x="870" y="395"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="r4_r5_di" bpmnElement="r4_r5">
+        <di:waypoint x="870" y="395"/>
+        <di:waypoint x="870" y="395"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="r5_r6_di" bpmnElement="r5_r6">
+        <di:waypoint x="870" y="395"/>
+        <di:waypoint x="870" y="395"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="r6_r7_di" bpmnElement="r6_r7">
+        <di:waypoint x="870" y="395"/>
+        <di:waypoint x="940" y="115"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="r7_r8_di" bpmnElement="r7_r8">
+        <di:waypoint x="940" y="115"/>
+        <di:waypoint x="260" y="1075"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="r8_r9_di" bpmnElement="r8_r9">
+        <di:waypoint x="260" y="1075"/>
+        <di:waypoint x="260" y="905"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="r9_r10_di" bpmnElement="r9_r10">
+        <di:waypoint x="260" y="1075"/>
+        <di:waypoint x="260" y="1075"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="r10_r11_di" bpmnElement="r10_r11">
+        <di:waypoint x="260" y="1075"/>
+        <di:waypoint x="260" y="1245"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="r11_r12_di" bpmnElement="r11_r12">
+        <di:waypoint x="260" y="1075"/>
+        <di:waypoint x="220" y="1415"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="r12_r13_di" bpmnElement="r12_r13">
+        <di:waypoint x="220" y="1415"/>
+        <di:waypoint x="2120" y="565"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="r13_r14_di" bpmnElement="r13_r14">
+        <di:waypoint x="2120" y="565"/>
+        <di:waypoint x="2120" y="565"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="r14_r15_di" bpmnElement="r14_r15">
+        <di:waypoint x="260" y="735"/>
+        <di:waypoint x="940" y="115"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="r15_r16_di" bpmnElement="r15_r16">
+        <di:waypoint x="260" y="905"/>
+        <di:waypoint x="260" y="1075"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="r16_r17_di" bpmnElement="r16_r17">
+        <di:waypoint x="260" y="1075"/>
+        <di:waypoint x="260" y="1245"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="r17_r18_di" bpmnElement="r17_r18">
+        <di:waypoint x="260" y="1245"/>
+        <di:waypoint x="220" y="1415"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="r18_r19_di" bpmnElement="r18_r19">
+        <di:waypoint x="220" y="1415"/>
+        <di:waypoint x="2120" y="565"/>
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

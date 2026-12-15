@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="...">
+  <packagedElement xmi:type="uml:Activity" xmi:id="Activity_1" name="Purchase Order Import">
+    <ownedNode xmi:type="uml:Lifeline" xmi:id="Lifeline_1" name="Customer System">
+      <ownedRegion xmi:type="uml:ControlFlow" xmi:id="ControlFlow_1" name="Receive PO">
+        <inputPin xmi:type="uml:InputPin" xmi:id="InputPin_1" name="PO" type="PurchaseOrder"/>
+        <outputPin xmi:type="uml:OutputPin" xmi:id="OutputPin_2" name="ValidatedPO" type="PurchaseOrder"/>
+      </ControlFlow_1>
+      <ownedRegion xmi:type="uml:ControlFlow" xmi:id="ControlFlow_2" name="Validate Customer">
+        <inputPin xmi:type="uml:InputPin" xmi:id="InputPin_3" name="PO" type="PurchaseOrder"/>
+        <outputPin xmi:type="uml:OutputPin" xmi:id="OutputPin_4" name="ValidatedPO" type="PurchaseOrder"/>
+      </ControlFlow_2>
+      <ownedRegion xmi:type="uml:ControlFlow" xmi:id="ControlFlow_3" name="Validate Collaboration">
+        <inputPin xmi:type="uml:InputPin" xmi:id="InputPin_5" name="PO" type="PurchaseOrder"/>
+        <outputPin xmi:type="uml:OutputPin" xmi:id="OutputPin_6" name="ValidatedPO" type="PurchaseOrder"/>
+      </ControlFlow_3>
+      <ownedRegion xmi:type="uml:ControlFlow" xmi:id="ControlFlow_4" name="Create Parties">
+        <inputPin xmi:type="uml:InputPin" xmi:id="InputPin_7" name="PO" type="PurchaseOrder"/>
+        <outputPin xmi:type="uml:OutputPin" xmi:id="OutputPin_8" name="ValidatedPO" type="PurchaseOrder"/>
+      </ControlFlow_4>
+      <ownedRegion xmi:type="uml:ControlFlow" xmi:id="ControlFlow_5" name="Validate Attributes">
+        <inputPin xmi:type="uml:InputPin" xmi:id="InputPin_9" name="PO" type="PurchaseOrder"/>
+        <outputPin xmi:type="uml:OutputPin" xmi:id="OutputPin_10" name="ValidatedPO" type="PurchaseOrder"/>
+      </ControlFlow_5>
+      <ownedRegion xmi:type="uml:ControlFlow" xmi:id="ControlFlow_6" name="Check PO Existence">
+        <inputPin xmi:type="uml:InputPin" xmi:id="InputPin_11" name="PO" type="PurchaseOrder"/>
+        <outputPin xmi:type="uml:OutputPin" xmi:id="OutputPin_12" name="PO" type="PurchaseOrder"/>
+      </ControlFlow_6>
+      <ownedRegion xmi:type="uml:ControlFlow" xmi:id="ControlFlow_7" name="Create PO">
+        <inputPin xmi:type="uml:InputPin" xmi:id="InputPin_13" name="PO" type="PurchaseOrder"/>
+        <outputPin xmi:type="uml:OutputPin" xmi:id="OutputPin_14" name="PO" type="PurchaseOrder"/>
+      </ControlFlow_7>
+      <ownedRegion xmi:type="uml:ControlFlow" xmi:id="ControlFlow_8" name="Create Addresses">
+        <inputPin xmi:type="uml:InputPin" xmi:id="InputPin_15" name="PO" type="PurchaseOrder"/>
+        <outputPin xmi:type="uml:OutputPin" xmi:id="OutputPin_16" name="PO" type="PurchaseOrder"/>
+      </ControlFlow_8>
+      <ownedRegion xmi:type="uml:ControlFlow" xmi:id="ControlFlow_9" name="Create Users">
+        <inputPin xmi:type="uml:InputPin" xmi:id="InputPin_17" name="PO" type="PurchaseOrder"/>
+        <outputPin xmi:type="uml:OutputPin" xmi:id="OutputPin_18" name="PO" type="PurchaseOrder"/>
+      </ControlFlow_9>
+      <ownedRegion xmi:type="uml:ControlFlow" xmi:id="ControlFlow_10" name="Raise Order Placed Event">
+        <inputPin xmi:type="uml:InputPin" xmi:id="InputPin_19" name="PO" type="PurchaseOrder"/>
+        <outputPin xmi:type="uml:OutputPin" xmi:id="OutputPin_20" name="PO" type="PurchaseOrder"/>
+      </ControlFlow_10>
+      <ownedRegion xmi:type="uml:ControlFlow" xmi:id="ControlFlow_11" name="Update PO">
+        <inputPin xmi:type="uml:InputPin" xmi:id="InputPin_21" name="PO" type="PurchaseOrder"/>
+        <outputPin xmi:type="uml:OutputPin" xmi:id="OutputPin_22" name="PO" type="PurchaseOrder"/>
+      </ControlFlow_11>
+      <ownedRegion xmi:type="uml:ControlFlow" xmi:id="ControlFlow_12" name="Calculate Differences">
+        <inputPin xmi:type="uml:InputPin" xmi:id="InputPin_23" name="PO" type="PurchaseOrder"/>
+        <outputPin xmi:type="uml:OutputPin" xmi:id="OutputPin_24" name="PO" type="PurchaseOrder"/>
+      </ControlFlow_12>
+      <ownedRegion xmi:type="uml:ControlFlow" xmi:id="ControlFlow_13" name="Raise Order Updated Event">
+        <inputPin xmi:type="uml:InputPin" xmi:id="InputPin_25" name="PO" type="PurchaseOrder"/>
+        <outputPin xmi:type="uml:OutputPin" xmi:id="OutputPin_26" name="PO" type="PurchaseOrder"/>
+      </ControlFlow_13>
+      <ownedRegion xmi:type="uml:ControlFlow" xmi:id="ControlFlow_14" name="Log Import">
+        <inputPin xmi:type="uml:InputPin" xmi:id="InputPin_27" name="PO" type="PurchaseOrder"/>
+        <outputPin xmi:type="uml:OutputPin" xmi:id="OutputPin_28" name="PO" type="PurchaseOrder"/>
+      </ControlFlow_14>
+    </ownedNode>
+    <ownedNode xmi:type="uml:Lifeline" xmi:id="Lifeline_2" name="Other Microservices">
+      <ownedRegion xmi:type="uml:ControlFlow" xmi:id="ControlFlow_15" name="Inform about Order Placed">
+        <inputPin xmi:type="uml:InputPin" xmi:id="InputPin_29" name="PO" type="PurchaseOrder"/>
+        <outputPin xmi:type="uml:OutputPin" xmi:id="OutputPin_30" name="PO" type="PurchaseOrder"/>
+      </ControlFlow_15>
+      <ownedRegion xmi:type="uml:ControlFlow" xmi:id="ControlFlow_16" name="Inform about Order Updated">
+        <inputPin xmi:type="uml:InputPin" xmi:id="InputPin_31" name="PO" type="PurchaseOrder"/>
+        <outputPin xmi:type="uml:OutputPin" xmi:id="OutputPin_32" name="PO" type="PurchaseOrder"/>
+      </ControlFlow_16>
+    </ownedNode>
+  </packagedElement>
+</uml:Model>

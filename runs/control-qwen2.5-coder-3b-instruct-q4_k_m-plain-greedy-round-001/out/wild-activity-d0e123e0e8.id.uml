@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="...">
+  <packagedElement xmi:type="uml:Class" xmi:id="CPU" name="CPU">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="instructionPointer" name="instructionPointer" type="uml:Integer">
+      <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstructionPointer" value="0"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="fetch" name="fetch">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionParameter" name="instruction" type="uml:Integer">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstruction" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="decode" name="decode">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionParameter" name="instruction" type="uml:Integer">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstruction" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="execute" name="execute">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionParameter" name="instruction" type="uml:Integer">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstruction" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="incrementInstructionPointer" name="incrementInstructionPointer">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="incrementParameter" name="increment" type="uml:Integer">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultIncrement" value="1"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Instruction" name="Instruction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="uml:Integer">
+      <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultValue" value="0"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="InstructionSet" name="InstructionSet">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="instructions" name="instructions" type="uml:Collection">
+      <ownedElement xmi:type="uml:Association" xmi:id="instructionSetInstructionAssociation" name="instructionSetInstructionAssociation" type="uml:Instruction">
+        <end xmi:type="uml:AssociationEnd" xmi:id="instructionSetInstructionAssociationEnd1" name="instructionSet" aggregation="composite" multiplicity="1..*" type="uml:InstructionSet"/>
+        <end xmi:type="uml:AssociationEnd" xmi:id="instructionSetInstructionAssociationEnd2" name="instruction" aggregation="composite" multiplicity="1..*" type="uml:Instruction"/>
+      </ownedElement>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Memory" name="Memory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="uml:Collection">
+      <ownedElement xmi:type="uml:Association" xmi:id="memoryDataAssociation" name="memoryDataAssociation" type="uml:Instruction">
+        <end xmi:type="uml:AssociationEnd" xmi:id="memoryDataAssociationEnd1" name="memory" aggregation="composite" multiplicity="1..*" type="uml:Memory"/>
+        <end xmi:type="uml:AssociationEnd" xmi:id="memoryDataAssociationEnd2" name="data" aggregation="composite" multiplicity="1..*" type="uml:Instruction"/>
+      </ownedElement>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="FetchActivity" name="FetchActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="fetch" name="fetch">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionParameter" name="instruction" type="uml:Instruction">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstruction" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="DecodeActivity" name="DecodeActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="decode" name="decode">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionParameter" name="instruction" type="uml:Instruction">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstruction" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ExecuteActivity" name="ExecuteActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="execute" name="execute">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionParameter" name="instruction" type="uml:Instruction">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstruction" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="IncrementInstructionPointerActivity" name="IncrementInstructionPointerActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="incrementInstructionPointer" name="incrementInstructionPointer">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="incrementParameter" name="increment" type="uml:Integer">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultIncrement" value="1"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="FetchDecodeExecuteActivity" name="FetchDecodeExecuteActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="fetchDecodeExecute" name="fetchDecodeExecute">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionSetParameter" name="instructionSet" type="uml:InstructionSet">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstructionSet" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="MainActivity" name="MainActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="main" name="main">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionSetParameter" name="instructionSet" type="uml:InstructionSet">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstructionSet" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="InstructionSet" name="InstructionSet">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="instructions" name="instructions" type="uml:Collection">
+      <ownedElement xmi:type="uml:Association" xmi:id="instructionSetInstructionAssociation" name="instructionSetInstructionAssociation" type="uml:Instruction">
+        <end xmi:type="uml:AssociationEnd" xmi:id="instructionSetInstructionAssociationEnd1" name="instructionSet" aggregation="composite" multiplicity="1..*" type="uml:InstructionSet"/>
+        <end xmi:type="uml:AssociationEnd" xmi:id="instructionSetInstructionAssociationEnd2" name="instruction" aggregation="composite" multiplicity="1..*" type="uml:Instruction"/>
+      </ownedElement>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Memory" name="Memory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="uml:Collection">
+      <ownedElement xmi:type="uml:Association" xmi:id="memoryDataAssociation" name="memoryDataAssociation" type="uml:Instruction">
+        <end xmi:type="uml:AssociationEnd" xmi:id="memoryDataAssociationEnd1" name="memory" aggregation="composite" multiplicity="1..*" type="uml:Memory"/>
+        <end xmi:type="uml:AssociationEnd" xmi:id="memoryDataAssociationEnd2" name="data" aggregation="composite" multiplicity="1..*" type="uml:Instruction"/>
+      </ownedElement>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="FetchActivity" name="FetchActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="fetch" name="fetch">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionParameter" name="instruction" type="uml:Instruction">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstruction" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="DecodeActivity" name="DecodeActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="decode" name="decode">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionParameter" name="instruction" type="uml:Instruction">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstruction" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ExecuteActivity" name="ExecuteActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="execute" name="execute">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionParameter" name="instruction" type="uml:Instruction">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstruction" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="IncrementInstructionPointerActivity" name="IncrementInstructionPointerActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="incrementInstructionPointer" name="incrementInstructionPointer">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="incrementParameter" name="increment" type="uml:Integer">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultIncrement" value="1"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="FetchDecodeExecuteActivity" name="FetchDecodeExecuteActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="fetchDecodeExecute" name="fetchDecodeExecute">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionSetParameter" name="instructionSet" type="uml:InstructionSet">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstructionSet" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="MainActivity" name="MainActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="main" name="main">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionSetParameter" name="instructionSet" type="uml:InstructionSet">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstructionSet" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="InstructionSet" name="InstructionSet">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="instructions" name="instructions" type="uml:Collection">
+      <ownedElement xmi:type="uml:Association" xmi:id="instructionSetInstructionAssociation" name="instructionSetInstructionAssociation" type="uml:Instruction">
+        <end xmi:type="uml:AssociationEnd" xmi:id="instructionSetInstructionAssociationEnd1" name="instructionSet" aggregation="composite" multiplicity="1..*" type="uml:InstructionSet"/>
+        <end xmi:type="uml:AssociationEnd" xmi:id="instructionSetInstructionAssociationEnd2" name="instruction" aggregation="composite" multiplicity="1..*" type="uml:Instruction"/>
+      </ownedElement>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Memory" name="Memory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="uml:Collection">
+      <ownedElement xmi:type="uml:Association" xmi:id="memoryDataAssociation" name="memoryDataAssociation" type="uml:Instruction">
+        <end xmi:type="uml:AssociationEnd" xmi:id="memoryDataAssociationEnd1" name="memory" aggregation="composite" multiplicity="1..*" type="uml:Memory"/>
+        <end xmi:type="uml:AssociationEnd" xmi:id="memoryDataAssociationEnd2" name="data" aggregation="composite" multiplicity="1..*" type="uml:Instruction"/>
+      </ownedElement>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="FetchActivity" name="FetchActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="fetch" name="fetch">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionParameter" name="instruction" type="uml:Instruction">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstruction" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="DecodeActivity" name="DecodeActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="decode" name="decode">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionParameter" name="instruction" type="uml:Instruction">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstruction" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ExecuteActivity" name="ExecuteActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="execute" name="execute">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionParameter" name="instruction" type="uml:Instruction">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstruction" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="IncrementInstructionPointerActivity" name="IncrementInstructionPointerActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="incrementInstructionPointer" name="incrementInstructionPointer">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="incrementParameter" name="increment" type="uml:Integer">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultIncrement" value="1"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="FetchDecodeExecuteActivity" name="FetchDecodeExecuteActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="fetchDecodeExecute" name="fetchDecodeExecute">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionSetParameter" name="instructionSet" type="uml:InstructionSet">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstructionSet" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="MainActivity" name="MainActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="main" name="main">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionSetParameter" name="instructionSet" type="uml:InstructionSet">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstructionSet" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="InstructionSet" name="InstructionSet">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="instructions" name="instructions" type="uml:Collection">
+      <ownedElement xmi:type="uml:Association" xmi:id="instructionSetInstructionAssociation" name="instructionSetInstructionAssociation" type="uml:Instruction">
+        <end xmi:type="uml:AssociationEnd" xmi:id="instructionSetInstructionAssociationEnd1" name="instructionSet" aggregation="composite" multiplicity="1..*" type="uml:InstructionSet"/>
+        <end xmi:type="uml:AssociationEnd" xmi:id="instructionSetInstructionAssociationEnd2" name="instruction" aggregation="composite" multiplicity="1..*" type="uml:Instruction"/>
+      </ownedElement>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Memory" name="Memory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="uml:Collection">
+      <ownedElement xmi:type="uml:Association" xmi:id="memoryDataAssociation" name="memoryDataAssociation" type="uml:Instruction">
+        <end xmi:type="uml:AssociationEnd" xmi:id="memoryDataAssociationEnd1" name="memory" aggregation="composite" multiplicity="1..*" type="uml:Memory"/>
+        <end xmi:type="uml:AssociationEnd" xmi:id="memoryDataAssociationEnd2" name="data" aggregation="composite" multiplicity="1..*" type="uml:Instruction"/>
+      </ownedElement>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="FetchActivity" name="FetchActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="fetch" name="fetch">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionParameter" name="instruction" type="uml:Instruction">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstruction" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="DecodeActivity" name="DecodeActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="decode" name="decode">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionParameter" name="instruction" type="uml:Instruction">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstruction" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ExecuteActivity" name="ExecuteActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="execute" name="execute">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionParameter" name="instruction" type="uml:Instruction">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstruction" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="IncrementInstructionPointerActivity" name="IncrementInstructionPointerActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="incrementInstructionPointer" name="incrementInstructionPointer">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="incrementParameter" name="increment" type="uml:Integer">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultIncrement" value="1"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="FetchDecodeExecuteActivity" name="FetchDecodeExecuteActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="fetchDecodeExecute" name="fetchDecodeExecute">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionSetParameter" name="instructionSet" type="uml:InstructionSet">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstructionSet" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="MainActivity" name="MainActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="main" name="main">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionSetParameter" name="instructionSet" type="uml:InstructionSet">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstructionSet" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="InstructionSet" name="InstructionSet">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="instructions" name="instructions" type="uml:Collection">
+      <ownedElement xmi:type="uml:Association" xmi:id="instructionSetInstructionAssociation" name="instructionSetInstructionAssociation" type="uml:Instruction">
+        <end xmi:type="uml:AssociationEnd" xmi:id="instructionSetInstructionAssociationEnd1" name="instructionSet" aggregation="composite" multiplicity="1..*" type="uml:InstructionSet"/>
+        <end xmi:type="uml:AssociationEnd" xmi:id="instructionSetInstructionAssociationEnd2" name="instruction" aggregation="composite" multiplicity="1..*" type="uml:Instruction"/>
+      </ownedElement>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Memory" name="Memory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="uml:Collection">
+      <ownedElement xmi:type="uml:Association" xmi:id="memoryDataAssociation" name="memoryDataAssociation" type="uml:Instruction">
+        <end xmi:type="uml:AssociationEnd" xmi:id="memoryDataAssociationEnd1" name="memory" aggregation="composite" multiplicity="1..*" type="uml:Memory"/>
+        <end xmi:type="uml:AssociationEnd" xmi:id="memoryDataAssociationEnd2" name="data" aggregation="composite" multiplicity="1..*" type="uml:Instruction"/>
+      </ownedElement>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="FetchActivity" name="FetchActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="fetch" name="fetch">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionParameter" name="instruction" type="uml:Instruction">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstruction" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="DecodeActivity" name="DecodeActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="decode" name="decode">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionParameter" name="instruction" type="uml:Instruction">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstruction" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ExecuteActivity" name="ExecuteActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="execute" name="execute">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionParameter" name="instruction" type="uml:Instruction">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstruction" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="IncrementInstructionPointerActivity" name="IncrementInstructionPointerActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="incrementInstructionPointer" name="incrementInstructionPointer">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="incrementParameter" name="increment" type="uml:Integer">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultIncrement" value="1"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="FetchDecodeExecuteActivity" name="FetchDecodeExecuteActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="fetchDecodeExecute" name="fetchDecodeExecute">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionSetParameter" name="instructionSet" type="uml:InstructionSet">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstructionSet" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="MainActivity" name="MainActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="main" name="main">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionSetParameter" name="instructionSet" type="uml:InstructionSet">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstructionSet" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="InstructionSet" name="InstructionSet">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="instructions" name="instructions" type="uml:Collection">
+      <ownedElement xmi:type="uml:Association" xmi:id="instructionSetInstructionAssociation" name="instructionSetInstructionAssociation" type="uml:Instruction">
+        <end xmi:type="uml:AssociationEnd" xmi:id="instructionSetInstructionAssociationEnd1" name="instructionSet" aggregation="composite" multiplicity="1..*" type="uml:InstructionSet"/>
+        <end xmi:type="uml:AssociationEnd" xmi:id="instructionSetInstructionAssociationEnd2" name="instruction" aggregation="composite" multiplicity="1..*" type="uml:Instruction"/>
+      </ownedElement>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Memory" name="Memory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="uml:Collection">
+      <ownedElement xmi:type="uml:Association" xmi:id="memoryDataAssociation" name="memoryDataAssociation" type="uml:Instruction">
+        <end xmi:type="uml:AssociationEnd" xmi:id="memoryDataAssociationEnd1" name="memory" aggregation="composite" multiplicity="1..*" type="uml:Memory"/>
+        <end xmi:type="uml:AssociationEnd" xmi:id="memoryDataAssociationEnd2" name="data" aggregation="composite" multiplicity="1..*" type="uml:Instruction"/>
+      </ownedElement>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="FetchActivity" name="FetchActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="fetch" name="fetch">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionParameter" name="instruction" type="uml:Instruction">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstruction" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="DecodeActivity" name="DecodeActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="decode" name="decode">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionParameter" name="instruction" type="uml:Instruction">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstruction" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ExecuteActivity" name="ExecuteActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="execute" name="execute">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionParameter" name="instruction" type="uml:Instruction">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstruction" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="IncrementInstructionPointerActivity" name="IncrementInstructionPointerActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="incrementInstructionPointer" name="incrementInstructionPointer">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="incrementParameter" name="increment" type="uml:Integer">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultIncrement" value="1"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="FetchDecodeExecuteActivity" name="FetchDecodeExecuteActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="fetchDecodeExecute" name="fetchDecodeExecute">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionSetParameter" name="instructionSet" type="uml:InstructionSet">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstructionSet" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="MainActivity" name="MainActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="main" name="main">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionSetParameter" name="instructionSet" type="uml:InstructionSet">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstructionSet" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="InstructionSet" name="InstructionSet">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="instructions" name="instructions" type="uml:Collection">
+      <ownedElement xmi:type="uml:Association" xmi:id="instructionSetInstructionAssociation" name="instructionSetInstructionAssociation" type="uml:Instruction">
+        <end xmi:type="uml:AssociationEnd" xmi:id="instructionSetInstructionAssociationEnd1" name="instructionSet" aggregation="composite" multiplicity="1..*" type="uml:InstructionSet"/>
+        <end xmi:type="uml:AssociationEnd" xmi:id="instructionSetInstructionAssociationEnd2" name="instruction" aggregation="composite" multiplicity="1..*" type="uml:Instruction"/>
+      </ownedElement>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Memory" name="Memory">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="uml:Collection">
+      <ownedElement xmi:type="uml:Association" xmi:id="memoryDataAssociation" name="memoryDataAssociation" type="uml:Instruction">
+        <end xmi:type="uml:AssociationEnd" xmi:id="memoryDataAssociationEnd1" name="memory" aggregation="composite" multiplicity="1..*" type="uml:Memory"/>
+        <end xmi:type="uml:AssociationEnd" xmi:id="memoryDataAssociationEnd2" name="data" aggregation="composite" multiplicity="1..*" type="uml:Instruction"/>
+      </ownedElement>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="FetchActivity" name="FetchActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="fetch" name="fetch">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionParameter" name="instruction" type="uml:Instruction">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstruction" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="DecodeActivity" name="DecodeActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="decode" name="decode">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionParameter" name="instruction" type="uml:Instruction">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstruction" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ExecuteActivity" name="ExecuteActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="execute" name="execute">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionParameter" name="instruction" type="uml:Instruction">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstruction" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="IncrementInstructionPointerActivity" name="IncrementInstructionPointerActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="incrementInstructionPointer" name="incrementInstructionPointer">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="incrementParameter" name="increment" type="uml:Integer">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultIncrement" value="1"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="FetchDecodeExecuteActivity" name="FetchDecodeExecuteActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="fetchDecodeExecute" name="fetchDecodeExecute">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionSetParameter" name="instructionSet" type="uml:InstructionSet">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstructionSet" value="0"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="MainActivity" name="MainActivity">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="main" name="main">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="instructionSetParameter" name="instructionSet" type="uml:InstructionSet">
+        <defaultValue xmi:type="uml:LiteralInteger" xmi:id="defaultInstructionSet" value="0

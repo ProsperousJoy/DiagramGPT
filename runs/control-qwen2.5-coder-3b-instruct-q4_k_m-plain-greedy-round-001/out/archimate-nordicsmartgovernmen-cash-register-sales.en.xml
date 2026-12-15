@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model xmlns="http://www.opengroup.org/xsd/archimate/3.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="id-model">
+  <name xml:lang="en">Cash Register Journal and ERP Integration</name>
+  <elements>
+    <element identifier="id-cashRegister" xsi:type="ApplicationComponent"><name xml:lang="en">Cash Register</name></element>
+    <element identifier="id-erpSystem" xsi:type="ApplicationComponent"><name xml:lang="en">ERP System</name></element>
+    <element identifier="id-cashSalesReportService" xsi:type="ApplicationService"><name xml:lang="en">Cash Sales Report Service</name></element>
+    <element identifier="id-journalSAF-T" xsi:type="Artifact"><name xml:lang="en">SAF-T Cash Register Journal</name></element>
+    <element identifier="id-journalXBRL" xsi:type="Artifact"><name xml:lang="en">XBRL Cash Register Journal</name></element>
+  </elements>
+  <relationships>
+    <relationship identifier="id-accessSAF-T" source="id-cashRegister" target="id-journalSAF-T" xsi:type="Access" accessType="ReadWrite"/>
+    <relationship identifier="id-accessXBRL" source="id-cashRegister" target="id-journalXBRL" xsi:type="Access" accessType="ReadWrite"/>
+    <relationship identifier="id-aggregationERP" source="id-erpSystem" target="id-journalSAF-T" xsi:type="Aggregation"/>
+    <relationship identifier="id-aggregationERP" source="id-erpSystem" target="id-journalXBRL" xsi:type="Aggregation"/>
+    <relationship identifier="id-assignmentERP" source="id-erpSystem" target="id-cashSalesReportService" xsi:type="Assignment"/>
+  </relationships>
+  <views>
+    <diagrams>
+      <view identifier="id-view" xsi:type="Diagram"><name xml:lang="en">Cash Register Journal and ERP Integration</name>
+        <node identifier="id-n-cashRegister" elementRef="id-cashRegister" xsi:type="Element" x="100" y="100" w="200" h="100">Cash Register</node>
+        <node identifier="id-n-erpSystem" elementRef="id-erpSystem" xsi:type="Element" x="300" y="100" w="200" h="100">ERP System</node>
+        <node identifier="id-n-cashSalesReportService" elementRef="id-cashSalesReportService" xsi:type="Element" x="500" y="100" w="200" h="100">Cash Sales Report Service</node>
+        <node identifier="id-n-journalSAF-T" elementRef="id-journalSAF-T" xsi:type="Element" x="100" y="300" w="200" h="100">SAF-T Cash Register Journal</node>
+        <node identifier="id-n-journalXBRL" elementRef="id-journalXBRL" xsi:type="Element" x="300" y="300" w="200" h="100">XBRL Cash Register Journal</node>
+        <connection identifier="id-c-accessSAF-T" relationshipRef="id-accessSAF-T" xsi:type="Relationship" source="id-n-cashRegister" target="id-n-journalSAF-T"/>
+        <connection identifier="id-c-accessXBRL" relationshipRef="id-accessXBRL" xsi:type="Relationship" source="id-n-cashRegister" target="id-n-journalXBRL"/>
+        <connection identifier="id-c-aggregationERP" relationshipRef="id-aggregationERP" xsi:type="Relationship" source="id-n-erpSystem" target="id-n-journalSAF-T"/>
+        <connection identifier="id-c-aggregationERP" relationshipRef="id-aggregationERP" xsi:type="Relationship" source="id-n-erpSystem" target="id-n-journalXBRL"/>
+        <connection identifier="id-c-assignmentERP" relationshipRef="id-assignmentERP" xsi:type="Relationship" source="id-n-erpSystem" target="id-n-cashSalesReportService"/>
+      </view>
+    </diagrams>
+  </views>
+</model>

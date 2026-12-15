@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_1" targetNamespace="http://example.org/bpmn">
+  <bpmn:process id="StorageManagement" isExecutable="true">
+    <bpmn:laneSet>
+      <bpmn:lane id="Lane_1" name="Order Processing">
+        <bpmn:flowNodeRef>ReadOrder</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>CheckStock</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>WithdrawProduct</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>ReorderProduct</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>RegisterProduct</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>CheckOrderReady</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>RequestCourier</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>PackAndShip</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="ReadOrder" name="Read Order">
+      <bpmn:outgoing>CheckStock</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:exclusiveGateway id="CheckStock" name="Check Stock">
+      <bpmn:outgoing>WithdrawProduct</bpmn:outgoing>
+      <bpmn:outgoing>ReorderProduct</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:task id="WithdrawProduct" name="Withdraw Product">
+      <bpmn:incoming>CheckStock</bpmn:incoming>
+      <bpmn:outgoing>RegisterProduct</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="ReorderProduct" name="Reorder Product">
+      <bpmn:incoming>CheckStock</bpmn:incoming>
+      <bpmn:outgoing>RegisterProduct</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="RegisterProduct" name="Register Product">
+      <bpmn:incoming>WithdrawProduct</bpmn:incoming>
+      <bpmn:incoming>ReorderProduct</bpmn:incoming>
+      <bpmn:outgoing>CheckOrderReady</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:exclusiveGateway id="CheckOrderReady" name="Check Order Ready">
+      <bpmn:outgoing>RequestCourier</bpmn:outgoing>
+      <bpmn:outgoing>ReadOrder</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:task id="RequestCourier" name="Request Courier">
+      <bpmn:incoming>CheckOrderReady</bpmn:incoming>
+      <bpmn:outgoing>PackAndShip</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="PackAndShip" name="Pack and Ship">
+      <bpmn:incoming>RequestCourier</bpmn:incoming>
+      <bpmn:outgoing>EndEvent</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="EndEvent" name="End Event">
+      <bpmn:incoming>PackAndShip</bpmn:incoming>
+    </bpmn:endEvent>
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diagram_1"><bpmndi:BPMNPlane id="Plane_1" bpmnElement="StorageManagement">
+    <bpmndi:BPMNShape bpmnElement="ReadOrder" dc:bounds="100,100,200,50"/>
+    <bpmndi:BPMNShape bpmnElement="CheckStock" dc:bounds="300,100,200,50"/>
+    <bpmndi:BPMNShape bpmnElement="WithdrawProduct" dc:bounds="500,100,200,50"/>
+    <bpmndi:BPMNShape bpmnElement="ReorderProduct" dc:bounds="700,100,200,50"/>
+    <bpmndi:BPMNShape bpmnElement="RegisterProduct" dc:bounds="900,100,200,50"/>
+    <bpmndi:BPMNShape bpmnElement="CheckOrderReady" dc:bounds="100,200,200,50"/>
+    <bpmndi:BPMNShape bpmnElement="RequestCourier" dc:bounds="300,200,200,50"/>
+    <bpmndi:BPMNShape bpmnElement="PackAndShip" dc:bounds="500,200,200,50"/>
+    <bpmndi:BPMNShape bpmnElement="EndEvent" dc:bounds="700,200,200,50"/>
+    <bpmndi:BPMNEdge bpmnElement="ReadOrder->CheckStock" di:waypoint="150,150" di:waypoint="300,150"/>
+    <bpmndi:BPMNEdge bpmnElement="CheckStock->WithdrawProduct" di:waypoint="350,150" di:waypoint="500,150"/>
+    <bpmndi:BPMNEdge bpmnElement="CheckStock->ReorderProduct" di:waypoint="350,150" di:waypoint="700,150"/>
+    <bpmndi:BPMNEdge bpmnElement="WithdrawProduct->RegisterProduct" di:waypoint="550,150" di:waypoint="900,150"/>
+    <bpmndi:BPMNEdge bpmnElement="ReorderProduct->RegisterProduct" di:waypoint="750,150" di:waypoint="900,150"/>
+    <bpmndi:BPMNEdge bpmnElement="RegisterProduct->CheckOrderReady" di:waypoint="950,150" di:waypoint="1000,150"/>
+    <bpmndi:BPMNEdge bpmnElement="CheckOrderReady->RequestCourier" di:waypoint="1050,150" di:waypoint="300,200"/>
+    <bpmndi:BPMNEdge bpmnElement="CheckOrderReady->ReadOrder" di:waypoint="1050,150" di:waypoint="1000,200"/>
+    <bpmndi:BPMNEdge bpmnElement="RequestCourier->PackAndShip" di:waypoint="350,200" di:waypoint="500,200"/>
+    <bpmndi:BPMNEdge bpmnElement="PackAndShip->EndEvent" di:waypoint="550,200" di:waypoint="700,200"/>
+  </bpmndi:BPMNPlane></bpmndi:BPMNDiagram>
+</bpmn:definitions>

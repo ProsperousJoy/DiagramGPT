@@ -1,0 +1,437 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Class" xmi:id="Administrator" name="Administrator">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="createDevice" name="createDevice" type="CreateObjectAction">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="deviceManager" name="deviceManager" type="DeviceManager"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="syncIdentity" name="syncIdentity" type="SynchronizationAction">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="forgeRockPlatform" name="forgeRockPlatform" type="ForgeRockPlatform"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="manageRelations" name="manageRelations" type="ManagementAction">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="forgeRockPlatform" name="forgeRockPlatform" type="ForgeRockPlatform"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="user" name="user" type="User"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="device" name="device" type="Device"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="User" name="User">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="requestAccess" name="requestAccess" type="AccessRequestAction">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="device" name="device" type="Device"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="resource" name="resource" type="Resource"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Device" name="Device">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="access" name="access" type="AccessAction">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="user" name="user" type="User"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="DeviceManager" name="DeviceManager">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="createDevice" name="createDevice" type="CreateObjectAction"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ForgeRockPlatform" name="ForgeRockPlatform">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="syncIdentity" name="syncIdentity" type="SynchronizationAction"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="manageRelations" name="manageRelations" type="ManagementAction"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="AuthorizationAction"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="SynchronizationAction" name="SynchronizationAction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source" type="Source"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target" type="Target"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ManagementAction" name="ManagementAction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source" type="Source"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target" type="Target"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessRequestAction" name="AccessRequestAction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source" type="Source"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target" type="Target"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessAction" name="AccessAction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source" type="Source"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target" type="Target"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AuthorizationAction" name="AuthorizationAction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="source" name="source" type="Source"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="target" name="target" type="Target"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Source" name="Source">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Target" name="Target">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="Value"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Value" name="Value">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Resource" name="Resource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Source" name="Source">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Target" name="Target">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="Value"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Value" name="Value">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Resource" name="Resource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Source" name="Source">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Target" name="Target">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="Value"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Value" name="Value">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Resource" name="Resource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Source" name="Source">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Target" name="Target">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="Value"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Value" name="Value">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Resource" name="Resource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Source" name="Source">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Target" name="Target">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="Value"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Value" name="Value">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Resource" name="Resource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Source" name="Source">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Target" name="Target">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="Value"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Value" name="Value">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Resource" name="Resource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Source" name="Source">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Target" name="Target">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="Value"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Value" name="Value">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Resource" name="Resource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Source" name="Source">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Target" name="Target">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="Value"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Value" name="Value">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Resource" name="Resource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Source" name="Source">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Target" name="Target">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="Value"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Value" name="Value">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Resource" name="Resource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Source" name="Source">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Target" name="Target">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="Value"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Value" name="Value">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Resource" name="Resource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Source" name="Source">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Target" name="Target">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="Value"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Value" name="Value">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Resource" name="Resource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Source" name="Source">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Target" name="Target">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="Value"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Value" name="Value">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Resource" name="Resource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Source" name="Source">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Target" name="Target">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="Value"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Value" name="Value">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Resource" name="Resource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Source" name="Source">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Target" name="Target">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="Value"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Value" name="Value">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Resource" name="Resource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Source" name="Source">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Target" name="Target">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="Value"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Value" name="Value">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Resource" name="Resource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Source" name="Source">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Target" name="Target">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="Value"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Value" name="Value">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Resource" name="Resource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Source" name="Source">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Target" name="Target">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="Value"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Value" name="Value">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Resource" name="Resource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Source" name="Source">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Target" name="Target">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="Value"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Value" name="Value">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Resource" name="Resource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Source" name="Source">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Target" name="Target">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="Value"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Value" name="Value">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Resource" name="Resource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Source" name="Source">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Target" name="Target">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="Value"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Value" name="Value">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Resource" name="Resource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Source" name="Source">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Target" name="Target">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="Value"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Value" name="Value">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Resource" name="Resource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Source" name="Source">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Target" name="Target">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="Value"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Value" name="Value">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Resource" name="Resource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Source" name="Source">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Target" name="Target">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="Value"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Value" name="Value">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Resource" name="Resource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Source" name="Source">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Target" name="Target">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="Value"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Value" name="Value">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Resource" name="Resource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Source" name="Source">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Target" name="Target">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value" name="value" type="Value"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Value" name="Value">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Resource" name="Resource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Source" name="Source">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Target" name="Target">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="data" name="data" type="Data"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Data" name="Data">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="value

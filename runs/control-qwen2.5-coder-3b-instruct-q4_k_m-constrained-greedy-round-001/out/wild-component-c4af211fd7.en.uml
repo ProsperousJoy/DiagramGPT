@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Component" xmi:id="Component_1" name="MQTT Broker">
+    <packagedElement xmi:type="uml:Port" xmi:id="Port_1" name="MQTT Connection" aggregation="composite">
+      <packagedElement xmi:type="uml:Association" xmi:id="Association_1" name="connects to" end="Port_1" end="MQTT Broker"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Port" xmi:id="Port_2" name="Subscription" aggregation="shared">
+      <packagedElement xmi:type="uml:Association" xmi:id="Association_2" name="subscribes to" end="Port_2" end="MQTT Broker"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Port" xmi:id="Port_3" name="Publish" aggregation="shared">
+      <packagedElement xmi:type="uml:Association" xmi:id="Association_3" name="publishes" end="Port_3" end="MQTT Broker"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Port" xmi:id="Port_4" name="Validation" aggregation="shared">
+      <packagedElement xmi:type="uml:Association" xmi:id="Association_4" name="validated by" end="Port_4" end="SiloHost"/>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="Component_2" name="MQTT Client">
+    <packagedElement xmi:type="uml:Port" xmi:id="Port_5" name="MQTT Connection" aggregation="composite">
+      <packagedElement xmi:type="uml:Association" xmi:id="Association_5" name="connects to" end="Port_5" end="MQTT Broker"/>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="Component_3" name="SiloHost">
+    <packagedElement xmi:type="uml:Port" xmi:id="Port_6" name="Validation" aggregation="shared">
+      <packagedElement xmi:type="uml:Association" xmi:id="Association_6" name="validates" end="Port_6" end="MQTT Broker"/>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

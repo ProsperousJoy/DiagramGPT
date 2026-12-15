@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Component" xmi:id="Component_1" name="libhyperon" position="100,100" size="200,100">
+    <packagedElement xmi:type="uml:Class" xmi:id="Class_1" name="libhyperon.rlib" position="150,150" size="100,50">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="Property_1" name="API" position="200,200" size="50,50"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="Class_2" name="libhyperon-common" position="150,250" size="100,50">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="Property_2" name="Utility" position="200,300" size="50,50"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="Class_3" name="libhyperon-atom" position="150,350" size="100,50">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="Property_3" name="CoreAPI" position="200,400" size="50,50"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="Class_4" name="libhyperonc" position="150,450" size="100,50">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="Property_4" name="CAPI" position="200,500" size="50,50"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="Class_5" name="libhyperonpy" position="150,550" size="100,50">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="Property_5" name="PythonAPI" position="200,600" size="50,50"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="Class_6" name="hyperon" position="150,650" size="100,50">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="Property_6" name="PythonProxy" position="200,700" size="50,50"/>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="Component_2" name="libhyperon-common" position="250,100" size="200,100">
+    <packagedElement xmi:type="uml:Class" xmi:id="Class_7" name="Utility" position="300,150" size="100,50"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="Component_3" name="libhyperon-atom" position="250,200" size="200,100">
+    <packagedElement xmi:type="uml:Class" xmi:id="Class_8" name="CoreAPI" position="300,250" size="100,50"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="Component_4" name="libhyperonc" position="250,300" size="200,100">
+    <packagedElement xmi:type="uml:Class" xmi:id="Class_9" name="CAPI" position="300,350" size="100,50"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="Component_5" name="libhyperonpy" position="250,400" size="200,100">
+    <packagedElement xmi:type="uml:Class" xmi:id="Class_10" name="PythonAPI" position="300,450" size="100,50"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="Component_6" name="hyperon" position="250,500" size="200,100">
+    <packagedElement xmi:type="uml:Class" xmi:id="Class_11" name="PythonProxy" position="300,550" size="100,50"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="Component_7" name="c" position="350,100" size="200,100">
+    <packagedElement xmi:type="uml:Class" xmi:id="Class_12" name="libhyperonc" position="400,150" size="100,50"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="Component_8" name="python" position="350,200" size="200,100">
+    <packagedElement xmi:type="uml:Class" xmi:id="Class_13" name="libhyperonpy" position="400,250" size="100,50"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="Class_14" name="hyperon" position="400,350" size="100,50"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_1" source="Component_1" target="Component_2" position="450,150" size="50,50"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_2" source="Component_1" target="Component_3" position="450,200" size="50,50"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_3" source="Component_1" target="Component_4" position="450,250" size="50,50"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_4" source="Component_1" target="Component_5" position="450,300" size="50,50"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_5" source="Component_1" target="Component_6" position="450,350" size="50,50"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_6" source="Component_1" target="Component_7" position="450,400" size="50,50"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_7" source="Component_1" target="Component_8" position="450,450" size="50,50"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_8" source="Component_2" target="Component_3" position="500,250" size="50,50"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_9" source="Component_2" target="Component_4" position="500,300" size="50,50"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_10" source="Component_2" target="Component_5" position="500,350" size="50,50"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_11" source="Component_2" target="Component_6" position="500,400" size="50,50"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_12" source="Component_2" target="Component_7" position="500,450" size="50,50"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_13" source="Component_3" target="Component_4" position="550,300" size="50,50"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_14" source="Component_3" target="Component_5" position="550,350" size="50,50"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_15" source="Component_3" target="Component_6" position="550,400" size="50,50"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_16" source="Component_3" target="Component_7" position="550,450" size="50,50"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_17" source="Component_4" target="Component_5" position="600,350" size="50,50"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_18" source="Component_4" target="Component_6" position="600,400" size="50,50"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_19" source="Component_4" target="Component_7" position="600,450" size="50,50"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_20" source="Component_5" target="Component_6" position="650,400" size="50,50"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_21" source="Component_5" target="Component_7" position="650,450" size="50,50"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency_22" source="Component_6" target="Component_7" position="700,450" size="50,50"/>
+</uml:Model>

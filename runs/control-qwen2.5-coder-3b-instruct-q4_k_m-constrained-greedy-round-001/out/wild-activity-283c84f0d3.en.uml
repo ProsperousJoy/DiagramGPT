@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Activity" xmi:id="Activity_1" name="Purchase Order Import">
+    <packagedElement xmi:type="uml:InitialNode" xmi:id="InitialNode_1" name="Initial Node">
+      <packagedElement xmi:type="uml:AcceptEventAction" xmi:id="AcceptEventAction_1" name="Receive PO">
+        <packagedElement xmi:type="uml:InputPin" xmi:id="InputPin_1" name="PO" type="PurchaseOrder"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:DecisionNode" xmi:id="DecisionNode_1" name="Validate Customer">
+      <packagedElement xmi:type="uml:InputPin" xmi:id="InputPin_2" name="Customer" type="Customer"/>
+      <packagedElement xmi:type="uml:OutputPin" xmi:id="OutputPin_2" name="CustomerExists" type="Boolean"/>
+      <packagedElement xmi:type="uml:DecisionNode" xmi:id="DecisionNode_2" name="Validate Collaboration Parties">
+        <packagedElement xmi:type="uml:InputPin" xmi:id="InputPin_3" name="CollaborationParties" type="CollaborationParties"/>
+        <packagedElement xmi:type="uml:OutputPin" xmi:id="OutputPin_3" name="CollaborationPartiesValid" type="Boolean"/>
+        <packagedElement xmi:type="uml:DecisionNode" xmi:id="DecisionNode_3" name="Create Parties">
+          <packagedElement xmi:type="uml:InputPin" xmi:id="InputPin_4" name="Supplier" type="Supplier"/>
+          <packagedElement xmi:type="uml:OutputPin" xmi:id="OutputPin_4" name="SupplierCreated" type="Boolean"/>
+          <packagedElement xmi:type="uml:DecisionNode" xmi:id="DecisionNode_4" name="Create Addresses">
+            <packagedElement xmi:type="uml:InputPin" xmi:id="InputPin_5" name="Addresses" type="Addresses"/>
+            <packagedElement xmi:type="uml:OutputPin" xmi:id="OutputPin_5" name="AddressesCreated" type="Boolean"/>
+            <packagedElement xmi:type="uml:DecisionNode" xmi:id="DecisionNode_5" name="Create Users">
+              <packagedElement xmi:type="uml:InputPin" xmi:id="InputPin_6" name="Users" type="Users"/>
+              <packagedElement xmi:type="uml:OutputPin" xmi:id="OutputPin_6" name="UsersCreated" type="Boolean"/>
+              <packagedElement xmi:type="uml:DecisionNode" xmi:id="DecisionNode_6" name="Validate Attributes">
+                <packagedElement xmi:type="uml:InputPin" xmi:id="InputPin_7" name="Attributes" type="Attributes"/>
+                <packagedElement xmi:type="uml:OutputPin" xmi:id="OutputPin_7" name="AttributesValid" type="Boolean"/>
+              </packagedElement>
+            </packagedElement>
+          </packagedElement>
+        </packagedElement>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:DecisionNode" xmi:id="DecisionNode_7" name="Check PO Existence">
+      <packagedElement xmi:type="uml:InputPin" xmi:id="InputPin_8" name="PO" type="PurchaseOrder"/>
+      <packagedElement xmi:type="uml:OutputPin" xmi:id="OutputPin_8" name="POExists" type="Boolean"/>
+      <packagedElement xmi:type="uml:DecisionNode" xmi:id="DecisionNode_8" name="Create PO">
+        <packagedElement xmi:type="uml:InputPin" xmi:id="InputPin_9" name="PO" type="PurchaseOrder"/>
+        <packagedElement xmi:type="uml:OutputPin" xmi:id="OutputPin_9" name="POCreated" type="Boolean"/>
+        <packagedElement xmi:type="uml:Activity" xmi:id="Activity_2" name="Create PO and Lines">
+          <packagedElement xmi:type="uml:InitialNode" xmi:id="InitialNode_2" name="Initial Node">
+            <packagedElement xmi:type="uml:AcceptEventAction" xmi:id="AcceptEventAction_2" name="Receive PO">
+              <packagedElement xmi:type="uml:InputPin" xmi:id="InputPin_10" name="PO" type="PurchaseOrder"/>
+            </packagedElement>
+          </packagedElement>
+          <packagedElement xmi:type="uml:ActivityFinalNode" xmi:id="ActivityFinalNode_1" name="Final Node"/>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:DecisionNode" xmi:id="DecisionNode_9" name="Update PO">
+        <packagedElement xmi:type="uml:InputPin" xmi:id="InputPin_11" name="PO" type="PurchaseOrder"/>
+        <packagedElement xmi:type="uml:OutputPin" xmi:id="OutputPin_11" name="POUpdated" type="Boolean"/>
+        <packagedElement xmi:type="uml:Activity" xmi:id="Activity_3" name="Update PO and Lines">
+          <packagedElement xmi:type="uml:InitialNode" xmi:id="InitialNode_3" name="Initial Node">
+            <packagedElement xmi:type="uml:AcceptEventAction" xmi:id="AcceptEventAction_3" name="Receive PO">
+              <packagedElement xmi:type="uml:InputPin" xmi:id="InputPin_12" name="PO" type="PurchaseOrder"/>
+            </packagedElement>
+          </packagedElement>
+          <packagedElement xmi:type="uml:ActivityFinalNode" xmi:id="ActivityFinalNode_2" name="Final Node"/>
+        </packagedElement>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:ActivityFinalNode" xmi:id="ActivityFinalNode_3" name="Final Node"/>
+  </packagedElement>
+</uml:Model>

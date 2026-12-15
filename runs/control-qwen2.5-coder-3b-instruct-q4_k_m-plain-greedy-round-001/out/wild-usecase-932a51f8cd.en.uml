@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="...">
+  <packagedElement xmi:type="uml:UseCase" xmi:id="US1" name="Access Calendar">
+    <ownedElement xmi:type="uml:Actor" xmi:id="User" name="User"/>
+    <ownedElement xmi:type="uml:Operation" xmi:id="ViewEvents" name="View Events"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="US2" name="Create Event">
+    <ownedElement xmi:type="uml:Actor" xmi:id="User" name="User"/>
+    <ownedElement xmi:type="uml:Operation" xmi:id="CreateEvent" name="Create Event"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="US4" name="Delete Event">
+    <ownedElement xmi:type="uml:Actor" xmi:id="User" name="User"/>
+    <ownedElement xmi:type="uml:Operation" xmi:id="DeleteEvent" name="Delete Event"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="Calendar" name="Calendar">
+    <packagedElement xmi:type="uml:UseCase" xmi:id="Core061" name="Core06.1 - Calendar"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency1" source="US1" target="Core061"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency2" source="US2" target="Core061"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="Dependency3" source="US4" target="Core061"/>
+</uml:Model>

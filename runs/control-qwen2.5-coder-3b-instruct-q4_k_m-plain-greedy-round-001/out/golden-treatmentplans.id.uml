@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="...">
+  <packagedElement xmi:type="uml:Class" xmi:id="RumahSakit" name="Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="izinPemeriksaan" name="izinPemeriksaan" type="uml:Enumeration">
+      <ownedLiteral xmi:id="izinPemeriksaan_kardiologi" name="Kardiologi"/>
+      <ownedLiteral xmi:id="izinPemeriksaan_ekografi" name="Ekografi"/>
+      <ownedLiteral xmi:id="izinPemeriksaan_radiologi" name="Radiologi"/>
+      <ownedLiteral xmi:id="izinPemeriksaan_pemindaian" name="Pemindaian"/>
+      <!-- Add more literals as needed -->
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rencanaPerawatan" name="rencanaPerawatan" type="uml:Association">
+      <ownedEnd xmi:type="uml:Property" xmi:id="rencanaPerawatan_pemeriksaan" name="pemeriksaan" type="uml:Class" aggregation="composite"/>
+      <ownedEnd xmi:type="uml:Property" xmi:id="rencanaPerawatan_rumahSakit" name="rumahSakit" type="uml:Class" aggregation="composite"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Pasien" name="Pasien">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="diagnosis" name="diagnosis" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Dokter" name="Dokter">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="afiliasiRumahSakit" name="afiliasiRumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Pemeriksaan" name="Pemeriksaan">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="jenisPemeriksaan" name="jenisPemeriksaan" type="uml:Enumeration">
+      <ownedLiteral xmi:id="jenisPemeriksaan_kardiologi" name="Kardiologi"/>
+      <ownedLiteral xmi:id="jenisPemeriksaan_ekografi" name="Ekografi"/>
+      <ownedLiteral xmi:id="jenisPemeriksaan_radiologi" name="Radiologi"/>
+      <ownedLiteral xmi:id="jenisPemeriksaan_pemindaian" name="Pemindaian"/>
+      <!-- Add more literals as needed -->
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Perawatan" name="Perawatan">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="jenisPerawatan" name="jenisPerawatan" type="uml:Enumeration">
+      <ownedLiteral xmi:id="jenisPerawatan_kardiologi" name="Kardiologi"/>
+      <ownedLiteral xmi:id="jenisPerawatan_ekografi" name="Ekografi"/>
+      <ownedLiteral xmi:id="jenisPerawatan_radiologi" name="Radiologi"/>
+      <ownedLiteral xmi:id="jenisPerawatan_pemindaian" name="Pemindaian"/>
+      <!-- Add more literals as needed -->
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanRumahSakit" name="Pemeriksaan Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PerawatanRumahSakit" name="Perawatan Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="perawatan" name="perawatan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanPasien" name="Pemeriksaan Pasien">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PerawatanPasien" name="Perawatan Pasien">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="perawatan" name="perawatan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="DokterRumahSakit" name="Dokter Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PerawatanDokter" name="Perawatan Dokter">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="perawatan" name="perawatan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokter" name="Pemeriksaan Dokter">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PerawatanPemeriksaan" name="Perawatan Pemeriksaan">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="perawatan" name="perawatan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterPasien" name="Pemeriksaan Dokter Pasien">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PerawatanPemeriksaanPasien" name="Perawatan Pemeriksaan Pasien">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="perawatan" name="perawatan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterRumahSakit" name="Pemeriksaan Dokter Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PerawatanPemeriksaanRumahSakit" name="Perawatan Pemeriksaan Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="perawatan" name="perawatan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterPasienRumahSakit" name="Pemeriksaan Dokter Pasien Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterPasienRumahSakitPasien" name="Pemeriksaan Dokter Pasien Rumah Sakit Pasien">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterPasienRumahSakitPasienRumahSakit" name="Pemeriksaan Dokter Pasien Rumah Sakit Pasien Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterPasienRumahSakitPasienRumahSakitPasien" name="Pemeriksaan Dokter Pasien Rumah Sakit Pasien Rumah Sakit Pasien">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterPasienRumahSakitPasienRumahSakitPasienRumahSakit" name="Pemeriksaan Dokter Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterPasienRumahSakitPasienRumahSakitPasienRumahSakitPasien" name="Pemeriksaan Dokter Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit Pasien">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakit" name="Pemeriksaan Dokter Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasien" name="Pemeriksaan Dokter Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakit" name="Pemeriksaan Dokter Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasien" name="Pemeriksaan Dokter Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakit" name="Pemeriksaan Dokter Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasien" name="Pemeriksaan Dokter Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakit" name="Pemeriksaan Dokter Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasien" name="Pemeriksaan Dokter Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakit" name="Pemeriksaan Dokter Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakit" name="Pemeriksaan Dokter Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakit" name="Pemeriksaan Dokter Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakit" name="Pemeriksaan Dokter Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakit" name="Pemeriksaan Dokter Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakit" name="Pemeriksaan Dokter Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakit" name="Pemeriksaan Dokter Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakit" name="Pemeriksaan Dokter Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakit" name="Pemeriksaan Dokter Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakit" name="Pemeriksaan Dokter Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pasien" name="pasien" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="rumahSakit" name="rumahSakit" type="uml:Class"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="PemeriksaanDokterPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakitPasienRumahSakit" name="Pemeriksaan Dokter Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit Pasien Rumah Sakit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="pemeriksaan" name="pemeriksaan" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="dokter" name="dokter" type="uml:Class"/>
+    <ownedAttribute xmi:type="uml

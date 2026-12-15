@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" name="2122-5ahif-nvs/02-microproject-MoritzEichhorn: asciidocs/plantuml/ucd.puml" xmi:version="20131001" xmi:id="model">
+  <packagedElement xmi:type="uml:UseCase" xmi:id="e1" name="Register New Customer">
+    <include xmi:type="uml:Include" xmi:id="r0_r1" addition="e5"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="e2" name="Purchase Product">
+    <include xmi:type="uml:Include" xmi:id="r1_r2" addition="e6"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="e3" name="Get Customer Statistics">
+    <include xmi:type="uml:Include" xmi:id="r2_r3" addition="e5"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="e4" name="Add New Product">
+    <include xmi:type="uml:Include" xmi:id="r3_r4" addition="e5"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="e5" name="Employee"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="e6" name="Customer"/>
+</uml:Model>

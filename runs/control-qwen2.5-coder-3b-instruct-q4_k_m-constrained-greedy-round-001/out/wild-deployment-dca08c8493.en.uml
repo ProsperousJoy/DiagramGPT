@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Deployment" xmi:id="deployment" name="Haskell Debug Adapter Deployment">
+    <packagedElement xmi:type="uml:DeploymentSpecification" xmi:id="deploymentSpecification" name="Haskell Debug Adapter Deployment Specification">
+      <packagedElement xmi:type="uml:Component" xmi:id="haskellDebugger" name="Haskell Debugger">
+        <packagedElement xmi:type="uml:Class" xmi:id="haskellDebugAdapter" name="haskell-debug-adapter">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="haskellDebugAdapterName" name="Name" type="uml:String"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="haskellDebugAdapterVersion" name="Version" type="uml:String"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="haskellDap" name="haskell-dap">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="haskellDapName" name="Name" type="uml:String"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="haskellDapVersion" name="Version" type="uml:String"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="ghciDap" name="ghci-dap">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="ghciDapName" name="Name" type="uml:String"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="ghciDapVersion" name="Version" type="uml:String"/>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="debugAdapterClients" name="Debug Adapter Clients">
+        <packagedElement xmi:type="uml:Class" xmi:id="phoityneVscode" name="phoityne-vscode">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="phoityneVscodeName" name="Name" type="uml:String"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="phoityneVscodeVersion" name="Version" type="uml:String"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="hdx4vim" name="hdx4vim">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="hdx4vimName" name="Name" type="uml:String"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="hdx4vimVersion" name="Version" type="uml:String"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="hdx4emacs" name="hdx4emacs">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="hdx4emacsName" name="Name" type="uml:String"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="hdx4emacsVersion" name="Version" type="uml:String"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="hdx4vs" name="hdx4vs">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="hdx4vsName" name="Name" type="uml:String"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="hdx4vsVersion" name="Version" type="uml:String"/>
+        </packagedElement>
+      </packagedElement>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

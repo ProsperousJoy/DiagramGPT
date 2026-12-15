@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:Component" xmi:id="LogManagement" name="Log Management" xmi:position="100,100" xmi:size="200,100">
+    <packagedElement xmi:type="uml:InterfaceRealization" xmi:id="LogManagement_fluentd" name="LogManagement_fluentd" xmi:position="150,150" xmi:size="100,50">
+      <ownedEnd xmi:type="uml:Dependency" xmi:id="LogManagement_fluentd_fluentd" name="fluentd" xmi:client="LogManagement" xmi:supplier="fluentd" xmi:position="160,160" xmi:size="50,50"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:InterfaceRealization" xmi:id="LogManagement_influxdb" name="LogManagement_influxdb" xmi:position="150,200" xmi:size="100,50">
+      <ownedEnd xmi:type="uml:Dependency" xmi:id="LogManagement_influxdb_influxdb" name="influxdb" xmi:client="LogManagement" xmi:supplier="influxdb" xmi:position="160,210" xmi:size="50,50"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:InterfaceRealization" xmi:id="LogManagement_grafana" name="LogManagement_grafana" xmi:position="150,250" xmi:size="100,50">
+      <ownedEnd xmi:type="uml:Dependency" xmi:id="LogManagement_grafana_grafana" name="grafana" xmi:client="LogManagement" xmi:supplier="grafana" xmi:position="160,260" xmi:size="50,50"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:InterfaceRealization" xmi:id="LogManagement_admin-panel" name="LogManagement_admin-panel" xmi:position="150,300" xmi:size="100,50">
+      <ownedEnd xmi:type="uml:Dependency" xmi:id="LogManagement_admin-panel_admin-panel" name="admin-panel" xmi:client="LogManagement" xmi:supplier="admin-panel" xmi:position="160,310" xmi:size="50,50"/>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

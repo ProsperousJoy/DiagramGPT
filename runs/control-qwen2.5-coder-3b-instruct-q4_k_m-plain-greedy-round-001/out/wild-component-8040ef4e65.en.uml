@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="...">
+  <packagedElement xmi:type="uml:Component" xmi:id="LogManagement" name="Log Management" xmi:position="100,100" xmi:size="200,100">
+    <packagedElement xmi:type="uml:InterfaceRealization" xmi:id="LogManagement_fluentd" name="LogManagement_fluentd" xmi:position="150,150" xmi:size="100,50">
+      <generalization xmi:idref="fluentd"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:InterfaceRealization" xmi:id="LogManagement_influxdb" name="LogManagement_influxdb" xmi:position="150,200" xmi:size="100,50">
+      <generalization xmi:idref="influxdb"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:InterfaceRealization" xmi:id="LogManagement_grafana" name="LogManagement_grafana" xmi:position="150,250" xmi:size="100,50">
+      <generalization xmi:idref="grafana"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:InterfaceRealization" xmi:id="LogManagement_admin-panel" name="LogManagement_admin-panel" xmi:position="150,300" xmi:size="100,50">
+      <generalization xmi:idref="admin-panel"/>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interface" xmi:id="fluentd" name="fluentd" xmi:position="250,150" xmi:size="100,50"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="influxdb" name="influxdb" xmi:position="250,200" xmi:size="100,50"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="grafana" name="grafana" xmi:position="250,250" xmi:size="100,50"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="admin-panel" name="admin-panel" xmi:position="250,300" xmi:size="100,50"/>
+</uml:Model>

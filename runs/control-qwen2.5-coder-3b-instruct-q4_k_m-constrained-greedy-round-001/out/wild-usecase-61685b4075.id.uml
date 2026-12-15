@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="model">
+  <packagedElement xmi:type="uml:UseCase" xmi:id="UseCase_1" name="Register New Customer">
+    <ownedElement xmi:type="uml:Actor" xmi:id="Actor_1" name="Karyawan">
+      <ownedElement xmi:type="uml:Operation" xmi:id="Operation_1" name="Register New Customer"/>
+    </ownedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="UseCase_2" name="Purchase Product">
+    <ownedElement xmi:type="uml:Actor" xmi:id="Actor_2" name="Pelanggan">
+      <ownedElement xmi:type="uml:Operation" xmi:id="Operation_2" name="Purchase Product"/>
+    </ownedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="UseCase_3" name="Get Statistics">
+    <ownedElement xmi:type="uml:Actor" xmi:id="Actor_3" name="Karyawan">
+      <ownedElement xmi:type="uml:Operation" xmi:id="Operation_3" name="Get Statistics"/>
+    </ownedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="UseCase_4" name="Add New Product">
+    <ownedElement xmi:type="uml:Actor" xmi:id="Actor_4" name="Karyawan">
+      <ownedElement xmi:type="uml:Operation" xmi:id="Operation_4" name="Add New Product"/>
+    </ownedElement>
+  </packagedElement>
+</uml:Model>

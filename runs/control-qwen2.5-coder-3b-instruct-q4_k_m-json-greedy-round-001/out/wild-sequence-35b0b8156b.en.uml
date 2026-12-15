@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" name="andifalk/cloud-security-workshop: introduction/images/abstract_oauth2_flow.puml" xmi:version="20131001" xmi:id="model">
+  <packagedElement xmi:type="uml:InitialNode" xmi:id="e1" name="Client Request Authorization"/>
+  <packagedElement xmi:type="uml:AcceptEventAction" xmi:id="e2" name="Resource Owner Grants Authorization"/>
+  <packagedElement xmi:type="uml:ActionExecutionSpecification" xmi:id="e3" name="Client Receives Authorization Grant"/>
+  <packagedElement xmi:type="uml:ActionExecutionSpecification" xmi:id="e4" name="Client Authenticates with Authorization Server"/>
+  <packagedElement xmi:type="uml:ActionExecutionSpecification" xmi:id="e5" name="Client Presents Authorization Grant"/>
+  <packagedElement xmi:type="uml:ActionExecutionSpecification" xmi:id="e6" name="Authorization Server Authenticates Client"/>
+  <packagedElement xmi:type="uml:ActionExecutionSpecification" xmi:id="e7" name="Authorization Server Validates Authorization Grant"/>
+  <packagedElement xmi:type="uml:ActionExecutionSpecification" xmi:id="e8" name="Authorization Server Issues Access Token"/>
+  <packagedElement xmi:type="uml:ActionExecutionSpecification" xmi:id="e9" name="Client Requests Protected Resource"/>
+  <packagedElement xmi:type="uml:ActionExecutionSpecification" xmi:id="e10" name="Client Authenticates by Presenting Access Token"/>
+  <packagedElement xmi:type="uml:ActionExecutionSpecification" xmi:id="e11" name="Resource Server Validates Access Token"/>
+  <packagedElement xmi:type="uml:ActionExecutionSpecification" xmi:id="e12" name="Resource Server Serves Requested Information"/>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r0_r1" source="e1" target="e2"/>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r1_r2" source="e2" target="e3"/>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r2_r3" source="e3" target="e4"/>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r3_r4" source="e4" target="e5"/>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r4_r5" source="e5" target="e6"/>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r5_r6" source="e6" target="e7"/>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r6_r7" source="e7" target="e8"/>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r7_r8" source="e8" target="e9"/>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r8_r9" source="e9" target="e10"/>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r9_r10" source="e10" target="e11"/>
+  <edge xmi:type="uml:ControlFlow" xmi:id="r10_r11" source="e11" target="e12"/>
+</uml:Model>

@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="...">
+  <packagedElement xmi:type="uml:Class" xmi:id="Administrator" name="Administrator">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="createDevice" name="createDevice" type="CreateObjectAction"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="syncIdentity" name="syncIdentity" type="AcceptEventAction"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="manageRelations" name="manageRelations" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="DeviceManager" name="DeviceManager">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="createDevice" name="createDevice" type="CreateObjectAction"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="ForgeRockPlatform" name="ForgeRockPlatform">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="manageRelations" name="manageRelations" type="ActionExecutionSpecification"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="User" name="User">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="requestAccess" name="requestAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControl" name="AccessControl">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="GCP" name="GCP">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="syncIdentity" name="syncIdentity" type="AcceptEventAction"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Identity" name="Identity">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="syncIdentity" name="syncIdentity" type="AcceptEventAction"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Resource" name="Resource">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="syncIdentity" name="syncIdentity" type="AcceptEventAction"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Relation" name="Relation">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="manageRelations" name="manageRelations" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Access" name="Access">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Synchronization" name="Synchronization">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="syncIdentity" name="syncIdentity" type="AcceptEventAction"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Authorization" name="Authorization">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessRequest" name="AccessRequest">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="requestAccess" name="requestAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlPolicy" name="AccessControlPolicy">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlRule" name="AccessControlRule">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDecision" name="AccessControlDecision">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlResult" name="AccessControlResult">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlException" name="AccessControlException">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlError" name="AccessControlError">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlWarning" name="AccessControlWarning">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlInfo" name="AccessControlInfo">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlAudit" name="AccessControlAudit">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlLog" name="AccessControlLog">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlDebug" name="AccessControlDebug">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type="ActionExecutionSpecification"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="AccessControlTrace" name="AccessControlTrace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="authorizeAccess" name="authorizeAccess" type

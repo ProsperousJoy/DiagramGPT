@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="...">
+  <packagedElement xmi:type="uml:Package" xmi:id="..." name="...">
+    <packagedElement xmi:type="uml:Class" xmi:id="..." name="Octopod">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="..." name="gitCommitHash" type="uml:DataType" xmi:reference="..." />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="..." name="Staging">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="..." name="server" type="uml:DataType" xmi:reference="..." />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="..." name="Infrastructure">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="..." name="nginx" type="uml:DataType" xmi:reference="..." />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="..." name="postgres" type="uml:DataType" xmi:reference="..." />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="..." name="redis" type="uml:DataType" xmi:reference="..." />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="..." name="Deployment">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="..." name="staging" type="uml:DataType" xmi:reference="..." />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="..." name="infrastructure" type="uml:DataType" xmi:reference="..." />
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

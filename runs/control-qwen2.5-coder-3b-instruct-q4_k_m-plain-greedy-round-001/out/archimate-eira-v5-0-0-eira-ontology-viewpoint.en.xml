@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model xmlns="http://www.opengroup.org/xsd/archimate/3.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="id-model">
+  <name xml:lang="en">Analysis of a target digital public solution</name>
+  <elements>
+    <element identifier="id-AnalysisOfTargetDigitalPublicSolution" xsi:type="BusinessProcess">
+      <name xml:lang="en">Analysis of a target digital public solution</name>
+    </element>
+    <element identifier="id-InteroperabilityDimension" xsi:type="BusinessRequirement">
+      <name xml:lang="en">Interoperability Dimension</name>
+    </element>
+    <element identifier="id-EIRAArchitectureBuildingBlocks" xsi:type="BusinessRequirement">
+      <name xml:lang="en">EIRA Architecture Building Blocks</name>
+    </element>
+    <element identifier="id-EIRAView" xsi:type="BusinessView">
+      <name xml:lang="en">EIRA View</name>
+    </element>
+    <element identifier="id-EIFInteroperabilityLevel" xsi:type="BusinessRequirement">
+      <name xml:lang="en">EIF Interoperability Level</name>
+    </element>
+    <element identifier="id-EIRAViewpoint" xsi:type="BusinessView">
+      <name xml:lang="en">EIRA Viewpoint</name>
+    </element>
+    <element identifier="id-KeyInteroperabilityEnabler" xsi:type="BusinessCapability">
+      <name xml:lang="en">Key Interoperability Enabler</name>
+    </element>
+    <element identifier="id-InteroperabilityRequirement" xsi:type="BusinessRequirement">
+      <name xml:lang="en">Interoperability Requirement</name>
+    </element>
+    <element identifier="id-InteroperabilityAspects" xsi:type="BusinessRequirement">
+      <name xml:lang="en">Interoperability Aspects</name>
+    </element>
+    <element identifier="id-DetailLevelArchitectureRequirement" xsi:type="BusinessRequirement">
+      <name xml:lang="en">Detail - level Architecture Requirement</name>
+    </element>
+    <element identifier="id-ArchitecturePrinciple" xsi:type="BusinessCapability">
+      <name xml:lang="en">Architecture Principle</name>
+    </element>
+    <element identifier="id-EIFPrinciple" xsi:type="BusinessCapability">
+      <name xml:lang="en">EIF Principle</name>
+    </element>
+    <element identifier="id-EuropeanLibraryOfArchitecturePrinciple" xsi:type="BusinessCapability">
+      <name xml:lang="en">European Library of Architecture Principle</name>
+    </element>
+    <element identifier="id-SolutionDesignOfTargetDigitalPublicServiceDocumentationOfExistingDigitalPublicService" xsi:type="BusinessProcess">
+      <name xml:lang="en">Solution design of a target digital public service / Documentation of an existing digital public service</name>
+    </element>
+    <element identifier="id-EIRASolutionBuildingBlock" xsi:type="BusinessCapability">
+      <name xml:lang="en">EIRA Solution Building Block</name>
+    </element>
+    <element identifier="id-InteroperabilitySpecification" xsi:type="BusinessRequirement">
+      <name xml:lang="en">Interoperability Specification</name>
+    </element>
+    <element identifier="id-EIRALibraryOfInteroperabilitySpecifications" xsi:type="BusinessRequirement">
+      <name xml:lang="en">EIRA Library of Interoperability Specifications</name>
+    </element>
+    <element identifier="id-DigitalSolution" xsi:type="BusinessCapability">
+      <name xml:lang="en">Digital Solution</name>
+    </element>
+    <element identifier="id-InteroperableDigitalSolution" xsi:type="BusinessCapability">
+      <name xml:lang="en">Interoperable Digital Solution</name>
+    </element>
+    <element identifier="id-SolutionBuildingBlock" xsi:type="BusinessCapability">
+      <name xml:lang="en">Solution Building Block</name>
+    </element>
+    <element identifier="id-SolutionSpecification" xsi:type="BusinessRequirement">
+      <name xml:lang="en">Solution Specification</name>
+    </element>
+  </elements>
+  <relationships>
+    <relationship identifier="id-InteroperabilityDimensionAssociatedWithEIRAArchitectureBuildingBlocks" source="id-InteroperabilityDimension" target="id-EIRAArchitectureBuildingBlocks" xsi:type="Association"/>
+    <relationship identifier="id-EIRAArchitectureBuildingBlocksComposesEIRAView" source="id-EIRAArchitectureBuildingBlocks" target="id-EIRAView" xsi:type="Composition"/>
+    <relationship identifier="id-EIRAViewAggregatesEIRAViewpoint" source="id-EIRAView" target="id-EIRAViewpoint" xsi:type="Aggregation"/>
+    <relationship identifier="id-EIRAViewpointSpecializesKeyInteroperabilityEnablerAndArchitectureBuildingBlock" source="id-EIRAViewpoint" target="id-KeyInteroperabilityEnabler" xsi:type="Specialization"/>
+    <relationship identifier="id-EIRAViewpointSpecializesKeyInteroperabilityEnablerAndArchitectureBuildingBlock" source="id-EIRAViewpoint" target="id-ArchitectureBuildingBlock" xsi:type="Specialization"/>
+    <relationship identifier="id-InteroperabilityRequirementAggregatesInteroperabilityAspects" source="id-InteroperabilityRequirement" target="id-InteroperabilityAspects" xsi:type="Aggregation"/>
+    <relationship identifier="id-DetailLevelArchitectureRequirementSpecializesInteroperabilityRequirement" source="id-DetailLevelArchitectureRequirement" target="id-InteroperabilityRequirement" xsi:type="Specialization"/>
+    <relationship identifier="id-ArchitecturePrincipleSpecializesEIFPrinciple" source="id-ArchitecturePrinciple" target="id-EIFPrinciple" xsi:type="Specialization"/>
+    <relationship identifier="id-ArchitecturePrincipleSpecializesEIFPrinciple" source="id-ArchitecturePrinciple" target="id-EuropeanLibraryOfArchitecturePrinciple" xsi:type="Specialization"/>
+    <relationship identifier="id-SolutionDesignOfTargetDigitalPublicServiceDocumentationOfExistingDigitalPublicServiceComposedByEIRASolutionBuildingBlock" source="id-SolutionDesignOfTargetDigitalPublicServiceDocumentationOfExistingDigitalPublicService" target="id-EIRASolutionBuildingBlock" xsi:type="Composition"/>
+    <relationship identifier="id-EIRASolutionBuildingBlockRealizesInteroperabilitySpecification" source="id-EIRASolutionBuildingBlock" target="id-InteroperabilitySpecification" xsi:type="Realization"/>
+    <relationship identifier="id-EIRASolutionBuildingBlockSpecializesSolutionBuildingBlock" source="id-EIRASolutionBuildingBlock" target="id-SolutionBuildingBlock" xsi:type="Specialization"/>
+    <relationship identifier="id-DigitalSolutionRealizesInteroperableDigitalSolution" source="id-DigitalSolution" target="id-InteroperableDigitalSolution" xsi:type="Realization"/>
+    <relationship identifier="id-SolutionBuildingBlockRealizesSolutionSpecification" source="id-SolutionBuildingBlock" target="id-SolutionSpecification" xsi:type="Realization"/>
+    <relationship identifier="id-SolutionSpecificationSpecializesInteroperabilitySpecification" source="id-SolutionSpecification" target="id-InteroperabilitySpecification" xsi:type="Specialization"/>
+    <relationship identifier="id-SolutionSpecificationSpecializesEIRALibraryOfInteroperabilitySpecifications" source="id-SolutionSpecification" target="id-EIRALibraryOfInteroperabilitySpecifications" xsi:type="Specialization"/>
+  </relationships>
+  <views>
+    <diagrams>
+      <view identifier="id-view" xsi:type="Diagram">
+        <name xml:lang="en">Analysis of a target digital public solution</name>
+        <node identifier="id-n-AnalysisOfTargetDigitalPublicSolution" elementRef="id-AnalysisOfTargetDigitalPublicSolution" xsi:type="Element" x="100" y="100" w="300" h="200">Analysis of a target digital public solution</node>
+        <node identifier="id-n-InteroperabilityDimension" elementRef="id-InteroperabilityDimension" xsi:type="Element" x="150" y="250" w="200" h="100">Interoperability Dimension</node>
+        <node identifier="id-n-EIRAArchitectureBuildingBlocks" elementRef="id-EIRAArchitectureBuildingBlocks" xsi:type="Element" x="250" y="250" w="200" h="100">EIRA Architecture Building Blocks</node>
+        <node identifier="id-n-EIRAView" elementRef="id-EIRAView" xsi:type="Element" x="350" y="250" w="200" h="100">EIRA View</node>
+        <node identifier="id-n-EIFInteroperabilityLevel" elementRef="id-EIFInteroperabilityLevel" xsi:type="Element" x="450" y="250" w="200" h="100">EIF Interoperability Level</node>
+        <node identifier="id-n-EIRAViewpoint" elementRef="id-EIRAViewpoint" xsi:type="Element" x="550" y="250" w="200" h="100">EIRA Viewpoint</node>
+        <node identifier="id-n-KeyInteroperabilityEnabler" elementRef="id-KeyInteroperabilityEnabler" xsi:type="Element" x="650" y="250" w="200" h="100">Key Interoperability Enabler</name>
+        <node identifier="id-n-InteroperabilityRequirement" elementRef="id-InteroperabilityRequirement" xsi:type="Element" x="750" y="250" w="200" h="100">Interoperability Requirement</name>
+        <node identifier="id-n-InteroperabilityAspects" elementRef="id-InteroperabilityAspects" xsi:type="Element" x="850" y="250" w="200" h="100">Interoperability Aspects</name>
+        <node identifier="id-n-DetailLevelArchitectureRequirement" elementRef="id-DetailLevelArchitectureRequirement" xsi:type="Element" x="950" y="250" w="200" h="100">Detail - level Architecture Requirement</name>
+        <node identifier="id-n-ArchitecturePrinciple" elementRef="id-ArchitecturePrinciple" xsi:type="Element" x="1050" y="250" w="200" h="100">Architecture Principle</name>
+        <node identifier="id-n-EIFPrinciple" elementRef="id-EIFPrinciple" xsi:type="Element" x="1150" y="250" w="200" h="100">EIF Principle</name>
+        <node identifier="id-n-EuropeanLibraryOfArchitecturePrinciple" elementRef="id-EuropeanLibraryOfArchitecturePrinciple" xsi:type="Element" x="1250" y="250" w="200" h="100">European Library of Architecture Principle</name>
+        <node identifier="id-n-SolutionDesignOfTargetDigitalPublicServiceDocumentationOfExistingDigitalPublicService" elementRef="id-SolutionDesignOfTargetDigitalPublicServiceDocumentationOfExistingDigitalPublicService" xsi:type="Element" x="1350" y="250" w="200" h="100">Solution design of a target digital public service / Documentation of an existing digital public service</name>
+        <node identifier="id-n-EIRASolutionBuildingBlock" elementRef="id-EIRASolutionBuildingBlock" xsi:type="Element" x="1450" y="250" w="200" h="100">EIRA Solution Building Block</name>
+        <node identifier="id-n-InteroperabilitySpecification" elementRef="id-InteroperabilitySpecification" xsi:type="Element" x="1550" y="250" w="200" h="100">Interoperability Specification</name>
+        <node identifier="id-n-EIRALibraryOfInteroperabilitySpecifications" elementRef="id-EIRALibraryOfInteroperabilitySpecifications" xsi:type="Element" x="1650" y="250" w="200" h="100">EIRA Library of Interoperability Specifications</name>
+        <node identifier="id-n-DigitalSolution" elementRef="id-DigitalSolution" xsi:type="Element" x="1750" y="250" w="200" h="100">Digital Solution</name>
+        <node identifier="id-n-InteroperableDigitalSolution" elementRef="id-InteroperableDigitalSolution" xsi:type="Element" x="1850" y="250" w="200" h="100">Interoperable Digital Solution</name>
+        <node identifier="id-n-SolutionBuildingBlock" elementRef="id-SolutionBuildingBlock" xsi:type="Element" x="1950" y="250" w="200" h="100">Solution Building Block</name>
+        <node identifier="id-n-SolutionSpecification" elementRef="id-SolutionSpecification" xsi:type="Element" x="2050" y="250" w="200" h="100">Solution Specification</name>
+        <connection identifier="id-c-InteroperabilityDimensionAssociatedWithEIRAArchitectureBuildingBlocks" relationshipRef="id-InteroperabilityDimensionAssociatedWithEIRAArchitectureBuildingBlocks" xsi:type="Association" source="id-n-InteroperabilityDimension" target="id-n-EIRAArchitectureBuildingBlocks"/>
+        <connection identifier="id-c-EIRAArchitectureBuildingBlocksComposesEIRAView" relationshipRef="id-EIRAArchitectureBuildingBlocksComposesEIRAView" xsi:type="Composition" source="id-n-EIRAArchitectureBuildingBlocks" target="id-n-EIRAView"/>
+        <connection identifier="id-c-EIRAViewAggregatesEIRAViewpoint" relationshipRef="id-EIRAViewAggregatesEIRAViewpoint" xsi:type="Aggregation" source="id-n-EIRAView" target="id-n-EIRAViewpoint"/>
+        <connection identifier="id-c-EIRAViewpointSpecializesKeyInteroperabilityEnablerAndArchitectureBuildingBlock" relationshipRef="id-EIRAViewpointSpecializesKeyInteroperabilityEnablerAndArchitectureBuildingBlock" xsi:type="Specialization" source="id-n-EIRAViewpoint" target="id-n-KeyInteroperabilityEnabler"/>
+        <connection identifier="id-c-EIRAViewpointSpecializesKeyInteroperabilityEnablerAndArchitectureBuildingBlock" relationshipRef="id-EIRAViewpointSpecializesKeyInteroperabilityEnablerAndArchitectureBuildingBlock" xsi:type="Specialization" source="id-n-EIRAViewpoint" target="id-n-ArchitectureBuildingBlock"/>
+        <connection identifier="id-c-InteroperabilityRequirementAggregatesInteroperabilityAspects" relationshipRef="id-InteroperabilityRequirementAggregatesInteroperabilityAspects" xsi:type="Aggregation" source="id-n-InteroperabilityRequirement" target="id-n-InteroperabilityAspects"/>
+        <connection identifier="id-c-DetailLevelArchitectureRequirementSpecializesInteroperabilityRequirement" relationshipRef="id-DetailLevelArchitectureRequirementSpecializesInteroperabilityRequirement" xsi:type="Specialization" source="id-n-DetailLevelArchitectureRequirement" target="id-n-InteroperabilityRequirement"/>
+        <connection identifier="id-c-ArchitecturePrincipleSpecializesEIFPrinciple" relationshipRef="id-ArchitecturePrincipleSpecializesEIFPrinciple" xsi:type="Specialization" source="id-n-ArchitecturePrinciple" target="id-n-EIFPrinciple"/>
+        <connection identifier="id-c-ArchitecturePrincipleSpecializesEIFPrinciple" relationshipRef="id-ArchitecturePrincipleSpecializesEIFPrinciple" xsi:type="Specialization" source="id-n-ArchitecturePrinciple" target="id-n-EuropeanLibraryOfArchitecturePrinciple"/>
+        <connection identifier="id-c-SolutionDesignOfTargetDigitalPublicServiceDocumentationOfExistingDigitalPublicServiceComposedByEIRASolutionBuildingBlock" relationshipRef="id-SolutionDesignOfTargetDigitalPublicServiceDocumentationOfExistingDigitalPublicServiceComposedByEIRASolutionBuildingBlock" xsi:type="Composition" source="id-n-SolutionDesignOfTargetDigitalPublicServiceDocumentationOfExistingDigitalPublicService" target="id-n-EIRASolutionBuildingBlock"/>
+        <connection identifier="id-c-EIRASolutionBuildingBlockRealizesInteroperabilitySpecification" relationshipRef="id-EIRASolutionBuildingBlockRealizesInteroperabilitySpecification" xsi:type="Realization" source="id-n-EIRASolutionBuildingBlock" target="id-n-InteroperabilitySpecification"/>
+        <connection identifier="id-c-EIRASolutionBuildingBlockSpecializesSolutionBuildingBlock" relationshipRef="id-EIRASolutionBuildingBlockSpecializesSolutionBuildingBlock" xsi:type="Specialization" source="id-n-EIRASolutionBuildingBlock" target="id-n-SolutionBuildingBlock"/>
+        <connection identifier="id-c-DigitalSolutionRealizesInteroperableDigitalSolution" relationshipRef="id-DigitalSolutionRealizesInteroperableDigitalSolution" xsi:type="Realization" source="id-n-DigitalSolution" target="id-n-InteroperableDigitalSolution"/>
+        <connection identifier="id-c-SolutionBuildingBlockRealizesSolutionSpecification" relationshipRef="id-SolutionBuildingBlockRealizesSolutionSpecification" xsi:type="Realization" source="id-n-SolutionBuildingBlock" target="id-n-SolutionSpecification"/>
+        <connection identifier="id-c-SolutionSpecificationSpecializesInteroperabilitySpecification" relationshipRef="id-SolutionSpecificationSpecializesInteroperabilitySpecification" xsi:type="Specialization" source="id-n-SolutionSpecification" target="id-n-InteroperabilitySpecification"/>
+        <connection identifier="id-c-SolutionSpecificationSpecializesEIRALibraryOfInteroperabilitySpecifications" relationshipRef="id-SolutionSpecificationSpecializesEIRALibraryOfInteroperabilitySpecifications" xsi:type="Specialization" source="id-n-SolutionSpecification" target="id-n-EIRALibraryOfInteroperabilitySpecifications"/>
+      </view>
+    </diagrams>
+  </views>
+</model>

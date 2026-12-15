@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="HospitalExaminationManagement">
+  <packagedElement xmi:type="uml:Class" xmi:id="Hospital" name="Hospital">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="hospitalName" name="Name" type="uml:String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="permissionedExaminations" name="PermissionedExaminations" type="uml:Association" aggregation="composite">
+      <ownedEnd xmi:type="uml:Property" xmi:id="hospital" name="Hospital" type="uml:Hospital"/>
+      <ownedEnd xmi:type="uml:Property" xmi:id="examination" name="Examination" type="uml:Examination"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="treatmentPlans" name="TreatmentPlans" type="uml:Association" aggregation="composite">
+      <ownedEnd xmi:type="uml:Property" xmi:id="hospital" name="Hospital" type="uml:Hospital"/>
+      <ownedEnd xmi:type="uml:Property" xmi:id="problem" name="Problem" type="uml:Problem"/>
+      <ownedEnd xmi:type="uml:Property" xmi:id="treatmentPlan" name="TreatmentPlan" type="uml:TreatmentPlan"/>
+    </treatmentPlans>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="patients" name="Patients" type="uml:Association" aggregation="composite">
+      <ownedEnd xmi:type="uml:Property" xmi:id="hospital" name="Hospital" type="uml:Hospital"/>
+      <ownedEnd xmi:type="uml:Property" xmi:id="patient" name="Patient" type="uml:Patient"/>
+    </patients>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Examination" name="Examination">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="type" name="Type" type="uml:String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Problem" name="Problem">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="description" name="Description" type="uml:String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="TreatmentPlan" name="TreatmentPlan">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="advisedExaminations" name="AdvisedExaminations" type="uml:Association" aggregation="composite">
+      <ownedEnd xmi:type="uml:Property" xmi:id="treatmentPlan" name="TreatmentPlan" type="uml:TreatmentPlan"/>
+      <ownedEnd xmi:type="uml:Property" xmi:id="examination" name="Examination" type="uml:Examination"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Patient" name="Patient">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="hospital" name="Hospital" type="uml:Hospital"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="diagnosis" name="Diagnosis" type="uml:Problem"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="actualTreatments" name="ActualTreatments" type="uml:Association" aggregation="composite">
+      <ownedEnd xmi:type="uml:Property" xmi:id="patient" name="Patient" type="uml:Patient"/>
+      <ownedEnd xmi:type="uml:Property" xmi:id="examination" name="Examination" type="uml:Examination"/>
+      <ownedEnd xmi:type="uml:Property" xmi:id="action" name="Action" type="uml:Action"/>
+    </actualTreatments>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Doctor" name="Doctor">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="hospital" name="Hospital" type="uml:Hospital"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="treatments" name="Treatments" type="uml:Association" aggregation="composite">
+      <ownedEnd xmi:type="uml:Property" xmi:id="doctor" name="Doctor" type="uml:Doctor"/>
+      <ownedEnd xmi:type="uml:Property" xmi:id="treatmentPlan" name="TreatmentPlan" type="uml:TreatmentPlan"/>
+    </treatments>
+  </packagedElement>
+</uml:Model>

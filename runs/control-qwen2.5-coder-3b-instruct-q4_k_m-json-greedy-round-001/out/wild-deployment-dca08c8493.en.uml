@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<uml:Model xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" name="gattytto/haskell-debug-adapter: haskell-debug-adapter/docs/design/101_deploy.pu" xmi:version="20131001" xmi:id="model">
+  <packagedElement xmi:type="uml:Package" xmi:id="e1" name="Haskell Debug Adapter">
+    <packagedElement xmi:type="uml:Package" xmi:id="e2" name="Haskell Debugger">
+      <packagedElement xmi:type="uml:Package" xmi:id="e3" name="haskell-debug-adapter"/>
+      <packagedElement xmi:type="uml:Package" xmi:id="e4" name="haskell-dap"/>
+      <packagedElement xmi:type="uml:Package" xmi:id="e5" name="ghci-dap"/>
+      <packagedElement xmi:type="uml:Association" xmi:id="r1_r2" memberEnd="r1_r2_src r1_r2_tgt">
+        <ownedEnd xmi:type="uml:Property" xmi:id="r1_r2_src" type="e2" association="r1_r2"/>
+        <ownedEnd xmi:type="uml:Property" xmi:id="r1_r2_tgt" type="e3" association="r1_r2"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="r2_r3" memberEnd="r2_r3_src r2_r3_tgt">
+        <ownedEnd xmi:type="uml:Property" xmi:id="r2_r3_src" type="e2" association="r2_r3"/>
+        <ownedEnd xmi:type="uml:Property" xmi:id="r2_r3_tgt" type="e4" association="r2_r3"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="r3_r4" memberEnd="r3_r4_src r3_r4_tgt">
+        <ownedEnd xmi:type="uml:Property" xmi:id="r3_r4_src" type="e2" association="r3_r4"/>
+        <ownedEnd xmi:type="uml:Property" xmi:id="r3_r4_tgt" type="e5" association="r3_r4"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="e6" name="Debug adapter clients">
+      <packagedElement xmi:type="uml:Package" xmi:id="e7" name="phoityne-vscode">
+        <packagedElement xmi:type="uml:Package" xmi:id="e8" name="hdx4vsc"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="e9" name="hdx4vim"/>
+      <packagedElement xmi:type="uml:Package" xmi:id="e10" name="hdx4emacs"/>
+      <packagedElement xmi:type="uml:Package" xmi:id="e11" name="hdx4vs"/>
+      <packagedElement xmi:type="uml:Association" xmi:id="r4_r5" memberEnd="r4_r5_src r4_r5_tgt">
+        <ownedEnd xmi:type="uml:Property" xmi:id="r4_r5_src" type="e6" association="r4_r5"/>
+        <ownedEnd xmi:type="uml:Property" xmi:id="r4_r5_tgt" type="e7" association="r4_r5"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="r5_r6" memberEnd="r5_r6_src r5_r6_tgt">
+        <ownedEnd xmi:type="uml:Property" xmi:id="r5_r6_src" type="e6" association="r5_r6"/>
+        <ownedEnd xmi:type="uml:Property" xmi:id="r5_r6_tgt" type="e8" association="r5_r6"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="r6_r7" memberEnd="r6_r7_src r6_r7_tgt">
+        <ownedEnd xmi:type="uml:Property" xmi:id="r6_r7_src" type="e6" association="r6_r7"/>
+        <ownedEnd xmi:type="uml:Property" xmi:id="r6_r7_tgt" type="e9" association="r6_r7"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="r7_r8" memberEnd="r7_r8_src r7_r8_tgt">
+        <ownedEnd xmi:type="uml:Property" xmi:id="r7_r8_src" type="e6" association="r7_r8"/>
+        <ownedEnd xmi:type="uml:Property" xmi:id="r7_r8_tgt" type="e10" association="r7_r8"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="r8_r9" memberEnd="r8_r9_src r8_r9_tgt">
+        <ownedEnd xmi:type="uml:Property" xmi:id="r8_r9_src" type="e6" association="r8_r9"/>
+        <ownedEnd xmi:type="uml:Property" xmi:id="r8_r9_tgt" type="e11" association="r8_r9"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="r0_r1" memberEnd="r0_r1_src r0_r1_tgt">
+      <ownedEnd xmi:type="uml:Property" xmi:id="r0_r1_src" type="e1" association="r0_r1"/>
+      <ownedEnd xmi:type="uml:Property" xmi:id="r0_r1_tgt" type="e2" association="r0_r1"/>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

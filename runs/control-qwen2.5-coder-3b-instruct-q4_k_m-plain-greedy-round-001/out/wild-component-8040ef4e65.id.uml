@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="model" name="...">
+  <packagedElement xmi:type="uml:Class" xmi:id="Component1" name="Docker Image">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Attribute1" name="Log">
+      <type xmi:type="uml:Class" xmi:id="LogType" name="Log"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Component2" name="Fluentd">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Attribute2" name="Log">
+      <type xmi:type="uml:Class" xmi:id="LogType" name="Log"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Component3" name="InfluxDB">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Attribute3" name="Log">
+      <type xmi:type="uml:Class" xmi:id="LogType" name="Log"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Component4" name="Grafana">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Attribute4" name="Dashboard">
+      <type xmi:type="uml:Class" xmi:id="DashboardType" name="Dashboard"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="Component5" name="Admin Panel">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="Attribute5" name="Access">
+      <type xmi:type="uml:Class" xmi:id="AccessType" name="Access"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="Association1" name="Log from Docker Image to Fluentd">
+    <end xmi:type="uml:AssociationEnd" xmi:id="End1" name="Docker Image" aggregation="composite" type="Component1"/>
+    <end xmi:type="uml:AssociationEnd" xmi:id="End2" name="Fluentd" aggregation="composite" type="Component2"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="Association2" name="Log from Fluentd to InfluxDB">
+    <end xmi:type="uml:AssociationEnd" xmi:id="End3" name="Fluentd" aggregation="composite" type="Component2"/>
+    <end xmi:type="uml:AssociationEnd" xmi:id="End4" name="InfluxDB" aggregation="composite" type="Component3"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="Association3" name="Dashboard from Grafana to InfluxDB">
+    <end xmi:type="uml:AssociationEnd" xmi:id="End5" name="Grafana" aggregation="composite" type="Component4"/>
+    <end xmi:type="uml:AssociationEnd" xmi:id="End6" name="InfluxDB" aggregation="composite" type="Component3"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="Association4" name="Access from Admin Panel to Grafana">
+    <end xmi:type="uml:AssociationEnd" xmi:id="End7" name="Admin Panel" aggregation="composite" type="Component5"/>
+    <end xmi:type="uml:AssociationEnd" xmi:id="End8" name="Grafana" aggregation="composite" type="Component4"/>
+  </packagedElement>
+</uml:Model>

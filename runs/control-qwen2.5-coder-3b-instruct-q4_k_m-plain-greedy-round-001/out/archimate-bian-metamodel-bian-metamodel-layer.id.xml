@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model xmlns="http://www.opengroup.org/xsd/archimate/3.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="id-model">
+  <name xml:lang="en">Bank Strategy and Information Model</name>
+  <elements>
+    <element identifier="id-Bank" xsi:type="BusinessActor"><name xml:lang="en">Bank</name></element>
+    <element identifier="id-StrategiPerbankan" xsi:type="BusinessFunction"><name xml:lang="en">Strategi Perbankan</name></element>
+    <element identifier="id-StrategiSistemInformasi" xsi:type="BusinessFunction"><name xml:lang="en">Strategi Sistem Informasi</name></element>
+    <element identifier="id-ModelKapabilitasBIAN" xsi:type="BusinessFunction"><name xml:lang="en">Model Kapabilitas Bisnis BIAN</name></element>
+    <element identifier="id-ModelKapabilitasPerbankan" xsi:type="BusinessFunction"><name xml:lang="en">Model Kapabilitas Bisnis Perbankan</name></element>
+    <element identifier="id-ServiceDomain" xsi:type="BusinessFunction"><name xml:lang="en">Service Domain</name></element>
+    <element identifier="id-BusinessScenario" xsi:type="BusinessFunction"><name xml:lang="en">Business Scenario</name></element>
+    <element identifier="id-BusinessObject" xsi:type="BusinessObject"><name xml:lang="en">Business Object</name></element>
+    <element identifier="id-AssetType" xsi:type="BusinessObject"><name xml:lang="en">Asset Type</name></element>
+    <element identifier="id-BusinessInformationLayer" xsi:type="BusinessObject"><name xml:lang="en">Business Information Layer</name></element>
+    <element identifier="id-ControlRecord" xsi:type="BusinessObject"><name xml:lang="en">Control Record</name></element>
+    <element identifier="id-BusinessDocument" xsi:type="BusinessObject"><name xml:lang="en">Business Document</name></element>
+    <element identifier="id-Report" xsi:type="BusinessObject"><name xml:lang="en">Report</name></element>
+    <element identifier="id-BalancedScoreCard" xsi:type="BusinessObject"><name xml:lang="en">Balanced Score Card</name></element>
+    <element identifier="id-Dashboard" xsi:type="BusinessObject"><name xml:lang="en">Dashboard</name></element>
+  </elements>
+  <relationships>
+    <relationship identifier="id-StrategiPerbankanToBank" source="id-StrategiPerbankan" target="id-Bank" xsi:type="Serving"/>
+    <relationship identifier="id-StrategiSistemInformasiToBank" source="id-StrategiSistemInformasi" target="id-Bank" xsi:type="Serving"/>
+    <relationship identifier="id-ModelKapabilitasBIANToBank" source="id-ModelKapabilitasBIAN" target="id-Bank" xsi:type="Serving"/>
+    <relationship identifier="id-ModelKapabilitasPerbankanToBank" source="id-ModelKapabilitasPerbankan" target="id-Bank" xsi:type="Serving"/>
+    <relationship identifier="id-ServiceDomainToBank" source="id-ServiceDomain" target="id-Bank" xsi:type="Serving"/>
+    <relationship identifier="id-BusinessScenarioToBank" source="id-BusinessScenario" target="id-Bank" xsi:type="Serving"/>
+    <relationship identifier="id-BusinessObjectToBank" source="id-BusinessObject" target="id-Bank" xsi:type="Serving"/>
+    <relationship identifier="id-AssetTypeToBank" source="id-AssetType" target="id-Bank" xsi:type="Serving"/>
+    <relationship identifier="id-BusinessInformationLayerToBank" source="id-BusinessInformationLayer" target="id-Bank" xsi:type="Serving"/>
+    <relationship identifier="id-ControlRecordToBank" source="id-ControlRecord" target="id-Bank" xsi:type="Serving"/>
+    <relationship identifier="id-BusinessDocumentToBank" source="id-BusinessDocument" target="id-Bank" xsi:type="Serving"/>
+    <relationship identifier="id-ReportToBank" source="id-Report" target="id-Bank" xsi:type="Serving"/>
+    <relationship identifier="id-BalancedScoreCardToBank" source="id-BalancedScoreCard" target="id-Bank" xsi:type="Serving"/>
+    <relationship identifier="id-DashboardToBank" source="id-Dashboard" target="id-Bank" xsi:type="Serving"/>
+  </relationships>
+  <views>
+    <diagrams>
+      <view identifier="id-view" xsi:type="Diagram">
+        <name xml:lang="en">Bank Strategy and Information Model</name>
+        <node identifier="id-n-Bank" elementRef="id-Bank" xsi:type="Element" x="100" y="100" w="200" h="100">
+          <node identifier="id-n-StrategiPerbankan" elementRef="id-StrategiPerbankan" xsi:type="Element" x="150" y="150" w="150" h="50"/>
+          <node identifier="id-n-StrategiSistemInformasi" elementRef="id-StrategiSistemInformasi" xsi:type="Element" x="150" y="200" w="150" h="50"/>
+          <node identifier="id-n-ModelKapabilitasBIAN" elementRef="id-ModelKapabilitasBIAN" xsi:type="Element" x="150" y="250" w="150" h="50"/>
+          <node identifier="id-n-ModelKapabilitasPerbankan" elementRef="id-ModelKapabilitasPerbankan" xsi:type="Element" x="150" y="300" w="150" h="50"/>
+          <node identifier="id-n-ServiceDomain" elementRef="id-ServiceDomain" xsi:type="Element" x="150" y="350" w="150" h="50"/>
+          <node identifier="id-n-BusinessScenario" elementRef="id-BusinessScenario" xsi:type="Element" x="150" y="400" w="150" h="50"/>
+          <node identifier="id-n-BusinessObject" elementRef="id-BusinessObject" xsi:type="Element" x="150" y="450" w="150" h="50"/>
+          <node identifier="id-n-AssetType" elementRef="id-AssetType" xsi:type="Element" x="150" y="500" w="150" h="50"/>
+          <node identifier="id-n-BusinessInformationLayer" elementRef="id-BusinessInformationLayer" xsi:type="Element" x="150" y="550" w="150" h="50"/>
+          <node identifier="id-n-ControlRecord" elementRef="id-ControlRecord" xsi:type="Element" x="150" y="600" w="150" h="50"/>
+          <node identifier="id-n-BusinessDocument" elementRef="id-BusinessDocument" xsi:type="Element" x="150" y="650" w="150" h="50"/>
+          <node identifier="id-n-Report" elementRef="id-Report" xsi:type="Element" x="150" y="700" w="150" h="50"/>
+          <node identifier="id-n-BalancedScoreCard" elementRef="id-BalancedScoreCard" xsi:type="Element" x="150" y="750" w="150" h="50"/>
+          <node identifier="id-n-Dashboard" elementRef="id-Dashboard" xsi:type="Element" x="150" y="800" w="150" h="50"/>
+        </node>
+        <connection identifier="id-c-StrategiPerbankanToBank" relationshipRef="id-StrategiPerbankanToBank" xsi:type="Relationship" source="id-n-StrategiPerbankan" target="id-n-Bank"/>
+        <connection identifier="id-c-StrategiSistemInformasiToBank" relationshipRef="id-StrategiSistemInformasiToBank" xsi:type="Relationship" source="id-n-StrategiSistemInformasi" target="id-n-Bank"/>
+        <connection identifier="id-c-ModelKapabilitasBIANToBank" relationshipRef="id-ModelKapabilitasBIANToBank" xsi:type="Relationship" source="id-n-ModelKapabilitasBIAN" target="id-n-Bank"/>
+        <connection identifier="id-c-ModelKapabilitasPerbankanToBank" relationshipRef="id-ModelKapabilitasPerbankanToBank" xsi:type="Relationship" source="id-n-ModelKapabilitasPerbankan" target="id-n-Bank"/>
+        <connection identifier="id-c-ServiceDomainToBank" relationshipRef="id-ServiceDomainToBank" xsi:type="Relationship" source="id-n-ServiceDomain" target="id-n-Bank"/>
+        <connection identifier="id-c-BusinessScenarioToBank" relationshipRef="id-BusinessScenarioToBank" xsi:type="Relationship" source="id-n-BusinessScenario" target="id-n-Bank"/>
+        <connection identifier="id-c-BusinessObjectToBank" relationshipRef="id-BusinessObjectToBank" xsi:type="Relationship" source="id-n-BusinessObject" target="id-n-Bank"/>
+        <connection identifier="id-c-AssetTypeToBank" relationshipRef="id-AssetTypeToBank" xsi:type="Relationship" source="id-n-AssetType" target="id-n-Bank"/>
+        <connection identifier="id-c-BusinessInformationLayerToBank" relationshipRef="id-BusinessInformationLayerToBank" xsi:type="Relationship" source="id-n-BusinessInformationLayer" target="id-n-Bank"/>
+        <connection identifier="id-c-ControlRecordToBank" relationshipRef="id-ControlRecordToBank" xsi:type="Relationship" source="id-n-ControlRecord" target="id-n-Bank"/>
+        <connection identifier="id-c-BusinessDocumentToBank" relationshipRef="id-BusinessDocumentToBank" xsi:type="Relationship" source="id-n-BusinessDocument" target="id-n-Bank"/>
+        <connection identifier="id-c-ReportToBank" relationshipRef="id-ReportToBank" xsi:type="Relationship" source="id-n-Report" target="id-n-Bank"/>
+        <connection identifier="id-c-BalancedScoreCardToBank" relationshipRef="id-BalancedScoreCardToBank" xsi:type="Relationship" source="id-n-BalancedScoreCard" target="id-n-Bank"/>
+        <connection identifier="id-c-DashboardToBank" relationshipRef="id-DashboardToBank" xsi:type="Relationship" source="id-n-Dashboard" target="id-n-Bank"/>
+      </view>
+    </diagrams>
+  </views>
+</model>

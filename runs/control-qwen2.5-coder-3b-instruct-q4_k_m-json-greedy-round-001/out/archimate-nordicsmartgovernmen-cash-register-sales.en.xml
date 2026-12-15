@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<model xmlns="http://www.opengroup.org/xsd/archimate/3.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="id-model">
+  <name xml:lang="en">NordicSmartGovernment: Cash register sales</name>
+  <elements>
+    <element identifier="e1" xsi:type="ApplicationComponent">
+      <name xml:lang="en">Cash Register</name>
+    </element>
+    <element identifier="e2" xsi:type="ApplicationComponent">
+      <name xml:lang="en">ERP System</name>
+    </element>
+    <element identifier="e3" xsi:type="ApplicationComponent">
+      <name xml:lang="en">Cash Sales Report Service</name>
+    </element>
+    <element identifier="e4" xsi:type="ApplicationComponent">
+      <name xml:lang="en">Central Application Component</name>
+    </element>
+  </elements>
+  <relationships>
+    <relationship identifier="r0_r1" source="e1" target="e4" xsi:type="Composition"/>
+    <relationship identifier="r1_r2" source="e2" target="e4" xsi:type="Composition"/>
+    <relationship identifier="r2_r3" source="e3" target="e4" xsi:type="Composition"/>
+    <relationship identifier="r3_r4" source="e4" target="e1" xsi:type="Composition"/>
+    <relationship identifier="r4_r5" source="e4" target="e2" xsi:type="Composition"/>
+    <relationship identifier="r5_r6" source="e4" target="e3" xsi:type="Composition"/>
+  </relationships>
+  <views>
+    <diagrams>
+      <view identifier="id-view" xsi:type="Diagram">
+        <name xml:lang="en">NordicSmartGovernment: Cash register sales</name>
+        <node identifier="n-e1" x="460" y="80" w="140" h="60" elementRef="e1" xsi:type="Element"/>
+        <node identifier="n-e2" x="80" y="80" w="140" h="60" elementRef="e2" xsi:type="Element"/>
+        <node identifier="n-e3" x="80" y="190" w="140" h="60" elementRef="e3" xsi:type="Element"/>
+        <node identifier="n-e4" x="270" y="80" w="140" h="60" elementRef="e4" xsi:type="Element"/>
+        <connection identifier="c-r0_r1" relationshipRef="r0_r1" xsi:type="Relationship" source="n-e1" target="n-e4"/>
+        <connection identifier="c-r1_r2" relationshipRef="r1_r2" xsi:type="Relationship" source="n-e2" target="n-e4"/>
+        <connection identifier="c-r2_r3" relationshipRef="r2_r3" xsi:type="Relationship" source="n-e3" target="n-e4"/>
+        <connection identifier="c-r3_r4" relationshipRef="r3_r4" xsi:type="Relationship" source="n-e4" target="n-e1"/>
+        <connection identifier="c-r4_r5" relationshipRef="r4_r5" xsi:type="Relationship" source="n-e4" target="n-e2"/>
+        <connection identifier="c-r5_r6" relationshipRef="r5_r6" xsi:type="Relationship" source="n-e4" target="n-e3"/>
+      </view>
+    </diagrams>
+  </views>
+</model>
