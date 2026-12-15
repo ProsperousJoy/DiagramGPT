@@ -28,7 +28,7 @@ def collect(split, runs_dir):
         s = json.loads(f.read_text())
         run, o = s.get("run", {}), s["overall"]
         rows.append({"run_id": run.get("run_id", f.parent.name), "person": run.get("person", "?"),
-                     "profile": run.get("profile", "?"), "model": run.get("model", "?"),
+                     "profile": run.get("profile", "?"), "round": run.get("round", ""), "model": run.get("model", "?"),
                      "approach": run.get("approach", "?"), "temperature": run.get("temperature"),
                      "seed": run.get("seed"), "n": o.get("n", 0), "failed": o.get("failed", 0), "sec": o.get("seconds"),
                      "branch": s.get("branch", ""), "scored_at": s.get("scored_at", ""),
@@ -54,11 +54,12 @@ def collect(split, runs_dir):
 def build(split, runs_dir):
     rows = collect(split, runs_dir)
     lines = [f"# Leaderboard ({split} split)", "",
-             "Each output is compared with the real reference diagram's XML. Compared only within a hardware profile. "
+             "Each output is compared with the real reference diagram's XML. Runs are compared only within one table: "
+             "the same benchmark round (the same randomly drawn tasks, data/tasks/rounds/) and the same hardware profile. "
              "Sorted by match (mean of element F1 and relationship F1). Cutoff: lower is better.", ""]
-    for prof in sorted({r["profile"] for r in rows}):
-        rs = [r for r in rows if r["profile"] == prof]
-        lines += [f"## Profile: {prof}", "",
+    for rnd, prof in sorted({(r["round"], r["profile"]) for r in rows}, reverse=True):
+        rs = [r for r in rows if (r["round"], r["profile"]) == (rnd, prof)]
+        lines += [f"## {rnd + ', p' if rnd else 'P'}rofile: {prof}", "",
                   "| # | run | person | model | approach | n | failed | " + " | ".join(METRICS) + " | sec |",
                   "|" + "---|" * (len(METRICS) + 8)]
         for i, r in enumerate(rs, 1):
