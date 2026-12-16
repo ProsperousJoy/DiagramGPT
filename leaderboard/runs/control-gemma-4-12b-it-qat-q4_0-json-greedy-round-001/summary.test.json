@@ -2,12 +2,12 @@
   "overall": {
     "valid": 1.0,
     "cutoff": 0.0,
-    "element_f1": 0.44,
+    "element_f1": 0.4347,
     "relation_f1": 0.1674,
-    "nesting_f1": 0.0449,
+    "nesting_f1": 0.0389,
     "layout_match": 0.0249,
     "syntax": 0.9837,
-    "match": 0.3037,
+    "match": 0.3011,
     "n": 48,
     "failed": 0,
     "seconds": 374.2008
@@ -16,12 +16,12 @@
     "en": {
       "valid": 1.0,
       "cutoff": 0.0,
-      "element_f1": 0.4918,
+      "element_f1": 0.4863,
       "relation_f1": 0.1969,
-      "nesting_f1": 0.0604,
+      "nesting_f1": 0.0524,
       "layout_match": 0.04,
       "syntax": 0.9839,
-      "match": 0.3444,
+      "match": 0.3416,
       "n": 24,
       "failed": 0,
       "seconds": 395.7138
@@ -29,12 +29,12 @@
     "id": {
       "valid": 1.0,
       "cutoff": 0.0,
-      "element_f1": 0.3883,
+      "element_f1": 0.3831,
       "relation_f1": 0.1379,
-      "nesting_f1": 0.0294,
+      "nesting_f1": 0.0255,
       "layout_match": 0.0099,
       "syntax": 0.9835,
-      "match": 0.2631,
+      "match": 0.2605,
       "n": 24,
       "failed": 0,
       "seconds": 352.6879
@@ -70,12 +70,12 @@
     "uml": {
       "valid": 1.0,
       "cutoff": 0.0,
-      "element_f1": 0.4843,
+      "element_f1": 0.4772,
       "relation_f1": 0.208,
-      "nesting_f1": 0.0533,
+      "nesting_f1": 0.0426,
       "layout_match": null,
       "syntax": 1.0,
-      "match": 0.3462,
+      "match": 0.3426,
       "n": 36,
       "failed": 0,
       "seconds": 313.2008
@@ -150,12 +150,12 @@
     "uml/uml-in-the-wild": {
       "valid": 1.0,
       "cutoff": 0.0,
-      "element_f1": 0.4666,
+      "element_f1": 0.4581,
       "relation_f1": 0.182,
       "nesting_f1": 0.0,
       "layout_match": null,
       "syntax": 1.0,
-      "match": 0.3243,
+      "match": 0.32,
       "n": 30,
       "failed": 0,
       "seconds": 270.3403
@@ -182,5 +182,5 @@
   },
   "split": "test",
   "branch": "main",
-  "scored_at": "2026-12-15 20:56 UTC"
+  "scored_at": "2026-12-16 00:04 UTC"
 }
