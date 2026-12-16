@@ -11,6 +11,7 @@ carry none, so UML is laid out by rank), marking missed elements on the key and 
 import csv
 import hashlib
 import json
+import shutil
 import sys
 import time
 from html import escape
@@ -47,8 +48,9 @@ def write(runs_dir, out):
     out = Path(out)
     site = out.parent
     tasks = load_tasks()
+    import archi_picture
     import uml_picture
-    data, used, refs, pictures = {}, set(), {}, []
+    data, used, refs, pictures, archi_outputs = {}, set(), {}, [], []
     for split in ("test", "dev"):
         runs = []
         for d in sorted(Path(runs_dir).glob("*")):
@@ -77,6 +79,9 @@ def write(runs_dir, out):
                         sl["rk"] = rk
                     det[k] = sl
                     tid, lang = k.split("|", 1)
+                    if tasks.get(tid, {}).get("language") == "archimate":
+                        archi_outputs.append((site / "runs" / d.name / "out" / f"{tid}.{lang}.xml",
+                                              site / "runs" / d.name / "pic" / f"{tid}.{lang}.png", d.name, k))
                     kind = (tasks.get(tid, {}).get("category") or "").removeprefix("uml-")
                     if sl.get("og") and sl["ref"] and sl["ref"].get("plantuml") and kind:
                         text = uml_picture.to_plantuml(sl["og"], kind)
@@ -105,6 +110,13 @@ def write(runs_dir, out):
         except Exception as e:  # noqa: BLE001
             graph = {"error": str(e)[:200]}
         (site / "refs" / f"{rk}.json").write_text(json.dumps(graph, ensure_ascii=False, separators=(",", ":")))
+        lang_of = tasks.get(tid, {}).get("language")
+        if lang_of == "bpmn" and ref.get("file"):  # for bpmn-js to draw in the page from the file's own DI
+            shutil.copy(ROOT / ref["file"], site / "refs" / f"{rk}.bpmn")
+        if lang_of == "archimate" and ref.get("file"):  # Archi draws the view from the exchange file
+            png = archi_picture.views(ROOT / ref["file"]).get(ref.get("view"))
+            if png:
+                shutil.copy(png, site / "refs" / f"{rk}.png")
         if ref.get("plantuml"):  # the answer key's own PlantUML file, unchanged, for PlantUML to draw
             f = site / "refs" / f"{rk}.puml"
             f.write_text((ROOT / ref["plantuml"]).read_text(encoding="utf-8", errors="replace"), encoding="utf-8")
@@ -117,6 +129,27 @@ def write(runs_dir, out):
                 dst.parent.mkdir(parents=True, exist_ok=True)
                 dst.write_text(src.read_text(encoding="utf-8", errors="replace"), encoding="utf-8")
     drawn = uml_picture.render(pictures)
+    archi_index = {}  # per run: {prompt key: "" when Archi drew it, else why not}
+    for out_file, png_dst, run_dir, key in archi_outputs:
+        why = "no output file"
+        if out_file.exists():
+            got = archi_picture.views(out_file)
+            if got:
+                png_dst.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy(next(iter(got.values())), png_dst)
+                why = ""
+            else:
+                why = archi_picture.error(out_file) or "Archi is not installed here"
+        archi_index.setdefault(run_dir, {})[key] = why
+    for run_dir, idx in archi_index.items():
+        f = site / "runs" / run_dir / "pic" / "archi.json"
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_text(json.dumps(idx, ensure_ascii=False))
+    print(f"archi pictures: {sum(1 for i in archi_index.values() for v in i.values() if not v)} of "
+          f"{sum(len(i) for i in archi_index.values())} outputs drawn by Archi")
+    vendor = ROOT / "tools" / "vendor" / "bpmn-js"
+    if vendor.exists():
+        shutil.copytree(vendor, site / "vendor" / "bpmn-js", dirs_exist_ok=True)
     print(f"leaderboard pictures: {len(drawn)} of {len(pictures)} drawn"
           + ("" if uml_picture.available() else " (PlantUML is not installed)"))
     meta = {t: {k: tasks[t].get(k) for k in ("title", "language", "category", "source", "licence", "split", "references")}
@@ -131,7 +164,7 @@ def write(runs_dir, out):
         v = json.loads(vf.read_text())
         val = {"self": [v["self"]["perfect"], v["self"]["references"]],
                "rho": v["expert"]["spearman"]["match"]["spearman"], "n": v["expert"]["spearman"]["match"]["n"]}
-    payload = json.dumps({"runs": data, "tasks": meta, "sources": counts, "validation": val, "metrics": METRICS, "pictures": bool(drawn),
+    payload = json.dumps({"runs": data, "tasks": meta, "sources": counts, "validation": val, "metrics": METRICS, "pictures": bool(drawn), "archi": archi_picture.available(),
                           "repo": REPO}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(PAGE.replace("__DATA__", payload)
@@ -186,15 +219,17 @@ td.wrap{white-space:normal;min-width:220px}
 .cmp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
 .pic{display:flex;align-items:center;justify-content:center;height:clamp(260px,62vh,680px);padding:12px;background:#fff;border-radius:0 0 12px 12px;overflow:hidden}
 .pic a{display:block;width:100%;height:100%}
+.pic.bpmn{display:block;padding:0}
+.pic>svg{display:block}
 .prompt{white-space:pre-wrap;font:14px/1.55 ui-sans-serif,system-ui,sans-serif;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;max-height:340px;overflow:auto;margin:0 0 18px}
-.pic img{display:block;width:100%;height:100%;object-fit:contain;cursor:zoom-in}
+.pic>a>img{display:block;width:100%;height:100%;object-fit:contain;cursor:zoom-in}
 .pic .empty{color:#5b6370;background:none}
 @media(max-width:860px){.cmp{grid-template-columns:minmax(0,1fr)}}
 .pane{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg)}
-.pane .hd{display:flex;justify-content:space-between;gap:8px;padding:9px 12px;border-bottom:1px solid var(--line);background:var(--panel);font-size:13.5px}
-.pane svg{display:block;width:100%;height:420px;touch-action:none;cursor:grab}
-.pane svg text{font:11.5px ui-sans-serif,system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:3px}
-.pane svg text.t{fill:var(--muted);font-size:9.5px}
+.pane .hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px;padding:9px 12px;border-bottom:1px solid var(--line);background:var(--panel);font-size:13.5px}
+#mapwrap .pane svg{display:block;width:100%;height:420px;touch-action:none;cursor:grab}
+#mapwrap .pane svg text{font:11.5px ui-sans-serif,system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:3px}
+#mapwrap .pane svg text.t{fill:var(--muted);font-size:9.5px}
 .nd>rect,.nd>circle,.nd>polygon{fill:var(--bg);stroke:var(--ink);stroke-width:1.2}
 .nd.cont>rect{fill:none;stroke:var(--muted);stroke-width:1}
 .nd.miss>rect,.nd.miss>circle,.nd.miss>polygon{stroke:var(--miss);stroke-width:2;stroke-dasharray:6 3;fill:color-mix(in srgb,var(--miss) 10%,var(--bg))}
@@ -217,7 +252,7 @@ details{margin-top:8px}summary{cursor:pointer;color:var(--accent);font-size:13.5
 .note{font-size:13px;color:var(--muted)}
 footer{border-top:1px solid var(--line);padding:16px max(4vw,16px);font-size:12.5px;color:var(--muted)}
 @media(max-width:600px){h1{font-size:23px}th,td{padding:7px 8px}}
-@media(prefers-reduced-motion:no-preference){.pane svg g.nd{transition:opacity .15s ease-out}}
+@media(prefers-reduced-motion:no-preference){#mapwrap .pane svg g.nd{transition:opacity .15s ease-out}}
 </style></head><body>
 <header class="top"><a class="brand" href="#/">DiagramGPT</a><nav class="tabs"><a href="#/" id="t-board">Leaderboard</a><a href="#/about" id="t-about">About the benchmark</a></nav></header>
 <main id="app"></main>
@@ -367,10 +402,16 @@ async function promptPage(split,dir,key){
   if(row)h+=`<div class="facts">${D.metrics.map((m,j)=>`<div><b class="${cls(m,row[3+j])}">${f(row[3+j])}</b><span>${NAME[m]}</span></div>`).join("")}</div>`;
   h+=`<h2>Prompt (input)</h2><pre class="prompt" id="prompt">loading…</pre><h2>Output compared with the answer key</h2>`;
   if(det.pe)h+=`<div class="empty b">The output does not parse as XML: ${esc(det.pe)}</div>`;
-  const pics=D.pictures&&det.ref&&det.ref.plantuml;
-  if(pics)h+=`<div class="bar"><div class="seg" id="view"><button data-v="pic" class="on">PlantUML pictures</button><button data-v="map">Element map (paired / missed / added)</button></div></div>
-  <div class="cmp" id="picwrap"><div class="pane"><div class="hd"><b>Answer key</b><span class="sub">the original file, drawn by PlantUML · <a href="refs/${esc(det.rk)}.puml">text</a></span></div><div class="pic">${picImg(`refs/${det.rk}.png`)}</div></div>
-  <div class="pane"><div class="hd"><b>Model output</b><span class="sub">the output's UML model written as PlantUML by our converter${t.category==="uml-activity"?" (activity: Graphviz)":""} · <a href="runs/${encodeURIComponent(dir)}/pic/${encodeURIComponent(tid+"."+lang)}.puml">text</a></span></div><div class="pic">${out&&Object.keys(out.nodes||{}).length?picImg(`runs/${encodeURIComponent(dir)}/pic/${encodeURIComponent(tid+"."+lang)}.png`):`<div class="empty">${det.pe?"Nothing to draw: the output does not parse.":"Nothing to draw: no compared elements in the output."}</div>`}</div></div></div>`;
+  const umlPics=D.pictures&&det.ref&&det.ref.plantuml, bpmnPics=t.language==="bpmn"&&det.rk, archiPics=t.language==="archimate"&&det.rk;
+  const pics=umlPics||bpmnPics||archiPics, picBase=`runs/${encodeURIComponent(dir)}/pic/${encodeURIComponent(tid+"."+lang)}`;
+  const noOut=`<div class="empty">${det.pe?"Nothing to draw: the output does not parse.":"Nothing to draw: no compared elements in the output."}</div>`;
+  if(pics)h+=`<div class="bar"><div class="seg" id="view"><button data-v="pic" class="on">Notation pictures</button><button data-v="map">Element map (paired / missed / added)</button></div></div>`;
+  if(umlPics)h+=`<div class="cmp" id="picwrap"><div class="pane"><div class="hd"><b>Answer key</b><span class="sub">the original file, drawn by PlantUML · <a href="refs/${esc(det.rk)}.puml">text</a></span></div><div class="pic">${picImg(`refs/${det.rk}.png`)}</div></div>
+  <div class="pane"><div class="hd"><b>Model output</b><span class="sub">the output's UML model written as PlantUML by our converter${t.category==="uml-activity"?" (activity: Graphviz)":""} · <a href="${picBase}.puml">text</a></span></div><div class="pic">${out&&Object.keys(out.nodes||{}).length?picImg(`${picBase}.png`):noOut}</div></div></div>`;
+  if(bpmnPics)h+=`<div class="cmp" id="picwrap"><div class="pane"><div class="hd"><b>Answer key</b><span class="sub">drawn by bpmn-js from the file's own diagram coordinates</span></div><div class="pic bpmn" id="kbpmn"><div class="empty">loading…</div></div></div>
+  <div class="pane"><div class="hd"><b>Model output</b><span class="sub">drawn by bpmn-js from the file's own diagram coordinates</span></div><div class="pic bpmn" id="obpmn"><div class="empty">loading…</div></div></div></div>`;
+  if(archiPics)h+=`<div class="cmp" id="picwrap"><div class="pane"><div class="hd"><b>Answer key</b><span class="sub" id="kcap">drawn by Archi from the file</span></div><div class="pic" id="karchi">${picImg(`refs/${det.rk}.png`,"karchi")}</div></div>
+  <div class="pane"><div class="hd"><b>Model output</b><span class="sub" id="ocap">drawn by Archi from the file</span></div><div class="pic" id="oarchi">${det.pe?noOut:picImg(`${picBase}.png`,"oarchi")}</div></div></div>`;
   h+=`<div id="mapwrap"${pics?" hidden":""}><div class="legend"><span><svg width="26" height="14"><rect x="1" y="1" width="24" height="12" rx="3" fill="none" stroke="currentColor"/></svg>Paired</span><span><svg width="26" height="14"><rect x="1" y="1" width="24" height="12" rx="3" fill="none" stroke="var(--miss)" stroke-width="2" stroke-dasharray="6 3"/></svg>Missed (in the key, not in the output) ×</span><span><svg width="26" height="14"><rect x="1" y="1" width="24" height="12" rx="3" fill="none" stroke="var(--extra)" stroke-width="2" stroke-dasharray="2 3"/></svg>Added (in the output, not in the key) +</span><span>Hover an element to find its pair · scroll to zoom · drag to pan · double-click resets</span></div>
   <div class="cmp"><div class="pane"><div class="hd"><b>Answer key</b><span class="sub" id="kinfo"></span></div><div id="kpane"></div></div><div class="pane"><div class="hd"><b>Model output</b><span class="sub" id="oinfo"></span></div><div id="opane"></div></div></div>
   </div><div class="cols"><div><h3>Missed elements (${(R.missed_elements||[]).length})</h3>${items(R.missed_elements,x=>`<code>${esc(x[0])}</code> ${esc(x[1])}`)}</div>
@@ -386,12 +427,20 @@ async function promptPage(split,dir,key){
   app.innerHTML=h;
   const kp=document.getElementById("kpane"),op=document.getElementById("opane");
   fetch(`prompts/${encodeURIComponent(tid+"."+lang)}.md`).then(r=>r.ok?r.text():Promise.reject()).then(x=>{document.getElementById("prompt").textContent=x}).catch(()=>{document.getElementById("prompt").textContent="Prompt not available."});
+  if(bpmnPics){bpmnDraw("kbpmn",`refs/${det.rk}.bpmn`);if(det.pe)document.getElementById("obpmn").innerHTML=noOut;else bpmnDraw("obpmn",`runs/${encodeURIComponent(dir)}/out/${encodeURIComponent(tid+"."+lang+(EXT[t.language]||".xml"))}`)}
+  if(archiPics){
+    const why=await getJSON(`runs/${encodeURIComponent(dir)}/pic/archi.json`).then(x=>x[key]).catch(()=>undefined);
+    const fall=(id,cap,g,msg)=>{const el=document.getElementById(id);if(!el||!g||!Object.keys(g.nodes||{}).length)return;el.innerHTML=archiVP(g);el.style.background="#fff";document.getElementById(cap).textContent=msg};
+    window.__archiFail=id=>{if(id==="karchi")fall("karchi","kcap",ref,"Archi could not draw this view; drawn by our renderer in Visual Paradigm's ArchiMate notation from the file's own coordinates");
+      else fall("oarchi","ocap",out,`Archi could not open this file${why?" ("+why+")":""}; drawn by our renderer in Visual Paradigm's ArchiMate notation from the file's own coordinates`)};
+    if(why&&!det.pe)window.__archiFail("oarchi");
+  }
   const vw=document.getElementById("view");
   if(vw)vw.onclick=e=>{const b=e.target.closest("button");if(!b)return;vw.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));document.getElementById("picwrap").hidden=b.dataset.v!=="pic";const m=document.getElementById("mapwrap");m.hidden=b.dataset.v!=="map";if(!m.hidden)window.dispatchEvent(new Event("resize"))};
   const outPaired=new Set(Object.values(nm)),outEdges=new Set(Object.values(em));
   if(ref&&!ref.error){const d=drawSVG(ref,"ref",new Set(Object.keys(nm)),new Set(Object.keys(em)));kp.innerHTML=d.svg;document.getElementById("kinfo").textContent=`${Object.keys(ref.nodes).length} elements · ${ref.edges.length} relations${d.positioned?"":" · laid out by rank (no positions in the file)"}`}else kp.innerHTML=`<div class="empty">Answer key not available.</div>`;
   if(out){const d=drawSVG(out,"out",outPaired,outEdges);op.innerHTML=d.svg;document.getElementById("oinfo").textContent=`${Object.keys(out.nodes).length} elements · ${out.edges.length} relations${d.positioned?"":" · laid out by rank (no positions in the file)"}`}else op.innerHTML=`<div class="empty">${det.pe?"Nothing to draw: the output does not parse.":"No output graph recorded."}</div>`;
-  const panes=[...document.querySelectorAll(".pane svg")];
+  const panes=[...document.querySelectorAll("#mapwrap .pane svg")];
   const size=()=>{const ar=Math.max(...panes.map(s=>s.viewBox.baseVal.height/s.viewBox.baseVal.width));panes.forEach(s=>{s.style.height=Math.round(Math.min(680,Math.max(240,s.clientWidth*ar)))+"px"})};
   size();const ro=new ResizeObserver(size);panes.forEach(s=>ro.observe(s.parentElement));
   panes.forEach(panZoom);
@@ -400,7 +449,65 @@ async function promptPage(split,dir,key){
   kp.querySelectorAll("g.nd").forEach(n=>{n.onpointerenter=()=>{n.classList.add("hl");hl("opane",nm[n.dataset.id],true)};n.onpointerleave=()=>{n.classList.remove("hl");hl("opane",nm[n.dataset.id],false)}});
   op.querySelectorAll("g.nd").forEach(n=>{n.onpointerenter=()=>{n.classList.add("hl");hl("kpane",back[n.dataset.id],true)};n.onpointerleave=()=>{n.classList.remove("hl");hl("kpane",back[n.dataset.id],false)}});
 }
-function picImg(src){return `<a href="${src}" target="_blank" rel="noopener"><img src="${src}" alt="diagram drawn by PlantUML" loading="lazy" onerror="this.closest('.pic').innerHTML='<div class=empty>Picture not available.</div>'"></a>`}
+function picImg(src,fallbackId){const onerr=fallbackId?`window.__archiFail&&window.__archiFail('${fallbackId}')`:`this.closest('.pic').innerHTML='<div class=empty>Picture not available.</div>'`;return `<a href="${src}" target="_blank" rel="noopener"><img src="${src}" alt="diagram picture" loading="lazy" onerror="${onerr}"></a>`}
+let bpmnLib=null;
+function bpmnLoad(){if(bpmnLib)return bpmnLib;bpmnLib=new Promise((ok,no)=>{for(const c of ["vendor/bpmn-js/assets/diagram-js.css","vendor/bpmn-js/assets/bpmn-js.css","vendor/bpmn-js/assets/bpmn-font/css/bpmn-embedded.css"]){const l=document.createElement("link");l.rel="stylesheet";l.href=c;document.head.appendChild(l)}const s=document.createElement("script");s.src="vendor/bpmn-js/bpmn-navigated-viewer.production.min.js";s.onload=()=>ok(window.BpmnJS);s.onerror=no;document.head.appendChild(s)});return bpmnLib}
+async function bpmnDraw(id,url){const el=document.getElementById(id);try{const [B,xml]=await Promise.all([bpmnLoad(),fetch(url).then(r=>{if(!r.ok)throw new Error("file not found");return r.text()})]);el.innerHTML="";const v=new B({container:el});await v.importXML(xml);v.get("canvas").zoom("fit-viewport","auto")}catch(e){el.innerHTML=`<div class="empty">bpmn-js could not draw this file: ${esc(String(e.message||e)).slice(0,300)}</div>`}}
+const VP_FILL={business:"#feff99",application:"#f0ffff",technology:"#cdffcc",motivation:"#adb0ff",strategy:"#f5deaa",implementation:"#fdd4fd",migration:"#e0ffe0",other:"#ffffff"};
+function vpLayer(t){if(/^Business|^Contract$|^Representation$|^Product$/.test(t))return"business";if(/^Application|^DataObject$/.test(t))return"application";if(/^Technology|^Node$|^Device$|^SystemSoftware$|^Path$|^CommunicationNetwork$|^Artifact$|^Equipment$|^Facility$|^DistributionNetwork$|^Material$/.test(t))return"technology";if(/^(Stakeholder|Driver|Assessment|Goal|Outcome|Principle|Requirement|Constraint|Meaning|Value)$/.test(t))return"motivation";if(/^(Resource|Capability|ValueStream|CourseOfAction)$/.test(t))return"strategy";if(/^(WorkPackage|Deliverable|ImplementationEvent)$/.test(t))return"implementation";if(/^(Plateau|Gap)$/.test(t))return"migration";return"other"}
+function vpIcon(t,x,y){const s=`stroke="#000" stroke-width="1" fill="none"`;
+  if(/Actor$|^Stakeholder$/.test(t))return `<g ${s}><circle cx="${x+5}" cy="${y+3}" r="2.5"/><path d="M${x+5} ${y+5.5}v5M${x+1} ${y+7.5}h8M${x+5} ${y+10.5}l-3.5 4M${x+5} ${y+10.5}l3.5 4"/></g>`;
+  if(/Role$/.test(t))return `<g ${s}><path d="M${x+3} ${y+2}h7a3 4 0 0 1 0 8h-7a3 4 0 0 1 0-8z"/><ellipse cx="${x+3}" cy="${y+6}" rx="2.5" ry="4"/></g>`;
+  if(/Collaboration$/.test(t))return `<g ${s}><circle cx="${x+4}" cy="${y+6}" r="4"/><circle cx="${x+8}" cy="${y+6}" r="4"/></g>`;
+  if(/Component$/.test(t))return `<g ${s}><rect x="${x+3}" y="${y}" width="9" height="12"/><rect x="${x}" y="${y+2}" width="6" height="3" fill="#fff"/><rect x="${x}" y="${y+7}" width="6" height="3" fill="#fff"/></g>`;
+  if(/Interface$/.test(t))return `<g ${s}><circle cx="${x+9}" cy="${y+6}" r="3.5"/><path d="M${x} ${y+6}h5.5"/></g>`;
+  if(/Process$/.test(t))return `<g ${s}><path d="M${x} ${y+4}h8v-3l5 5-5 5v-3h-8z"/></g>`;
+  if(/Function$/.test(t))return `<g ${s}><path d="M${x+1} ${y+13}v-9l5-4 5 4v9l-5-4z"/></g>`;
+  if(/Interaction$/.test(t))return `<g ${s}><path d="M${x+5} ${y}a6 6 0 0 0 0 12zM${x+8} ${y}a6 6 0 0 1 0 12z"/></g>`;
+  if(/Event$/.test(t))return `<g ${s}><path d="M${x} ${y+1}h9a4 5 0 0 1 0 10h-9l4-5z"/></g>`;
+  if(/Service$/.test(t))return `<g ${s}><rect x="${x}" y="${y+2}" width="13" height="8" rx="4"/></g>`;
+  if(/Object$|^Contract$|^Deliverable$/.test(t))return `<g ${s}><rect x="${x}" y="${y+1}" width="13" height="10"/><path d="M${x} ${y+4}h13"/></g>`;
+  if(/^Node$|^Device$|^Facility$|^Equipment$/.test(t))return `<g ${s}><path d="M${x} ${y+4}h9v8h-9zM${x} ${y+4}l3-3h9l-3 3M${x+12} ${y+1}v8l-3 3"/></g>`;
+  if(/^SystemSoftware$/.test(t))return `<g ${s}><circle cx="${x+7}" cy="${y+5}" r="4.5"/><circle cx="${x+5}" cy="${y+7}" r="4.5"/></g>`;
+  if(/^Artifact$/.test(t))return `<g ${s}><path d="M${x+1} ${y}h7l3 3v10h-10zM${x+8} ${y}v3h3"/></g>`;
+  if(/^Goal$|^Outcome$/.test(t))return `<g ${s}><circle cx="${x+6}" cy="${y+6}" r="5.5"/><circle cx="${x+6}" cy="${y+6}" r="3"/><circle cx="${x+6}" cy="${y+6}" r=".8" fill="#000"/></g>`;
+  if(/^Requirement$|^Constraint$/.test(t))return `<g ${s}><path d="M${x+3} ${y+2}h10l-3 8h-10z"/>${t==="Constraint"?`<path d="M${x+5} ${y+2}l-3 8"/>`:""}</g>`;
+  if(/^Principle$/.test(t))return `<g ${s}><rect x="${x+1}" y="${y}" width="10" height="12"/><path d="M${x+6} ${y+2}v5M${x+6} ${y+9}v1"/></g>`;
+  if(/^Driver$/.test(t))return `<g ${s}><circle cx="${x+6}" cy="${y+6}" r="4.5"/><path d="M${x+6} ${y}v12M${x} ${y+6}h12"/></g>`;
+  if(/^Capability$/.test(t))return `<g ${s}><path d="M${x} ${y+12}h12v-4h-4v-4h-4v-4h-4z"/></g>`;
+  if(/^WorkPackage$/.test(t))return `<g ${s}><path d="M${x+11} ${y+6}a5 5 0 1 1-2-4l2-1"/></g>`;
+  return ""}
+function archiVP(g){const N=g.nodes||{},ids=Object.keys(N).filter(i=>N[i][2]);if(!ids.length)return `<div class="empty">No positions in the file to draw.</div>`;
+  let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;ids.forEach(i=>{const [x,y,w,h]=N[i][2];x0=Math.min(x0,x);y0=Math.min(y0,y);x1=Math.max(x1,x+w);y1=Math.max(y1,y+h)});
+  const P=20,W=x1-x0+2*P,H=y1-y0+2*P,X=v=>v-x0+P,Y=v=>v-y0+P;
+  const order=ids.slice().sort((a,b)=>N[b][2][2]*N[b][2][3]-N[a][2][2]*N[a][2][3]);
+  let o=`<svg viewBox="0 0 ${W} ${H}" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" font-family="Helvetica,Arial,sans-serif" font-size="11"><defs>
+  <marker id="vfa" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker>
+  <marker id="voa" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10" fill="none" stroke="#000"/></marker>
+  <marker id="vht" viewBox="0 0 12 12" refX="12" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0 0L12 6L0 12z" fill="#fff" stroke="#000"/></marker>
+  <marker id="vfd" viewBox="0 0 16 10" refX="0" refY="5" markerWidth="12" markerHeight="8" orient="auto-start-reverse"><path d="M0 5L8 0L16 5L8 10z"/></marker>
+  <marker id="vhd" viewBox="0 0 16 10" refX="0" refY="5" markerWidth="12" markerHeight="8" orient="auto-start-reverse"><path d="M0 5L8 0L16 5L8 10z" fill="#fff" stroke="#000"/></marker>
+  <marker id="vdot" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6"><circle cx="5" cy="5" r="4"/></marker></defs><rect width="${W}" height="${H}" fill="#fff"/>`;
+  const box={};
+  order.forEach(i=>{const [t0,lab,b]=N[i],t=t0.split("|")[0],[x,y,w,h]=b;box[i]=[X(x),Y(y),w,h];const fill=VP_FILL[vpLayer(t)];
+    if(t==="Junction"){o+=`<circle cx="${X(x)+w/2}" cy="${Y(y)+h/2}" r="${Math.min(w,h)/2}" fill="${/or/i.test(t0)?"#fff":"#000"}" stroke="#000"/>`;return}
+    if(t==="Grouping"){o+=`<rect x="${X(x)}" y="${Y(y)}" width="${w}" height="${h}" fill="none" stroke="#000" stroke-dasharray="6 3"/><text x="${X(x)+6}" y="${Y(y)+14}" font-weight="bold">${esc(lab)}</text>`;return}
+    const rx=/Service$/.test(t)?Math.min(h/2,w/2):/(Process|Function|Interaction|Event)$|^ValueStream$|^CourseOfAction$|^WorkPackage$/.test(t)?10:0;
+    if(/^(Node|Device|Facility|Equipment)$/.test(t)&&w>30&&h>30){const d=8;o+=`<path d="M${X(x)} ${Y(y)+d}h${w-d}v${h-d}h-${w-d}z" fill="${fill}" stroke="#000"/><path d="M${X(x)} ${Y(y)+d}l${d}-${d}h${w-d}v${h-d}l-${d} ${d}M${X(x)+w-d} ${Y(y)+d}l${d}-${d}" fill="${fill}" stroke="#000"/>`}
+    else o+=`<rect x="${X(x)}" y="${Y(y)}" width="${w}" height="${h}" rx="${rx}" fill="${fill}" stroke="#000"/>`;
+    o+=vpIcon(t,X(x)+w-17,Y(y)+4);
+    const inner=ids.some(j=>j!==i&&N[j][2][0]>=x&&N[j][2][1]>=y&&N[j][2][0]+N[j][2][2]<=x+w&&N[j][2][1]+N[j][2][3]<=y+h);
+    const lines=wrap(lab||"",Math.max(6,Math.floor((w-14)/6.2))).slice(0,4);
+    lines.forEach((l,k)=>{o+=`<text x="${X(x)+w/2}" y="${inner?Y(y)+15+k*13:Y(y)+h/2-(lines.length-1)*6.5+4+k*13}" text-anchor="middle">${esc(l)}</text>`})});
+  const STY={Composition:["","vfd",""],Aggregation:["","vhd",""],Assignment:["","vdot","vfa"],Realization:["2 3","","vht"],Serving:["","","voa"],Access:["2 3","","voa"],Influence:["6 3","","voa"],Triggering:["","","vfa"],Flow:["6 3","","vfa"],Specialization:["","","vht"],Association:["","",""]};
+  (g.edges||[]).forEach(e=>{const a=box[e[2]],b=box[e[3]];if(!a||!b)return;const t=e[1].split("|")[0],st=STY[t]||["","",""];
+    const c1=[a[0]+a[2]/2,a[1]+a[3]/2],c2=[b[0]+b[2]/2,b[1]+b[3]/2],p1=clipBox(c1,c2,a),p2=clipBox(c2,c1,b);
+    const end=t==="Association"&&/isDirected=true/.test(e[1])?"voa":st[2];
+    o+=`<path d="M${p1[0]} ${p1[1]}L${p2[0]} ${p2[1]}" stroke="#000" fill="none"${st[0]?` stroke-dasharray="${st[0]}"`:""}${st[1]?` marker-start="url(#${st[1]})"`:""}${end?` marker-end="url(#${end})"`:""}/>`;
+    if(e[4])o+=`<text x="${(p1[0]+p2[0])/2}" y="${(p1[1]+p2[1])/2-3}" text-anchor="middle" font-size="10">${esc(e[4])}</text>`});
+  return o+`</svg>`}
+function clipBox(c,o,b){const [x,y,w,h]=b,dx=o[0]-c[0],dy=o[1]-c[1];if(!dx&&!dy)return c;const s=Math.min(dx?Math.abs(w/2/dx):1e9,dy?Math.abs(h/2/dy):1e9);return [c[0]+dx*Math.min(s,1),c[1]+dy*Math.min(s,1)]}
+function wrap(s,n){const out=[];let cur="";for(const w of s.split(/\s+/)){if((cur+" "+w).trim().length>n&&cur){out.push(cur);cur=w}else cur=(cur+" "+w).trim()}if(cur)out.push(cur);return out}
 function items(xs,fmt){xs=xs||[];return xs.length?`<ul class="items">${xs.slice(0,200).map(x=>`<li>${fmt(x)}</li>`).join("")}</ul>`:`<p class="note">None.</p>`}
 
 function about(){

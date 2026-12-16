@@ -43,8 +43,19 @@ jobs:
       - name: Install harness
         run: pip install -r requirements.txt
 
-      - name: Install PlantUML (draws the UML pictures on the leaderboard pages)
-        run: sudo apt-get update -q && sudo apt-get install -y -q plantuml graphviz
+      - name: Install PlantUML and Archi (draw the UML and ArchiMate pictures on the leaderboard pages)
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q plantuml graphviz xvfb
+          curl -fsSL -o /tmp/archi.tgz https://github.com/archimatetool/archi.io/releases/download/5_12_1/Archi-Linux64-5.12.1.tgz
+          tar xzf /tmp/archi.tgz -C "$HOME"
+          echo "ARCHI=$HOME/Archi/Archi" >> "$GITHUB_ENV"
+
+      - name: Cache ArchiMate pictures (by file content)
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/diagramgpt/archi
+          key: archi-pictures-${{ github.run_id }}
+          restore-keys: archi-pictures-
 
       - name: Cache embedding model
         uses: actions/cache@v4
