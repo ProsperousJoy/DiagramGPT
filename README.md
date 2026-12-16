@@ -83,7 +83,23 @@ A benchmark round (`data/tasks/rounds/round-NNN.json`, drawn with `python3 tools
 tasks per category; runs of the same round are compared with each other.
 Ollama: add `--endpoint http://localhost:11434/v1` (plain and json only). Re-running resumes.
 
-### 6. Live leaderboard
+### 6. Submit to the leaderboard (one command)
+Put your approach in `approaches/<you>/approach.py` (copy `approaches/example/`): one function
+`generate(prompt, task, lang)` that returns the diagram file (and optionally how many LLM calls it made). Then:
+
+```bash
+python3 submit.py approaches/<you>/approach.py --person <you> --profile gpu
+```
+Or a control baseline on your own server:
+```bash
+python3 submit.py --baseline plain --model <name> --endpoint http://localhost:8080/v1 --person <you> --profile gpu
+```
+`submit.py` puts you on your branch, merges the latest `main`, runs every prompt of the latest benchmark round
+(English and Indonesian), scores the run locally, then commits `runs/<run_id>/` and pushes. The leaderboard
+workflow scores it on GitHub and the page updates in a few minutes. Re-running resumes; `--no-push` only runs and
+scores locally. On Windows use `python` instead of `python3`.
+
+### 7. Live leaderboard (what happens after a push)
 Push your run folder (`runs/<run_id>/` with `out/`, `run.json`, `log.jsonl`) to your branch. A GitHub Action scores it
 with `main`'s harness and reference diagrams, then updates [`LEADERBOARD.md`](LEADERBOARD.md) and the leaderboard web
 page (GitHub Pages). Your branch needs `.github/workflows/leaderboard.yml`, so merge `main` into it first.
