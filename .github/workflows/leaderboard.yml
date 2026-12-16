@@ -53,9 +53,9 @@ jobs:
       - name: Cache ArchiMate pictures (by file content)
         uses: actions/cache@v4
         with:
-          path: ~/.cache/diagramgpt/archi
-          key: archi-pictures-${{ github.run_id }}
-          restore-keys: archi-pictures-
+          path: ~/.cache/diagramgpt/archi-v2
+          key: archi-pictures-v2-${{ github.run_id }}
+          restore-keys: archi-pictures-v2-
 
       - name: Cache embedding model
         uses: actions/cache@v4

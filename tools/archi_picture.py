@@ -5,7 +5,7 @@ named by the view's identifier. Archi validates the file against the exchange fo
 not validate gets no picture here (the page then draws it with its own renderer).
 
 Archi needs a display, so it runs under xvfb-run. Set ARCHI to the Archi executable (default: `Archi` on PATH).
-Results are cached by the file's content hash in ~/.cache/diagramgpt/archi/ (or ARCHI_CACHE).
+Results are cached by the file's content hash in ~/.cache/diagramgpt/archi-v2/ (or ARCHI_CACHE).
 """
 import hashlib
 import json
@@ -15,7 +15,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 
-CACHE = Path(os.environ.get("ARCHI_CACHE", Path.home() / ".cache" / "diagramgpt" / "archi"))
+CACHE = Path(os.environ.get("ARCHI_CACHE", Path.home() / ".cache" / "diagramgpt" / "archi-v2"))
 
 
 def executable():
@@ -52,8 +52,11 @@ def views(model_file, timeout=900):
             found.append(png.stem)
         error = ""
         if not found:
-            lines = [x for x in (p.stdout + p.stderr).splitlines() if "Exception" in x or "rror" in x]
-            error = lines[0][:300] if lines else f"Archi exited with code {p.returncode}"
+            text = (p.stdout + p.stderr).splitlines()
+            # the reason Archi refused the file (an XSD or parse error), not desktop warnings (dbus, GTK) under xvfb
+            lines = [x for x in text if "Exception" in x and "WARNING" not in x] or \
+                    [x for x in text if "rror" in x and "WARNING" not in x and "dbind" not in x]
+            error = lines[0].strip()[:300] if lines else f"Archi exited with code {p.returncode}"
     rf.write_text(json.dumps({"views": sorted(found), "error": error}))
     return {v: str(d / f"{v}.png") for v in found}
 
