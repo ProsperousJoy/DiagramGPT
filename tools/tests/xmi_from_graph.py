@@ -91,6 +91,8 @@ def write(g, path):
 
 def _node_xml(g, i, children, owned, assoc_class_ids):
     n = g.nodes[i]
+    if n["type"] == "Subject":  # a use case subject is a classifier owning its use cases
+        n = dict(n, type="Component")
     tag = NODE_TAG.get(n["type"], "packagedElement")
     inner = "".join(owned.get(i, []))
     inner += "".join(_node_xml(g, c, children, owned, assoc_class_ids) for c in children.get(i, [])

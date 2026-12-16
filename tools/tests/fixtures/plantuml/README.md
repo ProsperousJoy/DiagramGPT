@@ -21,3 +21,4 @@
 | `golden-StudentAppointment.puml` | class | Golden UML ModelSet `StudentAppointment/plantuml.txt` | | |
 | `golden-AlphaInsurance.puml` | class | Golden UML ModelSet `AlphaInsurance/plantuml.txt` | | |
 | `golden-LabTracker.puml` | class | Golden UML ModelSet `LabTracker/plantuml.txt` | | |
+| `wild-usecase-8d8df0a99e.puml` | usecase | UML-in-the-Wild `8d8df0a99e469aaf6b76344b6ac400e030a3b417.puml` | `evgeniy-khist_postgresql-event-sourcing` | `/img/plantuml/domain-1.puml` |

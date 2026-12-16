@@ -165,6 +165,7 @@ PLANTUML_FIXTURES = [
     ("golden-LabTracker.puml", "class", 58, 11, 43),
     ("wild-usecase-9eddc69748.puml", "usecase", 8, 8, 0),
     ("wild-usecase-e2fdb999c5.puml", "usecase", 6, 5, 0),
+    ("wild-usecase-8d8df0a99e.puml", "usecase", 8, 5, 5),  # system boundary "Order" around 5 use cases
     ("wild-sequence-9bcf4f0615.puml", "sequence", 9, 12, 0),
     ("wild-sequence-9c609a1c4a.puml", "sequence", 6, 16, 0),
     ("wild-activity-0fbc7c5155.puml", "activity", 14, 16, 0),
@@ -250,7 +251,8 @@ def test_json_builder_plantuml_round_trip():
     for name, kind, *_ in PLANTUML_FIXTURES:
         g = plantuml.read(PLANTUML / name, kind)
         parent = {c: p for p, c in g.nesting}
-        d = {"elements": [{"id": i, "type": n["type"].split("|")[0], "details": n["type"].split("|")[1:],
+        mc = lambda t: "Component" if t == "Subject" else t  # noqa: E731  (a subject is written as a Component)
+        d = {"elements": [{"id": i, "type": mc(n["type"].split("|")[0]), "details": n["type"].split("|")[1:],
                            "label": n["label"], "parent": parent.get(i)} for i, n in g.nodes.items()],
              "relationships": [{"id": e["id"], "type": e["type"].split("|")[0], "details": e["type"].split("|")[1:],
                                 "source": e["source"], "target": e["target"], "label": e["label"]} for e in g.edges]}

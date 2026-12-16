@@ -1,0 +1,23 @@
+' Blob ID: 8d8df0a99e469aaf6b76344b6ac400e030a3b417
+' Original Path: /img/plantuml/domain-1.puml
+' Source: World of Code
+
+@startuml
+
+left to right direction
+
+scale max 1024 width
+scale max 800 height
+
+actor Rider
+actor Driver
+
+rectangle Order {
+  Rider --> (Place order)
+  Rider --> (Adjust order price)
+  Rider --> (Cancel order)
+  (Accept order) <-- Driver
+  (Complete order) <-- Driver
+}
+
+@enduml

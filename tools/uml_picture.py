@@ -14,7 +14,8 @@ from collections import defaultdict
 from pathlib import Path
 
 NODE_KW = {"Class": "class", "Interface": "interface", "Enumeration": "enum", "Actor": "actor", "UseCase": "usecase",
-           "Component": "component", "Node": "node", "Device": "node", "Artifact": "artifact", "Package": "package"}
+           "Component": "component", "Node": "node", "Device": "node", "Artifact": "artifact", "Package": "package",
+           "Subject": "rectangle"}
 STEREO = {"Device": " <<device>>"}
 
 
@@ -78,7 +79,7 @@ def to_plantuml(g, kind):
                 lines.append(pad + "}")
             return
         inner = [c for c in children.get(i, []) if _base(nodes[c][0]) not in ("Property", "EnumerationLiteral")]
-        if inner and kw in ("package", "node", "component", "artifact"):
+        if inner and kw in ("package", "node", "component", "artifact", "rectangle"):
             lines.append(head + " {")
             for c in inner:
                 emit(c, depth + 1)

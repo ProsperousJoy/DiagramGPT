@@ -198,8 +198,12 @@ def read_xmi(path, shapes=None, connectors=None, attributes=False):
     # the file's own top container (the uml:Model/Package that holds everything) is not a diagram element
     tops = [root] if metaclass(root) else [c for c in root if isinstance(c.tag, str) and metaclass(c)]
     top_ids = {xattr(t, "id") for t in tops if metaclass(t) in ("Model", "Package", "Profile")}
+    subjects = _subjects(by_id) if override and "Subject" in shapes else set()
     for i, el in by_id.items():
         mc = metaclass(el)
+        if i in subjects:
+            g.nodes[i] = {"type": "Subject", "label": _label(el), "bounds": None}
+            continue
         if override and mc == "AssociationClass" and "Class" in shapes:
             g.nodes[i] = {"type": "Class", "label": _label(el), "bounds": None}
             continue
@@ -224,8 +228,29 @@ def read_xmi(path, shapes=None, connectors=None, attributes=False):
     _nest(g, by_id)
     if override:
         _nest_by_reference(g, by_id, all_edges)
+        for i, el in by_id.items():  # a use case applies to its subjects (UseCase.subject)
+            if i in g.nodes:
+                for sub in refs(el, "subject"):
+                    if sub in subjects:
+                        g.nesting.add((sub, i))
     g.extra.update(by_id=by_id, all_edges=all_edges)
     return g
+
+
+SUBJECT_CLASSIFIERS = {"Component", "Class", "Interface", "Collaboration", "Node", "Device", "Artifact"}
+
+
+def _subjects(by_id):
+    """Classifiers that are the subject (system boundary) of use cases: referenced by a UseCase's 'subject', or
+    owning a UseCase (ownedUseCase). The scorer calls this role "Subject" (PlantUML draws it as a rectangle)."""
+    out = set()
+    for i, el in by_id.items():
+        mc = metaclass(el)
+        if mc == "UseCase":
+            out.update(x for x in refs(el, "subject") if x in by_id and metaclass(by_id[x]) in SUBJECT_CLASSIFIERS)
+        elif mc in SUBJECT_CLASSIFIERS and any(metaclass(c) == "UseCase" for c in el if isinstance(c.tag, str)):
+            out.add(i)
+    return out
 
 
 def _nest_by_reference(g, by_id, all_edges):

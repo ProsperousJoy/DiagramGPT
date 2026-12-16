@@ -24,8 +24,11 @@ usecase
   actor X, :X: .............................. Actor
   usecase X, (X) ............................ UseCase
   package X { } ............................. Package (its contents nested in it)
-  rectangle X { } ........................... (judgement) not an element: a system boundary has no single UML
-                                              metaclass in PlantUML; its contents are read, the box is not
+  rectangle X (empty, no braces) ............ (judgement) not compared, nor its relations: not a UML use case
+                                              element (e.g. a box drawn for a data store)
+  rectangle X { } ........................... Subject: the system boundary, i.e. the classifier the use cases
+                                              inside it apply to (UseCase.subject); "Subject" is the
+                                              scorer's name for that role, not a UML metaclass (see uml.py)
   A .> B : <<include>> ...................... Include from A (base) to B (addition)
   A .> B : <<extend>> ....................... Extend from A (extension) to B (extended case)
   A <|-- B .................................. Generalization from B to A
@@ -87,7 +90,7 @@ from .common import Graph
 KINDS = {
     "class": ({"Class", "Interface", "Enumeration", "EnumerationLiteral", "Property"},
               {"Generalization", "InterfaceRealization", "Association", "AssociationClass", "Dependency"}),
-    "usecase": ({"Actor", "UseCase", "Package"},
+    "usecase": ({"Actor", "UseCase", "Package", "Subject"},
                 {"Association", "Include", "Extend", "Generalization"}),
     "sequence": ({"Lifeline"}, {"Message"}),
     "activity": ({"InitialNode", "ActivityFinalNode", "FlowFinalNode", "OpaqueAction", "DecisionNode", "MergeNode",
@@ -170,6 +173,7 @@ class _Builder:
         self.by_name = {}  # name or alias -> node id
         self.n = 0
         self.parents = []  # stack of container ids
+        self.skipped = set()  # names of elements that are not compared
 
     def new_id(self, prefix):
         self.n += 1
@@ -354,18 +358,21 @@ def _class_node(b, name):
 UC_DECL = re.compile(r"^(actor|usecase|package|rectangle)(/)?\s+(.*)$", re.I)
 
 
-def _uc_node(b, tok, default="Actor"):
+def _uc_node(b, tok, default="Actor", parent=None):
+    """The node a relation end names; a node first named inside a container (rectangle/package) is nested in it."""
     tok = tok.strip()
     m = re.match(r'^\((.+)\)$', tok)
     if m:
-        nm = m.group(1).strip()
-        return b.by_name.get(nm) or b.add("UseCase", nm, [nm], nest=False)
-    m = re.match(r'^:(.+):$', tok)
-    if m:
-        nm = m.group(1).strip()
-        return b.by_name.get(nm) or b.add("Actor", nm, [nm], nest=False)
-    nm = tok.strip('"')
-    return b.by_name.get(nm) or b.add(default, nm, [nm], nest=False)
+        mc, nm = "UseCase", m.group(1).strip()
+    else:
+        m = re.match(r'^:(.+):$', tok)
+        mc, nm = ("Actor", m.group(1).strip()) if m else (default, tok.strip('"'))
+    if nm in b.by_name:
+        return b.by_name[nm]
+    i = b.add(mc, nm, [nm], nest=False)
+    if parent:
+        b.g.nesting.add((parent, i))
+    return i
 
 
 def _read_usecase(lines, b):
@@ -383,12 +390,12 @@ def _read_usecase(lines, b):
         if m:
             kw = m.group(1).lower()
             label, names, opens, _ = _decl(m.group(3).replace(":", "") if kw == "actor" else m.group(3))
-            if kw == "rectangle":
-                b.g.notes.append(f"usecase: system boundary box not compared: {label}")
-                if opens:
-                    boundary_depth.append("boundary")
+            if kw == "rectangle" and not opens:
+                # a box with nothing inside is not a system boundary and has no UML use case counterpart
+                b.g.notes.append(f"usecase: rectangle without contents is not a UML use case element, not compared: {label}")
+                b.skipped.update(names)
                 continue
-            mc = {"actor": "Actor", "usecase": "UseCase", "package": "Package"}[kw]
+            mc = {"actor": "Actor", "usecase": "UseCase", "package": "Package", "rectangle": "Subject"}[kw]
             if mc == "UseCase":
                 label = label.strip("()")
                 names = [n.strip("()") for n in names]
@@ -410,15 +417,18 @@ def _read_usecase(lines, b):
             if b.parents:
                 b.g.nesting.add((b.parents[-1], nid))
             continue
-        rels.append(ln)
-    for ln in rels:
+        rels.append((ln, b.parents[-1] if b.parents else None))
+    for ln, parent in rels:
         m = REL.match(ln)
         if not m:
             b.g.notes.append(f"usecase: line not read: {ln[:80]}")
             continue
         left, _, arrow, _, right, label = m.groups()
         arrow = _arrow_norm(arrow)
-        s, d = _uc_node(b, left), _uc_node(b, right)
+        if left.strip().strip('"') in b.skipped or right.strip().strip('"') in b.skipped:
+            b.g.notes.append(f"usecase: relation to an element that is not compared, not compared: {ln[:80]}")
+            continue
+        s, d = _uc_node(b, left, parent=parent), _uc_node(b, right, parent=parent)
         lab = (label or "") + " " + arrow
         if "<|" in arrow:
             b.edge("Generalization", d, s)
